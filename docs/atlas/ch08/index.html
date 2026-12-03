@@ -44,14 +44,14 @@ nav.nav.end{margin:2em 0 0}
 <nav class="nav"><a href="../index.html">&larr; Atlas index</a> | <a href="../ch07/index.html">&larr; Ch. 7</a> | <a href="../ch09/index.html">Ch. 9 &rarr;</a></nav>
 <h1>Chapter VIII. The Frequency Theory of Probability</h1>
 <p class="sub">J. M. Keynes, <i>A Treatise on Probability</i> (London: Macmillan, 1921), first edition, pp. 92&ndash;110 (Cornell copy, PDF pp. 112&ndash;130). Formula atlas: every ledger row of the chapter beside the printed line it records.</p>
-<div class="wide"><table class="sum"><tr><th>In Lean (&#10003;+&asymp;+&#9998;+&#22806;+&#23450;)</th><td><b>14 / 14 formulas, 100.0% &mdash; of which proved (&#10003;+&asymp;+&#9998;) 7: &#10003;2 &asymp;5 &#9998;0; depending on a named external axiom (&#22806;) 1; definition counterpart (&#23450;) 6; not yet 0</b></td></tr>
+<div class="wide"><table class="sum"><tr><th>In Lean (&#10003;+&asymp;+&#9998;+&#22806;+&#23450;)</th><td><b>14 / 14 formulas, 100.0% &mdash; of which proved (&#10003;+&asymp;+&#9998;) 7: &#10003;3 &asymp;4 &#9998;0; depending on a named external axiom (&#22806;) 1; definition counterpart (&#23450;) 6; not yet 0</b></td></tr>
 <tr><th>Ledger rows</th><td>29</td></tr>
 <tr><th>Formulas</th><td>14 (display 2, inline 12; items 14, numbered 0)</td></tr>
-<tr><th>Formulas by Lean status</th><td><span class="mark printed">&#10003;</span>2 &nbsp; <span class="mark equiv">&asymp;</span>5 &nbsp; <span class="mark corrected">&#9998;</span>0 &nbsp; <span class="mark none">&#26410;</span>0 &nbsp; <span class="mark external">&#22806;</span>1 &nbsp; <span class="mark definition">&#23450;</span>6</td></tr>
+<tr><th>Formulas by Lean status</th><td><span class="mark printed">&#10003;</span>3 &nbsp; <span class="mark equiv">&asymp;</span>4 &nbsp; <span class="mark corrected">&#9998;</span>0 &nbsp; <span class="mark none">&#26410;</span>0 &nbsp; <span class="mark external">&#22806;</span>1 &nbsp; <span class="mark definition">&#23450;</span>6</td></tr>
 <tr><th>Notation</th><td>14 (with a Lean counterpart 0)</td></tr>
 <tr><th>Reference rows</th><td>1</td></tr>
 </table></div>
-<div class="filter" hidden>Show: <button type="button" data-k="all" class="on">All (29)</button><button type="button" data-k="printed">&#10003; (2)</button><button type="button" data-k="equiv">&asymp; (5)</button><button type="button" data-k="corrected">&#9998; (0)</button><button type="button" data-k="none">not yet (0)</button><button type="button" data-k="external">external axiom (1)</button><button type="button" data-k="definition">definition (6)</button><button type="button" data-k="notation">notation (14)</button></div>
+<div class="filter" hidden>Show: <button type="button" data-k="all" class="on">All (29)</button><button type="button" data-k="printed">&#10003; (3)</button><button type="button" data-k="equiv">&asymp; (4)</button><button type="button" data-k="corrected">&#9998; (0)</button><button type="button" data-k="none">not yet (0)</button><button type="button" data-k="external">external axiom (1)</button><button type="button" data-k="definition">definition (6)</button><button type="button" data-k="notation">notation (14)</button></div>
 <p class="rules">Every count on this page is computed from the census ledger, which is built from the page images of the 1921 first edition only (no translation, OCR or e-text is used to count). A <b>formula</b> is an expression containing a relation sign (=, &ne;, &lt;, &gt;, &le;, &ge;, &equiv;, &sup;, &rarr; and their printed variants, including formulas inside figures, tables and footnotes, and formulas quoted from other authors); a display formula counts one per printed line, so a chain of equalities set over three lines counts three, and an inline formula counts one per expression. A compound expression without a relation sign (such as <i>a/h</i>, <i>g</i>(&phi;, <i>f</i>) or <i>x</i><sub>1</sub><i>x</i><sub>2</sub>&hellip;<i>x<sub>n</sub></i>/<i>&#289;h</i>) is counted separately as <b>notation</b>; a bare symbol, even with subscripts, primes or bars, is not counted. Footnote formulas follow the same rule, and a formula reprinted on another page is counted again. The Lean column of a formula row takes one of six values, fixed mechanically (legend below).</p>
 <div class="legend">
 <h2>Legend: the Lean column of a formula row</h2>
@@ -135,9 +135,9 @@ nav.nav.end{margin:2em 0 0}
 <div class="meta">folio 105 (PDF p. 125) &middot; &sect;13 &middot; Text &middot; Inline &middot; Formula</div>
 <dl>
 <dt>Transcription</dt><dd>(a + b)/h = a/h + b/h − ab/h</dd>
-<dt>Lean</dt><dd><span class="mark printed" title="Printed form">✓</span>phase2/th_24</dd>
+<dt>Lean</dt><dd><span class="mark printed" title="Printed form">✓</span>19a/th_8_r006; 旧: phase2/th_24</dd>
 <dt>Anchor words</dt><dd>this theorem may be written</dd>
-<dt>Remarks</dt><dd>加法定理 (Addition Theorem)。hires で確認。定理文 Pr (α ∨ β) h = Pr α h + Pr β h − Pr (α ∧ β) h は印刷と同形 (第II部 第14章 (24); COLLATION_INDEX 14 (24) E)。同じ定理は pilot/th_24, phase3a/4/5/6b/7g にも再掲</dd>
+<dt>Remarks</dt><dd>加法定理 (Addition Theorem)。hires で確認。B66: 修復版の枠の定理 th_8_r006 : PrI (ior a b) h = PrI a h + PrI b h − PrI (iand a b) h は印刷と同形、前提は公理 (i) の但し書き Cons h だけ (<code>Cons …</code> を足しただけの形は ✓; 経路は 6c/th_24_i と同じ、Def. IX と公理 (iii) の認証代入 2 回)。旧の phase2/th_24 (古い枠) の定理文 Pr (α ∨ β) h = Pr α h + Pr β h − Pr (α ∧ β) h も同形 (第II部 第14章 (24); COLLATION_INDEX 14 (24) E)。同じ定理は pilot/th_24, phase3a/4/5/6b/7g にも再掲</dd>
 <dt>Crop</dt><dd>folio 105, x 125&ndash;1335, y 260&ndash;311 (full-size scan pixels)</dd>
 </dl></section>
 <section class="card" id="ch08-007">
@@ -351,9 +351,9 @@ nav.nav.end{margin:2em 0 0}
 <div class="meta">folio 106 (PDF p. 126) &middot; &sect;13 &middot; Text &middot; Inline &middot; Formula</div>
 <dl>
 <dt>Transcription</dt><dd>ab/h = a/bh . b/h</dd>
-<dt>Lean</dt><dd><span class="mark printed" title="Printed form">✓</span>phase2/def_X_left</dd>
+<dt>Lean</dt><dd><span class="mark printed" title="Printed form">✓</span>19a/th_8_r025 (公理 19a/def_X_left_i); 旧: phase2/def_X_left</dd>
 <dt>Anchor words</dt><dd>multiplication theorem</dd>
-<dt>Remarks</dt><dd>乗法定理。公理文 Pr (p ∧ q) h = Pr p (q ∧ h) * Pr q h は印刷と同形 (Def. X 左形; 第II部 第12章)。pilot/3a/3c/5/6b/7a/7b/7g にも同文。脚注 4「Vide Chapter XII. § 6, and Chapter XIV. § 4」</dd>
+<dt>Remarks</dt><dd>乗法定理。B66: 修復版の枠の公理 def_X_left_i : PrI (iand p q) h = PrI p (iand q h) * PrI q h (Def. X 左形) が印刷と同形で、それをそのまま述べる行定理 th_8_r025 を添えた (前提なし)。旧の phase2/def_X_left (古い枠) の公理文 Pr (p ∧ q) h = Pr p (q ∧ h) * Pr q h も同形 (第II部 第12章)。pilot/3a/3c/5/6b/7a/7b/7g にも同文。脚注 4「Vide Chapter XII. § 6, and Chapter XIV. § 4」</dd>
 <dt>Crop</dt><dd>folio 106, x 125&ndash;1335, y 989&ndash;1038 (full-size scan pixels)</dd>
 </dl></section>
 <section class="card" id="ch08-026">
@@ -373,9 +373,9 @@ nav.nav.end{margin:2em 0 0}
 <div class="meta">folio 106 (PDF p. 126) &middot; &sect;13 &middot; Text &middot; Display &middot; Formula</div>
 <dl>
 <dt>Transcription</dt><dd>b/ah ⁄ c/ah = a/bh ⁄ a/ch . b/h ⁄ c/h</dd>
-<dt>Lean</dt><dd><span class="mark equiv" title="Equivalent form">≈</span>phase3d/th_14_47_odds</dd>
+<dt>Lean</dt><dd><span class="mark printed" title="Printed form">✓</span>19a/th_8_r027; 旧: ≈ phase3d/th_14_47_odds</dd>
 <dt>Anchor words</dt><dd>theorem of inverse probability</dd>
-<dt>Remarks</dt><dd>逆確率定理。印刷は三つの縦分数 (b/ah over c/ah など) の等式。定理文は α₁ := b, α₂ := c, β := a で左辺が同形、右辺は (Pr b h · Pr a (b∧h)) / (Pr c h · Pr a (c∧h)) と積をまとめた並べ替え (代数的に同値、修正ではない) なので補則 8 の ≈。非零前提 4 つ (Pr a h, Pr c (a∧h), Pr c h, Pr a (c∧h) ≠ 0) を追加 → 前提を足した対応の扱いは裁定事項 (ch04-055, 056 と同じ)。脚注 5「Vide Chapter XIV. § 5」</dd>
+<dt>Remarks</dt><dd>逆確率定理。印刷は三つの縦分数 (b/ah over c/ah など) の等式。B66 (≈ → ✓): 修復版の枠の定理 th_8_r027 : PrI b (iand a h) / PrI c (iand a h) = (PrI a (iand b h) / PrI a (iand c h)) * (PrI b h / PrI c h) は印刷どおり右辺を二つの比の積で書く。前提は b/ah・c/ah が存在する範囲 Cons (a ∧ h) (公理 (i) の但し書き) だけで、a/h ≠ 0 は Def. VI の印刷の向きから得る (<code>Cons …</code> を足しただけの形は ✓)。分母 c/ah・a/ch・c/h が 0 のときは Lean の実数の約定 x/0 = 0 で両辺とも 0 になるので非零前提は要らない。旧の phase3d/th_14_47_odds (古い枠) は α₁ := b, α₂ := c, β := a で左辺が同形、右辺は (Pr b h · Pr a (b∧h)) / (Pr c h · Pr a (c∧h)) と積をまとめた並べ替えで ≈、非零前提 4 つ (Pr a h, Pr c (a∧h), Pr c h, Pr a (c∧h) ≠ 0) を追加していた (前提を足した対応の裁定事項は、但し書きに置き換えたことで本行には当たらなくなった)。脚注 5「Vide Chapter XIV. § 5」</dd>
 <dt>Crop</dt><dd>folio 106, x 125&ndash;1335, y 1509&ndash;1617 (full-size scan pixels)</dd>
 </dl></section>
 <section class="card" id="ch08-028">
@@ -403,7 +403,7 @@ nav.nav.end{margin:2em 0 0}
 <nav class="nav end"><a href="../index.html">&larr; Atlas index</a> | <a href="../ch07/index.html">&larr; Ch. 7</a> | <a href="../ch09/index.html">Ch. 9 &rarr;</a></nav>
 <footer>Generated by tools/atlas/gen.py from the ledger ch08.md and coords.json; crops by tools/atlas/crops.py. Remarks and Lean entries are quoted from the ledger as written. Do not edit this file by hand.</footer>
 <script>(function(){
-var K={"ch08-001":"notation","ch08-002":"notation","ch08-003":"notation","ch08-004":"notation","ch08-005":"notation","ch08-006":"printed","ch08-007":"","ch08-008":"notation","ch08-009":"definition","ch08-010":"equiv","ch08-011":"equiv","ch08-012":"notation","ch08-013":"definition","ch08-014":"definition","ch08-015":"notation","ch08-016":"notation","ch08-017":"notation","ch08-018":"definition","ch08-019":"definition","ch08-020":"notation","ch08-021":"notation","ch08-022":"definition","ch08-023":"equiv","ch08-024":"external","ch08-025":"printed","ch08-026":"equiv","ch08-027":"equiv","ch08-028":"notation","ch08-029":"notation"};
+var K={"ch08-001":"notation","ch08-002":"notation","ch08-003":"notation","ch08-004":"notation","ch08-005":"notation","ch08-006":"printed","ch08-007":"","ch08-008":"notation","ch08-009":"definition","ch08-010":"equiv","ch08-011":"equiv","ch08-012":"notation","ch08-013":"definition","ch08-014":"definition","ch08-015":"notation","ch08-016":"notation","ch08-017":"notation","ch08-018":"definition","ch08-019":"definition","ch08-020":"notation","ch08-021":"notation","ch08-022":"definition","ch08-023":"equiv","ch08-024":"external","ch08-025":"printed","ch08-026":"equiv","ch08-027":"printed","ch08-028":"notation","ch08-029":"notation"};
 var f=document.querySelector('.filter'),bs=f.querySelectorAll('button'),cs=document.querySelectorAll('section.card');
 function show(k){
  for(var i=0;i<cs.length;i++)cs[i].style.display=(k==='all'||K[cs[i].id]===k)?'':'none';
