@@ -32,7 +32,14 @@
 #   ch17-072 (57.5): e/h = Σcᵣpᵣ は近似 (「squares and products may be neglected」)。
 #     等式としては偽 (Erratum57: 3/4 ≠ 1)。修正形は 0 ≤ Σcᵣpᵣ − e/h ≤ Σ_r cᵣ Σ_{s<r} c_s。
 #   ch17-098 (58.3): ε′ の指数 n は n − 1 (ch17-097 の F と同じ指数の誤り; Erratum58 と
-#     同じ値 a = 1/2, p = 3/4, n = 1 で反駁)。
+#     同じ値 a = 1/2, p = 3/4, n = 1 で反駁)。B67: 前提 Boole58 を印刷どおり (x_s は観測の
+#     外、試行の数 N) に直した。B67 r1: 公理群 13 本を構造 Sys に写し (KeynesI_model、
+#     phase6c_model と同形; KeynesI 担体が Sys を満たすこと keynesSys で欄の対応を検査)、
+#     Sys を満たす 16 世界モデル finOps 16 の上で直した前提が成り立つこと
+#     (Model58.boole58_satisfiable)、旧形が成り立たないこと (Model58.model_old_neg078_fails)、
+#     Sys と直した前提を満たす構造の上で印刷形が成り立たないこと (Model58.l098_printed_fails)
+#     を定理にした。旧形は付録 Boole58_old に残し、その退化 (q = q²) と矛盾 (a < p < 1) を
+#     定理にした。
 #   ch17-161 (ii)-9: ∫φ₁′(z)/z dz = φ(log z) は符号が逆 (phase9x ii_9 と同じ反駁を写す)。
 #   ch17-212 N2: 左辺 φ(x) (右辺は z)。修正形は φ(z) の Maclaurin 級数 (解析関数)。
 #   ch17-215, 216, 217 N3–N4: z⁴ を無視した近似の「=」。等式としては偽。修正形は
@@ -831,7 +838,22 @@ theorem th_17_57_l072 (a : ℕ → IProp) (c p : ℕ → ℝ) (e h : IProp) (hc 
 x₁x₂ … x_k を xc x k (左入れ子、k ≥ 1) と書く。Keynes は前提側の並置を二つの順で書く:
 ch17-078 は x_s/x_r … x_t t̄h (連鎖が先)、ch17-081 は xᵣ/t̄x₁ … x_{r−1}h (t̄ が先)。
 本公理系には前提側の置換が無いので、Boole の暗黙の仮定 (ch17-078 脚注) とその確実側の
-対応物を、Keynes が使う二つの順でそれぞれ仮定に置く (構造体 Boole58)。 -/
+対応物を、Keynes が使う二つの順でそれぞれ仮定に置く (構造体 Boole58)。
+
+B67 (2026-12-04): 旧形 (付録 Boole58_old) の neg078・neg081 は ∀ s k で量化され、x_s が
+観測 x₁ … x_k の中にある場合 (s ≤ k) まで含んでいた。印刷 (folio 192) は「the probability
+of x_s is not affected by the observations xᵣ, etc.」、すなわち x_s は観測の外にある。
+旧形からは s = k = 1 で q = q² (q = (p − a)/(1 − a)) が出て (boole58_old_degenerate)、
+a < p < 1 と合わせて矛盾する (boole58_old_inconsistent)。直した形は試行の数 N を添え、
+添字を 1 ≤ r ≤ N に限り、neg078・neg081 は Keynes が証明 (ch17-081–082) で使う
+「次の試行 x_{k+1}」の形に限る。印刷の一般形のうち観測が先頭からの連鎖 x₁ … x_k (k < s ≤ N)
+の場合は neg078_general・neg081_general で別に述べ、そこから欄の形が出る
+(neg078_of_general・neg081_of_general)。
+直した前提が本ファイルの公理群と両立すること (充足可能性) は、公理群 13 本を場に写した
+構造 Sys を満たす 16 世界の有限モデル finOps 16 の上で示す (Model58.sys、Model58.satisfies、
+Model58.boole58_satisfiable)。同じモデルで旧形は成り立たない (Model58.model_old_neg078_fails)。
+担体を抽象化した Boole58Gen を有限モデル (Ops.Boole58) と KeynesI 担体 (Boole58) で共用し、
+両者が KeynesI 担体で一致することを keynesOps_Boole58_iff で確かめる。 -/
 
 /-- x₁x₂ … x_k (k ≥ 1; xc x 0 は使わない)。 -/
 noncomputable def xc (x : ℕ → IProp) : ℕ → IProp
@@ -844,22 +866,58 @@ theorem xc_succ (x : ℕ → IProp) (k : ℕ) (hk : 1 ≤ k) :
   obtain ⟨j, rfl⟩ : ∃ j, k = j + 1 := ⟨k - 1, by omega⟩
   rfl
 
-/-- (58) の前提 (ch17-076 の xᵣ/h = p, t/h = a, xᵣ/th = 1 と、Keynes が証明の中で使う
-Boole の仮定)。certX は ch17-081 の「xᵣt/x₁…x_{r−1}h = t/x₁…x_{r−1}h」、certC は
-ch17-083 の「x₁…x_{r−1}t/h = a」が使う確実性、neg078 は ch17-078 の印刷の形、
-neg081 は ch17-081–082 が使う同じ仮定の t̄ が先の順。 -/
-structure Boole58 (x : ℕ → IProp) (t h : IProp) (p a : ℝ) : Prop where
-  cons : Cons h
+/-- (58) の前提の担体抽象形 (有限モデル Model58 と KeynesI 担体で共用)。`Pr` が確率関係、
+`conj`・`ng` が連言・否定、`cns` が整合性、`X k` が x₁ … x_k、N が試行の数。
+ch17-076 の xᵣ/h = p, t/h = a, xᵣ/th = 1 (1 ≤ r ≤ N) と、Keynes が証明の中で使う
+Boole の仮定。certX は ch17-081 の「xᵣt/x₁…x_{r−1}h = t/x₁…x_{r−1}h」(k < r ≤ N)、
+certC は ch17-083 の「x₁…x_{r−1}t/h = a」が使う確実性 (k ≤ N)、neg078 は ch17-078 の
+印刷の形を Keynes が ch17-081–082 で使う「次の試行」x_{k+1} (k < N) に限ったもの、
+neg081 は同じ仮定の t̄ が先の順。 -/
+structure Boole58Gen {M : Type} (Pr : M → M → ℝ) (conj : M → M → M) (ng : M → M)
+    (cns : M → Prop) (x X : ℕ → M) (t h : M) (p a : ℝ) (N : ℕ) : Prop where
+  cons : cns h
   ha1 : a ≠ 1
-  hxh : ∀ r, PrI (x r) h = p
-  hta : PrI t h = a
-  hxt : ∀ r, PrI (x r) (iand t h) = 1
-  certX : ∀ r k, 1 ≤ k → PrI (x r) (iand t (iand (xc x k) h)) = 1
-  certC : ∀ k, 1 ≤ k → PrI (xc x k) (iand t h) = 1
-  neg078 : ∀ s k, 1 ≤ k →
-    PrI (x s) (iand (xc x k) (iand (inot t) h)) = PrI (x s) (iand (inot t) h)
-  neg081 : ∀ s k, 1 ≤ k →
-    PrI (x s) (iand (inot t) (iand (xc x k) h)) = PrI (x s) (iand (inot t) h)
+  hxh : ∀ r, 1 ≤ r → r ≤ N → Pr (x r) h = p
+  hta : Pr t h = a
+  hxt : ∀ r, 1 ≤ r → r ≤ N → Pr (x r) (conj t h) = 1
+  certX : ∀ r k, 1 ≤ k → k < r → r ≤ N → Pr (x r) (conj t (conj (X k) h)) = 1
+  certC : ∀ k, 1 ≤ k → k ≤ N → Pr (X k) (conj t h) = 1
+  neg078 : ∀ k, 1 ≤ k → k < N →
+    Pr (x (k + 1)) (conj (X k) (conj (ng t) h)) = Pr (x (k + 1)) (conj (ng t) h)
+  neg081 : ∀ k, 1 ≤ k → k < N →
+    Pr (x (k + 1)) (conj (ng t) (conj (X k) h)) = Pr (x (k + 1)) (conj (ng t) h)
+
+/-- ch17-078 の印刷の一般形「x_s/x_r … x_t t̄h = x_s/t̄h (x_s は観測の外)」のうち、観測が
+先頭からの連鎖 x₁ … x_k (k < s ≤ N) の場合: x_s/x₁ … x_k t̄h = x_s/t̄h。印刷の観測 x_r … x_t は
+任意の部分列であり、その形はここでは述べない (所見候補 F17.y)。 -/
+def neg078_general {M : Type} (Pr : M → M → ℝ) (conj : M → M → M) (ng : M → M)
+    (x X : ℕ → M) (t h : M) (N : ℕ) : Prop :=
+  ∀ s k, 1 ≤ k → k < s → s ≤ N →
+    Pr (x s) (conj (X k) (conj (ng t) h)) = Pr (x s) (conj (ng t) h)
+
+/-- 同じ仮定の t̄ が先の順 (ch17-081) のうち、観測が先頭からの連鎖 x₁ … x_k (k < s ≤ N) の
+場合: x_s/t̄x₁ … x_k h = x_s/t̄h。 -/
+def neg081_general {M : Type} (Pr : M → M → ℝ) (conj : M → M → M) (ng : M → M)
+    (x X : ℕ → M) (t h : M) (N : ℕ) : Prop :=
+  ∀ s k, 1 ≤ k → k < s → s ≤ N →
+    Pr (x s) (conj (ng t) (conj (X k) h)) = Pr (x s) (conj (ng t) h)
+
+/-- 一般形から欄の形 (次の試行 s = k + 1) が出る。 -/
+theorem neg078_of_general {M : Type} (Pr : M → M → ℝ) (conj : M → M → M) (ng : M → M)
+    (x X : ℕ → M) (t h : M) (N : ℕ) (hg : neg078_general Pr conj ng x X t h N) :
+    ∀ k, 1 ≤ k → k < N →
+      Pr (x (k + 1)) (conj (X k) (conj (ng t) h)) = Pr (x (k + 1)) (conj (ng t) h) :=
+  fun k hk hkN => hg (k + 1) k hk (by omega) (by omega)
+
+theorem neg081_of_general {M : Type} (Pr : M → M → ℝ) (conj : M → M → M) (ng : M → M)
+    (x X : ℕ → M) (t h : M) (N : ℕ) (hg : neg081_general Pr conj ng x X t h N) :
+    ∀ k, 1 ≤ k → k < N →
+      Pr (x (k + 1)) (conj (ng t) (conj (X k) h)) = Pr (x (k + 1)) (conj (ng t) h) :=
+  fun k hk hkN => hg (k + 1) k hk (by omega) (by omega)
+
+/-- (58) の前提 (KeynesI 担体): Boole58Gen を PrI, iand, inot, Cons, xc x で具体化したもの。 -/
+abbrev Boole58 (x : ℕ → IProp) (t h : IProp) (p a : ℝ) (N : ℕ) : Prop :=
+  Boole58Gen PrI iand inot Cons x (xc x) t h p a N
 
 /-- **ch17-079 (folio 192)** x_s/t̄h = x_s t̄/h ÷ t̄/h = (x_s/h − x_s t/h) ÷ t̄/h = (p − a)/(1 − a)。
 前提は ch17-076 (xᵣ/h = p, t/h = a, xᵣ/th = 1) と a ≠ 1 (t̄/h ≠ 0)。 -/
@@ -881,9 +939,11 @@ theorem th_17_58_l079 (xs t h : IProp) (p a : ℝ) (hc : Cons h) (ha1 : a ≠ 1)
   · congr 1; linarith
   · rw [hxh, x2, hnt]
 
-theorem q58 {x : ℕ → IProp} {t h : IProp} {p a : ℝ} (B : Boole58 x t h p a) (s : ℕ) :
+/-- x_s/t̄h = (p − a)/(1 − a) (1 ≤ s ≤ N; ch17-079 を前提 Boole58 の下で)。 -/
+theorem q58 {x : ℕ → IProp} {t h : IProp} {p a : ℝ} {N : ℕ} (B : Boole58 x t h p a N)
+    (s : ℕ) (hs : 1 ≤ s) (hsN : s ≤ N) :
     PrI (x s) (iand (inot t) h) = (p - a) / (1 - a) := by
-  have := th_17_58_l079 (x s) t h p a B.cons B.ha1 (B.hxh s) B.hta (B.hxt s)
+  have := th_17_58_l079 (x s) t h p a B.cons B.ha1 (B.hxh s hs hsN) B.hta (B.hxt s hs hsN)
   rw [this.1, this.2.1, this.2.2]
 
 theorem chain_pos58 (x : ℕ → IProp) (h : IProp) (y : ℕ → ℝ) (hy1 : PrI (x 1) h = y 1)
@@ -898,26 +958,29 @@ theorem chain_pos58 (x : ℕ → IProp) (h : IProp) (y : ℕ → ℝ) (hy1 : PrI
       rw [Nat.add_sub_cancel] at this
       rw [this, mul_comm]
 
-theorem chain_neg58 {x : ℕ → IProp} {t h : IProp} {p a : ℝ} (B : Boole58 x t h p a) :
-    ∀ k, 1 ≤ k → PrI (xc x k) (iand (inot t) h) = ((p - a) / (1 - a)) ^ k := by
+/-- x₁ … x_k/t̄h = ((p − a)/(1 − a))^k (1 ≤ k ≤ N; neg078 の「次の試行」の形で帰納)。 -/
+theorem chain_neg58 {x : ℕ → IProp} {t h : IProp} {p a : ℝ} {N : ℕ} (B : Boole58 x t h p a N) :
+    ∀ k, 1 ≤ k → k ≤ N → PrI (xc x k) (iand (inot t) h) = ((p - a) / (1 - a)) ^ k := by
   intro k hk
   induction k, hk using Nat.le_induction with
-  | base => rw [pow_one]; exact q58 B 1
+  | base => intro hN; rw [pow_one]; exact q58 B 1 le_rfl hN
   | succ k hk ih =>
-      rw [xc_succ x k hk, def_X_right_i, B.neg078 (k + 1) k hk, q58 B, ih, pow_succ]
+      intro hN
+      rw [xc_succ x k hk, def_X_right_i, B.neg078 k hk (by omega),
+        q58 B (k + 1) (by omega) hN, ih (by omega), pow_succ]
       ring
 
 /-- 閉形式 x₁…x_k/h = a + (p − a)((p − a)/(1 − a))^{k−1} (補題; phase7h th_17_58_closed の
 KeynesI 版)。 -/
-theorem closed58 {x : ℕ → IProp} {t h : IProp} {p a : ℝ} (B : Boole58 x t h p a) :
-    ∀ k, 1 ≤ k → PrI (xc x k) h = a + (p - a) * ((p - a) / (1 - a)) ^ (k - 1) := by
-  intro k hk
+theorem closed58 {x : ℕ → IProp} {t h : IProp} {p a : ℝ} {N : ℕ} (B : Boole58 x t h p a N) :
+    ∀ k, 1 ≤ k → k ≤ N → PrI (xc x k) h = a + (p - a) * ((p - a) / (1 - a)) ^ (k - 1) := by
+  intro k hk hkN
   have s := def_IX_i (xc x k) t h
   have x1 := def_X_left_i (xc x k) t h
   have x2 := def_X_left_i (xc x k) (inot t) h
   have c1 := th_13_1_i t h B.cons
-  rw [B.certC k hk, B.hta, one_mul] at x1
-  rw [chain_neg58 B k hk] at x2
+  rw [B.certC k hk hkN, B.hta, one_mul] at x1
+  rw [chain_neg58 B k hk hkN] at x2
   have hnt : PrI (inot t) h = 1 - a := by rw [B.hta] at c1; linarith
   rw [hnt] at x2
   have h1a : (1 - a) ≠ 0 := fun h0 => B.ha1 (by linarith)
@@ -937,71 +1000,76 @@ theorem th_17_58_l080 (x : ℕ → IProp) (t h : IProp) (r : ℕ) :
 
 /-- **ch17-081 (folio 192)** = t/x₁…x_{r−1}h + xᵣ/t̄x₁…x_{r−1}h . t̄/x₁…x_{r−1}h
 (t の下で xᵣ は確実: certX)。 -/
-theorem th_17_58_l081 {x : ℕ → IProp} {t h : IProp} {p a : ℝ} (B : Boole58 x t h p a)
-    (r : ℕ) (hr : 2 ≤ r) :
+theorem th_17_58_l081 {x : ℕ → IProp} {t h : IProp} {p a : ℝ} {N : ℕ} (B : Boole58 x t h p a N)
+    (r : ℕ) (hr : 2 ≤ r) (hrN : r ≤ N) :
     PrI (x r) (iand (xc x (r - 1)) h)
       = PrI t (iand (xc x (r - 1)) h)
         + PrI (x r) (iand (inot t) (iand (xc x (r - 1)) h))
           * PrI (inot t) (iand (xc x (r - 1)) h) := by
   rw [th_17_58_l080 x t h r, def_X_left_i (x r) t, def_X_left_i (x r) (inot t),
-    B.certX r (r - 1) (by omega), one_mul]
+    B.certX r (r - 1) (by omega) (by omega) hrN, one_mul]
 
 /-- **ch17-082 (folio 192)** = x₁…x_{r−1}t/h ÷ x₁…x_{r−1}/h
 + ((p − a)/(1 − a)) . (x₁…x_{r−1}/t̄h . t̄/h ÷ x₁…x_{r−1}/h)。 -/
-theorem th_17_58_l082 {x : ℕ → IProp} {t h : IProp} {p a : ℝ} (B : Boole58 x t h p a)
-    (r : ℕ) (hr : 2 ≤ r) (hC : PrI (xc x (r - 1)) h ≠ 0) :
+theorem th_17_58_l082 {x : ℕ → IProp} {t h : IProp} {p a : ℝ} {N : ℕ} (B : Boole58 x t h p a N)
+    (r : ℕ) (hr : 2 ≤ r) (hrN : r ≤ N) (hC : PrI (xc x (r - 1)) h ≠ 0) :
     PrI (x r) (iand (xc x (r - 1)) h)
       = PrI (iand (xc x (r - 1)) t) h / PrI (xc x (r - 1)) h
         + ((p - a) / (1 - a))
           * (PrI (xc x (r - 1)) (iand (inot t) h) * PrI (inot t) h / PrI (xc x (r - 1)) h) := by
-  rw [th_17_58_l081 B r hr, B.neg081 r (r - 1) (by omega), q58 B]
-  have r1 := def_X_right_i (xc x (r - 1)) t h
-  have r2 := def_X_right_i (xc x (r - 1)) (inot t) h
-  have l2 := def_X_left_i (xc x (r - 1)) (inot t) h
+  obtain ⟨j, rfl⟩ : ∃ j, r = j + 1 := ⟨r - 1, by omega⟩
+  have e := th_17_58_l081 B (j + 1) hr hrN
+  rw [Nat.add_sub_cancel] at e hC ⊢
+  rw [e, B.neg081 j (by omega) (by omega), q58 B (j + 1) (by omega) hrN]
+  have r1 := def_X_right_i (xc x j) t h
+  have r2 := def_X_right_i (xc x j) (inot t) h
+  have l2 := def_X_left_i (xc x j) (inot t) h
   rw [r1, ← l2, r2]
   field_simp
 
 /-- **ch17-077, 083 (folio 192)** y_{n+1} = x_{n+1}/x₁…xₙh (記号の約束) の下で
 = a ÷ (y₁y₂…y_{r−1}) + ((p − a)/(1 − a)) . (((p − a)/(1 − a))^{r−1}(1 − a) ÷ (y₁y₂…y_{r−1}))。 -/
-theorem th_17_58_l083 {x : ℕ → IProp} {t h : IProp} {p a : ℝ} (B : Boole58 x t h p a)
+theorem th_17_58_l083 {x : ℕ → IProp} {t h : IProp} {p a : ℝ} {N : ℕ} (B : Boole58 x t h p a N)
     (y : ℕ → ℝ) (hy1 : PrI (x 1) h = y 1)
     (hy : ∀ r, 2 ≤ r → PrI (x r) (iand (xc x (r - 1)) h) = y r)
-    (r : ℕ) (hr : 2 ≤ r) (hC : PrI (xc x (r - 1)) h ≠ 0) :
+    (r : ℕ) (hr : 2 ≤ r) (hrN : r ≤ N) (hC : PrI (xc x (r - 1)) h ≠ 0) :
     PrI (x r) (iand (xc x (r - 1)) h)
       = a / ∏ i ∈ Icc 1 (r - 1), y i
         + ((p - a) / (1 - a))
           * (((p - a) / (1 - a)) ^ (r - 1) * (1 - a) / ∏ i ∈ Icc 1 (r - 1), y i) := by
-  rw [th_17_58_l082 B r hr hC, ← chain_pos58 x h y hy1 hy (r - 1) (by omega),
-    chain_neg58 B (r - 1) (by omega)]
+  rw [th_17_58_l082 B r hr hrN hC, ← chain_pos58 x h y hy1 hy (r - 1) (by omega),
+    chain_neg58 B (r - 1) (by omega) (by omega)]
   have x1 := def_X_left_i (xc x (r - 1)) t h
-  rw [B.certC (r - 1) (by omega), B.hta, one_mul] at x1
+  rw [B.certC (r - 1) (by omega) (by omega), B.hta, one_mul] at x1
   have c1 := th_13_1_i t h B.cons
   have hnt : PrI (inot t) h = 1 - a := by rw [B.hta] at c1; linarith
   rw [x1, hnt]
 
 /-- **ch17-084 (folio 192)** yᵣ = (a + (p − a)((p − a)/(1 − a))^{r−1}) ÷ (y₁y₂…y_{r−1})。 -/
-theorem th_17_58_l084 {x : ℕ → IProp} {t h : IProp} {p a : ℝ} (B : Boole58 x t h p a)
+theorem th_17_58_l084 {x : ℕ → IProp} {t h : IProp} {p a : ℝ} {N : ℕ} (B : Boole58 x t h p a N)
     (y : ℕ → ℝ) (hy1 : PrI (x 1) h = y 1)
     (hy : ∀ r, 2 ≤ r → PrI (x r) (iand (xc x (r - 1)) h) = y r)
-    (r : ℕ) (hr : 2 ≤ r) (hC : PrI (xc x (r - 1)) h ≠ 0) :
+    (r : ℕ) (hr : 2 ≤ r) (hrN : r ≤ N) (hC : PrI (xc x (r - 1)) h ≠ 0) :
     y r = (a + (p - a) * ((p - a) / (1 - a)) ^ (r - 1)) / ∏ i ∈ Icc 1 (r - 1), y i := by
-  rw [← hy r hr, th_17_58_l083 B y hy1 hy r hr hC]
+  rw [← hy r hr, th_17_58_l083 B y hy1 hy r hr hrN hC]
   have h1a : (1 - a) ≠ 0 := fun h0 => B.ha1 (by linarith)
   obtain ⟨j, hj⟩ : ∃ j, r - 1 = j + 1 := ⟨r - 2, by omega⟩
   rw [hj, pow_succ]
   field_simp
 
-/-- **ch17-085 (folio 192)** y₁ = p and y₂ = (a + (p − a)((p − a)/(1 − a))) ÷ y₁ (y₁ ≠ 0)。 -/
-theorem th_17_58_l085 {x : ℕ → IProp} {t h : IProp} {p a : ℝ} (B : Boole58 x t h p a)
+/-- **ch17-085 (folio 192)** y₁ = p and y₂ = (a + (p − a)((p − a)/(1 − a))) ÷ y₁
+(y₁ ≠ 0; 試行の数 N ≥ 2)。 -/
+theorem th_17_58_l085 {x : ℕ → IProp} {t h : IProp} {p a : ℝ} {N : ℕ} (B : Boole58 x t h p a N)
     (y : ℕ → ℝ) (hy1 : PrI (x 1) h = y 1)
-    (hy : ∀ r, 2 ≤ r → PrI (x r) (iand (xc x (r - 1)) h) = y r) (hp0 : p ≠ 0) :
+    (hy : ∀ r, 2 ≤ r → PrI (x r) (iand (xc x (r - 1)) h) = y r) (hp0 : p ≠ 0)
+    (hN : 2 ≤ N) :
     y 1 = p ∧ y 2 = (a + (p - a) * ((p - a) / (1 - a))) / y 1 := by
-  have e1 : y 1 = p := by rw [← hy1, B.hxh 1]
+  have e1 : y 1 = p := by rw [← hy1, B.hxh 1 le_rfl (by omega)]
   refine ⟨e1, ?_⟩
   have hC : PrI (xc x (2 - 1)) h ≠ 0 := by
     show PrI (x 1) h ≠ 0
-    rw [B.hxh 1]; exact hp0
-  have := th_17_58_l084 B y hy1 hy 2 le_rfl hC
+    rw [B.hxh 1 le_rfl (by omega)]; exact hp0
+  have := th_17_58_l084 B y hy1 hy 2 le_rfl hN hC
   simpa using this
 
 /-- 補題: y_n = x₁…x_n/h ÷ x₁…x_{n−1}/h (n ≥ 2; Def. X 右形)。 -/
@@ -1018,19 +1086,19 @@ theorem y_ratio58 (x : ℕ → IProp) (h : IProp) (y : ℕ → ℝ)
 
 /-- **ch17-093, 094 (folio 193)** yₙ = 1 − ε, where
 ε = (p − a)[1 − (p − a)/(1 − a)]((p − a)/(1 − a))^{n−2} ÷ (a + (p − a)((p − a)/(1 − a))^{n−2})
-(n ≥ 2; 0 < a < 1, a ≤ p で分母は正)。 -/
-theorem th_17_58_l093 {x : ℕ → IProp} {t h : IProp} {p a : ℝ} (B : Boole58 x t h p a)
+(2 ≤ n ≤ N; 0 < a < 1, a ≤ p で分母は正)。 -/
+theorem th_17_58_l093 {x : ℕ → IProp} {t h : IProp} {p a : ℝ} {N : ℕ} (B : Boole58 x t h p a N)
     (y : ℕ → ℝ) (hy : ∀ r, 2 ≤ r → PrI (x r) (iand (xc x (r - 1)) h) = y r)
-    (ha0 : 0 < a) (ha1 : a < 1) (hpa : a ≤ p) (n : ℕ) (hn : 2 ≤ n) (ε : ℝ)
+    (ha0 : 0 < a) (ha1 : a < 1) (hpa : a ≤ p) (n : ℕ) (hn : 2 ≤ n) (hnN : n ≤ N) (ε : ℝ)
     (h094 : ε = (p - a) * (1 - (p - a) / (1 - a)) * ((p - a) / (1 - a)) ^ (n - 2)
         / (a + (p - a) * ((p - a) / (1 - a)) ^ (n - 2))) :
     y n = 1 - ε := by
   have hq0 : 0 ≤ (p - a) / (1 - a) := div_nonneg (by linarith) (by linarith)
   have hf : ∀ k, 0 < a + (p - a) * ((p - a) / (1 - a)) ^ k := fun k =>
     add_pos_of_pos_of_nonneg ha0 (mul_nonneg (by linarith) (pow_nonneg hq0 k))
-  have hC := closed58 B (n - 1) (by omega)
+  have hC := closed58 B (n - 1) (by omega) (by omega)
   have hC0 : PrI (xc x (n - 1)) h ≠ 0 := by rw [hC]; exact (hf _).ne'
-  rw [y_ratio58 x h y hy n hn hC0, hC, closed58 B n (by omega), h094]
+  rw [y_ratio58 x h y hy n hn hC0, hC, closed58 B n (by omega) hnN, h094]
   obtain ⟨j, rfl⟩ : ∃ j, n = j + 2 := ⟨n - 2, by omega⟩
   have e1 : j + 2 - 1 - 1 = j := by omega
   have e2 : j + 2 - 1 = j + 1 := by omega
@@ -1062,32 +1130,32 @@ theorem th_17_58_l095 (p a : ℝ) (ha0 : 0 < a) (hpa : a ≤ p) (hp1 : p < 1) (�
   nlinarith
 
 /-- **ch17-096 (folio 193)** t/x₁…xₙh = x₁…xₙ/th . t/h ÷ x₁…xₙ/h = a ÷ (y₁y₂…yₙ)。 -/
-theorem th_17_58_l096 {x : ℕ → IProp} {t h : IProp} {p a : ℝ} (B : Boole58 x t h p a)
+theorem th_17_58_l096 {x : ℕ → IProp} {t h : IProp} {p a : ℝ} {N : ℕ} (B : Boole58 x t h p a N)
     (y : ℕ → ℝ) (hy1 : PrI (x 1) h = y 1)
     (hy : ∀ r, 2 ≤ r → PrI (x r) (iand (xc x (r - 1)) h) = y r)
-    (n : ℕ) (hn : 1 ≤ n) (hC : PrI (xc x n) h ≠ 0) :
+    (n : ℕ) (hn : 1 ≤ n) (hnN : n ≤ N) (hC : PrI (xc x n) h ≠ 0) :
     PrI t (iand (xc x n) h) = PrI (xc x n) (iand t h) * PrI t h / PrI (xc x n) h
       ∧ PrI (xc x n) (iand t h) * PrI t h / PrI (xc x n) h = a / ∏ i ∈ Icc 1 n, y i := by
   have r1 := def_X_right_i (xc x n) t h
   have l1 := def_X_left_i (xc x n) t h
   refine ⟨by rw [eq_div_iff hC, ← l1, r1], ?_⟩
-  rw [B.certC n hn, B.hta, one_mul, chain_pos58 x h y hy1 hy n hn]
+  rw [B.certC n hn hnN, B.hta, one_mul, chain_pos58 x h y hy1 hy n hn]
 
 /-- **ch17-098 (folio 193) 修正形** tₙ = t/x₁…xₙh = 1 − ε′, ε′ = (p − a)((p − a)/(1 − a))^{n−1}
 ÷ (a + (p − a)((p − a)/(1 − a))^{n−1})。印刷の指数 n (ch17-097 と同じ) は n − 1 が正しい:
-th_17_58_l098_printed_fails。 -/
-theorem th_17_58_l098 {x : ℕ → IProp} {t h : IProp} {p a : ℝ} (B : Boole58 x t h p a)
-    (ha0 : 0 < a) (ha1 : a < 1) (hpa : a ≤ p) (n : ℕ) (hn : 1 ≤ n) :
+th_17_58_l098_printed_fails (1 ≤ n ≤ N)。 -/
+theorem th_17_58_l098 {x : ℕ → IProp} {t h : IProp} {p a : ℝ} {N : ℕ} (B : Boole58 x t h p a N)
+    (ha0 : 0 < a) (ha1 : a < 1) (hpa : a ≤ p) (n : ℕ) (hn : 1 ≤ n) (hnN : n ≤ N) :
     PrI t (iand (xc x n) h)
       = 1 - (p - a) * ((p - a) / (1 - a)) ^ (n - 1)
           / (a + (p - a) * ((p - a) / (1 - a)) ^ (n - 1)) := by
   have hq0 : 0 ≤ (p - a) / (1 - a) := div_nonneg (by linarith) (by linarith)
   have hf : 0 < a + (p - a) * ((p - a) / (1 - a)) ^ (n - 1) :=
     add_pos_of_pos_of_nonneg ha0 (mul_nonneg (by linarith) (pow_nonneg hq0 _))
-  have hC := closed58 B n hn
+  have hC := closed58 B n hn hnN
   have r1 := def_X_right_i (xc x n) t h
   have l1 := def_X_left_i (xc x n) t h
-  rw [B.certC n hn, B.hta, one_mul] at l1
+  rw [B.certC n hn hnN, B.hta, one_mul] at l1
   rw [hC] at r1
   have key : PrI t (iand (xc x n) h) * (a + (p - a) * ((p - a) / (1 - a)) ^ (n - 1)) = a := by
     linarith
@@ -1097,17 +1165,665 @@ theorem th_17_58_l098 {x : ℕ → IProp} {t h : IProp} {p a : ℝ} (B : Boole58
   field_simp
   ring
 
-/-- **ch17-098 印刷形の反駁** a = 1/2, p = 3/4, n = 1 (Erratum58 と同じ値) で
-t₁ = 2/3 だが、印刷の 1 − ε′ (指数 n) は 4/5。 -/
-theorem th_17_58_l098_printed_fails {x : ℕ → IProp} {t h : IProp}
-    (B : Boole58 x t h (3 / 4) (1 / 2)) :
+/-- **ch17-098 印刷形の反駁 (KeynesI 担体での導出)** a = 1/2, p = 3/4, n = 1 (Erratum58 と
+同じ値) で t₁ = 2/3 だが、印刷の 1 − ε′ (指数 n) は 4/5。前提 Boole58 (N ≥ 1) は B67 で印刷
+どおりに直した形。この前提が公理群と両立すること (a = 1/2, p = 3/4, N = 3 で、公理群 13 本を
+満たす 16 世界モデルの上に成り立つこと) は Model58.boole58_satisfiable が示し、公理群と前提を
+満たす構造の上で印刷形が成り立たないことは Model58.l098_printed_fails が示す。 -/
+theorem th_17_58_l098_printed_fails {x : ℕ → IProp} {t h : IProp} {N : ℕ}
+    (B : Boole58 x t h (3 / 4) (1 / 2) N) (hN : 1 ≤ N) :
     PrI t (iand (xc x 1) h)
       ≠ 1 - (3 / 4 - 1 / 2) * ((3 / 4 - 1 / 2) / (1 - 1 / 2)) ^ 1
           / (1 / 2 + (3 / 4 - 1 / 2) * ((3 / 4 - 1 / 2) / (1 - 1 / 2)) ^ 1) := by
-  rw [th_17_58_l098 B (by norm_num) (by norm_num) (by norm_num) 1 le_rfl]
+  rw [th_17_58_l098 B (by norm_num) (by norm_num) (by norm_num) 1 le_rfl hN]
   norm_num
 
+/-! ## 付録: 旧形 Boole58_old (B67 以前) とその退化
+
+旧形の neg078・neg081 は ∀ s k (1 ≤ k) で量化され、s ≤ k (x_s が観測 x₁ … x_k の中) を
+含む。s = k = 1 で x₁/x₁t̄h = x₁/t̄h = q となり、Def. X と公理 (iii) の恒真式 x₁x₁ ↔ x₁
+から q = q² が出る。a < p < 1 では 0 < q < 1 なので矛盾。旧形の上の 12 本の定理は
+前提が矛盾していたので空だった (B65 r1 で発見)。 -/
+
+/-- 旧形 (B67 以前の構造体; 記録のため残す)。印刷 (folio 192) より強い。 -/
+structure Boole58_old (x : ℕ → IProp) (t h : IProp) (p a : ℝ) : Prop where
+  cons : Cons h
+  ha1 : a ≠ 1
+  hxh : ∀ r, PrI (x r) h = p
+  hta : PrI t h = a
+  hxt : ∀ r, PrI (x r) (iand t h) = 1
+  certX : ∀ r k, 1 ≤ k → PrI (x r) (iand t (iand (xc x k) h)) = 1
+  certC : ∀ k, 1 ≤ k → PrI (xc x k) (iand t h) = 1
+  neg078 : ∀ s k, 1 ≤ k →
+    PrI (x s) (iand (xc x k) (iand (inot t) h)) = PrI (x s) (iand (inot t) h)
+  neg081 : ∀ s k, 1 ≤ k →
+    PrI (x s) (iand (inot t) (iand (xc x k) h)) = PrI (x s) (iand (inot t) h)
+
+/-- 旧形の退化: q = q · q (q = (p − a)/(1 − a))。neg078 の s = k = 1 の場合から。 -/
+theorem boole58_old_degenerate {x : ℕ → IProp} {t h : IProp} {p a : ℝ}
+    (B : Boole58_old x t h p a) :
+    (p - a) / (1 - a) = (p - a) / (1 - a) * ((p - a) / (1 - a)) := by
+  have hq : PrI (x 1) (iand (inot t) h) = (p - a) / (1 - a) := by
+    have := th_17_58_l079 (x 1) t h p a B.cons B.ha1 (B.hxh 1) B.hta (B.hxt 1)
+    rw [this.1, this.2.1, this.2.2]
+  have c1 := th_13_1_i t h B.cons
+  have hnt : PrI (inot t) h ≠ 0 := by
+    rw [B.hta] at c1; intro h0; exact B.ha1 (by linarith)
+  have hcons : Cons (iand (inot t) h) := cons_of_pos (inot t) h hnt B.cons
+  have e1 : PrI (iand (x 1) (x 1)) (iand (inot t) h) = PrI (x 1) (iand (inot t) h) :=
+    subst_taut (Form.conj (.var 0) (.var 0)) (.var 0) (fun _ => x 1) _ hcons
+      (by intro v; cases h0 : v 0 <;> simp [evalB, h0])
+  have e2 := def_X_left_i (x 1) (x 1) (iand (inot t) h)
+  have e3 : PrI (x 1) (iand (xc x 1) (iand (inot t) h)) = PrI (x 1) (iand (inot t) h) :=
+    B.neg078 1 1 le_rfl
+  have e4 : xc x 1 = x 1 := rfl
+  rw [e4] at e3
+  rw [e1, e3, hq] at e2
+  exact e2
+
+/-- 旧形の矛盾: a < p < 1 (Keynes の「p is always > a and < 1」、folio 193) の下で False。 -/
+theorem boole58_old_inconsistent {x : ℕ → IProp} {t h : IProp} {p a : ℝ}
+    (B : Boole58_old x t h p a) (hap : a < p) (hp1 : p < 1) : False := by
+  have hd := boole58_old_degenerate B
+  have h1a : 0 < 1 - a := by linarith
+  have hq0 : 0 < (p - a) / (1 - a) := div_pos (by linarith) h1a
+  have hq1 : (p - a) / (1 - a) < 1 := by rw [div_lt_one h1a]; linarith
+  nlinarith [mul_pos hq0 (sub_pos.2 hq1)]
+
 end KeynesI
+
+/-! # 修復版の公理群の構造化と有限モデル (B67 r1; phase6c_model と同形)
+
+本ファイルが冒頭で宣言する公理を場に写す: 担体と結合子・確率関係・整合性述語の 8 本
+(IProp, iand, ior, inot, iiff, itrue, PrI, Cons) を構造 `Ops` の欄に、命題の公理 13 本
+(def_IX_i, def_X_left_i, def_X_right_i, def_XI_i, ax_range_lo_i, ax_range_hi_i, def_VIII_i,
+def_VIII_i_src, ax_iii_taut, cons_true, cons_of_pos_src, cons_of_pos, cons_iff_taut) を
+構造 `Sys` の欄に写す。対応に欠けが無いことは、KeynesI 担体の組 `keynesOps` が各欄を
+ちょうど一つの公理で満たすこと (`keynesSys`) で機械的に確かめる。
+世界 n 個の相対頻度モデル `finOps n` は `Sys` を満たす (`finSys n`)。公理群から導ける命題は
+`Sys` を満たすすべての構造で真なので、ある `finOps n` で偽な命題は公理群から導けない。
+(58) の直した前提 Boole58Gen は `Ops` の欄で具体化する (`Ops.Boole58`)。 -/
+
+namespace KeynesI_model
+
+open KeynesI (Form Taut evalB Boole58Gen)
+
+/-- 結合子・確率関係・整合性述語の組 (公理 IProp, iand, ior, inot, iiff, itrue, PrI, Cons の写し)。 -/
+structure Ops where
+  IProp : Type
+  iand : IProp → IProp → IProp
+  ior  : IProp → IProp → IProp
+  inot : IProp → IProp
+  iiff : IProp → IProp → IProp
+  itrue : IProp
+  PrI : IProp → IProp → ℝ
+  Cons : IProp → Prop
+
+/-- 構文の解釈 (KeynesI.interp と同じ形)。 -/
+def Ops.interp (S : Ops) (env : ℕ → S.IProp) : Form → S.IProp
+  | .var i    => env i
+  | .tru      => S.itrue
+  | .fls      => S.inot S.itrue
+  | .conj f g => S.iand (S.interp env f) (S.interp env g)
+  | .disj f g => S.ior (S.interp env f) (S.interp env g)
+  | .neg f    => S.inot (S.interp env f)
+  | .iffF f g => S.iiff (S.interp env f) (S.interp env g)
+
+/-- **修復後の公理群** (本ファイルの 13 本の axiom の文を場に写したもの; 欄名は公理名と同じ)。 -/
+structure Sys (S : Ops) : Prop where
+  def_IX_i : ∀ p q h, S.PrI (S.iand p (S.inot q)) h + S.PrI (S.iand p q) h = S.PrI p h
+  def_X_left_i : ∀ p q h, S.PrI (S.iand p q) h = S.PrI p (S.iand q h) * S.PrI q h
+  def_X_right_i : ∀ p q h, S.PrI (S.iand p q) h = S.PrI q (S.iand p h) * S.PrI p h
+  def_XI_i : ∀ (P Q R : ℝ), Q ≠ 0 → P * Q = R → P = R / Q
+  ax_range_lo_i : ∀ p h, 0 ≤ S.PrI p h
+  ax_range_hi_i : ∀ p h, S.PrI p h ≤ 1
+  def_VIII_i : ∀ a b h, S.Cons (S.iand a h) → S.Cons (S.iand b h) →
+    (S.PrI (S.iiff a b) h = 1 ↔ (S.PrI b (S.iand a h) = 1 ∧ S.PrI a (S.iand b h) = 1))
+  def_VIII_i_src : ∀ a b h,
+    S.PrI b (S.iand a h) = 1 → S.PrI a (S.iand b h) = 1 → S.PrI (S.iiff a b) h = 1
+  ax_iii_taut : ∀ (f : Form) (env : ℕ → S.IProp) (h : S.IProp),
+    S.Cons h → Taut f → S.PrI (S.interp env f) h = 1
+  cons_true : S.Cons S.itrue
+  cons_of_pos_src : ∀ a h, S.Cons (S.iand a h) → S.PrI a h ≠ 0
+  cons_of_pos : ∀ a h, S.PrI a h ≠ 0 → S.Cons h → S.Cons (S.iand a h)
+  cons_iff_taut : ∀ (f g : Form) (env : ℕ → S.IProp),
+    Taut (Form.iffF f g) → (S.Cons (S.interp env f) ↔ S.Cons (S.interp env g))
+
+/-! ## (58) の前提の場への写し -/
+
+/-- x₁x₂ … x_k (KeynesI.xc と同じ形)。 -/
+def Ops.xc (S : Ops) (x : ℕ → S.IProp) : ℕ → S.IProp
+  | 0 => S.itrue
+  | 1 => x 1
+  | (k + 2) => S.iand (S.xc x (k + 1)) (x (k + 2))
+
+/-- (58) の直した前提: Boole58Gen を `Ops` の欄 (PrI, iand, inot, Cons, xc) で具体化したもの。
+KeynesI 担体で読めば本ファイルの `Boole58` になる (keynesOps_Boole58_iff)。 -/
+abbrev Ops.Boole58 (S : Ops) (x : ℕ → S.IProp) (t h : S.IProp) (p a : ℝ) (N : ℕ) : Prop :=
+  Boole58Gen S.PrI S.iand S.inot S.Cons x (S.xc x) t h p a N
+
+/-- ch17-078 の一般形 (観測が先頭からの連鎖の場合) を `Ops` の欄で具体化したもの。 -/
+abbrev Ops.neg078_general (S : Ops) (x : ℕ → S.IProp) (t h : S.IProp) (N : ℕ) : Prop :=
+  KeynesI.neg078_general S.PrI S.iand S.inot x (S.xc x) t h N
+
+/-- 同じ仮定の t̄ が先の順 (ch17-081) を `Ops` の欄で具体化したもの。 -/
+abbrev Ops.neg081_general (S : Ops) (x : ℕ → S.IProp) (t h : S.IProp) (N : ℕ) : Prop :=
+  KeynesI.neg081_general S.PrI S.iand S.inot x (S.xc x) t h N
+
+/-! ## 有限モデル (世界 n 個の相対頻度モデル; phase6c_model の Fin 2 を Fin n に一般化) -/
+
+/-- 命題 = 世界 (Fin n) の集合。 -/
+abbrev M (n : ℕ) := Finset (Fin n)
+
+variable {n : ℕ}
+
+def mand (p q : M n) : M n := p ∩ q
+def mor  (p q : M n) : M n := p ∪ q
+def mnot (p : M n) : M n := pᶜ
+def miff (p q : M n) : M n := (p ∩ q) ∪ (pᶜ ∩ qᶜ)
+def mtrue : M n := Finset.univ
+
+/-- 条件付き相対頻度。h.card = 0 のときは 0 と約定 (公理 (i) が「存在しない」とする
+確率関係の代わりの値; 公理群は Cons h の範囲でしか pr を拘束しない)。 -/
+noncomputable def pr (p h : M n) : ℝ :=
+  if h.card = 0 then 0 else ((p ∩ h).card : ℝ) / h.card
+
+/-- 整合性 = 充足可能性。 -/
+def Cons (h : M n) : Prop := h.Nonempty
+
+/-! ### 基本補題 -/
+
+theorem pr_of_card_zero {p h : M n} (hh : h.card = 0) : pr p h = 0 := by
+  simp [pr, hh]
+
+theorem pr_of_card_ne_zero {p h : M n} (hh : h.card ≠ 0) :
+    pr p h = ((p ∩ h).card : ℝ) / h.card := by
+  simp [pr, hh]
+
+theorem cons_iff_card {h : M n} : Cons h ↔ h.card ≠ 0 :=
+  Finset.card_ne_zero.symm
+
+/-- 前提が整合なとき、確実 ⟺ 前提が結論を含む。 -/
+theorem pr_eq_one_iff {p h : M n} (hh : h.card ≠ 0) : pr p h = 1 ↔ h ⊆ p := by
+  have hpos : (0 : ℝ) < h.card := by exact_mod_cast Nat.pos_of_ne_zero hh
+  rw [pr_of_card_ne_zero hh, div_eq_one_iff_eq hpos.ne']
+  constructor
+  · intro H
+    have hc : (p ∩ h).card = h.card := by exact_mod_cast H
+    have e : p ∩ h = h := Finset.eq_of_subset_of_card_le Finset.inter_subset_right hc.ge
+    exact Finset.inter_eq_right.mp e
+  · intro H
+    rw [Finset.inter_eq_right.mpr H]
+
+/-- 確実ならば h.card ≠ 0 (約定 0 ≠ 1)。 -/
+theorem card_ne_zero_of_pr_eq_one {p h : M n} (H : pr p h = 1) : h.card ≠ 0 := by
+  intro hh
+  rw [pr_of_card_zero hh] at H
+  exact zero_ne_one H
+
+theorem card_ne_zero_of_inter {a h : M n} (hc : (a ∩ h).card ≠ 0) : h.card ≠ 0 := by
+  intro hh
+  apply hc
+  exact Nat.eq_zero_of_le_zero (hh ▸ Finset.card_le_card Finset.inter_subset_right)
+
+/-- Def. VIII の集合論的中身: h ⊆ (a ≡ b) ⟺ (a ∩ h ⊆ b ∧ b ∩ h ⊆ a)。 -/
+theorem subset_miff_iff (a b h : M n) :
+    h ⊆ miff a b ↔ (a ∩ h ⊆ b ∧ b ∩ h ⊆ a) := by
+  simp only [miff, Finset.subset_iff, Finset.mem_union, Finset.mem_inter, Finset.mem_compl]
+  constructor
+  · intro H
+    refine ⟨fun w hw => ?_, fun w hw => ?_⟩
+    · rcases H hw.2 with ⟨_, hb⟩ | ⟨hna, _⟩
+      · exact hb
+      · exact absurd hw.1 hna
+    · rcases H hw.2 with ⟨ha, _⟩ | ⟨_, hnb⟩
+      · exact ha
+      · exact absurd hw.1 hnb
+  · rintro ⟨H1, H2⟩ w hw
+    by_cases ha : w ∈ a
+    · exact Or.inl ⟨ha, H1 ⟨ha, hw⟩⟩
+    · exact Or.inr ⟨ha, fun hb => ha (H2 ⟨hb, hw⟩)⟩
+
+/-! ### 各公理の成立 (公理の文をそのまま命題として証明) -/
+
+/-- **Def. IX** (folio 135): ab/h + a\bar{b}/h = a/h。 -/
+theorem model_def_IX_i (p q h : M n) :
+    pr (mand p (mnot q)) h + pr (mand p q) h = pr p h := by
+  by_cases hh : h.card = 0
+  · simp [pr, hh]
+  · have key : (mand (mand p (mnot q)) h).card + (mand (mand p q) h).card
+        = (mand p h).card := by
+      have e1 : mand (mand p q) h = (mand p h).filter (fun w => w ∈ q) := by
+        ext w; simp [mand, Finset.mem_filter]; tauto
+      have e2 : mand (mand p (mnot q)) h = (mand p h).filter (fun w => ¬ w ∈ q) := by
+        ext w; simp [mand, mnot, Finset.mem_filter]; tauto
+      rw [e1, e2, add_comm]
+      exact Finset.card_filter_add_card_filter_not _
+    simp only [pr, if_neg hh]
+    rw [← add_div]
+    congr 1
+    exact_mod_cast key
+
+/-- **Def. X 左形** (folio 135): ab/h = a/bh · b/h。 -/
+theorem model_def_X_left_i (p q h : M n) :
+    pr (mand p q) h = pr p (mand q h) * pr q h := by
+  by_cases hh : h.card = 0
+  · simp [pr, hh]
+  by_cases hqh : (mand q h).card = 0
+  · have hz : (mand (mand p q) h).card = 0 := by
+      apply Nat.eq_zero_of_le_zero
+      rw [← hqh]
+      apply Finset.card_le_card
+      intro w hw
+      simp only [mand, Finset.mem_inter] at hw ⊢
+      exact ⟨hw.1.2, hw.2⟩
+    simp only [pr, if_neg hh, if_pos hqh]
+    simp [mand] at hz
+    simp [mand, hz]
+  · simp only [mand] at hqh
+    have hpos : (0 : ℝ) < h.card := by exact_mod_cast Nat.pos_of_ne_zero hh
+    have hqpos : (0 : ℝ) < (q ∩ h).card := by exact_mod_cast Nat.pos_of_ne_zero hqh
+    simp only [pr, mand, if_neg hh, if_neg hqh, Finset.inter_assoc]
+    field_simp
+
+/-- **Def. X 右形** (folio 135): ab/h = b/ah · a/h。 -/
+theorem model_def_X_right_i (p q h : M n) :
+    pr (mand p q) h = pr q (mand p h) * pr p h := by
+  have e : mand p q = mand q p := by simp [mand, Finset.inter_comm]
+  rw [e]
+  exact model_def_X_left_i q p h
+
+/-- **Def. XI** (folio 136): PQ = R ならば P = R/Q (実数の算術)。 -/
+theorem model_def_XI_i (P Q R : ℝ) (hQ : Q ≠ 0) : P * Q = R → P = R / Q :=
+  fun H => (eq_div_iff hQ).mpr H
+
+/-- **値域 (下)**: 0 ≤ a/h。 -/
+theorem model_ax_range_lo_i (p h : M n) : 0 ≤ pr p h := by
+  unfold pr
+  split_ifs
+  · exact le_refl 0
+  · positivity
+
+/-- **値域 (上)**: a/h ≤ 1。 -/
+theorem model_ax_range_hi_i (p h : M n) : pr p h ≤ 1 := by
+  by_cases hh : h.card = 0
+  · simp [pr, hh]
+  · have hpos : (0 : ℝ) < h.card := by exact_mod_cast Nat.pos_of_ne_zero hh
+    rw [pr_of_card_ne_zero hh, div_le_one hpos]
+    exact_mod_cast Finset.card_le_card Finset.inter_subset_right
+
+/-- **Def. VIII 双条件読み、但し書き付き** (folio 134)。 -/
+theorem model_def_VIII_i (a b h : M n) (hca : Cons (mand a h)) (hcb : Cons (mand b h)) :
+    pr (miff a b) h = 1 ↔ (pr b (mand a h) = 1 ∧ pr a (mand b h) = 1) := by
+  have hca' : (mand a h).card ≠ 0 := cons_iff_card.mp hca
+  have hcb' : (mand b h).card ≠ 0 := cons_iff_card.mp hcb
+  have hh : h.card ≠ 0 := card_ne_zero_of_inter hca'
+  rw [pr_eq_one_iff hh, pr_eq_one_iff hca', pr_eq_one_iff hcb']
+  exact subset_miff_iff a b h
+
+/-- **Def. VIII 印刷どおり** (folio 134、→ のみ、但し書きなし)。 -/
+theorem model_def_VIII_i_src (a b h : M n) :
+    pr b (mand a h) = 1 → pr a (mand b h) = 1 → pr (miff a b) h = 1 := by
+  intro H1 H2
+  have hca' := card_ne_zero_of_pr_eq_one H1
+  have hcb' := card_ne_zero_of_pr_eq_one H2
+  have hh : h.card ≠ 0 := card_ne_zero_of_inter hca'
+  rw [pr_eq_one_iff hca'] at H1
+  rw [pr_eq_one_iff hcb'] at H2
+  rw [pr_eq_one_iff hh]
+  exact (subset_miff_iff a b h).mpr ⟨H1, H2⟩
+
+/-- 有限モデルの結合子の組。 -/
+noncomputable def finOps (n : ℕ) : Ops where
+  IProp := M n
+  iand := mand
+  ior := mor
+  inot := mnot
+  iiff := miff
+  itrue := mtrue
+  PrI := pr
+  Cons := Cons
+
+/-- 構文の有限モデル解釈。 -/
+def finInterp (env : ℕ → M n) : Form → M n
+  | .var i    => env i
+  | .tru      => mtrue
+  | .fls      => mnot mtrue
+  | .conj f g => mand (finInterp env f) (finInterp env g)
+  | .disj f g => mor (finInterp env f) (finInterp env g)
+  | .neg f    => mnot (finInterp env f)
+  | .iffF f g => miff (finInterp env f) (finInterp env g)
+
+theorem finOps_interp (env : ℕ → M n) (f : Form) :
+    (finOps n).interp env f = finInterp env f := by
+  induction f with
+  | var i => rfl
+  | tru => rfl
+  | fls => rfl
+  | conj f g ihf ihg => simp only [Ops.interp]; rw [ihf, ihg]; rfl
+  | disj f g ihf ihg => simp only [Ops.interp]; rw [ihf, ihg]; rfl
+  | neg f ihf => simp only [Ops.interp]; rw [ihf]; rfl
+  | iffF f g ihf ihg => simp only [Ops.interp]; rw [ihf, ihg]; rfl
+
+/-- 解釈の帰属 ⟺ 世界での真理値評価。 -/
+theorem mem_finInterp (env : ℕ → M n) (f : Form) (w : Fin n) :
+    w ∈ finInterp env f ↔ evalB (fun i => decide (w ∈ env i)) f = true := by
+  induction f with
+  | var i => simp [finInterp, evalB]
+  | tru => simp [finInterp, evalB, mtrue]
+  | fls => simp [finInterp, evalB, mtrue, mnot]
+  | conj f g ihf ihg => simp [finInterp, evalB, mand, ihf, ihg]
+  | disj f g ihf ihg => simp [finInterp, evalB, mor, ihf, ihg]
+  | neg f ihf => simp [finInterp, evalB, mnot, ihf]
+  | iffF f g ihf ihg =>
+    simp only [finInterp, evalB, miff, Finset.mem_union, Finset.mem_inter, Finset.mem_compl,
+      ihf, ihg]
+    cases evalB (fun i => decide (w ∈ env i)) f <;> cases evalB (fun i => decide (w ∈ env i)) g <;>
+      simp
+
+/-- **Ax.(iii) 但し書き付き** (folio 135): 整合な h の下で恒真式は確実。 -/
+theorem model_ax_iii_taut (f : Form) (env : ℕ → M n) (h : M n) (hc : Cons h) (ht : Taut f) :
+    pr (finInterp env f) h = 1 := by
+  rw [pr_eq_one_iff (cons_iff_card.mp hc)]
+  intro w _
+  rw [mem_finInterp]
+  exact ht _
+
+/-- **cons_true**: ⊤ は整合 (世界が 1 つ以上あるとき)。 -/
+theorem model_cons_true [NeZero n] : Cons (mtrue : M n) := Finset.univ_nonempty
+
+/-- **cons_of_pos_src** (Def. VI 印刷の向きの対偶、folio 134): ah 整合ならば a/h ≠ 0。 -/
+theorem model_cons_of_pos_src (a h : M n) : Cons (mand a h) → pr a h ≠ 0 := by
+  intro hca
+  have hca' : (mand a h).card ≠ 0 := cons_iff_card.mp hca
+  have hh : h.card ≠ 0 := card_ne_zero_of_inter hca'
+  rw [pr_of_card_ne_zero hh]
+  have hpos : (0 : ℝ) < (a ∩ h).card := by
+    exact_mod_cast Nat.pos_of_ne_zero hca'
+  have hhpos : (0 : ℝ) < h.card := by exact_mod_cast Nat.pos_of_ne_zero hh
+  exact (div_pos hpos hhpos).ne'
+
+/-- **cons_of_pos** (Def. VI の逆向き、(10) folio 140): a/h ≠ 0 かつ h 整合ならば ah 整合。 -/
+theorem model_cons_of_pos (a h : M n) : pr a h ≠ 0 → Cons h → Cons (mand a h) := by
+  intro hne _
+  rw [cons_iff_card]
+  intro hz
+  apply hne
+  by_cases hh : h.card = 0
+  · exact pr_of_card_zero hh
+  · rw [pr_of_card_ne_zero hh]
+    simp only [mand] at hz
+    simp [hz]
+
+/-- **cons_iff_taut**: 論証的同値な命題は整合性を共有。 -/
+theorem model_cons_iff_taut (f g : Form) (env : ℕ → M n) (ht : Taut (Form.iffF f g)) :
+    Cons (finInterp env f) ↔ Cons (finInterp env g) := by
+  have e : finInterp env f = finInterp env g := by
+    ext w
+    rw [mem_finInterp, mem_finInterp]
+    have H := ht (fun i => decide (w ∈ env i))
+    simp only [evalB, beq_iff_eq] at H
+    rw [H]
+  rw [e]
+
+/-- **世界 n 個の有限モデルは修復後の公理群 13 本をすべて満たす** (n ≥ 1)。 -/
+theorem finSys (n : ℕ) [NeZero n] : Sys (finOps n) where
+  def_IX_i := model_def_IX_i
+  def_X_left_i := model_def_X_left_i
+  def_X_right_i := model_def_X_right_i
+  def_XI_i := model_def_XI_i
+  ax_range_lo_i := model_ax_range_lo_i
+  ax_range_hi_i := model_ax_range_hi_i
+  def_VIII_i := model_def_VIII_i
+  def_VIII_i_src := model_def_VIII_i_src
+  ax_iii_taut := fun f env h hc ht => by
+    show pr ((finOps n).interp env f) h = 1
+    rw [finOps_interp]
+    exact model_ax_iii_taut f env h hc ht
+  cons_true := model_cons_true
+  cons_of_pos_src := model_cons_of_pos_src
+  cons_of_pos := model_cons_of_pos
+  cons_iff_taut := fun f g env ht => by
+    show Cons ((finOps n).interp env f) ↔ Cons ((finOps n).interp env g)
+    rw [finOps_interp, finOps_interp]
+    exact model_cons_iff_taut f g env ht
+
+/-- 値の計算: |p ∩ h| = k, |h| = l ≠ 0 なら p/h = k/l。 -/
+theorem pr_eq (p h : M n) (k l : ℕ) (hk : (p ∩ h).card = k) (hl : h.card = l) (hl0 : l ≠ 0) :
+    pr p h = (k : ℝ) / l := by
+  rw [pr_of_card_ne_zero (by rw [hl]; exact hl0), hk, hl]
+
+end KeynesI_model
+
+namespace KeynesI
+
+/-! ## KeynesI 担体は `Sys` を満たす (公理と欄の対応の機械検査) -/
+
+/-- KeynesI 担体の組 (公理 IProp, iand, ior, inot, iiff, itrue, PrI, Cons)。 -/
+noncomputable def keynesOps : KeynesI_model.Ops :=
+  ⟨IProp, iand, ior, inot, iiff, itrue, PrI, Cons⟩
+
+theorem keynesOps_interp (env : ℕ → IProp) (f : Form) :
+    keynesOps.interp env f = interp env f := by
+  induction f with
+  | var i => rfl
+  | tru => rfl
+  | fls => rfl
+  | conj f g ihf ihg => simp only [KeynesI_model.Ops.interp]; rw [ihf, ihg]; rfl
+  | disj f g ihf ihg => simp only [KeynesI_model.Ops.interp]; rw [ihf, ihg]; rfl
+  | neg f ihf => simp only [KeynesI_model.Ops.interp]; rw [ihf]; rfl
+  | iffF f g ihf ihg => simp only [KeynesI_model.Ops.interp]; rw [ihf, ihg]; rfl
+
+/-- **`Sys` の 13 欄と本ファイルの 13 本の公理の対応に欠けが無い**: KeynesI 担体は、各欄を
+同名の公理ちょうど一つで埋めて `Sys` を満たす。 -/
+theorem keynesSys : KeynesI_model.Sys keynesOps where
+  def_IX_i := def_IX_i
+  def_X_left_i := def_X_left_i
+  def_X_right_i := def_X_right_i
+  def_XI_i := def_XI_i
+  ax_range_lo_i := ax_range_lo_i
+  ax_range_hi_i := ax_range_hi_i
+  def_VIII_i := def_VIII_i
+  def_VIII_i_src := def_VIII_i_src
+  ax_iii_taut := fun f env h hc ht => by
+    rw [keynesOps_interp]
+    exact ax_iii_taut f env h hc ht
+  cons_true := cons_true
+  cons_of_pos_src := cons_of_pos_src
+  cons_of_pos := cons_of_pos
+  cons_iff_taut := fun f g env ht => by
+    rw [keynesOps_interp, keynesOps_interp]
+    exact cons_iff_taut f g env ht
+
+theorem keynesOps_xc (x : ℕ → IProp) : ∀ k, keynesOps.xc x k = xc x k
+  | 0 => rfl
+  | 1 => rfl
+  | k + 2 => by
+      show iand (keynesOps.xc x (k + 1)) (x (k + 2)) = iand (xc x (k + 1)) (x (k + 2))
+      rw [keynesOps_xc x (k + 1)]
+
+/-- `Ops.Boole58` を KeynesI 担体で読むと本ファイルの `Boole58` になる。 -/
+theorem keynesOps_Boole58_iff (x : ℕ → IProp) (t h : IProp) (p a : ℝ) (N : ℕ) :
+    keynesOps.Boole58 x t h p a N ↔ Boole58 x t h p a N := by
+  have e : keynesOps.xc x = xc x := funext (keynesOps_xc x)
+  show Boole58Gen PrI iand inot Cons x (keynesOps.xc x) t h p a N
+    ↔ Boole58Gen PrI iand inot Cons x (xc x) t h p a N
+  rw [e]
+
+end KeynesI
+
+/-! # (58) の直した前提を満たす 16 世界モデル (B67; r1 で `Sys` を満たす構造の上に載せ直し)
+
+世界 w : Fin 16。w < 8 では t が真で x₁ x₂ x₃ はすべて真、w ≥ 8 では t が偽で x_r は (w − 8) の
+第 (r − 1) ビット (t̄ の下で x₁ x₂ x₃ は独立、各 1/2)。h = ⊤、N = 3。a = t/h = 1/2、
+p = x_r/h = 3/4、q = (p − a)/(1 − a) = 1/2 = x_r/t̄h。
+- このモデル finOps 16 は修復版の公理群 13 本をすべて満たす (Model58.sys = finSys 16)。
+- その上で直した前提 Ops.Boole58 と一般形 neg078_general・neg081_general が成り立つ
+  (Model58.satisfies, Model58.satisfies_general)。
+- 充足可能性: 公理群を満たす構造の上で、a < p < 1 (0 < q < 1) の直した前提がある
+  (Model58.boole58_satisfiable)。
+- 旧形 Boole58_old の neg078 (∀ s k) は同じモデルで成り立たない: x₁/x₁t̄h = 1 ≠ 1/2 = x₁/t̄h
+  (Model58.model_old_neg078_fails)。
+- (58.3) の印刷形 (ε′ の指数 n) は、公理群と直した前提を満たす構造の上で成り立たない:
+  t/x₁h = 2/3 ≠ 4/5 (Model58.l098_printed_fails)。 -/
+
+namespace Model58
+
+open KeynesI_model
+
+/-- t: 恒久原因がある (w < 8)。 -/
+def T : M 16 := Finset.univ.filter (fun w => w.val < 8)
+/-- x_r: 第 r 試行で事象が起きる (w < 8 では常に、w ≥ 8 では (w − 8) の第 (r − 1) ビット)。 -/
+def X (r : ℕ) : M 16 :=
+  Finset.univ.filter (fun w => w.val < 8 ∨ (w.val - 8) / 2 ^ (r - 1) % 2 = 1)
+
+/-- **このモデルは修復版の公理群 13 本をすべて満たす** (finSys の n = 16 の場合)。 -/
+theorem sys : Sys (finOps 16) := finSys 16
+
+/-- 確実性の場合: 前提が結論に含まれる (pr_eq_one_iff の decide 向きの形)。 -/
+theorem pr_one_of_subset {p h : M 16} (hh : h.card ≠ 0) (hs : h ⊆ p) : pr p h = 1 :=
+  (pr_eq_one_iff hh).mpr hs
+
+/-- **直した前提 (Ops.Boole58) をこのモデルは満たす** (a = 1/2, p = 3/4, N = 3)。 -/
+theorem satisfies : (finOps 16).Boole58 X T mtrue (3 / 4) (1 / 2) 3 where
+  cons := Finset.univ_nonempty
+  ha1 := by norm_num
+  hxh := by
+    intro r h1 h2
+    interval_cases r
+    · show pr (X 1) mtrue = 3 / 4
+      rw [pr_eq (X 1) mtrue 12 16 (by decide) (by decide) (by norm_num)]; norm_num
+    · show pr (X 2) mtrue = 3 / 4
+      rw [pr_eq (X 2) mtrue 12 16 (by decide) (by decide) (by norm_num)]; norm_num
+    · show pr (X 3) mtrue = 3 / 4
+      rw [pr_eq (X 3) mtrue 12 16 (by decide) (by decide) (by norm_num)]; norm_num
+  hta := by
+    show pr T mtrue = 1 / 2
+    rw [pr_eq T mtrue 8 16 (by decide) (by decide) (by norm_num)]; norm_num
+  hxt := by
+    intro r h1 h2
+    interval_cases r
+    · exact pr_one_of_subset (p := X 1) (h := mand T mtrue) (by decide) (by decide)
+    · exact pr_one_of_subset (p := X 2) (h := mand T mtrue) (by decide) (by decide)
+    · exact pr_one_of_subset (p := X 3) (h := mand T mtrue) (by decide) (by decide)
+  certX := by
+    intro r k h1 h2 h3
+    interval_cases r <;> interval_cases k
+    · exact pr_one_of_subset (p := X 2) (h := mand T (mand (X 1) mtrue)) (by decide) (by decide)
+    · exact pr_one_of_subset (p := X 3) (h := mand T (mand (X 1) mtrue)) (by decide) (by decide)
+    · exact pr_one_of_subset (p := X 3) (h := mand T (mand (mand (X 1) (X 2)) mtrue))
+        (by decide) (by decide)
+  certC := by
+    intro k h1 h2
+    interval_cases k
+    · exact pr_one_of_subset (p := X 1) (h := mand T mtrue) (by decide) (by decide)
+    · exact pr_one_of_subset (p := mand (X 1) (X 2)) (h := mand T mtrue) (by decide) (by decide)
+    · exact pr_one_of_subset (p := mand (mand (X 1) (X 2)) (X 3)) (h := mand T mtrue)
+        (by decide) (by decide)
+  neg078 := by
+    intro k h1 h2
+    interval_cases k
+    · show pr (X 2) (mand (X 1) (mand (mnot T) mtrue)) = pr (X 2) (mand (mnot T) mtrue)
+      rw [pr_eq (X 2) (mand (X 1) (mand (mnot T) mtrue)) 2 4 (by decide) (by decide) (by norm_num),
+        pr_eq (X 2) (mand (mnot T) mtrue) 4 8 (by decide) (by decide) (by norm_num)]
+      norm_num
+    · show pr (X 3) (mand (mand (X 1) (X 2)) (mand (mnot T) mtrue)) = pr (X 3) (mand (mnot T) mtrue)
+      rw [pr_eq (X 3) (mand (mand (X 1) (X 2)) (mand (mnot T) mtrue)) 1 2 (by decide) (by decide)
+          (by norm_num),
+        pr_eq (X 3) (mand (mnot T) mtrue) 4 8 (by decide) (by decide) (by norm_num)]
+      norm_num
+  neg081 := by
+    intro k h1 h2
+    interval_cases k
+    · show pr (X 2) (mand (mnot T) (mand (X 1) mtrue)) = pr (X 2) (mand (mnot T) mtrue)
+      rw [pr_eq (X 2) (mand (mnot T) (mand (X 1) mtrue)) 2 4 (by decide) (by decide) (by norm_num),
+        pr_eq (X 2) (mand (mnot T) mtrue) 4 8 (by decide) (by decide) (by norm_num)]
+      norm_num
+    · show pr (X 3) (mand (mnot T) (mand (mand (X 1) (X 2)) mtrue)) = pr (X 3) (mand (mnot T) mtrue)
+      rw [pr_eq (X 3) (mand (mnot T) (mand (mand (X 1) (X 2)) mtrue)) 1 2 (by decide) (by decide)
+          (by norm_num),
+        pr_eq (X 3) (mand (mnot T) mtrue) 4 8 (by decide) (by decide) (by norm_num)]
+      norm_num
+
+/-- **一般形 (k < s ≤ 3) もこのモデルは満たす**: 欄の形 (s = k + 1) に加えて (s, k) = (3, 1)。 -/
+theorem satisfies_general :
+    (finOps 16).neg078_general X T mtrue 3 ∧ (finOps 16).neg081_general X T mtrue 3 := by
+  refine ⟨?_, ?_⟩
+  · intro s k h1 h2 h3
+    interval_cases s <;> interval_cases k
+    · exact satisfies.neg078 1 le_rfl (by norm_num)
+    · show pr (X 3) (mand (X 1) (mand (mnot T) mtrue)) = pr (X 3) (mand (mnot T) mtrue)
+      rw [pr_eq (X 3) (mand (X 1) (mand (mnot T) mtrue)) 2 4 (by decide) (by decide) (by norm_num),
+        pr_eq (X 3) (mand (mnot T) mtrue) 4 8 (by decide) (by decide) (by norm_num)]
+      norm_num
+    · exact satisfies.neg078 2 (by norm_num) (by norm_num)
+  · intro s k h1 h2 h3
+    interval_cases s <;> interval_cases k
+    · exact satisfies.neg081 1 le_rfl (by norm_num)
+    · show pr (X 3) (mand (mnot T) (mand (X 1) mtrue)) = pr (X 3) (mand (mnot T) mtrue)
+      rw [pr_eq (X 3) (mand (mnot T) (mand (X 1) mtrue)) 2 4 (by decide) (by decide) (by norm_num),
+        pr_eq (X 3) (mand (mnot T) mtrue) 4 8 (by decide) (by decide) (by norm_num)]
+      norm_num
+    · exact satisfies.neg081 2 (by norm_num) (by norm_num)
+
+/-- **直した前提の充足可能性**: 修復版の公理群 (Sys) を満たす構造の上に、a < p < 1
+(0 < q < 1、q = (p − a)/(1 − a)) で直した前提 Ops.Boole58 と一般形 neg078_general・
+neg081_general をともに満たす x, t, h, N がある (finOps 16: a = 1/2, p = 3/4, q = 1/2, N = 3)。 -/
+theorem boole58_satisfiable :
+    ∃ S : Ops, Sys S ∧ ∃ (x : ℕ → S.IProp) (t h : S.IProp) (p a : ℝ) (N : ℕ),
+      S.Boole58 x t h p a N ∧ S.neg078_general x t h N ∧ S.neg081_general x t h N
+        ∧ a < p ∧ p < 1 ∧ 0 < (p - a) / (1 - a) ∧ (p - a) / (1 - a) < 1 :=
+  ⟨finOps 16, sys, X, T, mtrue, 3 / 4, 1 / 2, 3, satisfies, satisfies_general.1,
+    satisfies_general.2, by norm_num, by norm_num, by norm_num, by norm_num⟩
+
+/-- **旧形は同じモデルで成り立たない**: Boole58_old の neg078 (∀ s k, 1 ≤ k) は s = k = 1 で
+x₁/x₁t̄h = 1 ≠ 1/2 = x₁/t̄h (退化 q = q² の反対側からの確認)。 -/
+theorem model_old_neg078_fails :
+    pr (X 1) (mand (X 1) (mand (mnot T) mtrue)) = 1
+      ∧ pr (X 1) (mand (mnot T) mtrue) = 1 / 2
+      ∧ ¬ ∀ s k, 1 ≤ k →
+          (finOps 16).PrI (X s)
+              ((finOps 16).iand ((finOps 16).xc X k) ((finOps 16).iand ((finOps 16).inot T) mtrue))
+            = (finOps 16).PrI (X s) ((finOps 16).iand ((finOps 16).inot T) mtrue) := by
+  have e1 : pr (X 1) (mand (X 1) (mand (mnot T) mtrue)) = 1 := by
+    rw [pr_eq (X 1) (mand (X 1) (mand (mnot T) mtrue)) 4 4 (by decide) (by decide) (by norm_num)]
+    norm_num
+  have e2 : pr (X 1) (mand (mnot T) mtrue) = 1 / 2 := by
+    rw [pr_eq (X 1) (mand (mnot T) mtrue) 4 8 (by decide) (by decide) (by norm_num)]
+    norm_num
+  refine ⟨e1, e2, fun H => ?_⟩
+  have := H 1 1 le_rfl
+  change pr (X 1) (mand (X 1) (mand (mnot T) mtrue)) = pr (X 1) (mand (mnot T) mtrue) at this
+  rw [e1, e2] at this
+  norm_num at this
+
+/-- 値の計算: t/x₁h = 2/3、印刷の 1 − ε′ (指数 n = 1) は 4/5、修正形 (指数 n − 1 = 0) は 2/3。 -/
+theorem l098_values :
+    pr T (mand (X 1) mtrue) = 2 / 3
+      ∧ 1 - (3 / 4 - 1 / 2) * ((3 / 4 - 1 / 2) / (1 - 1 / 2)) ^ 1
+          / (1 / 2 + (3 / 4 - 1 / 2) * ((3 / 4 - 1 / 2) / (1 - 1 / 2)) ^ 1) = (4 / 5 : ℝ)
+      ∧ 1 - (3 / 4 - 1 / 2) * ((3 / 4 - 1 / 2) / (1 - 1 / 2)) ^ (1 - 1)
+          / (1 / 2 + (3 / 4 - 1 / 2) * ((3 / 4 - 1 / 2) / (1 - 1 / 2)) ^ (1 - 1)) = (2 / 3 : ℝ) := by
+  rw [pr_eq T (mand (X 1) mtrue) 8 12 (by decide) (by decide) (by norm_num)]
+  norm_num
+
+/-- **ch17-098 印刷形の反駁 (公理群を満たす構造の上で)**: 修復版の公理群 (Sys) と直した前提
+Ops.Boole58 (a = 1/2, p = 3/4, 1 ≤ N) を満たす任意の構造で t/x₁h が印刷の 1 − ε′ (指数 n = 1)
+に等しい、という主張は偽 (finOps 16 で t/x₁h = 2/3 ≠ 4/5)。KeynesI 担体での導出
+th_17_58_l098_printed_fails と対になる。 -/
+theorem l098_printed_fails :
+    ¬ ∀ S : Ops, Sys S → ∀ (x : ℕ → S.IProp) (t h : S.IProp) (N : ℕ),
+      S.Boole58 x t h (3 / 4) (1 / 2) N → 1 ≤ N →
+      S.PrI t (S.iand (S.xc x 1) h)
+        = 1 - (3 / 4 - 1 / 2) * ((3 / 4 - 1 / 2) / (1 - 1 / 2)) ^ 1
+            / (1 / 2 + (3 / 4 - 1 / 2) * ((3 / 4 - 1 / 2) / (1 - 1 / 2)) ^ 1) := by
+  intro H
+  have e := H (finOps 16) sys X T mtrue 3 satisfies (by norm_num)
+  change pr T (mand (X 1) mtrue) = _ at e
+  rw [l098_values.1] at e
+  norm_num at e
+
+end Model58
 
 /-! # 対独立の反例 (folio 190–191, (57.1)(57.4)(57.5))
 
@@ -2117,6 +2833,49 @@ end KeynesLawOfError
 #print axioms KeynesI.th_17_58_l096
 #print axioms KeynesI.th_17_58_l098
 #print axioms KeynesI.th_17_58_l098_printed_fails
+#print axioms KeynesI.neg078_of_general
+#print axioms KeynesI.neg081_of_general
+#print axioms KeynesI.boole58_old_degenerate
+#print axioms KeynesI.boole58_old_inconsistent
+-- 修復版の公理群の構造化と有限モデル (KeynesI_model: Lean 標準の公理のみ)
+#print axioms KeynesI_model.pr_of_card_zero
+#print axioms KeynesI_model.pr_of_card_ne_zero
+#print axioms KeynesI_model.cons_iff_card
+#print axioms KeynesI_model.pr_eq_one_iff
+#print axioms KeynesI_model.card_ne_zero_of_pr_eq_one
+#print axioms KeynesI_model.card_ne_zero_of_inter
+#print axioms KeynesI_model.subset_miff_iff
+#print axioms KeynesI_model.model_def_IX_i
+#print axioms KeynesI_model.model_def_X_left_i
+#print axioms KeynesI_model.model_def_X_right_i
+#print axioms KeynesI_model.model_def_XI_i
+#print axioms KeynesI_model.model_ax_range_lo_i
+#print axioms KeynesI_model.model_ax_range_hi_i
+#print axioms KeynesI_model.model_def_VIII_i
+#print axioms KeynesI_model.model_def_VIII_i_src
+#print axioms KeynesI_model.finOps_interp
+#print axioms KeynesI_model.mem_finInterp
+#print axioms KeynesI_model.model_ax_iii_taut
+#print axioms KeynesI_model.model_cons_true
+#print axioms KeynesI_model.model_cons_of_pos_src
+#print axioms KeynesI_model.model_cons_of_pos
+#print axioms KeynesI_model.model_cons_iff_taut
+#print axioms KeynesI_model.finSys
+#print axioms KeynesI_model.pr_eq
+-- KeynesI 担体は Sys を満たす (13 本の公理と欄の対応; KeynesI の公理に依る)
+#print axioms KeynesI.keynesOps_interp
+#print axioms KeynesI.keynesSys
+#print axioms KeynesI.keynesOps_xc
+#print axioms KeynesI.keynesOps_Boole58_iff
+-- (58) の直した前提を満たす 16 世界モデル (Model58: Lean 標準の公理のみ)
+#print axioms Model58.sys
+#print axioms Model58.pr_one_of_subset
+#print axioms Model58.satisfies
+#print axioms Model58.satisfies_general
+#print axioms Model58.boole58_satisfiable
+#print axioms Model58.model_old_neg078_fails
+#print axioms Model58.l098_values
+#print axioms Model58.l098_printed_fails
 #print axioms Erratum57.cards
 #print axioms Erratum57.th_17_57_pairwise_only
 #print axioms Erratum57.th_17_57_l059_printed_fails
