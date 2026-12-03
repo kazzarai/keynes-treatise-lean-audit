@@ -44,15 +44,15 @@ nav.nav.end{margin:2em 0 0}
 <nav class="nav"><a href="../index.html">&larr; Atlas index</a> | <a href="../ch16/index.html">&larr; Ch. 16</a> | <a href="../ch18/index.html">Ch. 18 &rarr;</a></nav>
 <h1>Chapter XVII. Some Problems in Inverse Probability, including Averages</h1>
 <p class="sub">J. M. Keynes, <i>A Treatise on Probability</i> (London: Macmillan, 1921), first edition, pp. 186&ndash;214 (Cornell copy, PDF pp. 206&ndash;234). Formula atlas: every ledger row of the chapter beside the printed line it records.</p>
-<div class="wide"><table class="sum"><tr><th>In Lean (&#10003;+&asymp;+&#9998;+&#22806;+&#23450;)</th><td><b>202 / 202 formulas, 100.0% &mdash; of which proved (&#10003;+&asymp;+&#9998;) 183: &#10003;80 &asymp;87 &#9998;16; definition counterpart (&#23450;) 19; not yet 0</b></td></tr>
+<div class="wide"><table class="sum"><tr><th>In Lean (&#10003;+&asymp;+&#9998;+&#22806;+&#23450;)</th><td><b>202 / 202 formulas, 100.0% &mdash; of which proved (&#10003;+&asymp;+&#9998;) 183: &#10003;92 &asymp;72 &#9998;19; definition counterpart (&#23450;) 19; not yet 0</b></td></tr>
 <tr><th>Ledger rows</th><td>230</td></tr>
 <tr><th>Formulas</th><td>202 (display 98, inline 104; items 54, numbered 129)</td></tr>
-<tr><th>Formulas by Lean status</th><td><span class="mark printed">&#10003;</span>80 &nbsp; <span class="mark equiv">&asymp;</span>87 &nbsp; <span class="mark corrected">&#9998;</span>16 &nbsp; <span class="mark none">&#26410;</span>0 &nbsp; <span class="mark definition">&#23450;</span>19</td></tr>
+<tr><th>Formulas by Lean status</th><td><span class="mark printed">&#10003;</span>92 &nbsp; <span class="mark equiv">&asymp;</span>72 &nbsp; <span class="mark corrected">&#9998;</span>19 &nbsp; <span class="mark none">&#26410;</span>0 &nbsp; <span class="mark definition">&#23450;</span>19</td></tr>
 <tr><th>Notation</th><td>20 (with a Lean counterpart 17)</td></tr>
 <tr><th>Reference rows</th><td>0</td></tr>
 <tr><th>Bare-symbol rows (not counted)</th><td>8</td></tr>
 </table></div>
-<div class="filter" hidden>Show: <button type="button" data-k="all" class="on">All (230)</button><button type="button" data-k="printed">&#10003; (80)</button><button type="button" data-k="equiv">&asymp; (87)</button><button type="button" data-k="corrected">&#9998; (16)</button><button type="button" data-k="none">not yet (0)</button><button type="button" data-k="definition">definition (19)</button><button type="button" data-k="notation">notation (20)</button></div>
+<div class="filter" hidden>Show: <button type="button" data-k="all" class="on">All (230)</button><button type="button" data-k="printed">&#10003; (92)</button><button type="button" data-k="equiv">&asymp; (72)</button><button type="button" data-k="corrected">&#9998; (19)</button><button type="button" data-k="none">not yet (0)</button><button type="button" data-k="definition">definition (19)</button><button type="button" data-k="notation">notation (20)</button></div>
 <p class="rules">Every count on this page is computed from the census ledger, which is built from the page images of the 1921 first edition only (no translation, OCR or e-text is used to count). A <b>formula</b> is an expression containing a relation sign (=, &ne;, &lt;, &gt;, &le;, &ge;, &equiv;, &sup;, &rarr; and their printed variants, including formulas inside figures, tables and footnotes, and formulas quoted from other authors); a display formula counts one per printed line, so a chain of equalities set over three lines counts three, and an inline formula counts one per expression. A compound expression without a relation sign (such as <i>a/h</i>, <i>g</i>(&phi;, <i>f</i>) or <i>x</i><sub>1</sub><i>x</i><sub>2</sub>&hellip;<i>x<sub>n</sub></i>/<i>&#289;h</i>) is counted separately as <b>notation</b>; a bare symbol, even with subscripts, primes or bars, is not counted. Footnote formulas follow the same rule, and a formula reprinted on another page is counted again. The Lean column of a formula row takes one of six values, fixed mechanically (legend below).</p>
 <div class="legend">
 <h2>Legend: the Lean column of a formula row</h2>
@@ -648,9 +648,9 @@ nav.nav.end{margin:2em 0 0}
 <div class="meta">folio 190 (PDF p. 210) &middot; &sect;2 &middot; Text &middot; Display &middot; Formula</div>
 <dl>
 <dt>Transcription</dt><dd>eā₁ … āₙ/h = 0,</dd>
-<dt>Lean</dt><dd><span class="mark equiv" title="Equivalent form">≈</span>7i/th_17_57_1_src (前提 hexh; negChain は頭に ⊤ を付けた連言)</dd>
+<dt>Lean</dt><dd><span class="mark printed" title="Printed form">✓</span>10l/th_17_r053 (前提 hexh; ā₁ … āₙ は nb a n); 旧: 7i/th_17_57_1_src</dd>
 <dt>Anchor words</dt><dd>But since the n causes are supposed to be exhaustive</dd>
-<dt>Remarks</dt><dd></dd>
+<dt>Remarks</dt><dd>第 5 回 (B65): ≈→✓ (前提行; nb は印刷どおりの並置で、negChain の ⊤ の頭が無い)</dd>
 <dt>Crop</dt><dd>folio 190, x 125&ndash;1335, y 1002&ndash;1070 (full-size scan pixels)</dd>
 </dl></section>
 <section class="card" id="ch17-053">
@@ -659,9 +659,9 @@ nav.nav.end{margin:2em 0 0}
 <div class="meta">folio 190 (PDF p. 210) &middot; &sect;2 &middot; Text &middot; Display &middot; Formula</div>
 <dl>
 <dt>Transcription</dt><dd>∴ e/h = Σ₁ⁿ cᵣpᵣ − Σ₂ⁿ eā₁ … ā_{r−1}aᵣ (上にバー)/h</dd>
-<dt>Lean</dt><dd><span class="mark equiv" title="Equivalent form">≈</span>5,6a/th_17_57 (cᵣpᵣ を Def. X で aᵣe/h、補正項を順序型の overlapSum で)</dd>
+<dt>Lean</dt><dd><span class="mark printed" title="Printed form">✓</span>10l/th_17_r053 (補正項は e‾(ā₁ … ā_{r−1})aᵣ/h のまま; Σ は Icc); 旧: 5,6a/th_17_57</dd>
 <dt>Anchor words</dt><dd>∴</dd>
-<dt>Remarks</dt><dd>番号 (ii.) は行末</dd>
+<dt>Remarks</dt><dd>番号 (ii.) は行末。第 5 回 (B65): ≈→✓ (補正項を Def. X で置換せず印刷の形で)</dd>
 <dt>Crop</dt><dd>folio 190, x 125&ndash;1335, y 1069&ndash;1181 (full-size scan pixels)</dd>
 </dl></section>
 <section class="card" id="ch17-054">
@@ -681,9 +681,9 @@ nav.nav.end{margin:2em 0 0}
 <div class="meta">folio 190 (PDF p. 210) &middot; &sect;2 &middot; Text &middot; Display &middot; Formula</div>
 <dl>
 <dt>Transcription</dt><dd>e/h = Σ₁ⁿ cᵣpᵣ − Σ₂ⁿ nᵣ.</dd>
-<dt>Lean</dt><dd><span class="mark equiv" title="Equivalent form">≈</span>5,6a/th_17_57 (nᵣ の代入; 補正項は overlapSum)</dd>
+<dt>Lean</dt><dd><span class="mark printed" title="Printed form">✓</span>10l/th_17_r055 (前提 hnr: nᵣ の約束); 旧: 5,6a/th_17_57</dd>
 <dt>Anchor words</dt><dd>then</dd>
-<dt>Remarks</dt><dd>番号 (iii.) は行末</dd>
+<dt>Remarks</dt><dd>番号 (iii.) は行末。第 5 回 (B65): ≈→✓ (nᵣ は前提に)</dd>
 <dt>Crop</dt><dd>folio 190, x 125&ndash;1335, y 1255&ndash;1373 (full-size scan pixels)</dd>
 </dl></section>
 <section class="card" id="ch17-056">
@@ -692,9 +692,9 @@ nav.nav.end{margin:2em 0 0}
 <div class="meta">folio 190 (PDF p. 210) &middot; &sect;2 &middot; Text &middot; Inline &middot; Formula</div>
 <dl>
 <dt>Transcription</dt><dd>aᵣ/a_sh = aᵣ/h = cᵣ,</dd>
-<dt>Lean</dt><dd><span class="mark equiv" title="Equivalent form">≈</span>6a/th_17_57_1 (前提 hind: 積の形 aᵣa_s/h = aᵣ/h . a_s/h); 7i/th_17_57_1_src の IndepChain は否定連言の別条件</dd>
+<dt>Lean</dt><dd><span class="mark equiv" title="Equivalent form">≈</span>10l/th_17_r056 (前提 hind: r = 1, s = 2 の aᵣ/a_sh = aᵣ/h = cᵣ; 結論 ā₁/a₂h = 1 − c₁)、10l/th_17_r056_n2 (n = 2 では印刷の前件から (57.1) が出る); 一般の r では印刷の対独立から相互独立 ā₁ … ā_{r−1}/aᵣh = Π(1 − c_s) は出ない: 10l/model_57_pairwise_only; 旧: 6a/th_17_57_1, 7i/th_17_57_1_src</dd>
 <dt>Anchor words</dt><dd>so that aᵣ/a_sh = aᵣ/h = cᵣ, then</dd>
-<dt>Remarks</dt><dd>言明 前件 (連鎖)</dd>
+<dt>Remarks</dt><dd>言明 前件 (連鎖)。第 5 回 (B65): ≈ のまま (前件行だが、(57.1) 本体 (061) は印刷の前件では成り立たず、修正形の前提 hmut はこの行の形と違う — 裁定事項)</dd>
 <dt>Crop</dt><dd>folio 190, x 125&ndash;1335, y 1532&ndash;1592 (full-size scan pixels)</dd>
 </dl></section>
 <section class="card" id="ch17-057">
@@ -747,9 +747,9 @@ nav.nav.end{margin:2em 0 0}
 <div class="meta">folio 190 (PDF p. 210) &middot; &sect;2 &middot; Text &middot; Display &middot; Formula</div>
 <dl>
 <dt>Transcription</dt><dd>e/h = Σ_{r=1}^{r=n} cᵣpᵣ − Σ_{r=2}^{r=n} cᵣ[1 − Π_{s=1}^{s=r−1}(1 − c_s)]mᵣ.</dd>
-<dt>Lean</dt><dd><span class="mark equiv" title="Equivalent form">≈</span>7i/th_17_57_1_src (keynes57_1 は項ごとに cᵣpᵣ − cᵣ(1 − P)mᵣ を足す再帰形; c, p, m を Pr で); 6a/th_17_57_1 は ≤ の別命題</dd>
+<dt>Lean</dt><dd><span class="mark corrected" title="Corrected form">✎</span>10l/th_17_r061 (修正形: 前提 hmut を相互独立 ā₁ … ā_{r−1}/aᵣh = Π(1 − c_s) に); 反駁 10l/model_57_1_printed_fails (対独立だけでは e/h = 3/4 ≠ 7/8; 10d/Erratum57 と同じ 4 世界モデル); 旧: 7i/th_17_57_1_src, 6a/th_17_57_1</dd>
 <dt>Anchor words</dt><dd>then</dd>
-<dt>Remarks</dt><dd>COLLATION: 7i で印刷形を再定理化</dd>
+<dt>Remarks</dt><dd>COLLATION: 7i で印刷形を再定理化。第 5 回 (B65): ≈→✎ (印刷の前件 056 (対独立) だけでは成り立たない; 059 と同じ理由。7i の IndepChain は相互独立なので印刷形の再定理化ではなかった)</dd>
 <dt>Crop</dt><dd>folio 190, x 125&ndash;1335, y 1914&ndash;2031 (full-size scan pixels)</dd>
 </dl></section>
 <section class="card" id="ch17-062">
@@ -758,9 +758,9 @@ nav.nav.end{margin:2em 0 0}
 <div class="meta">folio 191 (PDF p. 211) &middot; &sect;2 &middot; Text &middot; Inline &middot; Formula</div>
 <dl>
 <dt>Transcription</dt><dd>e/h ⩾ c₁p₁</dd>
-<dt>Lean</dt><dd><span class="mark equiv" title="Equivalent form">≈</span>7i/th_17_57_2_src (第 1 成分; c, p を Pr で); 5/th_17_57_2</dd>
+<dt>Lean</dt><dd><span class="mark printed" title="Printed form">✓</span>10l/th_17_r062 (前提 hc₁, hp₁: c₁, p₁ の約束); 旧: 7i/th_17_57_2_src, 5/th_17_57_2</dd>
 <dt>Anchor words</dt><dd>(57.2) From equation (i.) it follows that e/h ⩾ c₁p₁ and</dd>
-<dt>Remarks</dt><dd></dd>
+<dt>Remarks</dt><dd>第 5 回 (B65): ≈→✓ (c, p は前提に)</dd>
 <dt>Crop</dt><dd>folio 191, x 125&ndash;1335, y 166&ndash;244 (full-size scan pixels)</dd>
 </dl></section>
 <section class="card" id="ch17-063">
@@ -769,9 +769,9 @@ nav.nav.end{margin:2em 0 0}
 <div class="meta">folio 191 (PDF p. 211) &middot; &sect;2 &middot; Text &middot; Inline &middot; Formula</div>
 <dl>
 <dt>Transcription</dt><dd>e/h ⩽ 1 − c₁(1 − p₁) ;</dd>
-<dt>Lean</dt><dd><span class="mark equiv" title="Equivalent form">≈</span>7i/th_17_57_2_src (第 1 成分の右; c, p を Pr で)</dd>
+<dt>Lean</dt><dd><span class="mark printed" title="Printed form">✓</span>10l/th_17_r063 (Cons h 付き; 前提 hc₁, hp₁); 旧: 7i/th_17_57_2_src</dd>
 <dt>Anchor words</dt><dd>e/h ⩽ 1 − c₁(1 − p₁) ; and from equation (ii.) that</dd>
-<dt>Remarks</dt><dd></dd>
+<dt>Remarks</dt><dd>第 5 回 (B65): ≈→✓ (c, p は前提に)</dd>
 <dt>Crop</dt><dd>folio 191, x 125&ndash;1335, y 243&ndash;343 (full-size scan pixels)</dd>
 </dl></section>
 <section class="card" id="ch17-064">
@@ -781,9 +781,9 @@ nav.nav.end{margin:2em 0 0}
 <div class="meta">folio 191 (PDF p. 211) &middot; &sect;2 &middot; Text &middot; Inline &middot; Formula</div>
 <dl>
 <dt>Transcription</dt><dd>e/h ⩽ Σ₁ⁿ cᵣpᵣ ;</dd>
-<dt>Lean</dt><dd><span class="mark equiv" title="Equivalent form">≈</span>7i/th_17_57_2_src (第 2 成分; c, p を Pr で)</dd>
+<dt>Lean</dt><dd><span class="mark printed" title="Printed form">✓</span>10l/th_17_r064 (前提 hexh; Σ は Icc 1 n); 旧: 7i/th_17_57_2_src</dd>
 <dt>Anchor words</dt><dd>and from equation (ii.) that e/h ⩽ Σcᵣpᵣ ;</dd>
-<dt>Remarks</dt><dd>Σ の上に n、下に 1</dd>
+<dt>Remarks</dt><dd>Σ の上に n、下に 1。第 5 回 (B65): ≈→✓ (c, p は前提に)</dd>
 <dt>Crop</dt><dd>folio 191, x 125&ndash;1335, y 243&ndash;343 (full-size scan pixels)</dd>
 </dl></section>
 <section class="card" id="ch17-065">
@@ -792,9 +792,9 @@ nav.nav.end{margin:2em 0 0}
 <div class="meta">folio 191 (PDF p. 211) &middot; &sect;2 &middot; Text &middot; Display &middot; Formula</div>
 <dl>
 <dt>Transcription</dt><dd>∴ e/h lies between the greatest of {c₁p₁, ⋮, cₙpₙ} and the least of {Σ₁ⁿ cᵣpᵣ, 1 − c₁(1 − p₁), ⋮, 1 − cₙ(1 − pₙ)}.</dd>
-<dt>Lean</dt><dd><span class="mark equiv" title="Equivalent form">≈</span>7i/th_17_57_2_src (語の between を連言で)</dd>
+<dt>Lean</dt><dd><span class="mark equiv" title="Equivalent form">≈</span>10l/th_17_r065 (語の between を連言で; greatest/least を ∀ r で); 旧: 7i/th_17_57_2_src</dd>
 <dt>Anchor words</dt><dd>∴ e/h lies between</dd>
-<dt>Remarks</dt><dd>波括弧 (印刷 4 行) を 1 本</dd>
+<dt>Remarks</dt><dd>波括弧 (印刷 4 行) を 1 本。第 5 回 (B65): 修復版の枠へ付け替え (判定は変えない)</dd>
 <dt>Crop</dt><dd>folio 191, x 125&ndash;1335, y 343&ndash;627 (full-size scan pixels)</dd>
 </dl></section>
 <section class="card" id="ch17-066">
@@ -803,9 +803,9 @@ nav.nav.end{margin:2em 0 0}
 <div class="meta">folio 191 (PDF p. 211) &middot; &sect;2 &middot; Text &middot; Display &middot; Formula</div>
 <dl>
 <dt>Transcription</dt><dd>e/h ⩾ Σ₁ⁿ cᵣpᵣ − Σ₂ⁿ cᵣ[1 − Π₁^{r−1}(1 − c_s)],</dd>
-<dt>Lean</dt><dd><span class="mark equiv" title="Equivalent form">≈</span>7i/th_17_57_3_src (keynes57_3 は再帰形; c を Pr で); 6a/th_17_57_3 は別の下界</dd>
+<dt>Lean</dt><dd><span class="mark corrected" title="Corrected form">✎</span>10l/th_17_r066 (修正形: independent を相互独立 hmut で); 反駁 10l/model_57_3_printed_fails (対独立だけでは下限 7/8 が e/h = 3/4 を超える); 旧: 7i/th_17_57_3_src, 6a/th_17_57_3</dd>
 <dt>Anchor words</dt><dd>Further, if the causes are independent it follows from (57.1) that</dd>
-<dt>Remarks</dt><dd>活字は ⩾ (切り出しで確認)</dd>
+<dt>Remarks</dt><dd>活字は ⩾ (切り出しで確認)。第 5 回 (B65): ≈→✎ (061 と同じ理由)</dd>
 <dt>Crop</dt><dd>folio 191, x 125&ndash;1335, y 682&ndash;813 (full-size scan pixels)</dd>
 </dl></section>
 <section class="card" id="ch17-067">
@@ -858,9 +858,9 @@ nav.nav.end{margin:2em 0 0}
 <div class="meta">folio 191 (PDF p. 211) &middot; &sect;2 &middot; Text &middot; Display &middot; Formula</div>
 <dl>
 <dt>Transcription</dt><dd>= 1 − (1 − c₁)(1 − c₂) … (1 − cₙ).</dd>
-<dt>Lean</dt><dd><span class="mark equiv" title="Equivalent form">≈</span>6a/th_17_57_4 (prodComplement は Π(1 − cᵣ) の再帰形; 連鎖の頭 e/h = …)</dd>
+<dt>Lean</dt><dd><span class="mark corrected" title="Corrected form">✎</span>10l/th_17_r071 (直前の項との等式 (望遠鏡和 10l/telescope57) と先頭 e/h との等式を連言で; 前提 hmut 相互独立、p = 1); 反駁 10l/model_57_4_printed_fails (対独立だけでは e/h = 3/4 ≠ 7/8); 旧: 6a/th_17_57_4</dd>
 <dt>Anchor words</dt><dd>= 1 −</dd>
-<dt>Remarks</dt><dd>第 2 行</dd>
+<dt>Remarks</dt><dd>第 2 行。第 5 回 (B65): ≈→✎ (070 と同じ理由)</dd>
 <dt>Crop</dt><dd>folio 191, x 125&ndash;1335, y 1420&ndash;1477 (full-size scan pixels)</dd>
 </dl></section>
 <section class="card" id="ch17-072">
@@ -880,9 +880,9 @@ nav.nav.end{margin:2em 0 0}
 <div class="meta">folio 191 (PDF p. 211) &middot; &sect;2 &middot; Text &middot; Display &middot; Formula</div>
 <dl>
 <dt>Transcription</dt><dd>aᵣ/eh = e/aᵣh . aᵣ/h ÷ e/h</dd>
-<dt>Lean</dt><dd><span class="mark printed" title="Printed form">✓</span>5/th_17_57_6</dd>
+<dt>Lean</dt><dd><span class="mark printed" title="Printed form">✓</span>10l/th_17_r073 (除法の但し書き e/h ≠ 0); 旧: 5/th_17_57_6</dd>
 <dt>Anchor words</dt><dd>after the event has been observed is</dd>
-<dt>Remarks</dt><dd>分数</dd>
+<dt>Remarks</dt><dd>分数。第 5 回 (B65): 修復版の枠へ付け替え (判定は変えない)</dd>
 <dt>Crop</dt><dd>folio 191, x 125&ndash;1335, y 1857&ndash;1973 (full-size scan pixels)</dd>
 </dl></section>
 <section class="card" id="ch17-074">
@@ -891,9 +891,9 @@ nav.nav.end{margin:2em 0 0}
 <div class="meta">folio 191 (PDF p. 211) &middot; &sect;2 &middot; Text &middot; Display &middot; Formula</div>
 <dl>
 <dt>Transcription</dt><dd>= pᵣcᵣ ÷ e/h.</dd>
-<dt>Lean</dt><dd><span class="mark equiv" title="Equivalent form">≈</span>5/th_17_57_6 (pᵣ, cᵣ の代入)</dd>
+<dt>Lean</dt><dd><span class="mark printed" title="Printed form">✓</span>10l/th_17_r074 (前提 hcr, hpr: pᵣ, cᵣ の約束; 直前の項と先頭との等式を連言で); 旧: 5/th_17_57_6</dd>
 <dt>Anchor words</dt><dd>= pᵣcᵣ/(e/h).</dd>
-<dt>Remarks</dt><dd>連鎖の 2 行目 (分数)。「Boole’s problem IX.」</dd>
+<dt>Remarks</dt><dd>連鎖の 2 行目 (分数)。「Boole’s problem IX.」。第 5 回 (B65): ≈→✓ (pᵣ, cᵣ は前提に)</dd>
 <dt>Crop</dt><dd>folio 191, x 125&ndash;1335, y 1972&ndash;2081 (full-size scan pixels)</dd>
 </dl></section>
 <section class="card" id="ch17-075">
@@ -913,9 +913,9 @@ nav.nav.end{margin:2em 0 0}
 <div class="meta">folio 192 (PDF p. 212) &middot; &sect;2 &middot; Text &middot; Display &middot; Formula</div>
 <dl>
 <dt>Transcription</dt><dd>xᵣ/h = p, t/h = a, xᵣ/th = 1,</dd>
-<dt>Lean</dt><dd><span class="mark printed" title="Printed form">✓</span>7h/q_value (前提 hxh, hta, hxt); 7h/th_17_58_closed (hta, hcert)</dd>
+<dt>Lean</dt><dd><span class="mark printed" title="Printed form">✓</span>10l/th_17_r076 (前提 hxh, hta, hxt; 結論は 079 の q の値); 10l/Boole58 (欄 hxh・hta・hxt、添字は 1 ≤ r ≤ N (試行の数 N)); 旧: 7h/q_value, 7h/th_17_58_closed</dd>
 <dt>Anchor words</dt><dd>we have</dd>
-<dt>Remarks</dt><dd>関係 3</dd>
+<dt>Remarks</dt><dd>関係 3。第 5 回 (B65): 修復版の枠へ付け替え (判定は変えない)。第 5 回 r1: Boole58 に試行の数 N を添えた (076 の判定は不変)</dd>
 <dt>Crop</dt><dd>folio 192, x 125&ndash;1335, y 764&ndash;828 (full-size scan pixels)</dd>
 </dl></section>
 <section class="card" id="ch17-077">
@@ -935,9 +935,9 @@ nav.nav.end{margin:2em 0 0}
 <div class="meta">folio 192 (PDF p. 212) &middot; &sect;2 &middot; Text &middot; Display &middot; Formula</div>
 <dl>
 <dt>Transcription</dt><dd>x_s/xᵣ … x_t t̄h = x_s/t̄h,¹</dd>
-<dt>Lean</dt><dd><span class="mark equiv" title="Equivalent form">≈</span>7h/th_17_58_closed (前提 hnegind: 右辺 x_s/t̄h を定数 q で)</dd>
+<dt>Lean</dt><dd><span class="mark equiv" title="Equivalent form">≈</span>10l/th_17_r078 (前提 Boole58.neg078: x_s が連鎖 x₁ … x_k に入らない場合 (s = k + 1、1 ≤ k &lt; N) に限る。印刷の一般形 (k &lt; s ≤ N) は 10l/neg078_general、一般形 ⇒ 欄の形は 10l/neg078_of_general; 結論は (58) の閉形式 a + (p − a)((p − a)/(1 − a))^{k−1} (1 ≤ k ≤ N)、others/tp17x20 とは独立に 10l 内で証明); 充足可能性 10l/boole58_satisfiable (公理群 13 本を満たす 16 世界モデル、N = 3、a = 1/2、p = 3/4、q = 1/2); 旧形 (s に範囲なし、10d/Boole58 と同形) の退化 10l/boole58_old_degenerate (q = q²)・10l/boole58_old_inconsistent (a &lt; p &lt; 1 と矛盾)、同モデルでの反駁 10l/model_old_neg078_fails; 旧: 7h/th_17_58_closed</dd>
 <dt>Anchor words</dt><dd>i.e.</dd>
-<dt>Remarks</dt><dd>脚注 1 (Boole の暗黙の仮定; 純粋帰納で扱う)</dd>
+<dt>Remarks</dt><dd>脚注 1 (Boole の暗黙の仮定; 純粋帰納で扱う)。第 5 回 (B65): ≈ のまま (印刷の xᵣ … x_t は任意の部分列)。第 5 回 r1: 第 5 回の前提 neg078 は s に範囲が無く、s = k = 1 で x₁/x₁t̄h = x₁/t̄h となり q = q² を強制していた (読み手役の指摘を Lean で確認)。印刷「the probability of x_s is not affected by the observations xᵣ, etc.」どおり x_s を観測の外に限った。≈ のまま (連鎖は先頭からの x₁ … x_k; 印刷の xᵣ … x_t は任意の部分列)</dd>
 <dt>Crop</dt><dd>folio 192, x 125&ndash;1335, y 1016&ndash;1086 (full-size scan pixels)</dd>
 </dl></section>
 <section class="card" id="ch17-079">
@@ -1023,9 +1023,9 @@ nav.nav.end{margin:2em 0 0}
 <div class="meta">folio 193 (PDF p. 213) &middot; &sect;2 &middot; Text &middot; Display &middot; Formula</div>
 <dl>
 <dt>Transcription</dt><dd>y_{n+1} = (a + (p − a)((p − a)/(1 − a))ⁿ) ÷ (a + (p − a)((p − a)/(1 − a))^{n−1}).</dd>
-<dt>Lean</dt><dd><span class="mark equiv" title="Equivalent form">≈</span>7h/th_17_58_closed (閉形式 a + (1 − a)qⁿ から def_X_left 一段で比 y_{n+1} が出る; p − a = (1 − a)q の置換) — 補則 8 の既知の裁定 (一行で出る場合)</dd>
+<dt>Lean</dt><dd><span class="mark printed" title="Printed form">✓</span>10l/th_17_r086 (但し書き x₁ … xₙ/h ≠ 0 = y_{n+1} の存在; y の約束は前提 hy; 閉形式は 10l/th_17_r078; 1 ≤ n、n + 1 ≤ N); 旧: 7h/th_17_58_closed</dd>
 <dt>Anchor words</dt><dd>so that</dd>
-<dt>Remarks</dt><dd>分数 (2 段)</dd>
+<dt>Remarks</dt><dd>分数 (2 段)。第 5 回 (B65): ≈→✓ (印刷の分数の形そのまま; p − a = (1 − a)q の置換なし)。第 5 回 r1: 前提 Boole58 を印刷どおり (x_s は観測の外) に直した上で証明し直した (✓ のまま; 078 の備考)</dd>
 <dt>Crop</dt><dd>folio 193, x 125&ndash;1335, y 201&ndash;446 (full-size scan pixels)</dd>
 </dl></section>
 <section class="card" id="ch17-087">
@@ -1034,9 +1034,9 @@ nav.nav.end{margin:2em 0 0}
 <div class="meta">folio 193 (PDF p. 213) &middot; &sect;2 &middot; Text &middot; Inline &middot; Formula</div>
 <dl>
 <dt>Transcription</dt><dd>p = a,</dd>
-<dt>Lean</dt><dd><span class="mark equiv" title="Equivalent form">≈</span>7h/th_17_58_1_src (前提 hnegind: p = a を q = 0 の形で); 5/th_17_58_1 は別命題</dd>
+<dt>Lean</dt><dd><span class="mark printed" title="Printed form">✓</span>10l/th_17_r088 (前提 h087: p = a); 旧: 7h/th_17_58_1_src, 5/th_17_58_1</dd>
 <dt>Anchor words</dt><dd>(58.1) If p = a, yₙ = 1 ;</dd>
-<dt>Remarks</dt><dd></dd>
+<dt>Remarks</dt><dd>第 5 回 (B65): ≈→✓ (前提行; q = 0 への置換なし)</dd>
 <dt>Crop</dt><dd>folio 193, x 125&ndash;1335, y 445&ndash;506 (full-size scan pixels)</dd>
 </dl></section>
 <section class="card" id="ch17-088">
@@ -1046,9 +1046,9 @@ nav.nav.end{margin:2em 0 0}
 <div class="meta">folio 193 (PDF p. 213) &middot; &sect;2 &middot; Text &middot; Inline &middot; Formula</div>
 <dl>
 <dt>Transcription</dt><dd>yₙ = 1 ;</dd>
-<dt>Lean</dt><dd><span class="mark equiv" title="Equivalent form">≈</span>7h/th_17_58_1_src (結論: yₙ = 1 を連鎖確率の一致で、除算なし)</dd>
+<dt>Lean</dt><dd><span class="mark printed" title="Printed form">✓</span>10l/th_17_r088 (結論 yₙ = 1、2 ≤ n ≤ N; 但し書き a ≠ 0 = yₙ の存在); 旧: 7h/th_17_58_1_src</dd>
 <dt>Anchor words</dt><dd>yₙ = 1 ; for if an event can only occur</dd>
-<dt>Remarks</dt><dd></dd>
+<dt>Remarks</dt><dd>第 5 回 (B65): ≈→✓ (除算あり、印刷の形)。第 5 回 r1: 直した前提 Boole58 の上で証明し直した (✓ のまま; 078 の備考)</dd>
 <dt>Crop</dt><dd>folio 193, x 125&ndash;1335, y 445&ndash;506 (full-size scan pixels)</dd>
 </dl></section>
 <section class="card" id="ch17-089">
@@ -1068,9 +1068,9 @@ nav.nav.end{margin:2em 0 0}
 <div class="meta">folio 193 (PDF p. 213) &middot; &sect;2 &middot; Text &middot; Inline &middot; Formula</div>
 <dl>
 <dt>Transcription</dt><dd>p is always &gt; a and &lt; 1.</dd>
-<dt>Lean</dt><dd><span class="mark equiv" title="Equivalent form">≈</span>7h/th_17_58_2_src (前提 ha, ha1, hq0, hq1: p &gt; a, p &lt; 1 を 0 &lt; q &lt; 1 に置換) — 補則 8 の既知の裁定</dd>
+<dt>Lean</dt><dd><span class="mark printed" title="Printed form">✓</span>10l/th_17_r092 (前提 h090: a &lt; p ∧ p &lt; 1 を印刷の形で); 旧: 7h/th_17_58_2_src</dd>
 <dt>Anchor words</dt><dd>and p is always &gt; a and &lt; 1.</dd>
-<dt>Remarks</dt><dd>関係 2</dd>
+<dt>Remarks</dt><dd>関係 2。第 5 回 (B65): ≈→✓ (q への置換なし)。第 5 回 r1: 直した前提 Boole58 の上で証明し直した (✓ のまま)。旧形の Boole58 はこの前件 a &lt; p &lt; 1 と矛盾していた (10l/boole58_old_inconsistent)</dd>
 <dt>Crop</dt><dd>folio 193, x 125&ndash;1335, y 967&ndash;1024 (full-size scan pixels)</dd>
 </dl></section>
 <section class="card" id="ch17-091">
@@ -1090,9 +1090,9 @@ nav.nav.end{margin:2em 0 0}
 <div class="meta">folio 193 (PDF p. 213) &middot; &sect;2 &middot; Text &middot; Display &middot; Formula</div>
 <dl>
 <dt>Transcription</dt><dd>∴ y_{n+1} &gt; yₙ.</dd>
-<dt>Lean</dt><dd><span class="mark equiv" title="Equivalent form">≈</span>7h/th_17_58_2_src (除算なし形 f(n+2) f(n) &gt; f(n+1)²)</dd>
+<dt>Lean</dt><dd><span class="mark printed" title="Printed form">✓</span>10l/th_17_r092 (結論 y_{n+1} &gt; yₙ、2 ≤ n、n + 1 ≤ N; 前提 0 &lt; a は folio 193 本文「so long as a is not zero」の条件 — 形式化の境界); 旧: 7h/th_17_58_2_src, 7i/th_17_58_2_numerator</dd>
 <dt>Anchor words</dt><dd>∴</dd>
-<dt>Remarks</dt><dd>言明</dd>
+<dt>Remarks</dt><dd>言明。第 5 回 (B65): ≈→✓ (除算あり、印刷の形)。第 5 回 r1: 直した前提 Boole58 の上で証明し直した (✓ のまま; 078 の備考)</dd>
 <dt>Crop</dt><dd>folio 193, x 125&ndash;1335, y 1139&ndash;1195 (full-size scan pixels)</dd>
 </dl></section>
 <section class="card" id="ch17-093">
@@ -2648,7 +2648,7 @@ nav.nav.end{margin:2em 0 0}
 <nav class="nav end"><a href="../index.html">&larr; Atlas index</a> | <a href="../ch16/index.html">&larr; Ch. 16</a> | <a href="../ch18/index.html">Ch. 18 &rarr;</a></nav>
 <footer>Generated by tools/atlas/gen.py from the ledger ch17.md and coords.json; crops by tools/atlas/crops.py. Remarks and Lean entries are quoted from the ledger as written. Do not edit this file by hand.</footer>
 <script>(function(){
-var K={"ch17-001":"","ch17-002":"equiv","ch17-003":"notation","ch17-004":"printed","ch17-005":"equiv","ch17-006":"definition","ch17-007":"definition","ch17-008":"definition","ch17-009":"definition","ch17-010":"notation","ch17-011":"definition","ch17-012":"definition","ch17-013":"printed","ch17-014":"printed","ch17-015":"printed","ch17-016":"printed","ch17-017":"printed","ch17-018":"printed","ch17-019":"equiv","ch17-020":"definition","ch17-021":"printed","ch17-022":"equiv","ch17-023":"printed","ch17-024":"equiv","ch17-025":"printed","ch17-026":"equiv","ch17-027":"equiv","ch17-028":"equiv","ch17-029":"equiv","ch17-030":"corrected","ch17-031":"equiv","ch17-032":"equiv","ch17-033":"equiv","ch17-034":"printed","ch17-035":"printed","ch17-036":"printed","ch17-037":"corrected","ch17-038":"","ch17-039":"printed","ch17-040":"printed","ch17-041":"printed","ch17-042":"printed","ch17-043":"printed","ch17-044":"printed","ch17-045":"printed","ch17-046":"printed","ch17-047":"printed","ch17-048":"printed","ch17-049":"printed","ch17-050":"printed","ch17-051":"printed","ch17-052":"equiv","ch17-053":"equiv","ch17-054":"definition","ch17-055":"equiv","ch17-056":"equiv","ch17-057":"printed","ch17-058":"printed","ch17-059":"corrected","ch17-060":"definition","ch17-061":"equiv","ch17-062":"equiv","ch17-063":"equiv","ch17-064":"equiv","ch17-065":"equiv","ch17-066":"equiv","ch17-067":"equiv","ch17-068":"printed","ch17-069":"printed","ch17-070":"corrected","ch17-071":"equiv","ch17-072":"corrected","ch17-073":"printed","ch17-074":"equiv","ch17-075":"","ch17-076":"printed","ch17-077":"definition","ch17-078":"equiv","ch17-079":"printed","ch17-080":"printed","ch17-081":"printed","ch17-082":"printed","ch17-083":"printed","ch17-084":"printed","ch17-085":"printed","ch17-086":"equiv","ch17-087":"equiv","ch17-088":"equiv","ch17-089":"corrected","ch17-090":"equiv","ch17-091":"notation","ch17-092":"equiv","ch17-093":"printed","ch17-094":"definition","ch17-095":"printed","ch17-096":"printed","ch17-097":"corrected","ch17-098":"corrected","ch17-099":"","ch17-100":"printed","ch17-101":"","ch17-102":"notation","ch17-103":"corrected","ch17-104":"equiv","ch17-105":"equiv","ch17-106":"printed","ch17-107":"equiv","ch17-108":"notation","ch17-109":"printed","ch17-110":"notation","ch17-111":"printed","ch17-112":"equiv","ch17-113":"printed","ch17-114":"definition","ch17-115":"notation","ch17-116":"notation","ch17-117":"printed","ch17-118":"notation","ch17-119":"equiv","ch17-120":"equiv","ch17-121":"equiv","ch17-122":"equiv","ch17-123":"equiv","ch17-124":"equiv","ch17-125":"printed","ch17-126":"printed","ch17-127":"equiv","ch17-128":"equiv","ch17-129":"notation","ch17-130":"printed","ch17-131":"printed","ch17-132":"printed","ch17-133":"equiv","ch17-134":"equiv","ch17-135":"definition","ch17-136":"equiv","ch17-137":"printed","ch17-138":"equiv","ch17-139":"equiv","ch17-140":"equiv","ch17-141":"printed","ch17-142":"printed","ch17-143":"equiv","ch17-144":"printed","ch17-145":"equiv","ch17-146":"printed","ch17-147":"printed","ch17-148":"printed","ch17-149":"equiv","ch17-150":"printed","ch17-151":"equiv","ch17-152":"definition","ch17-153":"equiv","ch17-154":"definition","ch17-155":"definition","ch17-156":"equiv","ch17-157":"printed","ch17-158":"printed","ch17-159":"equiv","ch17-160":"equiv","ch17-161":"corrected","ch17-162":"equiv","ch17-163":"equiv","ch17-164":"printed","ch17-165":"printed","ch17-166":"corrected","ch17-167":"notation","ch17-168":"notation","ch17-169":"notation","ch17-170":"definition","ch17-171":"notation","ch17-172":"equiv","ch17-173":"equiv","ch17-174":"printed","ch17-175":"printed","ch17-176":"equiv","ch17-177":"equiv","ch17-178":"definition","ch17-179":"corrected","ch17-180":"printed","ch17-181":"equiv","ch17-182":"equiv","ch17-183":"equiv","ch17-184":"equiv","ch17-185":"notation","ch17-186":"equiv","ch17-187":"printed","ch17-188":"printed","ch17-189":"printed","ch17-190":"notation","ch17-191":"printed","ch17-192":"printed","ch17-193":"notation","ch17-194":"printed","ch17-195":"equiv","ch17-196":"printed","ch17-197":"equiv","ch17-198":"printed","ch17-199":"equiv","ch17-200":"equiv","ch17-201":"definition","ch17-202":"equiv","ch17-203":"equiv","ch17-204":"equiv","ch17-205":"equiv","ch17-206":"equiv","ch17-207":"equiv","ch17-208":"equiv","ch17-209":"equiv","ch17-210":"equiv","ch17-211":"","ch17-212":"corrected","ch17-213":"printed","ch17-214":"notation","ch17-215":"corrected","ch17-216":"corrected","ch17-217":"corrected","ch17-218":"notation","ch17-219":"","ch17-220":"equiv","ch17-221":"notation","ch17-222":"printed","ch17-223":"equiv","ch17-224":"equiv","ch17-225":"","ch17-226":"equiv","ch17-227":"equiv","ch17-228":"equiv","ch17-229":"printed","ch17-230":"printed"};
+var K={"ch17-001":"","ch17-002":"equiv","ch17-003":"notation","ch17-004":"printed","ch17-005":"equiv","ch17-006":"definition","ch17-007":"definition","ch17-008":"definition","ch17-009":"definition","ch17-010":"notation","ch17-011":"definition","ch17-012":"definition","ch17-013":"printed","ch17-014":"printed","ch17-015":"printed","ch17-016":"printed","ch17-017":"printed","ch17-018":"printed","ch17-019":"equiv","ch17-020":"definition","ch17-021":"printed","ch17-022":"equiv","ch17-023":"printed","ch17-024":"equiv","ch17-025":"printed","ch17-026":"equiv","ch17-027":"equiv","ch17-028":"equiv","ch17-029":"equiv","ch17-030":"corrected","ch17-031":"equiv","ch17-032":"equiv","ch17-033":"equiv","ch17-034":"printed","ch17-035":"printed","ch17-036":"printed","ch17-037":"corrected","ch17-038":"","ch17-039":"printed","ch17-040":"printed","ch17-041":"printed","ch17-042":"printed","ch17-043":"printed","ch17-044":"printed","ch17-045":"printed","ch17-046":"printed","ch17-047":"printed","ch17-048":"printed","ch17-049":"printed","ch17-050":"printed","ch17-051":"printed","ch17-052":"printed","ch17-053":"printed","ch17-054":"definition","ch17-055":"printed","ch17-056":"equiv","ch17-057":"printed","ch17-058":"printed","ch17-059":"corrected","ch17-060":"definition","ch17-061":"corrected","ch17-062":"printed","ch17-063":"printed","ch17-064":"printed","ch17-065":"equiv","ch17-066":"corrected","ch17-067":"equiv","ch17-068":"printed","ch17-069":"printed","ch17-070":"corrected","ch17-071":"corrected","ch17-072":"corrected","ch17-073":"printed","ch17-074":"printed","ch17-075":"","ch17-076":"printed","ch17-077":"definition","ch17-078":"equiv","ch17-079":"printed","ch17-080":"printed","ch17-081":"printed","ch17-082":"printed","ch17-083":"printed","ch17-084":"printed","ch17-085":"printed","ch17-086":"printed","ch17-087":"printed","ch17-088":"printed","ch17-089":"corrected","ch17-090":"printed","ch17-091":"notation","ch17-092":"printed","ch17-093":"printed","ch17-094":"definition","ch17-095":"printed","ch17-096":"printed","ch17-097":"corrected","ch17-098":"corrected","ch17-099":"","ch17-100":"printed","ch17-101":"","ch17-102":"notation","ch17-103":"corrected","ch17-104":"equiv","ch17-105":"equiv","ch17-106":"printed","ch17-107":"equiv","ch17-108":"notation","ch17-109":"printed","ch17-110":"notation","ch17-111":"printed","ch17-112":"equiv","ch17-113":"printed","ch17-114":"definition","ch17-115":"notation","ch17-116":"notation","ch17-117":"printed","ch17-118":"notation","ch17-119":"equiv","ch17-120":"equiv","ch17-121":"equiv","ch17-122":"equiv","ch17-123":"equiv","ch17-124":"equiv","ch17-125":"printed","ch17-126":"printed","ch17-127":"equiv","ch17-128":"equiv","ch17-129":"notation","ch17-130":"printed","ch17-131":"printed","ch17-132":"printed","ch17-133":"equiv","ch17-134":"equiv","ch17-135":"definition","ch17-136":"equiv","ch17-137":"printed","ch17-138":"equiv","ch17-139":"equiv","ch17-140":"equiv","ch17-141":"printed","ch17-142":"printed","ch17-143":"equiv","ch17-144":"printed","ch17-145":"equiv","ch17-146":"printed","ch17-147":"printed","ch17-148":"printed","ch17-149":"equiv","ch17-150":"printed","ch17-151":"equiv","ch17-152":"definition","ch17-153":"equiv","ch17-154":"definition","ch17-155":"definition","ch17-156":"equiv","ch17-157":"printed","ch17-158":"printed","ch17-159":"equiv","ch17-160":"equiv","ch17-161":"corrected","ch17-162":"equiv","ch17-163":"equiv","ch17-164":"printed","ch17-165":"printed","ch17-166":"corrected","ch17-167":"notation","ch17-168":"notation","ch17-169":"notation","ch17-170":"definition","ch17-171":"notation","ch17-172":"equiv","ch17-173":"equiv","ch17-174":"printed","ch17-175":"printed","ch17-176":"equiv","ch17-177":"equiv","ch17-178":"definition","ch17-179":"corrected","ch17-180":"printed","ch17-181":"equiv","ch17-182":"equiv","ch17-183":"equiv","ch17-184":"equiv","ch17-185":"notation","ch17-186":"equiv","ch17-187":"printed","ch17-188":"printed","ch17-189":"printed","ch17-190":"notation","ch17-191":"printed","ch17-192":"printed","ch17-193":"notation","ch17-194":"printed","ch17-195":"equiv","ch17-196":"printed","ch17-197":"equiv","ch17-198":"printed","ch17-199":"equiv","ch17-200":"equiv","ch17-201":"definition","ch17-202":"equiv","ch17-203":"equiv","ch17-204":"equiv","ch17-205":"equiv","ch17-206":"equiv","ch17-207":"equiv","ch17-208":"equiv","ch17-209":"equiv","ch17-210":"equiv","ch17-211":"","ch17-212":"corrected","ch17-213":"printed","ch17-214":"notation","ch17-215":"corrected","ch17-216":"corrected","ch17-217":"corrected","ch17-218":"notation","ch17-219":"","ch17-220":"equiv","ch17-221":"notation","ch17-222":"printed","ch17-223":"equiv","ch17-224":"equiv","ch17-225":"","ch17-226":"equiv","ch17-227":"equiv","ch17-228":"equiv","ch17-229":"printed","ch17-230":"printed"};
 var f=document.querySelector('.filter'),bs=f.querySelectorAll('button'),cs=document.querySelectorAll('section.card');
 function show(k){
  for(var i=0;i<cs.length;i++)cs[i].style.display=(k==='all'||K[cs[i].id]===k)?'':'none';
