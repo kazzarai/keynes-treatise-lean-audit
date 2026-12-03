@@ -11,6 +11,7 @@
 
 ## Totals
 Formula lines **1,175**; notations 731; items 698 (numbered 202). Lines whose relation appears in a theorem statement (✓+≈+✎, proved): 954 (✓ 591 / ≈ 321 / ✎ 42); lines that depend on a named external axiom (外): 15; lines whose Lean counterpart is a definition or a named premise (定): 164; lines in Lean in all (✓+≈+✎+外+定): **1,133 / 1,175**; not yet 42 (by part: I 17; II 9; III 10; IV 5; V 1). Items covered by at least one theorem (✓/≈/✎ only; 外 and 定 are not counted): 498 / 698; numbered items 188 / 202. By part (items covered / items): I 52/102, II 328/358, III 48/62, IV 20/35, V 50/141. Part II (Chapters X–XVII) has 825 formula lines: ✓ 476 / ≈ 270 / ✎ 28 / 定 42 / not yet 9.
+Formula lines **1,175**; notations 731; items 698 (numbered 202). Lines whose relation appears in a theorem statement (✓+≈+✎, proved): 954 (✓ 593 / ≈ 319 / ✎ 42); lines that depend on a named external axiom (外): 15; lines whose Lean counterpart is a definition or a named premise (定): 164; lines in Lean in all (✓+≈+✎+外+定): **1,133 / 1,175**; not yet 42 (by part: I 17; II 9; III 10; IV 5; V 1). Items covered by at least one theorem (✓/≈/✎ only; 外 and 定 are not counted): 498 / 698; numbered items 188 / 202. By part (items covered / items): I 52/102, II 328/358, III 48/62, IV 20/35, V 50/141. Part II (Chapters X–XVII) has 825 formula lines: ✓ 478 / ≈ 268 / ✎ 28 / 定 42 / not yet 9.
 
 The per-chapter figures below are the counts of the ledger rows (`chNN.md`, formula rows by Lean status) and agree with each chapter's own 集計 table; `summary.csv` is recomputed from the same rows for every chapter by `tools/atlas/gen_summary.py` (all columns but the title and 'numbered'; 外 and 定 are its last two columns), and its 'numbered' column is not uniform across parts (some chapters count numbered lines, some numbered items) — the table below is the one to cite. The Totals paragraph and the table (the **all** row included) are written by `tools/atlas/gen_readme_totals.py` from the same ledger rows, never typed; gate [9] runs it with `--check`. "In Lean" counts ✓+≈+✎+外+定, as the atlas index does; the first three alone are the lines proved.
 
@@ -26,10 +27,12 @@ The per-chapter figures below are the counts of the ledger rows (`chNN.md`, form
 | I | 7 | Historical Retrospect | 0 | 0 | 0 | 0/0 | 0 / 0 / 0 / 0 / 0 / 0 | 0 | 5 |
 | I | 8 | The Frequency Theory of Probability | 14 | 14 | 7 | 0/0 | 2 / 5 / 0 / 1 / 6 / 0 | 14 | 14 |
 | I | 9 | The Constructive Theory of Part I Summarised | 0 | 0 | 0 | 0/0 | 0 / 0 / 0 / 0 / 0 / 0 | 0 | 1 |
-| II | 10 | Introductory | 29 | 26 | 22 | 5/9 | 19 / 6 / 0 / 0 / 4 / 0 | 29 | 13 |
+| II | 10 | Introductory | 29 | 26 | 22 | 5/9 | 21 / 4 / 0 / 0 / 4 / 0 | 29 | 13 |
 | II | 11 | The Theory of Groups | 30 | 30 | 29 | 0/0 | 25 / 4 / 0 / 0 / 1 / 0 | 30 | 2 |
 | II | 12 | The Definitions and Axioms of Inference and Probability | 56 | 30 | 23 | 16/21 | 39 / 10 / 0 / 0 / 5 / 2 | 54 | 16 |
 | II | 13 | The Fundamental Theorems of Necessary Inference | 169 | 36 | 36 | 34/34 | 91 / 78 / 0 / 0 / 0 / 0 | 169 | 0 |
+| II | 12 | The Definitions and Axioms of Inference and Probability | 56 | 30 | 23 | 16/21 | 40 / 9 / 0 / 0 / 5 / 2 | 54 | 16 |
+| II | 13 | The Fundamental Theorems of Necessary Inference | 169 | 36 | 36 | 34/34 | 90 / 79 / 0 / 0 / 0 / 0 | 169 | 0 |
 | II | 14 | The Fundamental Theorems of Probable Inference | 188 | 70 | 66 | 55/55 | 114 / 61 / 6 / 0 / 6 / 1 | 187 | 37 |
 | II | 15 | Numerical Measurement and Approximation of Probabilities | 62 | 23 | 23 | 10/10 | 49 / 8 / 5 / 0 / 0 / 0 | 62 | 6 |
 | II | 16 | Observations on the Theorems of Chapter XIV | 89 | 89 | 76 | 0/0 | 59 / 16 / 1 / 0 / 7 / 6 | 83 | 41 |
@@ -52,6 +55,7 @@ The per-chapter figures below are the counts of the ledger rows (`chNN.md`, form
 | V | 33 | Outline of a Constructive Theory | 18 | 18 | 2 | 0/0 | 1 / 0 / 1 / 3 / 13 / 0 | 18 | 79 |
 | III | N3 | Notes on Part III | 20 | 10 | 10 | 9/9 | 20 / 0 / 0 / 0 / 0 / 0 | 20 | 2 |
 | **all** | | | **1,175** | **698** | **498** | **188/202** | **591 / 321 / 42 / 15 / 164 / 42** | **1,133** | **731** |
+| **all** | | | **1,175** | **698** | **498** | **188/202** | **593 / 319 / 42 / 15 / 164 / 42** | **1,133** | **731** |
 
 ## ℝ 依存 A〜E の本数 (第II部)
 
