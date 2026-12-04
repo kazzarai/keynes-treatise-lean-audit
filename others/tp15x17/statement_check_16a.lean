@@ -6,7 +6,7 @@ phase10e と phase16a は同じ名前 `KeynesI.IProp` … をそれぞれ公理�
 一つのファイルで同時に import できない。そこで interval_from_ch15.lean (phase10e を import) の
 定理 TP15x17.interval_56_1 と**同じ文**の言明を、ここでは phase16a の上で書き、それが
 th_17_56_1_i そのもので閉じることを確かめる。二つの phase の公理の宣言は注釈を除いて同一
-(phase10e は ax_vii_i を 1 本多く持つが、interval_56_1 は使わない)。
+(phase10e は ax_vii_i を 1 本余分に持つが、interval_56_1 は使わない)。
 -/
 
 import phases.keynes_part_ii_phase16a_boole_challenge

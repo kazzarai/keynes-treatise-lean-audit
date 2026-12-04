@@ -41,7 +41,7 @@
   (「environment already contains 'KeynesI.itrue'」)。本ファイルは phase10e だけを import し、
   th_17_56_1_i と**同じ文**の言明 (定理 interval_56_1) を phase10e の公理の上で証明する。
   - 二つの phase の公理の宣言 (phase10e 54–123 行、phase16a 122–191 行) は注釈を除いて同一
-    (phase10e は第15章の公理 (vii.) ax_vii_i を 1 本多く持つが、本ファイルの定理は使わない:
+    (phase10e は第15章の公理 (vii.) ax_vii_i を 1 本余分に持つが、本ファイルの定理は使わない:
     #print axioms に出ない)。
   - 言明の文が th_17_56_1_i の型そのものであることは、phase16a を import する付属ファイル
     others/tp15x17/statement_check_16a.lean が同じ文を `th_17_56_1_i` で閉じて確かめる。
