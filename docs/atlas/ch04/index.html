@@ -679,9 +679,9 @@ nav.nav.end{margin:2em 0 0}
 <div class="meta">folio 55 (PDF p. 75) &middot; &sect;14 &middot; Text &middot; Inline &middot; Formula</div>
 <dl>
 <dt>Transcription</dt><dd>x/h₁h = x/h</dd>
-<dt>Lean</dt><dd><span class="mark printed" title="Printed form">✓</span>phase2/Irrelevant</dd>
+<dt>Lean</dt><dd><span class="mark printed" title="Printed form">✓</span>19a/th_4_r052 (定義 19a/Irrelevant の本体); 旧: phase2/Irrelevant</dd>
 <dt>Anchor words</dt><dd>If the condition</dd>
-<dt>Remarks</dt><dd>「irrelevant as a whole」の条件。定義 (def) の本体 Pr α₁ (α₂ ∧ h) = Pr α₁ h が印刷と同形 (第12章 §8 の形; α₁ := x, α₂ := h₁ の変数名の差のみ)。補則 8 は「定義 (def) がない」を未とするので、定義があり本体が同形なら ✓ とした。定理ではなく定義 → 定義本体を ✓ に数えるかは裁定事項。同じ定義は phase3a/3c にもある</dd>
+<dt>Remarks</dt><dd>「irrelevant as a whole」の条件。B66: 修復版の枠 (IProp・PrI) の定義 Irrelevant x h₁ h := PrI x (iand h₁ h) = PrI x h が印刷と同形で、その本体を述べる行定理 th_4_r052 (定義の展開) を添えた。旧の phase2/Irrelevant は古い枠 (Pr : Prop → Prop → ℝ) の定義 Pr α₁ (α₂ ∧ h) = Pr α₁ h で同形 (第12章 §8 の形; α₁ := x, α₂ := h₁ の変数名の差のみ)。補則 8 は「定義 (def) がない」を未とするので、定義があり本体が同形なら ✓ とした。定理ではなく定義 → 定義本体を ✓ に数えるかは裁定事項。同じ定義は phase3a/3c/13a_irrelevance にもある</dd>
 <dt>Crop</dt><dd>folio 55, x 125&ndash;1335, y 938&ndash;989 (full-size scan pixels)</dd>
 </dl></section>
 <section class="card" id="ch04-053">
@@ -690,10 +690,10 @@ nav.nav.end{margin:2em 0 0}
 <div class="meta">folio 55 (PDF p. 75) &middot; &sect;14 &middot; Text &middot; Inline &middot; Formula</div>
 <dl>
 <dt>Transcription</dt><dd>x/h₁h = x/h</dd>
-<dt>Lean</dt><dd><span class="mark printed" title="Printed form">✓</span>phase2/Irrelevant</dd>
+<dt>Lean</dt><dd><span class="mark printed" title="Printed form">✓</span>19a/th_4_r053 (前提 hirr); 旧: phase2/Irrelevant</dd>
 <dt>Reprint of</dt><dd><a href="#ch04-052">ch04-052</a></dd>
 <dt>Anchor words</dt><dd>is the contradictory of h₁ and</dd>
-<dt>Remarks</dt><dd>前提 (同上)</dd>
+<dt>Remarks</dt><dd>前提 (同上)。B66: 「If h̄₁ is the contradictory of h₁ and x/h₁h = x/h, then x/h̄₁h = x/h」の前提を印刷形のまま th_4_r053 の前提 hirr に置き、帰結 (ch04-054) を修復版の枠で導いた (前提 Cons h・Cons (h̄₁ ∧ h) は公理 (i) の但し書き; 経路は phase13a_irrelevance/th_4_r054 と同じ)</dd>
 <dt>Crop</dt><dd>folio 55, x 125&ndash;1335, y 1388&ndash;1443 (full-size scan pixels)</dd>
 </dl></section>
 <section class="card" id="ch04-054">
@@ -713,9 +713,9 @@ nav.nav.end{margin:2em 0 0}
 <div class="meta">folio 55 (PDF p. 75) &middot; &sect;14 &middot; Text &middot; Inline &middot; Formula</div>
 <dl>
 <dt>Transcription</dt><dd>x/yh = x/h</dd>
-<dt>Lean</dt><dd><span class="mark printed" title="Printed form">✓</span>phase6b/th_14_31</dd>
+<dt>Lean</dt><dd><span class="mark printed" title="Printed form">✓</span>19a/th_4_r055 (前提 hirr); 旧: phase6b/th_14_31</dd>
 <dt>Anchor words</dt><dd>Also, if</dd>
-<dt>Remarks</dt><dd>無関連の対称性。定理文の前提 hirrel : Pr α₂ (α₁ ∧ h) = Pr α₂ h (α₂ := x, α₁ := y) にそのまま現れる。Lean は前提 Pr α₂ h ≠ 0 (x/h ≠ 0) を追加している (印刷にはない) → 前提を足した対応を ✓ に数えるかは裁定事項 (ch08-027 と同じ; 読み手役 F-B00a-12)</dd>
+<dt>Remarks</dt><dd>無関連の対称性。B66: 修復版の枠の定理 th_4_r055 の前提 hirr : PrI x (iand y h) = PrI x h にそのまま現れる。前提は y/xh が存在する範囲 Cons (x ∧ h) (公理 (i) の但し書き) だけで、x/h ≠ 0 は Def. VI の印刷の向き (cons_of_pos_src) から得る。<code>Cons …</code> を足しただけの形なので ✓ (ch10.md ヘッダ細則)。旧の phase6b/th_14_31 (古い枠) は前提 Pr α₂ h ≠ 0 (x/h ≠ 0) を追加していた (印刷にはない) → 非零前提を足した対応の裁定事項 (ch08-027 と同じ; 読み手役 F-B00a-12) は、但し書きに置き換えたことで本行には当たらなくなった</dd>
 <dt>Crop</dt><dd>folio 55, x 125&ndash;1335, y 1492&ndash;1542 (full-size scan pixels)</dd>
 </dl></section>
 <section class="card" id="ch04-056">
@@ -725,9 +725,9 @@ nav.nav.end{margin:2em 0 0}
 <div class="meta">folio 55 (PDF p. 75) &middot; &sect;14 &middot; Text &middot; Inline &middot; Formula</div>
 <dl>
 <dt>Transcription</dt><dd>y/xh = y/h</dd>
-<dt>Lean</dt><dd><span class="mark printed" title="Printed form">✓</span>phase6b/th_14_31</dd>
+<dt>Lean</dt><dd><span class="mark printed" title="Printed form">✓</span>19a/th_4_r055 (結論)・th_4_r056; 旧: phase6b/th_14_31</dd>
 <dt>Anchor words</dt><dd>it follows that</dd>
-<dt>Remarks</dt><dd>定理文の結論 Pr α₁ (α₂ ∧ h) = Pr α₁ h にそのまま現れる (非零前提の追加は ch04-055 と同じ → 裁定事項)</dd>
+<dt>Remarks</dt><dd>B66: th_4_r055 の結論 PrI y (iand x h) = PrI y h にそのまま現れる (前提は ch04-055 と同じ Cons (x ∧ h))。th_4_r056 は同じ定理を定義 Irrelevant の語で述べ直したもの</dd>
 <dt>Crop</dt><dd>folio 55, x 125&ndash;1335, y 1492&ndash;1542 (full-size scan pixels)</dd>
 </dl></section>
 <section class="card" id="ch04-057">
@@ -748,10 +748,10 @@ nav.nav.end{margin:2em 0 0}
 <div class="meta">folio 55 (PDF p. 75) &middot; &sect;14 &middot; Footnote 1 &middot; Inline &middot; Formula</div>
 <dl>
 <dt>Transcription</dt><dd>x/h₁h = x/h</dd>
-<dt>Lean</dt><dd><span class="mark printed" title="Printed form">✓</span>phase2/Irrelevant</dd>
+<dt>Lean</dt><dd><span class="mark printed" title="Printed form">✓</span>19a/th_4_r058 (定義 19a/Irrelevant の本体); 旧: phase2/Irrelevant</dd>
 <dt>Reprint of</dt><dd><a href="#ch04-052">ch04-052</a></dd>
 <dt>Anchor words</dt><dd>is irrelevant to x/h if</dd>
-<dt>Remarks</dt><dd>単純な定義 (同上)</dd>
+<dt>Remarks</dt><dd>単純な定義 (同上)。B66: 修復版の枠の定義 Irrelevant の本体を述べる行定理 th_4_r058 (ch04-052 と同文)</dd>
 <dt>Crop</dt><dd>folio 55, x 125&ndash;1335, y 1956&ndash;1993 (full-size scan pixels)</dd>
 </dl></section>
 <section class="card" id="ch04-059">
