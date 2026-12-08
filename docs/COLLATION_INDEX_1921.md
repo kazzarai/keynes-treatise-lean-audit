@@ -102,7 +102,7 @@
 | 15 | (54) | 162 | P4 | E |  |
 | 15 | (55) | 163 | P4→7g | E | Gutenberg tex garbled here; Lean follows the 1921 image |
 | 17 | (56) | 186 | P5 | E |  |
-| 17 | (56.1) | 188 | P5 | E | Gutenberg tex garbled here; Lean follows the 1921 image |
+| 17 | (56.1) | 188 | P5 | E | Gutenberg tex garbled here; Lean follows the 1921 image; the upper limits 1 − c_r(1 − p_r) hold only strictly (u < 1 − c_r(1 − p_r)) in structures where ā₁ā₂h is consistent (B69: others/tp15x17/limits_55_sharp.lean, strict_of_cons_absent); the printed ⩽ is not an error |
 | 17 | (56.2) | 189 | P5 | S | printed strict <; inclusive verified (P5); equality attainable |
 | 17 | (56.3) | 189 | P5 | E |  |
 | 17 | (56.4) | 189 | P5 → 7i th_17_56_4_src | E | 7f Lean deviated from print; re-stated in printed form (7i) |
