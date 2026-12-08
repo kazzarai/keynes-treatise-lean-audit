@@ -43,8 +43,10 @@ phases/ と others/ を結ぶのは本ファイルだけ。phases/keynes_part_ii
       (56.5) の下限も Keynes の公理だけからは出ない (bound_565_needs_premiss)。
 
 ## 未照合・未達
-  Boole・Cayley・Wilbraham の原著は未入手 (materials/原著/ に無い)。Boole の方程式と限界、
-  Wilbraham の形は Keynes の転記 (folio 187 本文と脚注 3) による。Cayley の解は Keynes の
+  Boole『思考の法則』(1854) は materials/原著/ にある (Boole(1854).pdf。Project Gutenberg #15114 の
+  再組版で、1854 年の印刷の頁画像ではない)。Boole (1851)、Boole (1853/1854, Phil. Mag.)、Cayley、
+  Wilbraham の原著は無い。Boole の方程式と限界、Wilbraham の形は Keynes の転記 (folio 187 本文と
+  脚注 3) による (本ファイルの式と原著との照合は未了。未照合)。Cayley の解は Keynes の
   本文・脚注に式が無く、原著も無いので置いていない (未達)。
 
 ## 実行方法

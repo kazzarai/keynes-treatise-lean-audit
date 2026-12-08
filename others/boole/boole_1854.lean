@@ -9,8 +9,10 @@ Keynes の記号 (c₁, c₂, p₁, p₂, u) で置き、その性質を算術�
 compare_keynes_56.lean で行う。
 
 ## 典拠 (未照合)
-  Boole の原著 (1851 Camb. & Dublin Math. J. 6; 1853/1854 Phil. Mag. 4th ser. 7, 8;
-  *Laws of Thought* (1854) pp. 321–326) は materials/原著/ に未入手。方程式と限界は
+  Boole『思考の法則』(*Laws of Thought* (1854) pp. 321–326) は materials/原著/ にある
+  (Boole(1854).pdf。Project Gutenberg #15114 の再組版で、1854 年の印刷の頁画像ではない;
+  docs/COLLATION_INDEX_7F.md の「Boole (1854) 二次照合」のソース欄)。Boole (1851 Camb. & Dublin
+  Math. J. 6)、Boole (1853/1854 Phil. Mag. 4th ser. 7, 8)、Cayley、Wilbraham の原著は無い。方程式と限界は
   Keynes の転記 (folio 187、1921 年版の頁画像) から取った。原著との照合は未了 (未照合)。
   Boole の一般法を「data の事象を独立な単純事象とみなし、論理条件 V の下に条件付ける」と
   読む部分 (§ 3 の積の形) は二次文献の読み (Hailperin) によるもので、これも未照合。

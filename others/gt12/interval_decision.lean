@@ -54,8 +54,10 @@ others/boole/compare_keynes_56 (B46・B47) の定理に載せる。
     (c = p = 1/2 で Boole 2 − √2、排反 1、独立 0) に当たる。
 
 ## 未達・限界
-  区間の両端の実現 (u = L の模型と u = U の模型) は c = p = 1/2 の data でだけ示した
-  (一般の data での両端の実現は 4 世界の模型では足りず、未達)。Boole の慣習の無矛盾性の模型は
+  区間の両端の実現 (u = L の模型と u = U の模型) は、本ファイルでは c = p = 1/2 の data でだけ示した。
+  0 < c₁、0 < c₂ の範囲では、tp15x17/limits_55_sharp.lean (B69) で両端の実現を示した
+  (lower_end_realized、upper_end_realized。上端の読みは同ファイルの注記を見よ)。c₁ = 0 または c₂ = 0 の
+  場合は未達。Boole の慣習の無矛盾性の模型は
   B47 boole_model (data 1/3, 1/3, 1, 1) で、c = p = 1/2 の data で理想的条件を満たす模型は
   置いていない (根 (3 − √2)/4 が無理数なので有理の重みの有限模型には無い)。
   Boole の慣習の一意性は U < 1 の範囲 (Boole.solution_unique の u < 1 から)。
