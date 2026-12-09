@@ -228,3 +228,11 @@ folio 307–323 の全葉を画像で通読し、記号式 27 件 (F26.1–F26.2
 | 29 | F29.20 文字 a の二役 (ch29-103/119–129) | 354–355 | 16c mean, th_29_tcheb | 注記 | a が x の平均 (103) と限界の倍率 (119、「greater than unity」) の二役に印刷 (127 で両方が並ぶ)。Lean では倍率を a、平均を mean と書く |
 | 29 | F29.21 26・31・26・34 (ch29-189/190) | 360 | 16c th_29_189, th_29_190 | 注記 | 100 倍した確率 26·17・31·64・26·39・34·87 の切り捨て (丸めなら 31 は 32、34 は 35) |
 | 29 | F29.22 「a maximum when n = 1, constantly diminishing as n increases」 (ch29-178) | 359 | 16c th_29_178 (a = 2, 3, 9 の 9 点のみ) | 注記 | a = 1 (p = 1/2) では二項分布の対称性から Δ = 0 で、狭義の減少は成り立たない (Lean では示していない)。一般の主張は証明していない (台帳は 未) |
+
+## 第 I 部 第 III 章 folio 39 の参照番号 (式行ではない注記、台帳の判定は動かない)
+
+照合: `原典照合1921/img_all/folio_038.png`・`folio_039.png` (原寸 `img_all/hires/` の切り抜きで確認)。B71 (others/tp03/diagram_lattice.lean) の作業で気づいた点を B72 (2026-12-09) で記録した。上の 100 項目 (第 II 部) とは別で、どの集計にも入らない。
+
+| 章 | 項目 | folio | Phase (Lean) | 分類 | 注記 |
+|---|---|---|---|---|---|
+| 3 | §20 の文 "It follows from (iv.) that the same point can lie on more than one path." の参照番号 "(iv.)" | 39 (対 38) | — | 注記 | folio 39 の本文 4〜5 行目にこの文が印刷されている。同じ趣旨の文は §19 (iii.) (folio 38) "The same degree of probability can lie on more than one path (*i.e.* can belong to more than one series)." にあり、§19 (iv.) (folio 38) は "If ABC forms an ordered series, B lying between A and C, and BCD forms an ordered series, C lying between B and D, then ABCD forms an ordered series, B lying between A and D." である。内容からは、この "(iv.)" は §19 (iii.) に当たる (印刷の誤りかどうかは決めていない)。同じ頁の 6 行目にもう一つある "It follows from (iv.) that the probability represented by a given point is greater than …" は別の文で、この注記の対象ではない。式行ではないので、台帳 `docs/全数台帳/ch03.md` の行と判定は動かない |

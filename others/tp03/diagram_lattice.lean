@@ -40,8 +40,10 @@
        そのまま制限)。diagramNoW は Core と IncompArg を満たす (diagramNoW_full)。V と Z に最小の
        上界が無く、X と Y に最大の下界が無い (d8_no_lub・d8_no_glb)。上限が無い対は V と Z だけ、
        下限が無い対は X と Y だけ (d8_lub_fails_iff・d8_glb_fails_iff)。
-   § 3 第 3 章 §19 (i.)(iv.)・§21 (i.)–(iv.) に当たる性質は Core を満たすどの構造でも成り立ち
-       (core_ch3)、§19 (iii.) は Full から出る (full_19_iii)。diagramNoW への当てはめ。
+   § 3 第 3 章 §19 (i.)(iv.)・§21 (i.)–(iii.) に当たる性質と、§21 (iv.) の非狭義形 (A ≤ B) と
+       修正形 (A ≠ B を足した形) は Core を満たすどの構造でも成り立ち (core_ch3)、§19 (iii.) は
+       Full から出る (full_19_iii)。§21 (iv.) の印刷どおりの形 B > A は台帳 ch03-022 で ✎
+       (phase12a の th_3_21_iv_printed_refuted)。diagramNoW への当てはめ。
    § 4 まとめ: 束であることは Full から独立 (lattice_independent_of_full・
        lattice_not_from_full・lattice_not_refuted_by_full)。
    § 5 何を足せば束になるか: 補間の条件 Interp (a, b ≤ c, d ならば a, b ≤ e ≤ c, d となる e が
@@ -415,7 +417,8 @@ theorem full_19_iii {Γ D : Type} [PartialOrder D] (M : OrderSeries Γ D) (hF : 
   exact ⟨M.Pr a h, M.I, M.I, M.Pr b k, M.I, ⟨(hC.AI _).2, le_rfl⟩, ⟨(hC.AI _).2, le_rfl⟩,
     fun hb => h₁ hb.1, fun hb => h₂ hb.1⟩
 
-/-- diagramNoW は §19 (i.)(iv.)・§21 (i.)–(iv.) に当たる性質を満たす (Core から)。 -/
+/-- diagramNoW は §19 (i.)(iv.)・§21 (i.)–(iii.) に当たる性質と、§21 (iv.) の非狭義形と修正形を
+    満たす (Core から)。§21 (iv.) の印刷どおりの形は台帳 ch03-022 で ✎。 -/
 theorem diagramNoW_ch3 :
     (∀ x : D8, Btw diagramNoW.O x diagramNoW.I) ∧
     (∀ p q r s : D8, Btw p q r → Btw q r s → Series4 p q r s ∧ Btw p q s) ∧

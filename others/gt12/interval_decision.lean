@@ -1,5 +1,5 @@
 /-
-# others/gt12/interval_decision.lean — (56.1) の区間の上の投資決定: 内側・沈黙・慣習・血気
+# others/gt12/interval_decision.lean — (56.1) の区間の上の投資決定: 内側・沈黙・慣行・血気
 
 **これは Keynes の式ではなく、Keynes の (56.1) の区間の上に報告者が置いた決定モデルである。**
 帰属: 区間の読み Brady (2004)、ζ による規準 (Hurwicz (1951) の α 規準にあたる)、血気 = 幅しか持たない確率の下の衝動
@@ -27,12 +27,12 @@ others/boole/compare_keynes_56 (B46・B47) の定理に載せる。
   |---|---|---|
   | 1 内側 | interval_i, invest_of_le_L, not_invest_of_U_lt, L_le_U_of_data | K |
   | 2 沈黙 | silence, silence_half, endpoints_realized | 模 |
-  | 3 慣習 (定義) | Convention, convention_decides | K |
+  | 3 慣行 (定義) | Convention, convention_decides | K |
   | 3(a) Boole の理想的条件 | conv_boole_value, conv_boole (i), conv_boole_consistent (ii), conv_boole_not_forced (iii) | K / 模 / 模 |
   | 3(a) data 版 | conv_boole_data | **B** (これだけ) |
   | 3(b) 排反 ea₁a₂/h = 0 | excl_of_disjoint, conv_excl_value, conv_excl (i), conv_excl_consistent (ii), conv_excl_not_forced (iii) | K / K / K / 模 / 模 |
   | 3(c) 独立 + e/a₁a₂h = w | conv_indep_value, conv_indep (i), conv_indep_consistent (ii), conv_indep_not_forced (iii) | K / K / 模 / 模 |
-  | 3 慣習を替えると u が飛ぶ | conventions_disagree, conventions_flip_decision | K |
+  | 3 慣行を替えると u が飛ぶ | conventions_disagree, conventions_flip_decision | K |
   | 4(i) 区間内・単調 | blood_in_interval, blood_mono, blood_in_interval_i | 模 / 模 / K |
   | 4(ii) 閾値の式 | blood_threshold | 模 |
   | 4(iii) data 不変で反転 | blood_flip, blood_flip_exists | 模 |
@@ -45,22 +45,22 @@ others/boole/compare_keynes_56 (B46・B47) の定理に載せる。
     公理 13 本と data を満たすどの模型でも成り立つ)。
   2 沈黙: L < k ⩽ U では、公理 13 本と data を満たす模型が Invest と ¬Invest の両方を与える
     (c = p = 1/2 で u = 1/4 = L の模型と u = 1/2 = U の模型; B47 undetermined)。
-  3 慣習: data に足すと u を一意に定める前提。三つの実例 (Boole の理想的条件、排反、独立 + 値)
+  3 慣行: data に足すと u を一意に定める前提。三つの実例 (Boole の理想的条件、排反、独立 + 値)
     は、どれも無矛盾 (模型あり) で、公理と data からは出ず (偽の模型あり)、同じ data
     c = p = 1/2 に u = (3 − √2)/4, 1/2, 1/4 という違う値を与える。k = 3/8 では排反と Boole の
-    慣習で Invest、独立 (w = 1) の慣習で ¬Invest。
+    慣行で Invest、独立 (w = 1) の慣行で ¬Invest。
   4 血気: u_ζ := L + ζ(U − L)。data を固定したまま ζ だけで決定が反転し、ζ は data と公理からは
-    定まらない (u = L の模型は ζ = 0、u = U の模型は ζ = 1)。上の三つの慣習は ζ の特定の値
+    定まらない (u = L の模型は ζ = 0、u = U の模型は ζ = 1)。上の三つの慣行は ζ の特定の値
     (c = p = 1/2 で Boole 2 − √2、排反 1、独立 0) に当たる。
 
 ## 未達・限界
   区間の両端の実現 (u = L の模型と u = U の模型) は、本ファイルでは c = p = 1/2 の data でだけ示した。
   0 < c₁、0 < c₂ の範囲では、tp15x17/limits_55_sharp.lean (B69) で両端の実現を示した
   (lower_end_realized、upper_end_realized。上端の読みは同ファイルの注記を見よ)。c₁ = 0 または c₂ = 0 の
-  場合は未達。Boole の慣習の無矛盾性の模型は
+  場合は未達。Boole の慣行の無矛盾性の模型は
   B47 boole_model (data 1/3, 1/3, 1, 1) で、c = p = 1/2 の data で理想的条件を満たす模型は
   置いていない (根 (3 − √2)/4 が無理数なので有理の重みの有限模型には無い)。
-  Boole の慣習の一意性は U < 1 の範囲 (Boole.solution_unique の u < 1 から)。
+  Boole の慣行の一意性は U < 1 の範囲 (Boole.solution_unique の u < 1 から)。
 
 ## 実行方法
   check_all は phase16a、boole_1854、compare_keynes_56 を -R . -o で一時ディレクトリに olean にし、
@@ -187,16 +187,16 @@ theorem silence :
   exact ⟨1/2, 1/2, 1/2, 1/2, 3/8, hL, hU, Boole.MU, a₁ₘ, a₂ₘ, eₘ, mtrue,
     a₁ₘ, Boole.a₂ᵢ, Boole.eᵢ, mtrue, Boole.sysK_MU, data_m1, data_m2, silence_half _ hL hU⟩
 
-/-! ## § 4 慣習 = 一点化する追加前提: 項目 3 -/
+/-! ## § 4 慣行 = 一点化する追加前提: 項目 3 -/
 
-/-- **慣習** (定義域 D): 前提 C を data に足すと u が一意に定まる、すなわち data の値が同じで
+/-- **慣行** (定義域 D): 前提 C を data に足すと u が一意に定まる、すなわち data の値が同じで
 D を満たす二つの組がともに C を満たせば、u = e/h は等しい。 -/
 def Convention (D : ℝ → ℝ → ℝ → ℝ → Prop) (C : IProp → IProp → IProp → IProp → Prop) : Prop :=
   ∀ (a₁ a₂ e h a₁' a₂' e' h' : IProp) (c₁ c₂ p₁ p₂ : ℝ), D c₁ c₂ p₁ p₂ →
     DataI a₁ a₂ e h c₁ c₂ p₁ p₂ → DataI a₁' a₂' e' h' c₁ c₂ p₁ p₂ →
     C a₁ a₂ e h → C a₁' a₂' e' h' → PrI e h = PrI e' h'
 
-/-- 慣習の下では決定が一意: 同じ data と同じ慣習の二つの組は、どの k でも同じ決定を与える。 -/
+/-- 慣行の下では決定が一意: 同じ data と同じ慣行の二つの組は、どの k でも同じ決定を与える。 -/
 theorem convention_decides {D : ℝ → ℝ → ℝ → ℝ → Prop} {C : IProp → IProp → IProp → IProp → Prop}
     (hC : Convention D C) {a₁ a₂ e h a₁' a₂' e' h' : IProp} {c₁ c₂ p₁ p₂ : ℝ}
     (hD : D c₁ c₂ p₁ p₂) (hd : DataI a₁ a₂ e h c₁ c₂ p₁ p₂) (hd' : DataI a₁' a₂' e' h' c₁ c₂ p₁ p₂)
@@ -206,10 +206,10 @@ theorem convention_decides {D : ℝ → ℝ → ℝ → ℝ → Prop} {C : IProp
 
 /-! ### (a) Boole の理想的条件 (B47 solution_of_ideal・solution_unique) -/
 
-/-- 慣習 (a) の前提: Boole の理想的条件 (compare_keynes_56 の IdealI)。 -/
+/-- 慣行 (a) の前提: Boole の理想的条件 (compare_keynes_56 の IdealI)。 -/
 def CBoole (a₁ a₂ e h : IProp) : Prop := Boole.IdealI a₁ a₂ e h
 
-/-- 慣習 (a) の定義域: 区間の上端が 1 未満 (Boole.solution_unique の u < 1 を出すため)。 -/
+/-- 慣行 (a) の定義域: 区間の上端が 1 未満 (Boole.solution_unique の u < 1 を出すため)。 -/
 def DBoole (c₁ c₂ p₁ p₂ : ℝ) : Prop := U c₁ c₂ p₁ p₂ < 1
 
 /-- data と理想的条件の下で u は data の Boole の解 (solution_of_ideal)。 -/
@@ -228,7 +228,7 @@ theorem m₁_nonneg {a₁ a₂ e h : IProp} {c₁ c₂ p₁ p₂ : ℝ} (hd : Da
   rw [hd.hp₁] at h1
   exact mul_nonneg h0 (by linarith)
 
-/-- **慣習 (a) (i)**: Boole の理想的条件は (U < 1 の範囲で) 慣習 — u を一意に定める
+/-- **慣行 (a) (i)**: Boole の理想的条件は (U < 1 の範囲で) 慣行 — u を一意に定める
 (solution_of_ideal と Boole.solution_unique)。 -/
 theorem conv_boole : Convention DBoole CBoole := by
   intro a₁ a₂ e h a₁' a₂' e' h' c₁ c₂ p₁ p₂ hD hd hd' hc hc'
@@ -237,7 +237,7 @@ theorem conv_boole : Convention DBoole CBoole := by
   exact Boole.solution_unique c₁ c₂ p₁ p₂ _ _ (m₁_nonneg hd) s s'
     (lt_of_le_of_lt (interval_i hd).2 hD) (lt_of_le_of_lt (interval_i hd').2 hD)
 
-/-- **慣習 (a) の data 版**: 名前付きの data Boole.A₁ … Boole.H と公理 Boole.ax_* の上で、E/H は
+/-- **慣行 (a) の data 版**: 名前付きの data Boole.A₁ … Boole.H と公理 Boole.ax_* の上で、E/H は
 Boole の解で、U < 1 なら解はそれだけ。#print axioms に Boole.ax_* が出る (本ファイルでこれだけ)。 -/
 theorem conv_boole_data :
     Boole.solution (PrI Boole.A₁ Boole.H) (PrI Boole.A₂ Boole.H) (PrI Boole.E (iand Boole.A₁ Boole.H))
@@ -257,7 +257,7 @@ theorem conv_boole_data :
 def SolS (S : Ops) (a₁ a₂ e h : S.P) : Prop :=
   Boole.solution (S.pr a₁ h) (S.pr a₂ h) (S.pr e (S.and_ a₁ h)) (S.pr e (S.and_ a₂ h)) (S.pr e h)
 
-/-- **慣習 (a) (ii) 無矛盾**: 公理 13 本を満たす模型 MB (B47 boole_model) で、data
+/-- **慣行 (a) (ii) 無矛盾**: 公理 13 本を満たす模型 MB (B47 boole_model) で、data
 (1/3, 1/3, 1, 1) と理想的条件が成り立ち、u = 5/9 は Boole の解。 -/
 theorem conv_boole_consistent :
     Boole.SysK Boole.MB
@@ -268,7 +268,7 @@ theorem conv_boole_consistent :
   exact ⟨h1, ⟨model_cons_tru, Boole.bm_c₁, Boole.bm_c₂, Boole.bm_p₁, Boole.bm_p₂, h3⟩, h2,
     Boole.bm_u, h4⟩
 
-/-- **慣習 (a) (iii) 公理と data からは出ない**: 公理 13 本を満たす模型 MU の模型 1 で、data
+/-- **慣行 (a) (iii) 公理と data からは出ない**: 公理 13 本を満たす模型 MU の模型 1 で、data
 (c = p = 1/2) が成り立つのに理想的条件は偽 (B47 boole_needs_premiss)。 -/
 theorem conv_boole_not_forced :
     Boole.SysK Boole.MU ∧ DataS Boole.MU a₁ₘ a₂ₘ eₘ mtrue (1/2) (1/2) (1/2) (1/2)
@@ -277,10 +277,10 @@ theorem conv_boole_not_forced :
 
 /-! ### (b) 原因の排反 ea₁a₂/h = 0 (ch17-004 の値) -/
 
-/-- 慣習 (b) の前提: ea₁a₂/h = 0 (Keynes の y = 0)。 -/
+/-- 慣行 (b) の前提: ea₁a₂/h = 0 (Keynes の y = 0)。 -/
 def CExcl (a₁ a₂ e h : IProp) : Prop := PrI (iand e (iand a₁ a₂)) h = 0
 
-/-- ch17-004 の前提 a₁a₂/h = 0 は慣習 (b) の前提 ea₁a₂/h = 0 を与える (Def. X 左形)。 -/
+/-- ch17-004 の前提 a₁a₂/h = 0 は慣行 (b) の前提 ea₁a₂/h = 0 を与える (Def. X 左形)。 -/
 theorem excl_of_disjoint (a₁ a₂ e h : IProp) (hx : PrI (iand a₁ a₂) h = 0) : CExcl a₁ a₂ e h := by
   unfold CExcl
   rw [def_X_left_i, hx, mul_zero]
@@ -293,7 +293,7 @@ theorem conv_excl_value {a₁ a₂ e h : IProp} {c₁ c₂ p₁ p₂ : ℝ}
     hd.hexh
   linarith
 
-/-- **慣習 (b) (i)**: 排反は慣習 (定義域の制限なし)。 -/
+/-- **慣行 (b) (i)**: 排反は慣行 (定義域の制限なし)。 -/
 theorem conv_excl : Convention (fun _ _ _ _ => True) CExcl := by
   intro a₁ a₂ e h a₁' a₂' e' h' c₁ c₂ p₁ p₂ _ hd hd' hc hc'
   rw [conv_excl_value hd hc, conv_excl_value hd' hc']
@@ -312,14 +312,14 @@ theorem excl_m2 :
     show (mtrue : M).card = 4 by decide]
   norm_num
 
-/-- **慣習 (b) (ii) 無矛盾**: 模型 1 は公理 13 本・data (c = p = 1/2)・排反を満たし、u = 1/2。 -/
+/-- **慣行 (b) (ii) 無矛盾**: 模型 1 は公理 13 本・data (c = p = 1/2)・排反を満たし、u = 1/2。 -/
 theorem conv_excl_consistent :
     Boole.SysK Boole.MU ∧ DataS Boole.MU a₁ₘ a₂ₘ eₘ mtrue (1/2) (1/2) (1/2) (1/2)
     ∧ Boole.MU.pr (Boole.MU.and_ eₘ (Boole.MU.and_ a₁ₘ a₂ₘ)) mtrue = 0
     ∧ Boole.MU.pr eₘ mtrue = 1/2 :=
   ⟨Boole.sysK_MU, data_m1, excl_m1, u_m1⟩
 
-/-- **慣習 (b) (iii) 公理と data からは出ない**: 模型 2 は公理 13 本と data (c = p = 1/2) を
+/-- **慣行 (b) (iii) 公理と data からは出ない**: 模型 2 は公理 13 本と data (c = p = 1/2) を
 満たすが ea₁a₂/h = 1/4 ≠ 0。 -/
 theorem conv_excl_not_forced :
     Boole.SysK Boole.MU ∧ DataS Boole.MU a₁ₘ Boole.a₂ᵢ Boole.eᵢ mtrue (1/2) (1/2) (1/2) (1/2)
@@ -328,7 +328,7 @@ theorem conv_excl_not_forced :
 
 /-! ### (c) 原因の独立 ((56.5) の前提) と e/a₁a₂h の値 -/
 
-/-- 慣習 (c) の前提 (値 w): a₁/a₂h = a₁/h ((56.5) の前提) かつ e/a₁a₂h = w。 -/
+/-- 慣行 (c) の前提 (値 w): a₁/a₂h = a₁/h ((56.5) の前提) かつ e/a₁a₂h = w。 -/
 def CIndep (w : ℝ) (a₁ a₂ e h : IProp) : Prop :=
   PrI a₁ (iand a₂ h) = PrI a₁ h ∧ PrI e (iand (iand a₁ a₂) h) = w
 
@@ -340,7 +340,7 @@ theorem conv_indep_value {w : ℝ} {a₁ a₂ e h : IProp} {c₁ c₂ p₁ p₂ 
     hd.hexh hc.1
   rw [this, hc.2]
 
-/-- **慣習 (c) (i)**: 独立 + 値 w は慣習 (定義域の制限なし)。 -/
+/-- **慣行 (c) (i)**: 独立 + 値 w は慣行 (定義域の制限なし)。 -/
 theorem conv_indep (w : ℝ) : Convention (fun _ _ _ _ => True) (CIndep w) := by
   intro a₁ a₂ e h a₁' a₂' e' h' c₁ c₂ p₁ p₂ _ hd hd' hc hc'
   rw [conv_indep_value hd hc, conv_indep_value hd' hc']
@@ -360,7 +360,7 @@ theorem not_indep_m1 :
   rw [Boole.ex_c₁, Boole.prwU _ _ (by decide), show (a₁ₘ ∩ mand a₂ₘ mtrue).card = 0 by decide]
   norm_num
 
-/-- **慣習 (c) (ii) 無矛盾**: 模型 2 は公理 13 本・data (c = p = 1/2)・独立・e/a₁a₂h = 1 を
+/-- **慣行 (c) (ii) 無矛盾**: 模型 2 は公理 13 本・data (c = p = 1/2)・独立・e/a₁a₂h = 1 を
 満たし、u = 1/4。 -/
 theorem conv_indep_consistent :
     Boole.SysK Boole.MU ∧ DataS Boole.MU a₁ₘ Boole.a₂ᵢ Boole.eᵢ mtrue (1/2) (1/2) (1/2) (1/2)
@@ -369,14 +369,14 @@ theorem conv_indep_consistent :
     ∧ Boole.MU.pr Boole.eᵢ mtrue = 1/4 :=
   ⟨Boole.sysK_MU, data_m2, Boole.in_indep, indep_val_m2, u_m2⟩
 
-/-- **慣習 (c) (iii) 公理と data からは出ない**: 模型 1 は公理 13 本と data (c = p = 1/2) を
+/-- **慣行 (c) (iii) 公理と data からは出ない**: 模型 1 は公理 13 本と data (c = p = 1/2) を
 満たすが、原因の独立が偽。 -/
 theorem conv_indep_not_forced :
     Boole.SysK Boole.MU ∧ DataS Boole.MU a₁ₘ a₂ₘ eₘ mtrue (1/2) (1/2) (1/2) (1/2)
     ∧ Boole.MU.pr a₁ₘ (Boole.MU.and_ a₂ₘ mtrue) ≠ Boole.MU.pr a₁ₘ mtrue :=
   ⟨Boole.sysK_MU, data_m1, not_indep_m1⟩
 
-/-! ### 慣習を替えると評価が飛ぶ (c = p = 1/2) -/
+/-! ### 慣行を替えると評価が飛ぶ (c = p = 1/2) -/
 
 /-- c = p = 1/2 の Boole の根 (3 − √2)/4 (分母を払った方程式は 16u² − 24u + 7 = 0 と同値)。 -/
 theorem boole_half_solution :
@@ -413,7 +413,7 @@ theorem half_indep_value {a₁ a₂ e h : IProp} (hd : DataI a₁ a₂ e h (1/2)
     (hc : CIndep 1 a₁ a₂ e h) : PrI e h = 1/4 := by
   rw [conv_indep_value hd hc]; norm_num
 
-/-- **三つの慣習は同じ data に違う u を与える**: c = p = 1/2 の data で、Boole の理想的条件の組は
+/-- **三つの慣行は同じ data に違う u を与える**: c = p = 1/2 の data で、Boole の理想的条件の組は
 u = (3 − √2)/4、排反の組は u = 1/2、独立 + e/a₁a₂h = 1 の組は u = 1/4 で、三つは互いに異なる。 -/
 theorem conventions_disagree {a₁ a₂ e h a₁' a₂' e' h' a₁'' a₂'' e'' h'' : IProp}
     (hd : DataI a₁ a₂ e h (1/2) (1/2) (1/2) (1/2))
@@ -431,8 +431,8 @@ theorem conventions_disagree {a₁ a₂ e h a₁' a₂' e' h' a₁'' a₂'' e'' 
   · intro H; linarith
   · intro H; linarith
 
-/-- **慣習を替えると決定が反転する**: c = p = 1/2、k = 3/8 で、排反と Boole の慣習の組は Invest、
-独立 + e/a₁a₂h = 1 の慣習の組は ¬Invest。 -/
+/-- **慣行を替えると決定が反転する**: c = p = 1/2、k = 3/8 で、排反と Boole の慣行の組は Invest、
+独立 + e/a₁a₂h = 1 の慣行の組は ¬Invest。 -/
 theorem conventions_flip_decision {a₁ a₂ e h a₁' a₂' e' h' a₁'' a₂'' e'' h'' : IProp}
     (hd : DataI a₁ a₂ e h (1/2) (1/2) (1/2) (1/2))
     (hd' : DataI a₁' a₂' e' h' (1/2) (1/2) (1/2) (1/2))
@@ -536,8 +536,8 @@ theorem zeta_not_determined :
 /-! ## § 6 数値例 (c₁ = c₂ = p₁ = p₂ = 1/2): 項目 5
 
 L = 1/4 (half_L)、U = 1/2 (half_U)、Boole の根 (3 − √2)/4 ≈ 0.396 (boole_half_solution;
-B47 half_solution の区間 (1/4, 1/2) に入る)、排反の慣習で u = 1/2 (half_excl_value)、
-独立 + e/a₁a₂h = 1 の慣習で u = 1/4 (half_indep_value)、k = 3/8 の閾値 ζ = 1/2。 -/
+B47 half_solution の区間 (1/4, 1/2) に入る)、排反の慣行で u = 1/2 (half_excl_value)、
+独立 + e/a₁a₂h = 1 の慣行で u = 1/4 (half_indep_value)、k = 3/8 の閾値 ζ = 1/2。 -/
 
 /-- k = 3/8 の閾値は ζ = 1/2。 -/
 theorem half_threshold : threshold (1/2) (1/2) (1/2) (1/2) (3/8) = 1/2 := by
@@ -547,7 +547,7 @@ theorem half_threshold : threshold (1/2) (1/2) (1/2) (1/2) (3/8) = 1/2 := by
 theorem half_blood_mid : uζ (1/2) (1/2) (1/2) (1/2) (1/2) = 3/8 := by
   unfold uζ; rw [half_L, half_U]; norm_num
 
-/-- Boole の根は B47 half_solution の区間 (1/4, 1/2) の内部にあり、Boole の慣習は血気の位置
+/-- Boole の根は B47 half_solution の区間 (1/4, 1/2) の内部にあり、Boole の慣行は血気の位置
 ζ = 2 − √2 (≈ 0.586) に当たる。 -/
 theorem boole_half_zeta :
     1/4 < (3 - √2) / 4 ∧ (3 - √2) / 4 < 1/2
@@ -559,7 +559,7 @@ theorem boole_half_zeta :
   refine ⟨by linarith, by linarith, ?_⟩
   unfold uζ; rw [half_L, half_U]; ring
 
-/-- Boole の慣習の評価 (3 − √2)/4 は k = 3/8 の閾値を越える (Invest)、ζ = 2 − √2 ⩾ 1/2。 -/
+/-- Boole の慣行の評価 (3 − √2)/4 は k = 3/8 の閾値を越える (Invest)、ζ = 2 − √2 ⩾ 1/2。 -/
 theorem boole_half_invest :
     Invest ((3 - √2) / 4) (3/8) ∧ threshold (1/2) (1/2) (1/2) (1/2) (3/8) ≤ 2 - √2 := by
   have hs : √2 * √2 = 2 := Real.mul_self_sqrt (by norm_num)
@@ -630,7 +630,7 @@ run_cmd liftCoreM do
 #print axioms GT12.endpoints_realized
 #print axioms GT12.silence_half
 #print axioms GT12.silence
--- 3 慣習
+-- 3 慣行
 #print axioms GT12.convention_decides
 #print axioms GT12.conv_boole_value
 #print axioms GT12.m₁_nonneg
