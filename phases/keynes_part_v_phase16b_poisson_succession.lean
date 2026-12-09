@@ -45,7 +45,7 @@
 #   pp a h       : p_λ := a_λ/h (各回の確率の名付け)。pbin p n m : 各回の確率 p_λ で互いに無関連な試行の
 #                  n 回中 m 回の確率 (Poisson 二項分布)。probWithinP・probWithinI : 限界 sp ± l の確率 (057;
 #                  前者は分布の和、後者はキャリア上の _m x_s の確率の和)。poissonP : 058 の P (印刷の式)。
-#   hyp σ K s k  : 戻さない取り出しの超幾何分布 (§10)。pairs・black : Poisson の壺の 5 個の玉の模型 (§10)。
+#   hyp σ K s k  : 戻さない取り出しの超幾何分布 (§10)。pairs・black : Poisson の壺の 5 個の玉のモデル (§10)。
 #   pR r s       : p = r/s (070)。bernP p n : p^n (071)。SuccRule : 人工例の仮定 (073・083)。
 #   st076・Q078  : 076 の右辺と 078 の Q (印刷の式)。fr075 : 075 の右辺。gSt : Stirling の形 √(2π)x^{x+½}e^{−x}。
 #
@@ -59,22 +59,22 @@
 #                               実解析の真な定理の言明 (B38 の ax_normal_approx は p_λ = p の場合)。
 #   ax_succession_rule        : 人工例の仮定 SuccRule (0 < r < s): k 回続けて起こった後の k+1 回目の確率は (r+k)/(s+k)。
 #                               070 (data 上の値)・073・074・075 (data 上の形) が依る。Pólya の壺 (黒 r・白 s − r、
-#                               取り出した玉に同じ色の玉 1 個を添えて戻す) がこの仮定を満たす標準的な模型で、
-#                               最初に起こらない回の分布を重みにした模型 MS で検査した (succRule_MS)。
+#                               取り出した玉に同じ色の玉 1 個を添えて戻す) がこの仮定を満たす標準的なモデルで、
+#                               最初に起こらない回の分布を重みにしたモデル MS で検査した (succRule_MS)。
 #   相対無矛盾性: ax_poisson_independence は自明な代入 a_λ := ⊤、h := ⊤ で第 II 部の公理だけから満たされる
 #   (rel_cons_poisson_trivial; p_λ = 1 の代入)。ax_succession_rule は p = r/s < 1 を要するので自明な代入では
 #   満たされない。そこで第 II 部の公理の文 13 本を構造 Sys に写し (phase14a・phase12b の流儀)、可算の世界
-#   (ℕ × ℕ) × ℕ の重み付き模型 MS (重みは Pólya の壺で最初に起こらない回の分布) が Sys を満たし (sys_MS)、
+#   (ℕ × ℕ) × ℕ の重み付きモデル MS (重みは Pólya の壺で最初に起こらない回の分布) が Sys を満たし (sys_MS)、
 #   その上で ax_data_consP・ax_poisson_independence・ax_data_consS・ax_succession_rule の形がすべての (r, s)
 #   について同時に成り立つ読みがあることを示した (model_external)。#print axioms は Lean の標準の公理だけ。
-#   ax_poisson_approx はキャリアを含まない実解析の文 (真な定理の言明) で、この模型の対象外。
+#   ax_poisson_approx はキャリアを含まない実解析の文 (真な定理の言明) で、このモデルの対象外。
 #
-# ## 外部公理が第 II 部の公理から導けないこと (模型、KeynesXXIXc_model)
-#   同じ模型 MS と整合な h := h_{1,2} について: Pólya の壺の系列 a_k := tM 1 2 k (継起の仮定を満たす系列) では
+# ## 外部公理が第 II 部の公理から導けないこと (モデル、KeynesXXIXc_model)
+#   同じモデル MS と整合な h := h_{1,2} について: Pólya の壺の系列 a_k := tM 1 2 k (継起の仮定を満たす系列) では
 #   PoissonIndep が偽 (a_2/_1x_1 h = 2/3 ≠ 1/3 = a_2/h、nec_poisson_model)。すべての k で同じ命題 a_k := tM 1 2 1
 #   では y_1/h = 1/2 = r/s (r = 1、s = 2) だが a_2/y_1 h = 1 ≠ 2/3 = (r + 1)/(s + 1) で SuccRule が偽
-#   (nec_succession_model)。系 not_derivable_poisson・not_derivable_succession。phase14a の 3 世界の模型は
-#   有限で、y_k ∧ h がすべての k で整合な継起の仮定を満たせないので、模型は可算にした。
+#   (nec_succession_model)。系 not_derivable_poisson・not_derivable_succession。phase14a の 3 世界のモデルは
+#   有限で、y_k ∧ h がすべての k で整合な継起の仮定を満たせないので、モデルは可算にした。
 #
 # ## 第 29 章の外部公理一覧 (phase14a・phase14b・本ファイル; 名前・意味・依存する行)
 #   ax_stirling_approx (phase14b)        : 局所 de Moivre–Laplace 定理 (p ∈ (0, 1)、|h| ≤ C√m で一様に比 → 1)。
@@ -808,7 +808,7 @@ axiom hS : ℕ → ℕ → IProp
 /-- data は矛盾する連言でない。 -/
 axiom ax_data_consS (r s : ℕ) : Cons (hS r s)
 /-- 人工例の仮定 (folio 349–350): 起こるたびに次の回の確率が (r + k)/(s + k) に上がる (0 < r < s)。
-Pólya の壺 (黒 r・白 s − r、取り出した玉を同じ色の玉 1 個を添えて戻す) がこの仮定の標準的な模型 (KeynesXXIXc_model.succRule_MS で検査)。 -/
+Pólya の壺 (黒 r・白 s − r、取り出した玉を同じ色の玉 1 個を添えて戻す) がこの仮定の標準的なモデル (KeynesXXIXc_model.succRule_MS で検査)。 -/
 axiom ax_succession_rule (r s : ℕ) (hr : 0 < r) (hrs : r < s) : SuccRule (aS r s) (hS r s) r s
 
 /-- ch29-074 (外部公理依存): data の上で、n 回続けて起こる確率は r/s · (r+1)/(s+1) · · · (r+n−1)/(s+n−1)。 -/
@@ -1143,7 +1143,7 @@ theorem th_29_082 (r s x y : ℝ) (h : s + y ≠ 0) :
 /-! ## 外部公理の相対無矛盾性 (キャリアの上の自明な代入) -/
 
 /-- **自明な代入** (phase14a の rel_cons_trivial に当たる): a_λ := ⊤、h := ⊤ は第 II 部の公理だけから
-Cons ⊤ と PoissonIndep を満たす。aP・hP は新しい定数なので、第 II 部の公理群の任意の模型で
+Cons ⊤ と PoissonIndep を満たす。aP・hP は新しい定数なので、第 II 部の公理群の任意のモデルで
 aP := fun _ => ⊤、hP := ⊤ と読めば ax_data_consP・ax_poisson_independence が成り立つ。ただし p_λ = 1 の
 代入であり、058・063 の条件 δ ≤ p_λ ≤ 1 − δ の場合の無矛盾性はこの定理からは出ない。
 ax_succession_rule は p = r/s < 1 を要するので自明な代入では満たされない (KeynesXXIXc_model.model_external)。 -/
@@ -1152,11 +1152,11 @@ theorem rel_cons_poisson_trivial : Cons itrue ∧ PoissonIndep (fun _ => itrue) 
 
 end KeynesXXIXc
 
-/-! ## 模型: 外部公理が第 II 部の公理から導けないこと、および外部公理の無矛盾性
+/-! ## モデル: 外部公理が第 II 部の公理から導けないこと、および外部公理の無矛盾性
 
-axiom 宣言そのものは模型にできないので、phase14a (phase12b の流儀) と同じく第 II 部の公理の文 13 本を
-構造 `Sys` に写す。模型は可算の世界 W = (ℕ × ℕ) × ℕ の上の重み付きの模型 (命題 = 世界の集合、確率関係 =
-条件付きの重みの比 (∑' による)、Cons = 空でない)。phase14a の 3 世界の模型は有限なので、y_k ∧ h が
+axiom 宣言そのものはモデルにできないので、phase14a (phase12b の流儀) と同じく第 II 部の公理の文 13 本を
+構造 `Sys` に写す。モデルは可算の世界 W = (ℕ × ℕ) × ℕ の上の重み付きのモデル (命題 = 世界の集合、確率関係 =
+条件付きの重みの比 (∑' による)、Cons = 空でない)。phase14a の 3 世界のモデルは有限なので、y_k ∧ h が
 すべての k で整合で y_k/h → 0 となる継起の仮定を満たせない (Pólya の壺では y_k ∧ ā_{k+1} がすべての k で
 正の確率をもつ)。そこで世界を可算にした。
 
@@ -1238,7 +1238,7 @@ def Ops.PoissonIndep (S : Ops) (a : ℕ → S.IProp) (h : S.IProp) : Prop :=
 def Ops.SuccRule (S : Ops) (a : ℕ → S.IProp) (h : S.IProp) (r s : ℕ) : Prop :=
   ∀ k, S.Cons (S.iand (S.y a k) h) → S.PrI (a (k + 1)) (S.iand (S.y a k) h) = ((r : ℝ) + k) / ((s : ℝ) + k)
 
-/-! ### 可算の世界の重み付き模型 (重みは正で総和が有限) -/
+/-! ### 可算の世界の重み付きモデル (重みは正で総和が有限) -/
 
 section Count
 
@@ -1437,7 +1437,7 @@ theorem cmodel_cons_of_pos (a h : Set V) : cprw wt a h ≠ 0 → h.Nonempty → 
   apply hne
   rw [cprw, hz, cmu_empty, zero_div]
 
-/-- 重み wt の可算模型の結合子の組。 -/
+/-- 重み wt の可算モデルの結合子の組。 -/
 noncomputable abbrev cOps (wt : V → ℝ) : Ops where
   IProp := Set V
   iand := fun p q => p ∩ q
@@ -1460,7 +1460,7 @@ theorem cOps_interp (wt : V → ℝ) (env : ℕ → Set V) (f : Form) :
   | iffF f g ihf ihg => simp only [Ops.interp]; rw [ihf, ihg]; rfl
 
 include hw hs in
-/-- **正の重み・有限の総和の可算模型は第 II 部の公理群 13 本をすべて満たす**。 -/
+/-- **正の重み・有限の総和の可算モデルは第 II 部の公理群 13 本をすべて満たす**。 -/
 theorem cSys [Nonempty V] : Sys (cOps wt) where
   def_IX_i := cmodel_def_IX_i hs
   def_X_left_i := cmodel_def_X_left_i hw hs
@@ -1573,7 +1573,7 @@ theorem pw_tail_hasSum (r s : ℕ) (hr : 0 < r) (hrs : r < s) (k : ℕ) :
   obtain ⟨m, rfl⟩ : ∃ m, n = k + m := ⟨n - k, by omega⟩
   exact (pw_tail_sum r s k m).symm
 
-/-! ### 模型 MS: 世界 (ℕ × ℕ) × ℕ、data (r, s) ごとに Pólya の壺の系列 -/
+/-! ### モデル MS: 世界 (ℕ × ℕ) × ℕ、data (r, s) ごとに Pólya の壺の系列 -/
 
 /-- 世界: ((r, s), j)。 -/
 abbrev WS := (ℕ × ℕ) × ℕ
@@ -1614,7 +1614,7 @@ theorem wtS_summable : Summable wtS := by
     exact summable_geometric_two.mul_of_nonneg summable_geometric_two
       (fun n => by positivity) (fun n => by positivity)
 
-/-- 模型 MS (重み wtS の可算模型)。 -/
+/-- モデル MS (重み wtS の可算モデル)。 -/
 noncomputable abbrev MS : Ops := cOps wtS
 
 /-- MS は第 II 部の公理群 13 本を満たす。 -/
@@ -1674,7 +1674,7 @@ theorem cmu_tM (r s : ℕ) (hr : 0 < r) (hrs : r < s) (k : ℕ) :
   rw [e]
   exact ((pw_tail_hasSum r s hr hrs k).mul_left _).tsum_eq
 
-/-- **継起の仮定は模型 MS で成り立つ**: 0 < r < s なら h_{r,s}・a_k := tM r s k は SuccRule を満たす。 -/
+/-- **継起の仮定はモデル MS で成り立つ**: 0 < r < s なら h_{r,s}・a_k := tM r s k は SuccRule を満たす。 -/
 theorem succRule_MS (r s : ℕ) (hr : 0 < r) (hrs : r < s) : MS.SuccRule (tM r s) (hM r s) r s := by
   intro k _
   show cprw wtS (tM r s (k + 1)) (MS.y (tM r s) k ∩ hM r s) = _
@@ -1685,7 +1685,7 @@ theorem succRule_MS (r s : ℕ) (hr : 0 < r) (hrs : r < s) : MS.SuccRule (tM r s
 
 theorem cons_hM (r s : ℕ) : MS.Cons (hM r s) := ⟨((r, s), 0), rfl⟩
 
-/-- **外部公理の無矛盾性 (模型)**: 第 II 部の公理群 13 本を満たす模型 MS に、ax_data_consP・
+/-- **外部公理の無矛盾性 (モデル)**: 第 II 部の公理群 13 本を満たすモデル MS に、ax_data_consP・
 ax_poisson_independence (aP := ⊤、hP := ⊤) と ax_data_consS・ax_succession_rule (aS r s := tM r s、
 hS r s := hM r s) をすべて同時に満たす読みがある。ax_poisson_approx はキャリアを含まない実解析の文で、
 この定理の対象外。 -/
@@ -1707,7 +1707,7 @@ theorem model_external :
 theorem piR_12 : piR 1 2 1 = 1 / 2 ∧ piR 1 2 2 = 1 / 3 := by
   refine ⟨?_, ?_⟩ <;> norm_num [piR, Finset.prod_range_succ]
 
-/-- **ax_poisson_independence は第 II 部の公理群から導けない**: 公理群 13 本を満たす模型 MS と整合な
+/-- **ax_poisson_independence は第 II 部の公理群から導けない**: 公理群 13 本を満たすモデル MS と整合な
 h := h_{1,2} について、Pólya の壺の系列 a_k := tM 1 2 k (継起の仮定を満たす系列) では m = n = 1 で
 a_2/_1x_1 h = 2/3 ≠ 1/3 = a_2/h。 -/
 theorem nec_poisson_model : Sys MS ∧ MS.Cons (hM 1 2) ∧ ¬ MS.PoissonIndep (tM 1 2) (hM 1 2) := by
@@ -1729,7 +1729,7 @@ theorem nec_poisson_model : Sys MS ∧ MS.Cons (hM 1 2) ∧ ¬ MS.PoissonIndep (
     show piR 1 2 0 = 1 by simp [piR]] at H1
   norm_num at H1
 
-/-- **ax_succession_rule は第 II 部の公理群から導けない**: 同じ模型 MS と整合な h := h_{1,2} について、
+/-- **ax_succession_rule は第 II 部の公理群から導けない**: 同じモデル MS と整合な h := h_{1,2} について、
 a_k := tM 1 2 1 (すべての k で同じ命題: 1 回目に起これば以後も確実に起こる) では y_1/h = 1/2 = r/s
 (r = 1、s = 2) だが a_2/y_1 h = 1 ≠ 2/3 = (r + 1)/(s + 1)。 -/
 theorem nec_succession_model :
@@ -1856,7 +1856,7 @@ end KeynesXXIXc_model
 #print axioms KeynesXXIXc.th_29_082
 -- 外部公理の相対無矛盾性 (キャリアの上の自明な代入)
 #print axioms KeynesXXIXc.rel_cons_poisson_trivial
--- 模型: 第 II 部の公理群 13 本を満たす可算模型、外部公理の無矛盾性と導けないこと
+-- モデル: 第 II 部の公理群 13 本を満たす可算モデル、外部公理の無矛盾性と導けないこと
 #print axioms KeynesXXIXc_model.Ops
 #print axioms KeynesXXIXc_model.Ops.interp
 #print axioms KeynesXXIXc_model.Sys

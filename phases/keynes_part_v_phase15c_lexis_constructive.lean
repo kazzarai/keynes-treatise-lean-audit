@@ -625,7 +625,7 @@ theorem th_33_026 (h : IProp) (S φ : Inst → IProp) (hK : KnowsFreq h S φ) (p
   th_33_021 h S φ hK p hp a
 
 /-- 022 の外部公理の必要性 (th_33_022 から ax_statistical_generalisation を落とした形): 命題・事例・確率・R・真理頻度・
-「知らせる」を自由にとれるとすると、h が真理頻度を知らせるのに φ(x)/R(x, S, φ, h) . h ≠ f の模型がある
+「知らせる」を自由にとれるとすると、h が真理頻度を知らせるのに φ(x)/R(x, S, φ, h) . h ≠ f のモデルがある
 (命題も事例も 1 つ、確率はいつも 0、真理頻度は 1)。定理文に IProp・PrI・R・tfreq・ax_statistical_generalisation は現れない。 -/
 theorem th_33_022_needs_ax :
     ¬ ∀ (Γ I : Type) (and' : Γ → Γ → Γ) (Pr : Γ → Γ → ℝ) (R' : I → (I → Γ) → (I → Γ) → Γ → Γ)
@@ -767,7 +767,7 @@ theorem nec_33_046_x1x2 (Θf : ℕ → ℝ → ℝ) (hP : ∀ x₁ x₂ : ℝ, �
 /-- 頻度 0 と 1 が確率 1/2 ずつの分布 (どの系列も同じ)。 -/
 noncomputable def θex (_r : ℕ) (x : ℝ) : ℝ := if x = 0 then 1 / 2 else if x = 1 then 1 / 2 else 0
 
-/-- ch33-046 の反例の模型: θex は修正形の stable を満たすが、印刷形も依頼の修正案も満たさない。 -/
+/-- ch33-046 の反例のモデル: θex は修正形の stable を満たすが、印刷形も依頼の修正案も満たさない。 -/
 theorem nec_33_046_ex :
     StableFix θex 2 (θex 1) ∧ ¬ StablePrinted θex (θex 1) ∧
       ¬ (∀ x₁ x₂ : ℝ, θex 1 x₁ = θex 2 x₂) := by

@@ -13,8 +13,8 @@ phases/ と others/ を結ぶのは本ファイルだけ。phases/keynes_part_ii
   (2) #print axioms の層: Boole の前提は `Boole.ax_*` の名前付き公理として置く。
       § 7 の run_cmd が、(56.1)–(56.5) の #print axioms に `Boole.` で始まる名前が無いこと、
       solution_data には有ることを検査し、外れればコンパイルが落ちる。
-  (3) 模型の層: Keynes の公理 13 本をすべて満たし、data の前提 (Cons h, e/ā₁ā₂h = 0) も
-      満たすが、Boole の理想的条件が偽で Boole の方程式も偽になる模型 (§ 5 exclusive_model)。
+  (3) モデルの層: Keynes の公理 13 本をすべて満たし、data の前提 (Cons h, e/ā₁ā₂h = 0) も
+      満たすが、Boole の理想的条件が偽で Boole の方程式も偽になるモデル (§ 5 exclusive_model)。
       よって Boole の解には Keynes の公理に無い前提が要る。
 
 ## 担体 (外延と内包)
@@ -22,7 +22,7 @@ phases/ と others/ を結ぶのは本ファイルだけ。phases/keynes_part_ii
   命題を真偽で同一視する担体 (Prop → Prop → ℝ) では data c₁ = 1/2 すら置けない
   (§ 6 prop_carrier_no_half; phase7i_model ext_forced と同じ経路)。そこで本ファイルは
   Boole の担体を KeynesI に埋め込まず、事象代数 (4 世界の部分集合; phase16a NoX の Ops) の上に
-  「Keynes の公理を満たす一つの模型」を置き、その上で Keynes の区間と Boole の解を評価する。
+  「Keynes の公理を満たす一つのモデル」を置き、その上で Keynes の区間と Boole の解を評価する。
   Keynes が Boole の問題に答えるときも、e/h を事象の値として読む (外延性を捨てる) ことに当たる。
 
 ## 結果
@@ -36,9 +36,9 @@ phases/ と others/ を結ぶのは本ファイルだけ。phases/keynes_part_ii
   § 4 Wilbraham の形 u = c₁p₁ + c₂p₂ − z (z ⩽ c₁p₁, c₂p₂; folio 187 脚注 3) は Keynes の
       体系の定理 (wilbraham_of_keynes_i) で、Boole の解も満たす (wilbraham_of_solution)。
       区別は z を data から定めるか否かにある。
-  § 5 比較定理 2 (追加前提が要る) boole_needs_premiss: Keynes の公理 13 本を満たす模型で
-      Boole の方程式が偽。同じ data (c₁ = c₂ = p₁ = p₂ = 1/2) で u = 1/2 の模型と u = 1/4 の
-      模型があり (undetermined)、Boole の根は 1/4 と 1/2 の間の第三の値 (half_solution)。
+  § 5 比較定理 2 (追加前提が要る) boole_needs_premiss: Keynes の公理 13 本を満たすモデルで
+      Boole の方程式が偽。同じ data (c₁ = c₂ = p₁ = p₂ = 1/2) で u = 1/2 のモデルと u = 1/4 の
+      モデルがあり (undetermined)、Boole の根は 1/4 と 1/2 の間の第三の値 (half_solution)。
       Boole の前提は Keynes の公理と両立する (boole_model: 理想的条件を満たし u = 5/9)。
       (56.5) の下限も Keynes の公理だけからは出ない (bound_565_needs_premiss)。
 
@@ -338,7 +338,7 @@ theorem wilbraham_of_solution (c₁ c₂ p₁ p₂ u : ℝ) (hs : solution c₁ 
   obtain ⟨-, l1, l2, -, -, -⟩ := hs
   exact ⟨c₁ * p₁ + c₂ * p₂ - u, by ring, by linarith, by linarith⟩
 
-/-! ## § 5 比較定理 2: Boole の解には Keynes の公理に無い前提が要る (模型)
+/-! ## § 5 比較定理 2: Boole の解には Keynes の公理に無い前提が要る (モデル)
 
 phase16a の NoX.Ops (4 世界の部分集合、条件 h ごとの重みの比) を使う。重みが h によらない
 とき Def. X の両形が成り立ち、phase16a の公理 13 本がすべて成り立つ (sysK_fixed)。 -/
@@ -377,7 +377,7 @@ theorem fixed_X_right (ω : W → ℝ) (hω : ∀ w, 0 < ω w) (p q h : M) :
   rw [show mand p q = mand q p from Finset.inter_comm p q]
   exact fixed_X_left ω hω q p h
 
-/-- 重みが h によらない正の重みの模型は、phase16a の公理 13 本をすべて満たす。 -/
+/-- 重みが h によらない正の重みのモデルは、phase16a の公理 13 本をすべて満たす。 -/
 theorem sysK_fixed (ω : W → ℝ) (hω : ∀ w, 0 < ω w) : SysK (wOps (fun _ => ω)) :=
   ⟨wSysNoX (fun _ w => hω w), fixed_X_left ω hω, fixed_X_right ω hω⟩
 
@@ -400,12 +400,12 @@ def IdealS (S : Ops) (a₁ a₂ e h : S.P) : Prop :=
     (S.pr (S.and_ (S.not_ e) (S.and_ (S.not_ a₁) a₂)) h)
     (S.pr (S.and_ (S.not_ e) (S.and_ (S.not_ a₁) (S.not_ a₂))) h)
 
-/-! ### 一様な重みの模型 MU (4 世界、各 1) -/
+/-! ### 一様な重みのモデル MU (4 世界、各 1) -/
 
 /-- 一様な重み。 -/
 def ωU : W → ℝ := fun _ => 1
 
-/-- 一様な重みの模型。 -/
+/-- 一様な重みのモデル。 -/
 noncomputable abbrev MU : Ops := wOps (fun _ => ωU)
 
 theorem sysK_MU : SysK MU := sysK_fixed ωU (fun _ => one_pos)
@@ -416,7 +416,7 @@ theorem prwU (p h : M) (hh : h ≠ ∅) :
   rw [prw_of_ne hh]
   simp [mu, ωU]
 
-/-! ### 模型 1 (排反): a₁ = {0, 1}, a₂ = {2, 3}, e = {0, 2}, h = ⊤ (phase16a の a₁ₘ, a₂ₘ, eₘ)。
+/-! ### モデル 1 (排反): a₁ = {0, 1}, a₂ = {2, 3}, e = {0, 2}, h = ⊤ (phase16a の a₁ₘ, a₂ₘ, eₘ)。
 c₁ = c₂ = p₁ = p₂ = 1/2、u = 1/2 = c₁p₁ + c₂p₂ (Keynes の ch17-004 の場合)。 -/
 
 theorem ex_c₁ : prw (fun _ => ωU) a₁ₘ mtrue = 1/2 := by
@@ -437,9 +437,9 @@ theorem ex_u : prw (fun _ => ωU) eₘ mtrue = 1/2 := by
 theorem ex_exh : prw (fun _ => ωU) eₘ (mand (mand (mnot a₁ₘ) (mnot a₂ₘ)) mtrue) = 0 := by
   rw [show mand (mand (mnot a₁ₘ) (mnot a₂ₘ)) mtrue = ∅ by decide, prw_of_empty]
 
-/-- **比較定理 2 (追加前提が要る)**: 公理 13 本を満たす模型 MU で、Cons ⊤ と e/ā₁ā₂h = 0 が
+/-- **比較定理 2 (追加前提が要る)**: 公理 13 本を満たすモデル MU で、Cons ⊤ と e/ā₁ā₂h = 0 が
 成り立つのに、Boole の方程式は偽 (F(1/2) = −1/32 ≠ 0; Keynes の「Boole's equations do not
-reduce to this simplified form」)。同じ模型で Boole の理想的条件も偽 (k₁k₇ = 0 ≠ 1/16 = k₂k₃)。 -/
+reduce to this simplified form」)。同じモデルで Boole の理想的条件も偽 (k₁k₇ = 0 ≠ 1/16 = k₂k₃)。 -/
 theorem boole_needs_premiss : SysK MU ∧ ¬ StmtBoole MU ∧ ¬ IdealS MU a₁ₘ a₂ₘ eₘ mtrue := by
   refine ⟨sysK_MU, fun Hs => ?_, fun Hi => ?_⟩
   · have k := Hs a₁ₘ a₂ₘ eₘ mtrue model_cons_tru ex_exh
@@ -463,12 +463,12 @@ theorem boole_needs_premiss : SysK MU ∧ ¬ StmtBoole MU ∧ ¬ IdealS MU a₁�
       show (mtrue : M).card = 4 by decide] at hX
     norm_num at hX
 
-/-! ### 模型 2 (独立): a₁ = {0, 1}, a₂ = {0, 2}, e = {0}, h = ⊤。
-c₁ = c₂ = p₁ = p₂ = 1/2 (模型 1 と同じ data)、u = 1/4。 -/
+/-! ### モデル 2 (独立): a₁ = {0, 1}, a₂ = {0, 2}, e = {0}, h = ⊤。
+c₁ = c₂ = p₁ = p₂ = 1/2 (モデル 1 と同じ data)、u = 1/4。 -/
 
-/-- 模型 2 の a₂。 -/
+/-- モデル 2 の a₂。 -/
 def a₂ᵢ : M := {0, 2}
-/-- 模型 2 の e。 -/
+/-- モデル 2 の e。 -/
 def eᵢ : M := {0}
 
 theorem in_c₁ : prw (fun _ => ωU) a₁ₘ mtrue = 1/2 := ex_c₁
@@ -487,14 +487,14 @@ theorem in_u : prw (fun _ => ωU) eᵢ mtrue = 1/4 := by
 theorem in_exh : prw (fun _ => ωU) eᵢ (mand (mand (mnot a₁ₘ) (mnot a₂ᵢ)) mtrue) = 0 := by
   rw [prwU _ _ (by decide),
     show (eᵢ ∩ mand (mand (mnot a₁ₘ) (mnot a₂ᵢ)) mtrue).card = 0 by decide]; norm_num
-/-- 模型 2 では原因が独立: a₁/a₂h = a₁/h = 1/2 ((56.5) の前提)。 -/
+/-- モデル 2 では原因が独立: a₁/a₂h = a₁/h = 1/2 ((56.5) の前提)。 -/
 theorem in_indep : prw (fun _ => ωU) a₁ₘ (mand a₂ᵢ mtrue) = prw (fun _ => ωU) a₁ₘ mtrue := by
   rw [ex_c₁, prwU _ _ (by decide), show (a₁ₘ ∩ mand a₂ᵢ mtrue).card = 1 by decide,
     show (mand a₂ᵢ mtrue).card = 2 by decide]; norm_num
 
-/-- **data は u を定めない**: 同じ模型 MU (公理 13 本を満たす) の中で、data
-c₁ = c₂ = p₁ = p₂ = 1/2 と前提 (Cons ⊤, e/ā₁ā₂h = 0) が同じで、u = 1/2 (模型 1, 排反) と
-u = 1/4 (模型 2, 独立) になる。どちらも Boole の根ではない (F(1/2) = −1/32, F(1/4) = 1/16)。
+/-- **data は u を定めない**: 同じモデル MU (公理 13 本を満たす) の中で、data
+c₁ = c₂ = p₁ = p₂ = 1/2 と前提 (Cons ⊤, e/ā₁ā₂h = 0) が同じで、u = 1/2 (モデル 1, 排反) と
+u = 1/4 (モデル 2, 独立) になる。どちらも Boole の根ではない (F(1/2) = −1/32, F(1/4) = 1/16)。
 Boole の解は 1/4 と 1/2 の間の第三の値 (half_solution)。 -/
 theorem undetermined :
     SysK MU
@@ -511,7 +511,7 @@ theorem undetermined :
   · unfold Root; rw [F_half_half]; norm_num
   · unfold Root; rw [F_half_quarter]; norm_num
 
-/-! ### 模型 3 (Boole の理想的条件を満たす): 重み (1, 2, 2, 4)、世界 0 = EA₁A₂, 1 = EA₁Ā₂,
+/-! ### モデル 3 (Boole の理想的条件を満たす): 重み (1, 2, 2, 4)、世界 0 = EA₁A₂, 1 = EA₁Ā₂,
 2 = EĀ₁A₂, 3 = ĒĀ₁Ā₂。a₁ = {0, 1}, a₂ = {0, 2}, e = {0, 1, 2}, h = ⊤。
 c₁ = c₂ = 1/3, p₁ = p₂ = 1, u = 5/9 (Boole の解 third_solution)。 -/
 
@@ -521,10 +521,10 @@ def ωB (w : W) : ℝ := if w = 0 then 1 else if w = 3 then 4 else 2
 theorem ωB_pos : ∀ w, 0 < ωB w := by
   intro w; unfold ωB; split_ifs <;> norm_num
 
-/-- 模型 3。 -/
+/-- モデル 3。 -/
 noncomputable abbrev MB : Ops := wOps (fun _ => ωB)
 
-/-- 模型 3 の e。 -/
+/-- モデル 3 の e。 -/
 def eB : M := {0, 1, 2}
 
 theorem mu_ωB_univ : mu ωB mtrue = 9 := by
@@ -552,7 +552,7 @@ theorem bm_exh : prw (fun _ => ωB) eB (mand (mand (mnot a₁ₘ) (mnot a₂ᵢ)
   rw [prw_of_ne (by decide), show eB ∩ mand (mand (mnot a₁ₘ) (mnot a₂ᵢ)) mtrue = ∅ by decide]
   simp [mu]
 
-/-- 模型 3 では Boole の理想的条件が成り立つ (k₄ = k₅ = k₆ = 0, k₁k₇ = 4/81 = k₂k₃)。 -/
+/-- モデル 3 では Boole の理想的条件が成り立つ (k₄ = k₅ = k₆ = 0, k₁k₇ = 4/81 = k₂k₃)。 -/
 theorem bm_ideal : IdealS MB a₁ₘ a₂ᵢ eB mtrue := by
   have z : ∀ x : M, x ∩ mtrue = ∅ → prw (fun _ => ωB) x mtrue = 0 := by
     intro x hx; rw [prw_of_ne (by decide), hx]; simp [mu]
@@ -576,7 +576,7 @@ theorem bm_ideal : IdealS MB a₁ₘ a₂ᵢ eB mtrue := by
       val _ {2} (by decide)]
     simp [mu, ωB]; norm_num
 
-/-- **Boole の前提は Keynes の公理と両立する**: 公理 13 本を満たす模型 MB で、Cons ⊤、
+/-- **Boole の前提は Keynes の公理と両立する**: 公理 13 本を満たすモデル MB で、Cons ⊤、
 e/ā₁ā₂h = 0、Boole の理想的条件が成り立ち、u = 5/9 は data (1/3, 1/3, 1, 1) の Boole の解。
 Keynes の (56.1) の区間 [1/3, 2/3] にも入る。 -/
 theorem boole_model :
@@ -589,10 +589,10 @@ theorem boole_model :
   rw [bm_c₁, bm_c₂, bm_p₁, bm_p₂, bm_u]
   exact third_solution
 
-/-! ### 模型 4 (従属): a₁ = a₂ = e = {0, 1}, h = ⊤。c₁ = c₂ = 1/2, p₁ = p₂ = 1, u = 1/2 だが
+/-! ### モデル 4 (従属): a₁ = a₂ = e = {0, 1}, h = ⊤。c₁ = c₂ = 1/2, p₁ = p₂ = 1, u = 1/2 だが
 c₁p₁ + c₂p₂ − c₁c₂ = 3/4。(56.5) の下限は前提 (原因の独立か Boole の理想的条件) 無しには出ない。 -/
 
-/-- **(56.5) の下限は Keynes の公理だけからは出ない**: 公理 13 本を満たす模型 MU で、
+/-- **(56.5) の下限は Keynes の公理だけからは出ない**: 公理 13 本を満たすモデル MU で、
 Cons ⊤ と e/ā₁ā₂h = 0 が成り立つのに u = 1/2 < 3/4。 -/
 theorem bound_565_needs_premiss : SysK MU ∧ ¬ Stmt565 MU := by
   refine ⟨sysK_MU, fun Hs => ?_⟩
@@ -614,7 +614,7 @@ theorem bound_565_needs_premiss : SysK MU ∧ ¬ Stmt565 MU := by
 
 /-- 命題を真偽で同一視する担体 Prop → Prop → ℝ では、True/h = 1 と Def. IX だけで値は {0, 1} に
 強制され (phase7i_model ext_forced と同じ経路)、data c₁ = 1/2 を置けない。Boole の問題を
-Keynes の公理の模型で評価するには、事象代数 (世界の集合) の担体を経由する必要がある。 -/
+Keynes の公理のモデルで評価するには、事象代数 (世界の集合) の担体を経由する必要がある。 -/
 theorem prop_carrier_no_half :
     ¬ ∃ (Pr : Prop → Prop → ℝ), (∀ h : Prop, Pr True h = 1)
       ∧ (∀ p q h : Prop, Pr (p ∧ ¬q) h + Pr (p ∧ q) h = Pr p h)
@@ -687,7 +687,7 @@ run_cmd liftCoreM do
 -- § 4 Wilbraham
 #print axioms Boole.wilbraham_of_keynes_i
 #print axioms Boole.wilbraham_of_solution
--- § 5 比較定理 2 (模型; Lean 標準の公理のみのはず)
+-- § 5 比較定理 2 (モデル; Lean 標準の公理のみのはず)
 #print axioms Boole.fixed_X_left
 #print axioms Boole.fixed_X_right
 #print axioms Boole.sysK_fixed

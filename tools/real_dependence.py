@@ -415,7 +415,7 @@ def ranges(ids):
     return ", ".join(out)
 
 
-NOTE_EX = "✎ 行は反例 (数値模型) の E を含むため強めに出る。"
+NOTE_EX = "✎ 行は反例 (数値モデル) の E を含むため強めに出る。"
 README_HEAD = "## ℝ 依存 A〜E の本数 (第II部)"
 
 

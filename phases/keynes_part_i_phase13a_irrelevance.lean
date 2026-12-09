@@ -39,10 +39,10 @@
 #     前提側の置換 (公理 (ii)) も無いので、印刷が「hh₁」「hh̄₁」の順 (ch05-029, 030) のものは
 #     h₁h・h̄₁h の順に書いた (順序違い → ≈)。
 #   - ch04-054 は x/h̄₁h が存在する範囲 (公理 (i) の但し書き: h̄₁h が整合) と Cons h の下で
-#     示す (th_4_r054)。但し書きを落とした形は全公理を満たす模型で偽 (model_r054_needs_cons)。
+#     示す (th_4_r054)。但し書きを落とした形は全公理を満たすモデルで偽 (model_r054_needs_cons)。
 #   - ch05-005 は b/ah が存在する範囲 (Cons (a ∧ h)) で示す (th_5_r005)。但し書きの代わりに
 #     a/h ≠ 0 を置いた形 (th_5_r005_pos) と、a/h ≠ 0 の下の双条件 (th_5_r005_iff) も置く。
-#     但し書きも a/h ≠ 0 も無い形は全公理を満たす模型で偽 (model_r005_needs_cons)。
+#     但し書きも a/h ≠ 0 も無い形は全公理を満たすモデルで偽 (model_r005_needs_cons)。
 #
 # ## 実行方法
 #   lake env lean phases/keynes_part_i_phase13a_irrelevance.lean
@@ -523,7 +523,7 @@ theorem th_5_r030_new (a h₁ h : IProp) (hc : Cons h) (hd : Doubtful a h)
 
 end KeynesIrr
 
-/-! ## §9 有限模型 (phase12b の世界模型の複製): 可分の 3 条件の証人と、但し書きの境界 -/
+/-! ## §9 有限モデル (phase12b の世界モデルの複製): 可分の 3 条件の証人と、但し書きの境界 -/
 
 namespace KeynesIrr_model
 
@@ -839,7 +839,7 @@ theorem model_cons_iff_taut (f g : Form) (env : ℕ → M) (ht : Taut (Form.iffF
   rw [e]
 
 include hw in
-/-- 正の重みの模型は phase6c の公理群 13 本をすべて満たす (phase12b の wSys と同じ)。 -/
+/-- 正の重みのモデルは phase6c の公理群 13 本をすべて満たす (phase12b の wSys と同じ)。 -/
 theorem wSys : Sys (wOps wt) where
   def_IX_i := model_def_IX_i
   def_X_left_i := model_def_X_left_i hw
@@ -863,7 +863,7 @@ theorem wSys : Sys (wOps wt) where
 
 end Weighted2
 
-/-! ### 等しい重み (1, 1, 1) の模型 -/
+/-! ### 等しい重み (1, 1, 1) のモデル -/
 
 def wt₁ : W → ℝ := fun _ => 1
 
@@ -885,7 +885,7 @@ theorem prw₁_univ_singleton (i : W) : prw wt₁ {i} mtrue = 1 / 3 := by
   rw [prw_of_ne (ne_empty_of_cons model_cons_true)]
   simp [mu, wt₁, mtrue]
 
-/-- **可分の 3 条件の証人** (ch04-109–111): 全公理を満たす模型 (重み (1,1,1)) で、整合な
+/-- **可分の 3 条件の証人** (ch04-109–111): 全公理を満たすモデル (重み (1,1,1)) で、整合な
 h = ⊤ の下、{0, 1} は {0} と {1} に分けられ (i.)(ii.)(iii.) が同時に成り立つ。 -/
 theorem model_divisible_witness :
     Sys (wOps wt₁) ∧ (wOps wt₁).Cons mtrue ∧
@@ -903,7 +903,7 @@ theorem model_divisible_witness :
   · show prw wt₁ ar₀'' mtrue ≠ 0
     rw [ar₀'', prw₁_univ_singleton]; norm_num
 
-/-- **ch04-054 の但し書きの境界**: 全公理を満たす模型で、Cons h かつ x/h₁h = x/h だが
+/-- **ch04-054 の但し書きの境界**: 全公理を満たすモデルで、Cons h かつ x/h₁h = x/h だが
 x/h̄₁h ≠ x/h (x := {0}、h₁ := h := ⊤; h̄₁h = ∅ は整合でなく、約定により x/∅ = 0)。
 但し書き Cons (h̄₁ ∧ h) を落とした印刷形は公理群から導けない。 -/
 theorem model_r054_needs_cons :
@@ -920,7 +920,7 @@ theorem model_r054_needs_cons :
     have e : mand (mnot mtrue) mtrue = ∅ := by decide
     rw [e, prw_of_empty, prw₁_univ_singleton]; norm_num
 
-/-- **ch05-005 の但し書きの境界**: 全公理を満たす模型で、b/ah ≠ 1 だが ab/h < a/h は偽
+/-- **ch05-005 の但し書きの境界**: 全公理を満たすモデルで、b/ah ≠ 1 だが ab/h < a/h は偽
 (a := ∅、b := h := ⊤: ah = ∅ は整合でなく a/h = 0)。但し書き Cons (a ∧ h) も a/h ≠ 0 も
 無い印刷形は公理群から導けない (Ax. (iv. b) の第 2 の例外 P = 0 にあたる)。 -/
 theorem model_r005_needs_cons :
@@ -986,7 +986,7 @@ end KeynesIrr_model
 #print axioms KeynesIrr.th_5_favourable
 #print axioms KeynesIrr.th_5_r037
 #print axioms KeynesIrr.th_5_r030_new
--- 有限模型
+-- 有限モデル
 #print axioms KeynesIrr_model.wSys
 #print axioms KeynesIrr_model.model_divisible_witness
 #print axioms KeynesIrr_model.model_r054_needs_cons

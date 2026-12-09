@@ -65,4 +65,4 @@ The per-chapter figures below are the counts of the ledger rows (`chNN.md`, form
 | 定理・例 (同、class_trans: 呼び先・公理まで) | 170 | 15 | 130 | 705 | 146 | 92 | — | 1,258 |
 | 台帳の行 (ch12–ch17、class_trans) | 49 | 5 | 91 | 464 | 117 | 23 | 158 | 907 |
 
-✎ 行は反例 (数値模型) の E を含むため強めに出る。
+✎ 行は反例 (数値モデル) の E を含むため強めに出る。

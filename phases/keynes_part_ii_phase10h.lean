@@ -1005,10 +1005,10 @@ theorem th_16_r111_printed_iff (a A1 A2 m1 h : IProp) (x1 x2 : ℝ) (hc : Cons (
 
 /-! ### ch16-111 の印刷形の数値例 (ℚ 上)
 
-KeynesI の公理系 (IProp・PrI) の模型ではなく、ℚ 上の有限の確率分布での数値例である。
+KeynesI の公理系 (IProp・PrI) のモデルではなく、ℚ 上の有限の確率分布での数値例である。
 三つの命題 a, a₁, a₂ の 8 世界に有理数の重みを置く (a/h = ½、a₁/ah = ¾、a₁/āh = ¼、
 a₂/ah = ⅔、a₂/āh = ⅓、a₁ と a₂ は a のもとでも ā のもとでも独立)。答は a か ā の二つで、
-mᵢ ≡ (aᵢ ≡ a)。この模型では 104 (x₁ = ¾, x₂ = ⅔)、106、108・109 (独立) が成り立ち、
+mᵢ ≡ (aᵢ ≡ a)。このモデルでは 104 (x₁ = ¾, x₂ = ⅔)、106、108・109 (独立) が成り立ち、
 a/a₁a₂h = 6/7、修正形の右辺 = 6/7、印刷形の右辺 = 9/11。 -/
 
 /-- 世界 (a, a₁, a₂) の重み。 -/
@@ -1031,10 +1031,10 @@ def mdlMass (P : Bool → Bool → Bool → Bool) : ℚ :=
 def mdlPr (P Q : Bool → Bool → Bool → Bool) : ℚ :=
   mdlMass (fun a a1 a2 => P a a1 a2 && Q a a1 a2) / mdlMass Q
 
-/-- ch16-111 の印刷形の反例 (ℚ 上の数値例、KeynesI の模型ではない; folio 182):
+/-- ch16-111 の印刷形の反例 (ℚ 上の数値例、KeynesI のモデルではない; folio 182):
 x₁ = m₁/a₁h = ¾、x₂ = m₂/a₂h = ⅔、
 a/aᵢh = mᵢ/aᵢh、独立 108・109 が成り立ち、a/a₁a₂h = 6/7 = 修正形の右辺、印刷形の右辺 = 9/11。
-第 8・第 9 連言の a₂/a₁ah・a₂/a₁āh・x₁・x₂ は模型の mdlPr から計算する。 -/
+第 8・第 9 連言の a₂/a₁ah・a₂/a₁āh・x₁・x₂ はモデルの mdlPr から計算する。 -/
 theorem th_16_r111_model :
     mdlPr (fun a a1 _ => a1 == a) (fun _ a1 _ => a1) = 3 / 4 ∧
     mdlPr (fun a _ a2 => a2 == a) (fun _ _ a2 => a2) = 2 / 3 ∧

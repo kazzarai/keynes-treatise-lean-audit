@@ -175,7 +175,7 @@ folio 307–323 の全葉を画像で通読し、記号式 27 件 (F26.1–F26.2
 | 26 | F26.9 | 315 fn1 | 8a2 `th_26_fn1_printed_iff`, `th_26_fn1_printed_refuted`, `th_26_fn1_consistent_R`, `th_26_fn1_consistent_reindexed`, `th_26_fn1_czuber_tsum` | T 候補 | 印刷は R₁ = qR = q²E と定義した上で E+R₁+R₂+… = E(1+q+q²+…) = E/(1−q) = E/p = A と書く。この定義では左辺は E(1+q²+q³+…) で、第 1 の等号は qE = 0 のときのみ (q = 1/2, E = 1 で 3/2 ≠ 2)。整合形 (一次のリスク R を級数に含める / 添字を R₁ = qE と読み替える) と係数級数 E/(1−q) = E/p = A を検証 |
 | 26 | F26.10–12 | 315 fn2 | 8a `keynes_F1`–`keynes_F3` (8a2 `th_26_fn2_F2`) | E | 脚注 2 の F1–F3 |
 | 26 | F26.13 (F4) | 315 fn2 | 8a `keynes_F4_*` → 8a2 `th_26_fn2_F4_printed_determinate`, `_amended_witness_lt/gt` | F | 印刷「w=w′, q>q′ では一般に比較できない」は F2 の記号交換で cA < c′A′ が確定 (8a 既出、正誤候補 #3); 修正案 w>w′, q>q′ は両向きの証人で真に非比較 |
-| 26 | F26.14 | 316 | 8a2 `th_26_first_head` (補助) | E | 利得規則 2^{r−1} の確率模型 (1/2)^r |
+| 26 | F26.14 | 316 | 8a2 `th_26_first_head` (補助) | E | 利得規則 2^{r−1} の確率モデル (1/2)^r |
 | 26 | F26.15 / F26.17 | 317 | 8a2 `th_26_petersburg_term`, `th_26_petersburg_finite`; 必要性 `th_26_petersburg_term_r0` | E | Σ_1^n (½)^r 2^{r−1} = n/2 |
 | 26 | F26.16 / F26.17 | 317 | 8a2 `th_26_petersburg_unbounded`, `_tendsto`, `_not_summable` | E | 「無限の和」の三形 |
 | 26 | F26.18 / F26.19 | 317 | 8a2 `th_26_bernoulli_deriv`, `th_26_bernoulli_initial` (補助) | E | dy = k dx/x ⇒ y = k log(x/a) |
@@ -216,7 +216,7 @@ folio 307–323 の全葉を画像で通読し、記号式 27 件 (F26.1–F26.2
 | 29 | F29.8 表の `·9445` (ch29-152) | 356 | 16c nec_29_152, th_29_152 | 注記 | 1 − 1/18 = ·94444… の 4 桁の丸め (·9444) でない |
 | 29 | F29.9 Simmons の表 (ch29-187) | 360 | 16c nec_29_187_table, th_29_187_table, th_29_187_table_1000 | 注記 | 8 行目 (p = 1/100、m = 100) の Δ は ·101794… で印刷の ·101813 と 10⁻⁵ 以上違う; 他の 9 行は印刷の桁で合う (印刷は切り捨て)。Simmons の値の引用 |
 | 29 | F29.10 `y_r/h > p^r` (ch29-050) | 343 | 14a th_29_050 | 注記 (≈) | 前提「y_s/y_{s−1}h increases with s」の下で成り立つのは p > 0 かつ r ≥ 2 のとき; 印刷はこの 2 条件を書かない |
-| 29 | F29.11 `y_s/y_{s−1}h = p` (ch29-048) | 343 | 14a th_29_048, nec_29_048_single | 注記 (≈) | 「r 以下のすべての長さで y_s/h = p^s」と p ≠ 0 を補って閉じる (読みの補い); 単一の r の読みへの反例は実数の算術上のもので担体上の模型ではない |
+| 29 | F29.11 `y_s/y_{s−1}h = p` (ch29-048) | 343 | 14a th_29_048, nec_29_048_single | 注記 (≈) | 「r 以下のすべての長さで y_s/h = p^s」と p ≠ 0 を補って閉じる (読みの補い); 単一の r の読みへの反例は実数の算術上のもので担体上のモデルではない |
 | 29 | F29.12 「or the nearest integer to this」 (ch29-001/009/010) | 338 | 14b nec_29_010, nec_29_010_small, th_29_010_fix | F | 括弧内は一般に偽: m = 6、p = 9/10 で mp = 5.4、最も近い整数は 5 だが T(6) = ·531 > T(5) = ·354; p = 1/10 でも外れる。最大項は mp − q ≤ N ≤ mp + p の整数 N = ⌊(m+1)p⌋ (修正形を検証) |
 | 29 | F29.13 「approximate value」「is, therefore,」「is measured by」 (ch29-012/022/027) | 338–339 | 14b ax_stirling_approx, ax_normal_approx, th_29_012_h0 | 外部公理依存 (分類は裁定待ち) | 局所・積分形の de Moivre–Laplace 定理に当たる近似で、誤差の評価は書かれていない。外部公理 2 本に置いた。h = 0 の場合だけ Mathlib の Stirling から証明 (th_29_012_h0) |
 | 29 | F29.14 Stirling の段 (ch29-076) | 350 | 16b th_29_076, st076_g | 注記 | (s − 1)! を s^{s−½}e^{−(s−1)} と書くが、単独の漸近形は √(2π)s^{s−½}e^{−s} (r も同様)。分子と分母で打ち消すので 076 の比は正しい |

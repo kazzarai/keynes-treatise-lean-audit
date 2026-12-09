@@ -23,8 +23,8 @@
 #       「∴」「so that」「from the same equations」で受ける先行行を仮定に取り、その行の
 #       段だけを証明する。引用版の #print axioms に def_X_left_i / def_X_right_i が残れば、
 #       その段で乗法を引用なしに使っている。残らなければ、乗法は先行行か引用定理から来る。
-#   乗法の必要性は、def_X 以外の公理 11 本をすべて満たし (56.1) が偽になる有限模型
-#   (§ 模型、4 世界、条件ごとに重みが変わる) で示す。
+#   乗法の必要性は、def_X 以外の公理 11 本をすべて満たし (56.1) が偽になる有限モデル
+#   (§ モデル、4 世界、条件ごとに重みが変わる) で示す。
 #
 # ## 2 列表 (folio 187–189; 照合語は 1921 年版の頁画像から転記)
 #   印: ★ = 本文は乗法 (X.) を引かず、その行の段がカーネルで def_X を要する (引用版に def_X が残る)。
@@ -79,14 +79,14 @@
 #   a₁e/h を a₁/eh . e/h (左向き) と e/a₁h . a₁/h (右向き) の二通りに書いて等置するので、比を
 #   作るには両向きが要る。ch17-014 (ā₁ā₂/eh = 0) も同じ反転 (ā₁ā₂/eh . e/h = e/ā₁ā₂h . ā₁ā₂/h)
 #   で、def_X_left_i と def_X_right_i の両方に依る。右向きだけの行 (021) と左向きだけの行
-#   (025, 027, 035) もある。片向きだけを満たす模型は置いていない: 連言が可換な集合模型では
+#   (025, 027, 035) もある。片向きだけを満たすモデルは置いていない: 連言が可換な集合モデルでは
 #   左向きの全称と右向きの全称は互いに導かれる。
 #
 # ## 乗法の必要性
-#   (a) 模型 (§ 模型): 4 世界 W = Fin 4 の部分集合を命題とし、x/h を「条件 h ごとの重み」の比
+#   (a) モデル (§ モデル): 4 世界 W = Fin 4 の部分集合を命題とし、x/h を「条件 h ごとの重み」の比
 #       で与える。h = ⊤ では一様、h ≠ ⊤ では世界 w に重み w + 1。条件ごとに重みが変わるので
 #       def_X は成り立たない。def_X_left_i・def_X_right_i を除く本ファイルの公理 11 本は
-#       すべて成り立つ (noX_sys)。この模型で e := {0, 2}, a₁ := {0, 1}, a₂ := {2, 3}, h := ⊤
+#       すべて成り立つ (noX_sys)。このモデルで e := {0, 2}, a₁ := {0, 1}, a₂ := {2, 3}, h := ⊤
 #       とすると Cons h かつ e/ā₁ā₂h = 0 だが、u = 1/2 > c₁p₁ + c₂p₂ = 1/6 + 3/14 = 8/21
 #       で (56.1) は偽 (model_56_1_fails)。ch17-018 の比も偽 (a₁/eh = 1/4 ≠ c₁p₁/u = 1/3、
 #       model_18_fails)。よって (56.1) と (56) の比は def_X 抜きの公理からは導けない。
@@ -100,7 +100,7 @@
 #       th_14_38_full_i・th_17_56_raw_i・l004_i・l004_cited・l014_i・l022_i・l025_i・
 #       l025_cited・l027_i・l027_cited・l035_i の 14 か所で「Unknown identifier `def_X_left_i`」。
 #       sorryAx が出るのは 30 本 (itrue_certain・l023_i・右形だけの l021_i、def_X を含まない
-#       引用版 016/017/019/022/024/(56.1)/(56.2)/(56.3)/(56.4)/036/(56.5)、模型の定理以外のすべて)。
+#       引用版 016/017/019/022/024/(56.1)/(56.2)/(56.3)/(56.4)/036/(56.5)、モデルの定理以外のすべて)。
 #       (b) は「この証明が落ちる」ことの記録で、導けないことの証明は (a)。
 #
 # ## 印刷形が成り立たない行
@@ -732,7 +732,7 @@ theorem th_17_56_5_i (a₁ a₂ e h : IProp) (c₁ c₂ p₁ p₂ u : ℝ) (hc :
   th_17_56_5_cited a₁ a₂ e h c₁ c₂ p₁ p₂ u hc₁ hc₂
     (th_17_56_l036_i a₁ a₂ e h c₁ c₂ p₁ p₂ u hc hc₁ hc₂ hp₁ hp₂ hu hexh hind)
 
-/-! ## 模型: def_X 以外の公理をすべて満たし、(56.1) と ch17-018 が偽になる -/
+/-! ## モデル: def_X 以外の公理をすべて満たし、(56.1) と ch17-018 が偽になる -/
 
 namespace NoX
 
@@ -1012,7 +1012,7 @@ theorem model_iff_taut (f g : Form) (env : ℕ → M) (ht : Taut (Form.iffF f g)
   rw [e]
 
 include hw in
-/-- 正の重み (条件ごとに変わってよい) の模型は、def_X を除く 11 本の公理をすべて満たす。 -/
+/-- 正の重み (条件ごとに変わってよい) のモデルは、def_X を除く 11 本の公理をすべて満たす。 -/
 theorem wSysNoX : SysNoX (wOps wt) where
   def_IX := model_def_IX
   def_XI := model_def_XI
@@ -1034,7 +1034,7 @@ theorem wSysNoX : SysNoX (wOps wt) where
 
 end Weighted2
 
-/-! ### 条件ごとに重みが変わる模型: h = ⊤ で一様、h ≠ ⊤ で世界 w に重み w + 1 -/
+/-! ### 条件ごとに重みが変わるモデル: h = ⊤ で一様、h ≠ ⊤ で世界 w に重み w + 1 -/
 
 noncomputable def wt₄ (h : M) (w : W) : ℝ := if h = mtrue then 1 else (w.val : ℝ) + 1
 
@@ -1045,7 +1045,7 @@ theorem wt₄_pos : ∀ h w, 0 < wt₄ h w := by
   · norm_num
   · positivity
 
-/-- 4 世界の模型。 -/
+/-- 4 世界のモデル。 -/
 noncomputable abbrev M₄ : Ops := wOps wt₄
 
 theorem noX_sys : SysNoX M₄ := wSysNoX wt₄_pos
@@ -1096,7 +1096,7 @@ theorem m_exh : prw wt₄ eₘ (mand (mand (mnot a₁ₘ) (mnot a₂ₘ)) mtrue)
   have e0 : mand (mand (mnot a₁ₘ) (mnot a₂ₘ)) mtrue = ∅ := by decide
   rw [e0, prw_of_empty]
 
-/-- **(56.1) は def_X 抜きでは導けない**: def_X を除く 11 本の公理を満たす模型 M₄ で、
+/-- **(56.1) は def_X 抜きでは導けない**: def_X を除く 11 本の公理を満たすモデル M₄ で、
 Cons h と e/ā₁ā₂h = 0 が成り立つのに u = 1/2 > c₁p₁ + c₂p₂ = 8/21。 -/
 theorem model_56_1_fails : SysNoX M₄ ∧ ¬ Stmt56_1 M₄ := by
   refine ⟨noX_sys, fun H => ?_⟩
@@ -1107,7 +1107,7 @@ theorem model_56_1_fails : SysNoX M₄ ∧ ¬ Stmt56_1 M₄ := by
   rw [m_u, m_c₁, m_c₂, m_p₁, m_p₂] at k'
   norm_num at k'
 
-/-- **ch17-018 の比は def_X 抜きでは導けない**: 同じ模型で a₁/eh = 1/4 だが
+/-- **ch17-018 の比は def_X 抜きでは導けない**: 同じモデルで a₁/eh = 1/4 だが
 c₁p₁/u = (1/2 . 1/3)/(1/2) = 1/3。 -/
 theorem model_18_fails : SysNoX M₄ ∧ ¬ Stmt56_18 M₄ := by
   refine ⟨noX_sys, fun H => ?_⟩
@@ -1121,7 +1121,7 @@ theorem model_18_fails : SysNoX M₄ ∧ ¬ Stmt56_18 M₄ := by
   simp [mu, wt₄, hne] at k
   norm_num at k
 
-/-- 同じ模型で Def. X 左形そのものが偽: a₁e/⊤ = 1/4 だが a₁/e⊤ . e/⊤ = 1/4 . 1/2 = 1/8。 -/
+/-- 同じモデルで Def. X 左形そのものが偽: a₁e/⊤ = 1/4 だが a₁/e⊤ . e/⊤ = 1/4 . 1/2 = 1/8。 -/
 theorem model_def_X_left_fails :
     ¬ ∀ p q h : M₄.P, M₄.pr (M₄.and_ p q) h = M₄.pr p (M₄.and_ q h) * M₄.pr q h := by
   intro H
@@ -1190,7 +1190,7 @@ end KeynesI
 #print axioms KeynesI.th_17_56_l036_cited
 #print axioms KeynesI.th_17_56_5_i
 #print axioms KeynesI.th_17_56_5_cited
--- 模型 (Lean 標準の公理のみのはず)
+-- モデル (Lean 標準の公理のみのはず)
 #print axioms KeynesI.NoX.noX_sys
 #print axioms KeynesI.NoX.model_56_1_fails
 #print axioms KeynesI.NoX.model_18_fails

@@ -23,7 +23,7 @@
    - §10: Nitsche の「信頼性 (Sicherheit)」読みも同型の誤りとして拒否
 
    T21 (8c橋): §1テーゼの成立域の切り分け —
-   Brady模型 V=K/(K+I) で「証拠の増加 = Kのみ増加」と読めば
+   Bradyモデル V=K/(K+I) で「証拠の増加 = Kのみ増加」と読めば
    テーゼは厳密に成立し (subjective_time_mono と同内容)、
    「K と I がともに増加」する間主観的読みでは反例が存在する。
    NOTE (2026-10, PR#5): this file encodes V on the extensional carrier
@@ -122,13 +122,13 @@ theorem th_vi_6_pe2_ge_three : (7 : ℚ)/16 < 1/2 := by norm_num
 theorem th_vi_6_urn_unknown_half :
     ((1 : ℚ) + 1/2 + 1/2 + 0) / 4 = 1/2 := by norm_num
 
-/- ---------- T21: Brady模型での§1テーゼの成立域 (8c橋) ---------- -/
+/- ---------- T21: Bradyモデルでの§1テーゼの成立域 (8c橋) ---------- -/
 
 /-- Brady の重み (8c と同じ)。ローカル再掲 (ファイル自己完結のため)。 -/
 def VB (K I : ℝ) : ℝ := K / (K + I)
 
 /-- §1テーゼの成立側: 「証拠の増加 = 知識 K のみの増加」と読めば、
-    Brady模型は ax_vi_mono を厳密に満たす (8c subjective_time_mono と同内容)。 -/
+    Bradyモデルは ax_vi_mono を厳密に満たす (8c subjective_time_mono と同内容)。 -/
 theorem th_vi_1_brady_holds {K K' I : ℝ} (hK : 0 < K) (hI : 0 ≤ I)
     (hKK : K ≤ K') : VB K I ≤ VB K' I := by
   have h1 : 0 < K + I := by linarith

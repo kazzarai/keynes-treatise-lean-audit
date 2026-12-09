@@ -42,7 +42,7 @@
 #     半順序の上で書く (推移律だけを使う; ℝ も半順序なので同じ証明がそのまま通る)。
 #     前提の並置は Def. X の形 (iand q h = 「qh」) で、印刷の hh₁ は iand h h₁、hh₁h₂ は
 #     iand (iand h h₁) h₂、ψ₂(b)ψ₃(b) は iand (ψ₂ b) (ψ₃ b)。いずれも印刷の順のまま。
-#     推移律の必要性は、推移律の無い 3 点の関係 ntR の模型 (th_5_r017_needs_trans) で示す。
+#     推移律の必要性は、推移律の無い 3 点の関係 ntR のモデル (th_5_r017_needs_trans) で示す。
 #   §2 第8章: 頻度理論の担体 (第II部の公理と接続しない)。参照類は「系列 (成員の有限集合) と、
 #     そのうち命題が真である成員の集合」の対 RefCls、真理頻度 α_f はその比 (ℚ)。
 #     「a is an α and b a β」は同じ成員についての対と読む (αβ・δ′ は成員ごとの連言・選言;
@@ -53,14 +53,14 @@
 #     phase10c の KeynesI の写しの一部) の上で、022 を加法定理 (24) th_24_i に代入する。
 #     頻度の担体の上の 023 (024 を前提に置く形) は th_8_r023_freq。
 #   §3 第17章: phase5 の公理 (ax_range, ax_iii_true, def_IX, def_X_left/right) を有限集合の
-#     上の法則の構造体 PrLaws に写し、4 世界の数え上げ模型 finPr がそれを満たすことを示した
+#     上の法則の構造体 PrLaws に写し、4 世界の数え上げモデル finPr がそれを満たすことを示した
 #     うえで、(56.2)(56.5) の前提を満たし等号が成り立つ例を置く。
 #     **PrLaws は phase5 の公理系と同じではない**: (1) iii_true は前提が空でない場合だけ
 #     (phase6c の Cons h に当たる; phase5 の ax_iii_true は無条件) に弱めている、(2) ax_iii_op と
 #     def_XI を含まない (命題は集合なので ax_iii_op は等号で自明、def_XI は実数の割り算の規則)、
-#     (3) 担体は有限集合 (Fin 4 の部分集合) の上の数え上げ確率模型で、値は ℚ。
+#     (3) 担体は有限集合 (Fin 4 の部分集合) の上の数え上げ確率モデルで、値は ℚ。
 #     したがって反例が示すのは「PrLaws から狭義形は出ない」ことで、phase5 の公理系そのものの
-#     模型ではない。
+#     モデルではない。
 #
 # ## 実行方法
 #   lake env lean phases/keynes_part_i_phase15a_ch05_ch08.lean
@@ -131,14 +131,14 @@ theorem th_5_r022 (ψ₁ ψ₂ ψ₃ : IProp → IProp) (a b h : IProp)
   rw [h023] at h024
   exact lt_trans h024 h025
 
-/-- 推移律の無い 3 点の関係 (th_5_r017_needs_trans の模型): 0 R 1 と 1 R 2 だけで、0 R 2 は無い。 -/
+/-- 推移律の無い 3 点の関係 (th_5_r017_needs_trans のモデル): 0 R 1 と 1 R 2 だけで、0 R 2 は無い。 -/
 def ntR : Fin 3 → Fin 3 → Prop := fun x y => (x = 0 ∧ y = 1) ∨ (x = 1 ∧ y = 2)
 
 /-- **ch05-017 の推移律の必要性** (th_5_r017): 推移律の無い 3 点の関係 ntR を「<」の代わりに
 置くと、017 の形の推論は通らない。値を b/hh₂ = 0、a/h = b/h = 1、a/hh₁ = 2 と置くと、前提 014
 (a/h R a/hh₁)・015 (a/h = b/h)・016 (b/hh₂ R b/h) は成り立つが、結論 017 (b/hh₂ R a/hh₁) は
-成り立たない。第 1 成分は ntR が推移的でないこと。この模型は 017 の形 (前提 3 本) だけを扱い、
-022 (前提 5 本) の形の模型ではない。 -/
+成り立たない。第 1 成分は ntR が推移的でないこと。このモデルは 017 の形 (前提 3 本) だけを扱い、
+022 (前提 5 本) の形のモデルではない。 -/
 theorem th_5_r017_needs_trans :
     ¬ (∀ x y z : Fin 3, ntR x y → ntR y z → ntR x z) ∧
       ∃ A A₁ B B₂ : Fin 3, ntR A A₁ ∧ A = B ∧ ntR B₂ B ∧ ¬ ntR B₂ A₁ := by
@@ -290,7 +290,7 @@ theorem th_8_r010_needs_014 :
 同じ系列 (hS) だけでは、頻度の (a + b)_δ′/h は 023 の右辺に決まらない (th_8_r023_freq の前提 h024
 を落とすと通らない)。系列 2 人 (成員 0 は黒髪かつ色覚異常、成員 1 はどちらでもない)、
 p₁ = p₂ = 1、q = 2 で、αβ_f = 1/2、(a + b)_δ′/h = 1/2 は 3/4 と違う。知識の側の確率 (KPr) も
-知識についての独立 (022) もこの定理文には現れない; 022 が成り立つ模型での 024 の反例は
+知識についての独立 (022) もこの定理文には現れない; 022 が成り立つモデルでの 024 の反例は
 th_8_r024_needs_ax。 -/
 theorem th_8_r023_freq_needs_024 :
     ¬ ∀ (α β : RefCls (Fin 2)) (p₁ p₂ q : ℚ), α.series = β.series →
@@ -331,7 +331,7 @@ theorem ax_truth_frequency_sat {Γ : Type} (cls : Γ → Γ → RefCls ℕ) :
 /-- **ch08-024** (folio 106): 「for αβ_f = p₁p₂/q², only if this is the actual proportion in
 fact」。頻度と確率の一致 (外部公理) の下では、知識についての独立 (022) と与えられた割合
 (020・021) と γ = αβ (014) から、事実の割合 αβ_f = p₁p₂/q² が出てしまう。この外部公理を
-落とすと 024 は出ない (KPr と参照類を自由な関数に替えた模型 th_8_r024_needs_ax)。
+落とすと 024 は出ない (KPr と参照類を自由な関数に替えたモデル th_8_r024_needs_ax)。
 024 が出れば、頻度の 023 は th_8_r023_freq で出る。 -/
 theorem th_8_r024 (a b h : FProp) (p₁ p₂ q : ℚ)
     (h020 : KPr a h = p₁ / q) (h021 : KPr b h = p₂ / q)
@@ -346,13 +346,13 @@ theorem th_8_r024 (a b h : FProp) (p₁ p₂ q : ℚ)
 
 /-- **ch08-024 の外部公理の必要性** (th_8_r024 から ax_truth_frequency を落とした形): 命題の型 Γ、
 連言 fand'、参照類の割り当て cls、確率 K を自由に取れるとすると、th_8_r024 の前提 h020・h021・
-h014・h022 がすべて成り立つのに結論 αβ_f = p₁p₂/q² が成り立たない模型がある。
-模型: Γ = Fin 3 (a = 0、b = 1、ab = fand' a b = 2、h = 0)、参照類はどれも 2 人の系列
+h014・h022 がすべて成り立つのに結論 αβ_f = p₁p₂/q² が成り立たないモデルがある。
+モデル: Γ = Fin 3 (a = 0、b = 1、ab = fand' a b = 2、h = 0)、参照類はどれも 2 人の系列
 {0, 1} のうち成員 0 だけが真の類 (黒髪かつ色覚異常の 1 人と、どちらでもない 1 人)、
 確率は K a h = K b h = 1/2、K (ab) h = 1/4。p₁ = p₂ = 1、q = 2。
 h020・h021: a/h = b/h = 1/2 = p₁/q = p₂/q。h014: 参照類はどれも同じなので γ = αβ。
-h022: 模型の中で IndepForKnowledge (K ab h) (K a h) (K b h) が成り立つ (1/4 = 1/2 · 1/2)。
-結論: αβ_f = 1/2 ≠ p₁p₂/q² = 1/4。模型の K は (ab, h) で ax_truth_frequency を満たさない
+h022: モデルの中で IndepForKnowledge (K ab h) (K a h) (K b h) が成り立つ (1/4 = 1/2 · 1/2)。
+結論: αβ_f = 1/2 ≠ p₁p₂/q² = 1/4。モデルの K は (ab, h) で ax_truth_frequency を満たさない
 (K ab h = 1/4、頻度 αβ_f = 1/2)。定理文に FProp・fand・refCls・KPr・ax_truth_frequency は現れない。 -/
 theorem th_8_r024_needs_ax :
     ¬ ∀ (Γ : Type) (fand' : Γ → Γ → Γ) (cls : Γ → Γ → RefCls ℕ) (K : Γ → Γ → ℚ)
@@ -524,7 +524,7 @@ theorem th_8_r023 (a b h : IProp) (hc : Cons h) (p₁ p₂ q : ℝ)
     PrI (ior a b) h = p₁ / q + p₂ / q - p₁ * p₂ / q ^ 2 := by
   rw [th_24_i a b h hc, h020, h021, h022]
 
-/-! ## §3 第17章 (56.2)(56.5): 有限模型で等号が成り立つ例 -/
+/-! ## §3 第17章 (56.2)(56.5): 有限モデルで等号が成り立つ例 -/
 
 section Ch17
 
@@ -538,7 +538,7 @@ def finPr (a h : Finset W) : ℚ :=
 上に写したもの。命題は集合、連言は ∩、否定つき連言 p ∧ ¬q は p \ q、選言は ∪ (ax_iii_op は
 集合の等号で自明)。ax_iii_true だけは前提が空でないこと (phase6c の Cons h) を要する。
 phase5 の公理系と同じではない: iii_true を弱め、ax_iii_op・def_XI を含まず、担体は有限集合の
-上の数え上げ確率模型 (ファイル冒頭の §3 の注)。 -/
+上の数え上げ確率モデル (ファイル冒頭の §3 の注)。 -/
 structure PrLaws (P : Finset W → Finset W → ℚ) : Prop where
   range_lo : ∀ a h, 0 ≤ P a h
   range_hi : ∀ a h, P a h ≤ 1
@@ -566,7 +566,7 @@ theorem finPr_X_left (p q h : Finset W) : finPr (p ∩ q) h = finPr p (q ∩ h) 
     rw [div_mul_div_comm, mul_comm ((q ∩ h).card : ℚ) (h.card : ℚ),
       mul_div_mul_right _ _ hq']
 
-/-- 数え上げ模型は PrLaws を満たす。 -/
+/-- 数え上げモデルは PrLaws を満たす。 -/
 theorem finLaws : PrLaws (finPr (W := W)) where
   range_lo a h := by
     unfold finPr; split_ifs <;> positivity
@@ -611,7 +611,7 @@ theorem th_17_56_2_eq_model :
   refine ⟨?_, ?_, ?_, ?_⟩ <;> simp [finPr] <;> norm_num
 
 /-- **ch17-030 の反例** (folio 189 (56.2)「u < p₁ + p₂」): 印刷の狭義形は phase5 の公理を写した
-法則 PrLaws から出ない。PrLaws を満たす数え上げ模型で (56.2) の前提 (a₁ + a₂)/eh = 1 が成り立ち、
+法則 PrLaws から出ない。PrLaws を満たす数え上げモデルで (56.2) の前提 (a₁ + a₂)/eh = 1 が成り立ち、
 u = p₁ + p₂ となる例がある (th_17_56_2_eq_model)。修正形 u ≤ p₁ + p₂ は phase5/th_17_56_2。 -/
 theorem th_17_56_2_strict_cm :
     ¬ ∀ P : Finset (Fin 4) → Finset (Fin 4) → ℚ, PrLaws P →
