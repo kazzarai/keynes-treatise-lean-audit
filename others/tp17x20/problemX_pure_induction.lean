@@ -34,7 +34,7 @@
   から False が出ることを確かめた)。その上に比較を積むと、本ファイルの定理は何でも言えてしまう。
   また phase9c と phase6c はどちらも KeynesI.IProp 等を公理として宣言するので同時に import できない。
   そこで本ファイルは修復版 phases/keynes_part_ii_phase6c (Cons 付き; 無矛盾性は
-  phase6c_model の有限模型) を import し、phase9c §1・§3 の補題と第20章の式を、
+  phase6c_model の有限モデル) を import し、phase9c §1・§3 の補題と第20章の式を、
   前提 Cons h (公理 (i) の但し書き) を足した同じ形で証明し直す (下の表の「9c の写し」)。
   (58) の側は phase7h (Prop の枠、Keynes.Pr) を KeynesI の上で証明し直す。phase7h も import し、
   その定理と言明の形を並べる (§ 9 の #check)。Prop の枠の公理 (Keynes.*) が本ファイルの
@@ -102,7 +102,7 @@ th_22_11_limit は印刷 (folio 254) の等号形 (y_n = 1 − ε) なので、�
   pn_mono の説明に、第6章の規則 V(a/hh_1) ≥ V(a/h) と向きだけが同じであることを一文書くに留める。
   報告者の既刊論文の関数は置かない。『一般理論』の本文は公理化しない。
   第20章 §5 の条件が (58) の前提 (q 一定) より真に弱いこと (q 一定でないが y_n ≤ 1 − ε を
-  満たす KeynesI の模型) は示していない。示したのは含意 (ch20_cond_of_58) だけである。
+  満たす KeynesI のモデル) は示していない。示したのは含意 (ch20_cond_of_58) だけである。
 
 ## 実行方法
   check_all は phase6c と phase7h を -R . -o で一時ディレクトリに olean にし、

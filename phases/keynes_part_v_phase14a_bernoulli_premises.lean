@@ -53,9 +53,9 @@
 #   (rel_cons_trivial)。よって第 II 部の公理群が無矛盾なら、外部公理を足しても無矛盾。
 #   ただしこの代入では p = 1 であり、0 < p < 1 の場合の無矛盾性は示していない。
 #
-# ## 外部公理が第 II 部の公理から導けないこと (有限模型、KeynesXXIX_model)
-#   phase12b の流儀で第 II 部の公理の文 13 本を構造 Sys に写し、重み付きの有限模型 (世界 Fin 3、
-#   重み (1, 1, 1)) が Sys を満たすことを証明する (wSys・sys_M₁)。この模型の整合な h := ⊤ と
+# ## 外部公理が第 II 部の公理から導けないこと (有限モデル、KeynesXXIX_model)
+#   phase12b の流儀で第 II 部の公理の文 13 本を構造 Sys に写し、重み付きの有限モデル (世界 Fin 3、
+#   重み (1, 1, 1)) が Sys を満たすことを証明する (wSys・sys_M₁)。このモデルの整合な h := ⊤ と
 #   系列 a_1 := {0}、a_r := {0, 1} (r ≠ 1) について、043 の形 (nec_29_043_model)・052 の形
 #   (nec_29_052_model)・053 の形 (nec_29_053_model)・047 の印刷形 y_2/h = p^2
 #   (nec_29_047_model) がいずれも偽。よって 043・052・053・047 は第 II 部の公理群からは
@@ -475,7 +475,7 @@ have y_s/y_{s−1}h = p for all values of s from 1 to r」。r 以下のすべ�
 y_s/h = p^s が成り立ち p ≠ 0 ならば、1 ≤ s ≤ r のすべての s で y_s/y_{s−1}h = p。
 045 で y_s/h = y_s/y_{s−1}h · y_{s−1}/h を p^{s−1} で割る。補った前提: p ≠ 0 と
 「r 以下のすべての長さで」の読み。後者は印刷の文の代数的な同値変形ではなく読みの補いである。
-単一の r の読みについては実数の算術上の反例 nec_29_048_single があるが、担体上の模型ではない。 -/
+単一の r の読みについては実数の算術上の反例 nec_29_048_single があるが、担体上のモデルではない。 -/
 theorem th_29_048 (a : ℕ → IProp) (h : IProp) (p : ℝ) (hc : Cons h) (r : ℕ)
     (hall : ∀ s, s ≤ r → PrI (y a s) h = p ^ s) (hp : p ≠ 0) :
     ∀ s, 1 ≤ s → s ≤ r → yfac a h s = p := by
@@ -501,7 +501,7 @@ theorem th_29_048_to_047 (a : ℕ → IProp) (h : IProp) (p : ℝ) (hc : Cons h)
   rw [th_29_046 a h hc r, hc', Finset.prod_const, Nat.card_Icc, Nat.add_sub_cancel]
 
 /-- **048 の単一の r の読み (数値例)**: 積が p^r でも各因子が p とは限らない。
-r = 2、p = 1/4、因子 1/2 と 1/8。実数の算術上の反例であり、担体上の模型 (この値をとる
+r = 2、p = 1/4、因子 1/2 と 1/8。実数の算術上の反例であり、担体上のモデル (この値をとる
 IProp の系列) ではない。 -/
 theorem nec_29_048_single :
     (1 / 2 : ℝ) * (1 / 8) = (1 / 4) ^ 2 ∧ (1 / 2 : ℝ) ≠ 1 / 4 := by
@@ -646,7 +646,7 @@ theorem th_29_050 (a : ℕ → IProp) (h : IProp) (hc : Cons h) (r : ℕ) (hr : 
 
 /-- **050 の向きは増加の前提から来る (双対)**: 因子が s とともに (狭義に) 減り、すべて正なら
 y_r/h < p^r。独立でないことだけからは > は従わない (向きは因子の増減で決まる)。
-この減少をとる IProp の系列 (模型) は作らない。 -/
+この減少をとる IProp の系列 (モデル) は作らない。 -/
 theorem th_29_050_dual (a : ℕ → IProp) (h : IProp) (hc : Cons h) (r : ℕ) (hr : 2 ≤ r)
     (hpos : ∀ s, 1 ≤ s → s ≤ r → 0 < yfac a h s)
     (hdec : ∀ s, 1 ≤ s → s < r → yfac a h (s + 1) < yfac a h s) :
@@ -699,8 +699,8 @@ theorem th_29_051 :
 /-! ## 外部公理の相対無矛盾性 -/
 
 /-- **自明な代入**: a_r := ⊤、h := ⊤ は、第 II 部の公理だけから Cons ⊤ と 043・052・053 の
-3 条件を満たす。a29・h29 は新しい定数なので、第 II 部の公理群の任意の模型で a29 := fun _ => ⊤、
-h29 := ⊤ と読めば外部公理がすべて成り立つ。ただし p = 1 の模型であり、0 < p < 1 の場合の
+3 条件を満たす。a29・h29 は新しい定数なので、第 II 部の公理群の任意のモデルで a29 := fun _ => ⊤、
+h29 := ⊤ と読めば外部公理がすべて成り立つ。ただし p = 1 のモデルであり、0 < p < 1 の場合の
 無矛盾性はこの定理からは出ない。 -/
 theorem rel_cons_trivial :
     Cons itrue ∧ Cond043 (fun _ => itrue) itrue ∧ EqualChance (fun _ => itrue) itrue ∧
@@ -731,13 +731,13 @@ theorem rel_cons_trivial :
 
 end KeynesXXIX
 
-/-! ## 有限模型: 043・052・053 は第 II 部の公理群から導けない (phase12b の流儀)
+/-! ## 有限モデル: 043・052・053 は第 II 部の公理群から導けない (phase12b の流儀)
 
-axiom 宣言そのものは模型にできないので、phase12b と同じく第 II 部の公理の文 13 本を
-構造 `Sys` に写し、重み付きの有限模型 (世界 Fin 3、命題 = 世界の集合、確率関係 =
+axiom 宣言そのものはモデルにできないので、phase12b と同じく第 II 部の公理の文 13 本を
+構造 `Sys` に写し、重み付きの有限モデル (世界 Fin 3、命題 = 世界の集合、確率関係 =
 条件付きの重みの比、Cons = 空でない) がそれを満たすことを証明する (`wSys`)。記法 x・y・lits
 と前提の形 Cond043・EqualChance・IndepII を同じ文で場 `S` の上に写し、重み (1, 1, 1) の
-模型 M₁ で、整合な h := ⊤ と系列 a_1 := {0}、a_r := {0, 1} (r ≠ 1) について 3 条件が
+モデル M₁ で、整合な h := ⊤ と系列 a_1 := {0}、a_r := {0, 1} (r ≠ 1) について 3 条件が
 いずれも偽になることを示す。この系列では a_1 が a_2 を含むので y_2/y_1 h = 1 > 1/3 = y_1/h
 であり、050 の「y_s/y_{s−1}h increases with s」の場合にあたる。 -/
 
@@ -823,7 +823,7 @@ def Ops.IndepII (S : Ops) (a : ℕ → S.IProp) (h : S.IProp) : Prop :=
   ∀ r (L : List (ℕ × Bool)), r ∉ L.map Prod.fst → S.Cons (S.iand (S.lits a L) h) →
     S.PrI (a r) (S.iand (S.lits a L) h) = S.PrI (a r) h
 
-/-! ### 重み付き有限模型 (phase12b §2 と同一の証明) -/
+/-! ### 重み付き有限モデル (phase12b §2 と同一の証明) -/
 
 /-- 世界集合。 -/
 abbrev W := Fin 3
@@ -1005,7 +1005,7 @@ theorem model_def_VIII_i_src (a b h : M) :
 
 end Weighted
 
-/-- 重み wt の模型の結合子の組。 -/
+/-- 重み wt のモデルの結合子の組。 -/
 noncomputable def wOps (wt : W → ℝ) : Ops where
   IProp := M
   iand := mand
@@ -1016,7 +1016,7 @@ noncomputable def wOps (wt : W → ℝ) : Ops where
   PrI := prw wt
   Cons := mcons
 
-/-- 構文の有限模型解釈 (wt によらない)。 -/
+/-- 構文の有限モデル解釈 (wt によらない)。 -/
 def finInterp (env : ℕ → M) : Form → M
   | .var n    => env n
   | .tru      => mtrue
@@ -1100,7 +1100,7 @@ theorem model_cons_iff_taut (f g : Form) (env : ℕ → M) (ht : Taut (Form.iffF
   rw [e]
 
 include hw in
-/-- **正の重みの模型は第 II 部の公理群 13 本をすべて満たす** (phase12b の wSys と同一)。 -/
+/-- **正の重みのモデルは第 II 部の公理群 13 本をすべて満たす** (phase12b の wSys と同一)。 -/
 theorem wSys : Sys (wOps wt) where
   def_IX_i := model_def_IX_i
   def_X_left_i := model_def_X_left_i hw
@@ -1124,14 +1124,14 @@ theorem wSys : Sys (wOps wt) where
 
 end Weighted2
 
-/-! ### 模型 M₁ と反例の系列 -/
+/-! ### モデル M₁ と反例の系列 -/
 
 /-- 重み (1, 1, 1)。 -/
 def wt₁ : W → ℝ := fun _ => 1
 
 theorem wt₁_pos : ∀ w, 0 < wt₁ w := fun _ => by norm_num [wt₁]
 
-/-- 模型 M₁ (重み (1, 1, 1) の wOps)。 -/
+/-- モデル M₁ (重み (1, 1, 1) の wOps)。 -/
 noncomputable abbrev M₁ : Ops := wOps wt₁
 
 /-- M₁ は第 II 部の公理群 13 本を満たす。 -/
@@ -1163,7 +1163,7 @@ theorem fac2_C : M₁.PrI (M₁.x aC 2 2) (M₁.iand (M₁.x aC 1 1) hC) = 1 := 
   rw [prw_eq_one_iff wt₁_pos (by decide)]
   decide
 
-/-- **043 は第 II 部の公理群から導けない**: 公理群 13 本を満たす模型 M₁ と整合な h について、
+/-- **043 は第 II 部の公理群から導けない**: 公理群 13 本を満たすモデル M₁ と整合な h について、
 043 の形 (m = n = 1 の場合) が偽 (左辺 1、右辺 1/3)。 -/
 theorem nec_29_043_model : Sys M₁ ∧ M₁.Cons hC ∧ ¬ M₁.Cond043 aC hC := by
   refine ⟨sys_M₁, cons_hC, fun H => ?_⟩
@@ -1173,7 +1173,7 @@ theorem nec_29_043_model : Sys M₁ ∧ M₁.Cons hC ∧ ¬ M₁.Cond043 aC hC :
   rw [fac2_C, pB_C] at this
   norm_num at this
 
-/-- **052 は第 II 部の公理群から導けない**: 同じ模型・同じ系列で a_2/h = 2/3 ≠ 1/3 = a_1/h。 -/
+/-- **052 は第 II 部の公理群から導けない**: 同じモデル・同じ系列で a_2/h = 2/3 ≠ 1/3 = a_1/h。 -/
 theorem nec_29_052_model : Sys M₁ ∧ M₁.Cons hC ∧ ¬ M₁.EqualChance aC hC := by
   refine ⟨sys_M₁, cons_hC, fun H => ?_⟩
   have := H 2 (by norm_num)
@@ -1188,7 +1188,7 @@ theorem nec_29_052_model : Sys M₁ ∧ M₁.Cons hC ∧ ¬ M₁.EqualChance aC 
   rw [e2, e1] at this
   norm_num at this
 
-/-- **053 は第 II 部の公理群から導けない**: 同じ模型・同じ系列で r = 2、並置 L = a_1 について
+/-- **053 は第 II 部の公理群から導けない**: 同じモデル・同じ系列で r = 2、並置 L = a_1 について
 a_2/a_1 h = 1 ≠ 2/3 = a_2/h。 -/
 theorem nec_29_053_model : Sys M₁ ∧ M₁.Cons hC ∧ ¬ M₁.IndepII aC hC := by
   refine ⟨sys_M₁, cons_hC, fun H => ?_⟩
@@ -1208,7 +1208,7 @@ theorem nec_29_053_model : Sys M₁ ∧ M₁.Cons hC ∧ ¬ M₁.IndepII aC hC :
   rw [e1, e2] at this
   norm_num at this
 
-/-- **047 の印刷形 y_r/h = p^r は第 II 部の公理群から導けない**: 同じ模型・同じ系列で r = 2 に
+/-- **047 の印刷形 y_r/h = p^r は第 II 部の公理群から導けない**: 同じモデル・同じ系列で r = 2 に
 ついて y_2/h = 1/3、p^2 = (1/3)^2 = 1/9。 -/
 theorem nec_29_047_model :
     Sys M₁ ∧ M₁.Cons hC ∧ M₁.PrI (M₁.y aC 2) hC ≠ M₁.PrI (M₁.x aC 1 1) hC ^ 2 := by
@@ -1288,7 +1288,7 @@ end KeynesXXIX_model
 #print axioms KeynesXXIX.th_29_051
 -- 外部公理の相対無矛盾性
 #print axioms KeynesXXIX.rel_cons_trivial
--- 有限模型: 043・052・053 は第 II 部の公理群から導けない
+-- 有限モデル: 043・052・053 は第 II 部の公理群から導けない
 #print axioms KeynesXXIX_model.wSys
 #print axioms KeynesXXIX_model.sys_M₁
 #print axioms KeynesXXIX_model.x11_C

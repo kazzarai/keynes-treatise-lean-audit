@@ -2,16 +2,16 @@
 # Keynes (1921) *A Treatise on Probability* Part II — Lean 4 Phase 12b
 #
 # 新井一成・Claude共著、2026年10月29日 (B31)
-# **不定性の定理: 同じ証拠 h の下で a/h の値が異なる二つの模型**
+# **不定性の定理: 同じ証拠 h の下で a/h の値が異なる二つのモデル**
 #
 # ## 目的
 #   phase6c の公理群 (KeynesI、Cons 付き、2026-10-20 修復版) は、整合な前提 h と
 #   原子命題 a に対して確率関係 a/h の値を一つに定めない。これを、全公理を満たす
-#   有限模型を二つ作り、同じ a・同じ h で値が異なることを示して定理にする
-#   (`underdetermined`)。方法は phase6c_model と同じ: axiom 宣言そのものは模型に
-#   できないので、公理の文を構造 `Sys` に写し、模型がそれを満たすことを証明する。
+#   有限モデルを二つ作り、同じ a・同じ h で値が異なることを示して定理にする
+#   (`underdetermined`)。方法は phase6c_model と同じ: axiom 宣言そのものはモデルに
+#   できないので、公理の文を構造 `Sys` に写し、モデルがそれを満たすことを証明する。
 #
-# ## 模型
+# ## モデル
 #   世界集合 W := Fin 3、命題 M := Finset W。結合子は phase6c_model と同じ
 #   (∩, ∪, 補集合, (p ∩ q) ∪ (pᶜ ∩ qᶜ), univ)、Cons h := h.Nonempty。
 #   確率関係は正の重み wt : W → ℝ (各世界で 0 < wt w) による条件付きの重みの比
@@ -21,12 +21,12 @@
 #     M₁: 重み (1, 1, 1)、M₂: 重み (4, 1, 1)
 #   に当てはめる。a := {0} (= 原子命題 var 0 の解釈)、h := ⊤ (= univ) で
 #     M₁ では a/h = 1/3、M₂ では a/h = 4/6 = 2/3。
-#   二つの模型は担体・結合子・Cons・構文の解釈まで同一で (`same_frame`)、違うのは
+#   二つのモデルは担体・結合子・Cons・構文の解釈まで同一で (`same_frame`)、違うのは
 #   確率関係 PrI だけである。
 #
 # ## 原典 (唯一の基準) との対応
 #   公理 (i) (第12章 §5, folio 135):「h が矛盾する連言でないとき、a と h の間に
-#   確率関係がただ一つ存在する」。この「ただ一つ」は一つの模型の中での一意性
+#   確率関係がただ一つ存在する」。この「ただ一つ」は一つのモデルの中での一意性
 #   (PrI が関数であること) であり、どの値かは公理 (ii)(iii) と定義 VI–X が定めない。
 #   第4章 §2 (folio 42) の無差別原理は「選択肢の一つを他より述べる既知の理由が
 #   なければ、その知識に相対的に各選択肢の主張は等しい確率をもつ」とする。M₁ の
@@ -38,7 +38,7 @@
 #   別の論点)。
 #   対照: 命題を真偽で同一視した外延担体 (Prop → Prop → ℝ) では、ax_iii_true と
 #   Def. IX だけで Pr p h が p の真理値 (0 か 1) に固定され、同じ a, h での値は
-#   すべての模型で一致する (phase7i_model `ext_forced`; 証明は再掲しない)。
+#   すべてのモデルで一致する (phase7i_model `ext_forced`; 証明は再掲しない)。
 #
 # ## 実行方法
 #   lake env lean phases/keynes_part_ii_phase12b_underdetermination.lean
@@ -111,7 +111,7 @@ structure Sys (S : Ops) : Prop where
   cons_iff_taut : ∀ (f g : Form) (env : ℕ → S.IProp),
     Taut (Form.iffF f g) → (S.Cons (S.interp env f) ↔ S.Cons (S.interp env g))
 
-/-! ## §2 重み付き有限模型 (任意の正の重み) -/
+/-! ## §2 重み付き有限モデル (任意の正の重み) -/
 
 /-- 世界集合。 -/
 abbrev W := Fin 3
@@ -297,7 +297,7 @@ theorem model_def_VIII_i_src (a b h : M) :
 
 end Weighted
 
-/-- 重み wt の模型の結合子の組。担体・結合子・Cons は wt によらない。 -/
+/-- 重み wt のモデルの結合子の組。担体・結合子・Cons は wt によらない。 -/
 noncomputable def wOps (wt : W → ℝ) : Ops where
   IProp := M
   iand := mand
@@ -308,7 +308,7 @@ noncomputable def wOps (wt : W → ℝ) : Ops where
   PrI := prw wt
   Cons := Cons
 
-/-- 構文の有限模型解釈 (wt によらない)。 -/
+/-- 構文の有限モデル解釈 (wt によらない)。 -/
 def finInterp (env : ℕ → M) : Form → M
   | .var n    => env n
   | .tru      => mtrue
@@ -392,7 +392,7 @@ theorem model_cons_iff_taut (f g : Form) (env : ℕ → M) (ht : Taut (Form.iffF
   rw [e]
 
 include hw in
-/-- **正の重みの模型は修復後の公理群 13 本をすべて満たす**。 -/
+/-- **正の重みのモデルは修復後の公理群 13 本をすべて満たす**。 -/
 theorem wSys : Sys (wOps wt) where
   def_IX_i := model_def_IX_i
   def_X_left_i := model_def_X_left_i hw
@@ -431,7 +431,7 @@ theorem model_ax_ii (a b x h : M) :
 
 end Weighted2
 
-/-! ## §3 二つの模型 M₁・M₂ と不定性の定理 -/
+/-! ## §3 二つのモデル M₁・M₂ と不定性の定理 -/
 
 /-- M₁ の重み (1, 1, 1): 三つの世界に等しい重み。 -/
 def wt₁ : W → ℝ := fun _ => 1
@@ -476,9 +476,9 @@ theorem M₂_value : (wOps wt₂).PrI a₀ h₀ = 2 / 3 := by
   simp [mu, wt₂, a₀, h₀, Fin.sum_univ_three]
   norm_num
 
-/-- **不定性の定理**: phase6c の公理群 13 本を満たす模型 M₁・M₂ があり、同じ原子
+/-- **不定性の定理**: phase6c の公理群 13 本を満たすモデル M₁・M₂ があり、同じ原子
 命題 a (= var 0) と同じ整合な前提 h (= ⊤) について PrI₁ a h ≠ PrI₂ a h。
-二つの模型は PrI 以外すべて同一 (`same_frame`)。無差別原理 (第4章 §2, folio 42)
+二つのモデルは PrI 以外すべて同一 (`same_frame`)。無差別原理 (第4章 §2, folio 42)
 の分割を h が与えないとき、a/h の値は公理から定まらない。 -/
 theorem underdetermined :
     ∃ v₁ v₂ : W → ℝ, Sys (wOps v₁) ∧ Sys (wOps v₂) ∧
@@ -489,7 +489,7 @@ theorem underdetermined :
   rw [a₀_interp, h₀_interp, a₀_interp, h₀_interp, M₁_value, M₂_value]
   norm_num
 
-/-- 系 (Lean 内部の言明): 公理群を満たす全ての正の重みの模型で a/h が同じ値 c を
+/-- 系 (Lean 内部の言明): 公理群を満たす全ての正の重みのモデルで a/h が同じ値 c を
 とる、という c は存在しない。 -/
 theorem not_determined :
     ¬ ∃ c : ℝ, ∀ v : W → ℝ, (∀ w, 0 < v w) → (wOps v).PrI a₀ h₀ = c := by
@@ -500,8 +500,8 @@ theorem not_determined :
   rw [M₂_value] at h2
   linarith
 
-/-- 補足: 開区間 (0, 1) のどの値 c も、ある正の重み (c, (1-c)/2, (1-c)/2) の模型で
-a/h の値として実現される (各模型は `wSys` により公理群を満たす)。 -/
+/-- 補足: 開区間 (0, 1) のどの値 c も、ある正の重み (c, (1-c)/2, (1-c)/2) のモデルで
+a/h の値として実現される (各モデルは `wSys` により公理群を満たす)。 -/
 theorem every_interior_value (c : ℝ) (hc0 : 0 < c) (hc1 : c < 1) :
     ∃ v : W → ℝ, (∀ w, 0 < v w) ∧ (wOps v).PrI a₀ h₀ = c := by
   refine ⟨fun w => if w = 0 then c else (1 - c) / 2, ?_, ?_⟩
@@ -548,7 +548,7 @@ end KeynesI_underdet
 #print axioms KeynesI_underdet.model_cons_iff_taut
 #print axioms KeynesI_underdet.wSys
 #print axioms KeynesI_underdet.model_ax_ii
--- 二つの模型と不定性
+-- 二つのモデルと不定性
 #print axioms KeynesI_underdet.same_frame
 #print axioms KeynesI_underdet.M₁_value
 #print axioms KeynesI_underdet.M₂_value

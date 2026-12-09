@@ -51,8 +51,8 @@
 #   ax_stirling_approx : 局所 de Moivre–Laplace 定理 (012 の一般の h)。p ∈ (0, 1) を固定し |h| ≤ C√m の範囲で
 #                        bterm / gauss → 1 (一様)。標準的な定理 (Feller, vol. I, ch. VII §2) であり、ここでは公理として置く。
 #   ax_normal_approx   : 積分形の de Moivre–Laplace 定理 (022・027・029)。|n − mp| < √(2mpq) γ の確率 → Θ(γ)。
-#   どちらも実解析の真な定理の言明で、Lean の中では証明していない (無矛盾性はその真理性による; 模型は置いていない)。
-#   ax_stirling_approx・ax_normal_approx は真な言明なので反例の模型は作れない。必要性は、公理を外すと参照が解決しない
+#   どちらも実解析の真な定理の言明で、Lean の中では証明していない (無矛盾性はその真理性による; モデルは置いていない)。
+#   ax_stirling_approx・ax_normal_approx は真な言明なので反例のモデルは作れない。必要性は、公理を外すと参照が解決しない
 #   こと (th_29_012・th_29_022・th_29_027・th_29_029_lim が通らなくなる) と、前提 p < 1 を外すと偽になる例
 #   (p = 1 なら左辺 0、Θ(γ) > 0; nec_ax_normal_approx_p1) で示す。
 #   Stirling の公式そのもの (011) は Mathlib の Stirling.factorial_isEquivalent_stirling の付け替え (借用) で、

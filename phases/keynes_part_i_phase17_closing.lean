@@ -36,7 +36,7 @@
 #   ch06-002  ≈  th_6_r002 (ℝ 値の PrI で三分律); Π では th_6_r002_pi_incomp (比較不能がありうる)
 #   ch06-012  定  th_6_r012_r013 (前提 h012)     ch06-013  定  th_6_r012_r013 (前提 h013)
 #   ch06-014  未 (境界) — th_6_r014_not_derivable と th_6_r014_consistent (公理から独立)
-#   ch06-009  未 (Keynes が却下) — 参考 th_6_r009_rule_fails (その規則は公理の模型で破れる)
+#   ch06-009  未 (Keynes が却下) — 参考 th_6_r009_rule_fails (その規則は公理のモデルで破れる)
 #
 # ## 予測: 全定理は Lean の標準の三公理 (propext, Classical.choice, Quot.sound) と、本ファイルの
 #   担体の宣言 (IProp・iand・PrI) のうち文に現れるものだけに依存する。Keynes の確率の公理
@@ -161,7 +161,7 @@ def Equiv : Prop := ∀ a b h,
 
 end WeightStructure
 
-/-! ### 2 世界の有限模型: 命題は Bool × Bool (世界 0・世界 1 で真か)、
+/-! ### 2 世界の有限モデル: 命題は Bool × Bool (世界 0・世界 1 で真か)、
 Pr(a/h) = |a ∩ h| / |h| (h が空なら 0)、V は二通り。 -/
 
 /-- 命題の連言・選言・否定 (世界ごと)。 -/
@@ -182,7 +182,7 @@ def decides2 (a h : Bool × Bool) : Bool :=
 /-- 重み V₁(a/h) = (h と両立しない世界の数) + [h が a を証明または反証する] (phase8dp の V₁ と同じ形)。 -/
 def V12 (a h : Bool × Bool) : ℝ := (2 - cnt h) + (if decides2 a h then 1 else 0)
 
-/-- 模型: 重みが V₁ のもの。 -/
+/-- モデル: 重みが V₁ のもの。 -/
 def model1 : WeightStructure (Bool × Bool) where
   and_ := and2
   or_ := or2
@@ -190,7 +190,7 @@ def model1 : WeightStructure (Bool × Bool) where
   Pr := pr2
   V := V12
 
-/-- 模型: 重みが恒等的に 0 のもの。 -/
+/-- モデル: 重みが恒等的に 0 のもの。 -/
 def model0 : WeightStructure (Bool × Bool) where
   and_ := and2
   or_ := or2
@@ -227,7 +227,7 @@ theorem model0_Compl : model0.Compl := fun _ _ => rfl
 theorem model0_Equiv : model0.Equiv := fun _ _ _ _ _ => rfl
 
 /-- **ch06-014 は重みの公理から出ない**: 第二段の公理 (KeynesPr) と重みの公理 (Mono・Compl・
-Equiv) を満たす模型 (V ≡ 0) で、ab/h = 0 (ch06-012) と a/h > 0 (ch06-013) が成り立つのに
+Equiv) を満たすモデル (V ≡ 0) で、ab/h = 0 (ch06-012) と a/h > 0 (ch06-013) が成り立つのに
 V(ab/h) > V(a/h) は成り立たない。a = 世界 0 だけで真、b = 世界 1 だけで真、h = 両方で真。 -/
 theorem th_6_r014_not_derivable :
     ∃ S : WeightStructure (Bool × Bool), S.KeynesPr ∧ S.Mono ∧ S.Compl ∧ S.Equiv ∧
@@ -238,7 +238,7 @@ theorem th_6_r014_not_derivable :
   · norm_num [model0, pr2, cnt, and2]
   · simp [model0]
 
-/-- **ch06-014 は重みの公理で反証されない**: 同じ公理を満たす別の模型 (V = V₁: h と両立しない
+/-- **ch06-014 は重みの公理で反証されない**: 同じ公理を満たす別のモデル (V = V₁: h と両立しない
 世界の数 + h が結論を証明または反証すれば 1) では、同じ a, b, h で V(ab/h) = 1 > 0 = V(a/h)。
 th_6_r014_not_derivable と合わせ、ch06-014 は重みの公理から独立 (V と「反証に近い」を結ぶ
 公理を外から足さなければ定理にならない)。 -/
@@ -252,7 +252,7 @@ theorem th_6_r014_consistent :
   · norm_num [model1, V12, cnt, decides2, and2]
 
 /-- **ch06-009 (Keynes が却下) の参考**: 「V(ab/h) < V(a/h)」を規則 (すべての a, b, h で) と
-すると、重みの公理の模型 model1 で破れる (a = 世界 0 だけ、b = 世界 1 だけ、h = 両方)。
+すると、重みの公理のモデル model1 で破れる (a = 世界 0 だけ、b = 世界 1 だけ、h = 両方)。
 Keynes の「But this is invalid」に当たる。 -/
 theorem th_6_r009_rule_fails :
     ∃ S : WeightStructure (Bool × Bool), S.KeynesPr ∧ S.Mono ∧ S.Compl ∧ S.Equiv ∧

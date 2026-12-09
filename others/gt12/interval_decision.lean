@@ -19,10 +19,10 @@ others/boole/compare_keynes_56 (B46・B47) の定理に載せる。
   u := e/h。L := max(c₁p₁, c₂p₂)、U := min(c₁p₁ + c₂p₂, 1 − c₁(1 − p₁), 1 − c₂(1 − p₂))
   ((56.1) の区間、th_17_56_1_i の結論の形と同じ並び)。
   投資の規準: 必要確率 k (供給価格 ÷ 見込み収益)。Invest u k := k ≤ u。
-  模型の側では data を DataS、公理 13 本を Boole.SysK (compare_keynes_56) で書く。
+  モデルの側では data を DataS、公理 13 本を Boole.SysK (compare_keynes_56) で書く。
 
 ## 定理名と依頼の項目の対応 (依存公理の欄: K = KeynesI の公理と Lean 標準の公理のみ、
-## 模 = Lean 標準の公理のみ (模型・算術)、B = Boole.ax_* を含む)
+## 模 = Lean 標準の公理のみ (モデル・算術)、B = Boole.ax_* を含む)
   | 項目 | 定理 | 依存 |
   |---|---|---|
   | 1 内側 | interval_i, invest_of_le_L, not_invest_of_U_lt, L_le_U_of_data | K |
@@ -42,24 +42,24 @@ others/boole/compare_keynes_56 (B46・B47) の定理に載せる。
 
 ## 読み
   1 内側: k ⩽ L なら公理と data から Invest、U < k なら ¬Invest (KeynesI の定理なので、
-    公理 13 本と data を満たすどの模型でも成り立つ)。
-  2 沈黙: L < k ⩽ U では、公理 13 本と data を満たす模型が Invest と ¬Invest の両方を与える
-    (c = p = 1/2 で u = 1/4 = L の模型と u = 1/2 = U の模型; B47 undetermined)。
+    公理 13 本と data を満たすどのモデルでも成り立つ)。
+  2 沈黙: L < k ⩽ U では、公理 13 本と data を満たすモデルが Invest と ¬Invest の両方を与える
+    (c = p = 1/2 で u = 1/4 = L のモデルと u = 1/2 = U のモデル; B47 undetermined)。
   3 慣行: data に足すと u を一意に定める前提。三つの実例 (Boole の理想的条件、排反、独立 + 値)
-    は、どれも無矛盾 (模型あり) で、公理と data からは出ず (偽の模型あり)、同じ data
+    は、どれも無矛盾 (モデルあり) で、公理と data からは出ず (偽のモデルあり)、同じ data
     c = p = 1/2 に u = (3 − √2)/4, 1/2, 1/4 という違う値を与える。k = 3/8 では排反と Boole の
     慣行で Invest、独立 (w = 1) の慣行で ¬Invest。
   4 血気: u_ζ := L + ζ(U − L)。data を固定したまま ζ だけで決定が反転し、ζ は data と公理からは
-    定まらない (u = L の模型は ζ = 0、u = U の模型は ζ = 1)。上の三つの慣行は ζ の特定の値
+    定まらない (u = L のモデルは ζ = 0、u = U のモデルは ζ = 1)。上の三つの慣行は ζ の特定の値
     (c = p = 1/2 で Boole 2 − √2、排反 1、独立 0) に当たる。
 
 ## 未達・限界
-  区間の両端の実現 (u = L の模型と u = U の模型) は、本ファイルでは c = p = 1/2 の data でだけ示した。
+  区間の両端の実現 (u = L のモデルと u = U のモデル) は、本ファイルでは c = p = 1/2 の data でだけ示した。
   0 < c₁、0 < c₂ の範囲では、tp15x17/limits_55_sharp.lean (B69) で両端の実現を示した
   (lower_end_realized、upper_end_realized。上端の読みは同ファイルの注記を見よ)。c₁ = 0 または c₂ = 0 の
-  場合は未達。Boole の慣行の無矛盾性の模型は
-  B47 boole_model (data 1/3, 1/3, 1, 1) で、c = p = 1/2 の data で理想的条件を満たす模型は
-  置いていない (根 (3 − √2)/4 が無理数なので有理の重みの有限模型には無い)。
+  場合は未達。Boole の慣行の無矛盾性のモデルは
+  B47 boole_model (data 1/3, 1/3, 1, 1) で、c = p = 1/2 の data で理想的条件を満たすモデルは
+  置いていない (根 (3 − √2)/4 が無理数なので有理の重みの有限モデルには無い)。
   Boole の慣行の一意性は U < 1 の範囲 (Boole.solution_unique の u < 1 から)。
 
 ## 実行方法
@@ -97,7 +97,7 @@ noncomputable def U (c₁ c₂ p₁ p₂ : ℝ) : ℝ :=
 /-- 投資の規準: 必要確率 k (供給価格 ÷ 見込み収益) に対し、u が k 以上なら投資する。 -/
 def Invest (u k : ℝ) : Prop := k ≤ u
 
-/-- (56) の data (模型の側): 場 S の上で DataI と同じ 6 条件。 -/
+/-- (56) の data (モデルの側): 場 S の上で DataI と同じ 6 条件。 -/
 def DataS (S : Ops) (a₁ a₂ e h : S.P) (c₁ c₂ p₁ p₂ : ℝ) : Prop :=
   S.cons h ∧ S.pr a₁ h = c₁ ∧ S.pr a₂ h = c₂ ∧ S.pr e (S.and_ a₁ h) = p₁
     ∧ S.pr e (S.and_ a₂ h) = p₂ ∧ S.pr e (S.and_ (S.and_ (S.not_ a₁) (S.not_ a₂)) h) = 0
@@ -126,9 +126,9 @@ theorem not_invest_of_U_lt {a₁ a₂ e h : IProp} {c₁ c₂ p₁ p₂ k : ℝ}
 
 /-! ## § 3 沈黙 (論理は決めない): 項目 2
 
-B47 の模型 MU (4 世界、一様な重み; 公理 13 本を満たす sysK_MU) の中の二つの組:
-模型 1 (排反) a₁ = {0, 1}, a₂ = {2, 3}, e = {0, 2} で u = 1/2、
-模型 2 (独立) a₁ = {0, 1}, a₂ = {0, 2}, e = {0} で u = 1/4。data はどちらも c = p = 1/2。 -/
+B47 のモデル MU (4 世界、一様な重み; 公理 13 本を満たす sysK_MU) の中の二つの組:
+モデル 1 (排反) a₁ = {0, 1}, a₂ = {2, 3}, e = {0, 2} で u = 1/2、
+モデル 2 (独立) a₁ = {0, 1}, a₂ = {0, 2}, e = {0} で u = 1/4。data はどちらも c = p = 1/2。 -/
 
 /-- c = p = 1/2 で L = 1/4。 -/
 theorem half_L : L (1/2) (1/2) (1/2) (1/2) = 1/4 := by
@@ -138,22 +138,22 @@ theorem half_L : L (1/2) (1/2) (1/2) (1/2) = 1/4 := by
 theorem half_U : U (1/2) (1/2) (1/2) (1/2) = 1/2 := by
   unfold U; norm_num
 
-/-- 模型 1 (排反) は c = p = 1/2 の data を満たす。 -/
+/-- モデル 1 (排反) は c = p = 1/2 の data を満たす。 -/
 theorem data_m1 : DataS Boole.MU a₁ₘ a₂ₘ eₘ mtrue (1/2) (1/2) (1/2) (1/2) :=
   ⟨model_cons_tru, Boole.ex_c₁, Boole.ex_c₂, Boole.ex_p₁, Boole.ex_p₂, Boole.ex_exh⟩
 
-/-- 模型 2 (独立) は c = p = 1/2 の data を満たす。 -/
+/-- モデル 2 (独立) は c = p = 1/2 の data を満たす。 -/
 theorem data_m2 : DataS Boole.MU a₁ₘ Boole.a₂ᵢ Boole.eᵢ mtrue (1/2) (1/2) (1/2) (1/2) :=
   ⟨model_cons_tru, Boole.in_c₁, Boole.in_c₂, Boole.in_p₁, Boole.in_p₂, Boole.in_exh⟩
 
-/-- 模型 1 の u = 1/2。 -/
+/-- モデル 1 の u = 1/2。 -/
 theorem u_m1 : Boole.MU.pr eₘ mtrue = 1/2 := Boole.ex_u
 
-/-- 模型 2 の u = 1/4。 -/
+/-- モデル 2 の u = 1/4。 -/
 theorem u_m2 : Boole.MU.pr Boole.eᵢ mtrue = 1/4 := Boole.in_u
 
-/-- **区間の両端が実現する**: 公理 13 本を満たす模型 MU で、c = p = 1/2 の data の下に
-u = L (模型 2) と u = U (模型 1) がある。 -/
+/-- **区間の両端が実現する**: 公理 13 本を満たすモデル MU で、c = p = 1/2 の data の下に
+u = L (モデル 2) と u = U (モデル 1) がある。 -/
 theorem endpoints_realized :
     Boole.SysK Boole.MU
     ∧ DataS Boole.MU a₁ₘ Boole.a₂ᵢ Boole.eᵢ mtrue (1/2) (1/2) (1/2) (1/2)
@@ -164,8 +164,8 @@ theorem endpoints_realized :
   · rw [u_m2, half_L]
   · rw [u_m1, half_U]
 
-/-- **沈黙 (c = p = 1/2)**: L < k ⩽ U のどの k でも、公理 13 本と data を満たす模型 1 で Invest、
-模型 2 で ¬Invest。 -/
+/-- **沈黙 (c = p = 1/2)**: L < k ⩽ U のどの k でも、公理 13 本と data を満たすモデル 1 で Invest、
+モデル 2 で ¬Invest。 -/
 theorem silence_half (k : ℝ) (hL : L (1/2) (1/2) (1/2) (1/2) < k)
     (hU : k ≤ U (1/2) (1/2) (1/2) (1/2)) :
     Invest (Boole.MU.pr eₘ mtrue) k ∧ ¬ Invest (Boole.MU.pr Boole.eᵢ mtrue) k := by
@@ -175,7 +175,7 @@ theorem silence_half (k : ℝ) (hL : L (1/2) (1/2) (1/2) (1/2) < k)
   rw [u_m1, u_m2]
   exact ⟨hU, not_le.mpr hL⟩
 
-/-- **沈黙**: L < k ⩽ U となる data と k があり、公理 13 本と data を満たす模型が二つあって、
+/-- **沈黙**: L < k ⩽ U となる data と k があり、公理 13 本と data を満たすモデルが二つあって、
 一方で Invest、他方で ¬Invest (c = p = 1/2, k = 3/8)。 -/
 theorem silence :
     ∃ c₁ c₂ p₁ p₂ k : ℝ, L c₁ c₂ p₁ p₂ < k ∧ k ≤ U c₁ c₂ p₁ p₂
@@ -253,11 +253,11 @@ theorem conv_boole_data :
   exact Boole.solution_unique _ _ _ _ _ _ (m₁_nonneg hd) Boole.solution_data hv
     (lt_of_le_of_lt (interval_i hd).2 hD) hv1
 
-/-- 場 S の上の data の Boole の解 (模型の側の値)。 -/
+/-- 場 S の上の data の Boole の解 (モデルの側の値)。 -/
 def SolS (S : Ops) (a₁ a₂ e h : S.P) : Prop :=
   Boole.solution (S.pr a₁ h) (S.pr a₂ h) (S.pr e (S.and_ a₁ h)) (S.pr e (S.and_ a₂ h)) (S.pr e h)
 
-/-- **慣行 (a) (ii) 無矛盾**: 公理 13 本を満たす模型 MB (B47 boole_model) で、data
+/-- **慣行 (a) (ii) 無矛盾**: 公理 13 本を満たすモデル MB (B47 boole_model) で、data
 (1/3, 1/3, 1, 1) と理想的条件が成り立ち、u = 5/9 は Boole の解。 -/
 theorem conv_boole_consistent :
     Boole.SysK Boole.MB
@@ -268,7 +268,7 @@ theorem conv_boole_consistent :
   exact ⟨h1, ⟨model_cons_tru, Boole.bm_c₁, Boole.bm_c₂, Boole.bm_p₁, Boole.bm_p₂, h3⟩, h2,
     Boole.bm_u, h4⟩
 
-/-- **慣行 (a) (iii) 公理と data からは出ない**: 公理 13 本を満たす模型 MU の模型 1 で、data
+/-- **慣行 (a) (iii) 公理と data からは出ない**: 公理 13 本を満たすモデル MU のモデル 1 で、data
 (c = p = 1/2) が成り立つのに理想的条件は偽 (B47 boole_needs_premiss)。 -/
 theorem conv_boole_not_forced :
     Boole.SysK Boole.MU ∧ DataS Boole.MU a₁ₘ a₂ₘ eₘ mtrue (1/2) (1/2) (1/2) (1/2)
@@ -298,13 +298,13 @@ theorem conv_excl : Convention (fun _ _ _ _ => True) CExcl := by
   intro a₁ a₂ e h a₁' a₂' e' h' c₁ c₂ p₁ p₂ _ hd hd' hc hc'
   rw [conv_excl_value hd hc, conv_excl_value hd' hc']
 
-/-- 模型 1 で ea₁a₂/h = 0。 -/
+/-- モデル 1 で ea₁a₂/h = 0。 -/
 theorem excl_m1 : Boole.MU.pr (Boole.MU.and_ eₘ (Boole.MU.and_ a₁ₘ a₂ₘ)) mtrue = 0 := by
   change prw (fun _ => Boole.ωU) (mand eₘ (mand a₁ₘ a₂ₘ)) mtrue = 0
   rw [Boole.prwU _ _ (by decide), show (mand eₘ (mand a₁ₘ a₂ₘ) ∩ mtrue).card = 0 by decide]
   norm_num
 
-/-- 模型 2 で ea₁a₂/h = 1/4。 -/
+/-- モデル 2 で ea₁a₂/h = 1/4。 -/
 theorem excl_m2 :
     Boole.MU.pr (Boole.MU.and_ Boole.eᵢ (Boole.MU.and_ a₁ₘ Boole.a₂ᵢ)) mtrue = 1/4 := by
   change prw (fun _ => Boole.ωU) (mand Boole.eᵢ (mand a₁ₘ Boole.a₂ᵢ)) mtrue = 1/4
@@ -312,14 +312,14 @@ theorem excl_m2 :
     show (mtrue : M).card = 4 by decide]
   norm_num
 
-/-- **慣行 (b) (ii) 無矛盾**: 模型 1 は公理 13 本・data (c = p = 1/2)・排反を満たし、u = 1/2。 -/
+/-- **慣行 (b) (ii) 無矛盾**: モデル 1 は公理 13 本・data (c = p = 1/2)・排反を満たし、u = 1/2。 -/
 theorem conv_excl_consistent :
     Boole.SysK Boole.MU ∧ DataS Boole.MU a₁ₘ a₂ₘ eₘ mtrue (1/2) (1/2) (1/2) (1/2)
     ∧ Boole.MU.pr (Boole.MU.and_ eₘ (Boole.MU.and_ a₁ₘ a₂ₘ)) mtrue = 0
     ∧ Boole.MU.pr eₘ mtrue = 1/2 :=
   ⟨Boole.sysK_MU, data_m1, excl_m1, u_m1⟩
 
-/-- **慣行 (b) (iii) 公理と data からは出ない**: 模型 2 は公理 13 本と data (c = p = 1/2) を
+/-- **慣行 (b) (iii) 公理と data からは出ない**: モデル 2 は公理 13 本と data (c = p = 1/2) を
 満たすが ea₁a₂/h = 1/4 ≠ 0。 -/
 theorem conv_excl_not_forced :
     Boole.SysK Boole.MU ∧ DataS Boole.MU a₁ₘ Boole.a₂ᵢ Boole.eᵢ mtrue (1/2) (1/2) (1/2) (1/2)
@@ -345,7 +345,7 @@ theorem conv_indep (w : ℝ) : Convention (fun _ _ _ _ => True) (CIndep w) := by
   intro a₁ a₂ e h a₁' a₂' e' h' c₁ c₂ p₁ p₂ _ hd hd' hc hc'
   rw [conv_indep_value hd hc, conv_indep_value hd' hc']
 
-/-- 模型 2 で e/a₁a₂h = 1。 -/
+/-- モデル 2 で e/a₁a₂h = 1。 -/
 theorem indep_val_m2 :
     Boole.MU.pr Boole.eᵢ (Boole.MU.and_ (Boole.MU.and_ a₁ₘ Boole.a₂ᵢ) mtrue) = 1 := by
   change prw (fun _ => Boole.ωU) Boole.eᵢ (mand (mand a₁ₘ Boole.a₂ᵢ) mtrue) = 1
@@ -353,14 +353,14 @@ theorem indep_val_m2 :
     show (mand (mand a₁ₘ Boole.a₂ᵢ) mtrue).card = 1 by decide]
   norm_num
 
-/-- 模型 1 で a₁/a₂h = 0 ≠ 1/2 = a₁/h (原因は独立でない)。 -/
+/-- モデル 1 で a₁/a₂h = 0 ≠ 1/2 = a₁/h (原因は独立でない)。 -/
 theorem not_indep_m1 :
     Boole.MU.pr a₁ₘ (Boole.MU.and_ a₂ₘ mtrue) ≠ Boole.MU.pr a₁ₘ mtrue := by
   change prw (fun _ => Boole.ωU) a₁ₘ (mand a₂ₘ mtrue) ≠ prw (fun _ => Boole.ωU) a₁ₘ mtrue
   rw [Boole.ex_c₁, Boole.prwU _ _ (by decide), show (a₁ₘ ∩ mand a₂ₘ mtrue).card = 0 by decide]
   norm_num
 
-/-- **慣行 (c) (ii) 無矛盾**: 模型 2 は公理 13 本・data (c = p = 1/2)・独立・e/a₁a₂h = 1 を
+/-- **慣行 (c) (ii) 無矛盾**: モデル 2 は公理 13 本・data (c = p = 1/2)・独立・e/a₁a₂h = 1 を
 満たし、u = 1/4。 -/
 theorem conv_indep_consistent :
     Boole.SysK Boole.MU ∧ DataS Boole.MU a₁ₘ Boole.a₂ᵢ Boole.eᵢ mtrue (1/2) (1/2) (1/2) (1/2)
@@ -369,7 +369,7 @@ theorem conv_indep_consistent :
     ∧ Boole.MU.pr Boole.eᵢ mtrue = 1/4 :=
   ⟨Boole.sysK_MU, data_m2, Boole.in_indep, indep_val_m2, u_m2⟩
 
-/-- **慣行 (c) (iii) 公理と data からは出ない**: 模型 1 は公理 13 本と data (c = p = 1/2) を
+/-- **慣行 (c) (iii) 公理と data からは出ない**: モデル 1 は公理 13 本と data (c = p = 1/2) を
 満たすが、原因の独立が偽。 -/
 theorem conv_indep_not_forced :
     Boole.SysK Boole.MU ∧ DataS Boole.MU a₁ₘ a₂ₘ eₘ mtrue (1/2) (1/2) (1/2) (1/2)
@@ -520,7 +520,7 @@ theorem zeta_unique {c₁ c₂ p₁ p₂ u : ℝ} (hLU : L c₁ c₂ p₁ p₂ <
   constructor <;> intro H <;> linarith
 
 /-- **4 (iv) ζ は data と公理から定まらない**: 公理 13 本と同じ data (c = p = 1/2) を満たす二つの
-模型で、u = 1/4 の模型 2 は ζ = 0 にだけ、u = 1/2 の模型 1 は ζ = 1 にだけ対応する。 -/
+モデルで、u = 1/4 のモデル 2 は ζ = 0 にだけ、u = 1/2 のモデル 1 は ζ = 1 にだけ対応する。 -/
 theorem zeta_not_determined :
     Boole.SysK Boole.MU
     ∧ DataS Boole.MU a₁ₘ Boole.a₂ᵢ Boole.eᵢ mtrue (1/2) (1/2) (1/2) (1/2)
@@ -598,7 +598,7 @@ run_cmd liftCoreM do
       throwError "{n} が Boole の公理に依存している"
     unless ← GT12.usesPrefix `KeynesI n do
       throwError "{n} が KeynesI の公理に依存していない (K 欄の想定と違う)"
-  -- 模: Lean 標準の公理のみ (模型・算術)
+  -- 模: Lean 標準の公理のみ (モデル・算術)
   for n in [``GT12.half_L, ``GT12.half_U, ``GT12.data_m1, ``GT12.data_m2, ``GT12.u_m1,
       ``GT12.u_m2, ``GT12.endpoints_realized, ``GT12.silence_half, ``GT12.silence,
       ``GT12.conv_boole_consistent, ``GT12.conv_boole_not_forced, ``GT12.excl_m1,

@@ -60,7 +60,7 @@
 # ## 外部公理 (Mathlib にないもの)
 #   ax_normal_approx : 積分形の de Moivre–Laplace 定理 (phase14b の同名の公理の再掲、文も同じ)。
 #     p ∈ (0, 1)、γ > 0 なら |n − mp| < √(2mpq) γ の確率は m → ∞ で Θ(γ) に近づく。
-#     真な定理の言明なので反例の模型は作れない。必要性は、公理を外すと th_30_007 が通らない
+#     真な定理の言明なので反例のモデルは作れない。必要性は、公理を外すと th_30_007 が通らない
 #     (Unknown identifier `ax_normal_approx`) ことで確かめた (B44)。
 #   Beta 積分 ∫_0^1 x^m (1 − x)^n dx = Γ(m + 1)Γ(n + 1)/Γ(m + n + 2) は Mathlib の
 #   Complex.betaIntegral_eq_Gamma_mul_div から証明した (beta_nat、外部公理に依らない)。

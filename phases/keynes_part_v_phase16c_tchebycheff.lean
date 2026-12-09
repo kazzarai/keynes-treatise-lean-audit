@@ -79,9 +79,9 @@
 #   ax_gen_succ      : §11 の一般の問題の前提 GenSucc を data の上で名付けた公理 (0 < r < s)。086 (外) が依る
 #                      (th_29_086_data)。GenSucc を定理の仮定に取った形 th_29_086 は補助で、第 II 部の公理だけで閉じる。
 #                      第 II 部の公理群からは導けない: GenSucc の x = y の場合は phase16b の SuccRule の形 (gensucc_succ) で、
-#                      phase16b の nec_succession_model が第 II 部の公理の文 13 本を満たす可算模型でその形を偽にする
+#                      phase16b の nec_succession_model が第 II 部の公理の文 13 本を満たす可算モデルでその形を偽にする
 #                      (phase は互いに import しないので参照のみ)。相対無矛盾性: 自明な代入 (r = s、a_λ := ⊤、h := ⊤) で
-#                      GenSucc は第 II 部の公理だけから満たされる (rel_cons_gensucc_trivial)。0 < r < s の場合の模型
+#                      GenSucc は第 II 部の公理だけから満たされる (rel_cons_gensucc_trivial)。0 < r < s の場合のモデル
 #                      (phase16b の MS の拡張) は作っていない (未検査)。
 #
 # ## 第 29 章の外部公理一覧 (phase14a・phase14b・phase16b・本ファイル; 名前・意味・依存する行)
@@ -529,7 +529,7 @@ theorem x_diag (a : ℕ → IProp) : ∀ k, x a k k = y a k
   | k + 1 => by rw [x, if_pos rfl, x_diag a k, y]
 
 /-- GenSucc の x = y の場合は phase16b の SuccRule の形: 最初の k 回すべてに起これば k + 1 回目の確率は (r + k)/(s + k)。
-phase16b の nec_succession_model は、第 II 部の公理の文 13 本を満たす可算模型 MS で、整合な h と r = 1、s = 2 について
+phase16b の nec_succession_model は、第 II 部の公理の文 13 本を満たす可算モデル MS で、整合な h と r = 1、s = 2 について
 この形を偽にする。よって GenSucc (ax_gen_succ) は第 II 部の公理群からは導けない (phase は互いに import しないので参照のみ)。 -/
 theorem gensucc_succ (a : ℕ → IProp) (h : IProp) (r s : ℝ) (hR : GenSucc a h r s) (k : ℕ)
     (hc : Cons (iand (y a k) h)) : PrI (a (k + 1)) (iand (y a k) h) = (r + k) / (s + k) := by
@@ -1420,7 +1420,7 @@ theorem th_29_094_gamma : (29998 / 10000 : ℝ) < 23226 / √(2 * czV) ∧ 23226
     nlinarith
 
 /-- ch29-094 (外部公理依存): ax_normal_approx の当てはめ (p = n/s、γ = 3) のみ。二項分布で |k − mp| < √(2mpq) · 3 と
-なる確率は m → ∞ で Θ(3)。Czuber の問題 (m′ を与えたときの n′ の中心 nm′/m と限界) は模型化していない。γ = 3 の読みは
+なる確率は m → ∞ で Θ(3)。Czuber の問題 (m′ を与えたときの n′ の中心 nm′/m と限界) はモデル化していない。γ = 3 の読みは
 th_29_094_gamma (推定の分散による数値評価)、Θ(3) = ·9999779 は表の値で検算していない。 -/
 theorem th_29_094 :
     Tendsto (fun m : ℕ => probWithin m (nB / (mB + nB)) (√(2 * mpq m (nB / (mB + nB))) * 3)) atTop

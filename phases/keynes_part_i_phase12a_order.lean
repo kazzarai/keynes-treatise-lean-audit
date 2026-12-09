@@ -459,7 +459,7 @@ theorem th_3_ivb_add_ge (P Q S : Deg) (h : padd P Q = some S) : P ≤ S := by
   · exact (ax_ivb_add_eq P Q S h hQ).symm ▸ le_rfl
   · exact (ax_ivb_add_gt P Q S h hQ).le
 
-/-! ## 公理の一覧 (構造体) と模型 -/
+/-! ## 公理の一覧 (構造体) とモデル -/
 
 /-- 段 2・段 3 の形式化の解釈: 命題集合 Γ、確率集合 D と、その上の O, I, a/h,
     数値経路、加法・乗法。 -/
@@ -593,7 +593,7 @@ def mul9 : D9 → D9 → Option D9
 end D9
 
 open D9 in
-/-- folio 39 の図の模型 (命題集合も 9 点、a/h = a)。 -/
+/-- folio 39 の図のモデル (命題集合も 9 点、a/h = a)。 -/
 def diagram : OrderSeries D9 D9 :=
   ⟨O, I, fun a _ => a, {0, 1 / 2, 1}, num9, add9, mul9⟩
 
@@ -820,7 +820,7 @@ end KeynesOrderIII
 -- 段 3
 #print axioms KeynesOrderIII.th_3_ivc_add_partial
 #print axioms KeynesOrderIII.th_3_ivb_add_ge
--- 公理の一覧と模型
+-- 公理の一覧とモデル
 #print axioms KeynesOrderIII.axiomatic_full
 #print axioms KeynesOrderIII.diagram_core
 #print axioms KeynesOrderIII.diagram_incompArg
