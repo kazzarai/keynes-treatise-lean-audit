@@ -2,7 +2,7 @@
 # others/tp15x17/limits_55_sharp.lean — 第15章 (55) の限界は、これ以上狭められない
 
 **比較用。docs/全数台帳 に対応する行は無く、判定数 (check_all の [3]) にも数えない。**
-**ここに置くのは Keynes の式ではなく、報告者が足した定理である (B69)。** Keynes は (55)
+**ここに置くのは Keynes の式ではなく、報告者が足した定理である (B69; § 8 は B74)。** Keynes は (55)
 (folio 163) で c の「Upper limits」「Lower limits」を出して終わり、その限界のなかのどの値も
 実際に起こりうるか (限界がこれ以上狭められないか) は書いていない。(56.1) (folio 188–189) でも
 同じである。本ファイルはそれを定理にする。
@@ -107,7 +107,8 @@
   ちょうど限られる (realized_cons_iff: 構造の上の同値)。つまり上限のうち 1 − c_r(1 − p_r) の形の
   二つは、「原因が二つとも無い」ことが整合でない構造でだけ達せられる。下限 c_r p_r と上限
   c₁p₁ + c₂p₂ は、その値が 1 − c₁(1 − p₁) と 1 − c₂(1 − p₂) のどちらよりも小さいかぎり、
-  ā₁ā₂h が整合な構造でも達せられる。
+  ā₁ā₂h が整合な構造でも達せられる (§ 8、B74 で定理にした: 下限は lower_end_realized_cons・
+  lower_cons_iff、和の上限は sum_end_realized_cons・sum_cons_iff、上端のまとめは upper_end_cons_iff)。
 
 ## 上端の読み (暫定の裁定 2026-12-06)
   ā₁ā₂h が整合でない構造 (与件 e/ā₁ā₂h = 0 を約定の 0 で満たす構造) は「起こる」に数えない (定義 VI
@@ -130,6 +131,11 @@
   | B6 二つの担体を合わせた形 | conds_of_dataI, data_then_conds_then_model | KeynesI 担体の与件 ⇒ Boole.Data ∧ TwoConds (GT12.L_le_U_of_data) ⇒ 構造がある | K |
   | B7 両端 | lower_end_realized, upper_end_realized | u = L の構造と u = U の構造 | 標 |
   | B8 数値例 | half_endpoints_realized, half_agrees_with_gt12 | c = p = 1/2 で 1/4 と 1/2 (GT12.endpoints_realized と同じ値) | 標 |
+  | B74 下限 | lower_end_realized_cons, lower_cons_iff, cons_model_exists_iff, lowerStrict_iff, lt_iff_pos_lowerStrict, pos_of_data_lt, lowerStrict_of_cons_lower | 与件が範囲内で L < U ならば、ā₁ā₂h が整合で e/h = L の構造がある。必要十分は L < 1 − c₁(1 − p₁)、L < 1 − c₂(1 − p₂)。ā₁ā₂h が整合な構造が一つでもあれば下限は届く | 標 |
+  | B74 L = U のとき | lower_cons_iff_of_eq, p_zero_of_eq_of_sumStrict, lower_eq_upper_reached_example, lower_eq_upper_not_reached_example | 届く ⇔ 一点の値が和で決まり、ほかの二つより狭義に小さい (このとき p₁ = 0 または p₂ = 0)。届く例と届かない例 | 標 |
+  | B74 和の上限 | sum_end_realized_cons, sum_cons_iff, sumStrict_iff, sum_tie_first_example, sum_tie_second_example | c₁p₁ + c₂p₂ がほかの二つより狭義に小さければ、ā₁ā₂h が整合で e/h = c₁p₁ + c₂p₂ の構造がある。片方が等号なら無い | 標 |
+  | B74 上端のまとめ | upper_end_cons_iff, upper_cons_iff, upper_strict_iff, U_eq_sum_of_sumStrict, sumStrict_of_cons_upper, cause_cons_iff_pos | ā₁ā₂h が整合な構造で e/h = U ⇔ U が和で決まり、ほかの二つより狭義に小さい。a_r h が整合 ⇔ 0 < c_r | 標 |
+  | B74 数値例 | quarter_ends_realized_cons, quarter_lower_model, quarter_upper_model | c₁ = c₂ = 1/4、p₁ = p₂ = 1/2 で 1/8 と 1/4 (重みは (1/8, 1/8, 0, 0, 0, 0, 3/4) と (0, 0, 1/8, 1/8, 1/8, 1/8, 1/2)) | 標 |
   末尾の run_cmd が上の依存の区別を検査し、外れればコンパイルが落ちる。
 
 ## 実行方法
@@ -1245,9 +1251,456 @@ theorem data_then_conds_then_model {c₁ c₂ p₁ p₂ : ℝ} (hc₁ : 0 < c₁
         → ∃ (S : Ops) (a₁ a₂ e h : S.P), Boole.SysK S ∧ GT12.DataS S a₁ a₂ e h c₁ c₂ p₁ p₂) :=
   ⟨fun ⟨_, _, _, _, hd⟩ => conds_of_dataI hd, (model_exists_iff hc₁ hc₂).mpr⟩
 
+/-! ## § 8 下限と「和の上限」は、ā₁ā₂h が整合な構造でも届く (B74)
+
+§ 5 の realized_cons_iff は、ā₁ā₂h が整合な構造で起こる u を u < 1 − c₁(1 − p₁)、
+u < 1 − c₂(1 − p₂) で特徴づけた。ここではそれを区間 (56.1) の両端に当てはめる。上限のうち
+1 − c_r(1 − p_r) の形の二つは ā₁ā₂h が整合な構造では届かない (strict_of_cons_absent)。下限
+L = max(c₁p₁, c₂p₂) と上限の候補 c₁p₁ + c₂p₂ には、この制限は生じない。新しい構造は作らず、
+§ 4 の七つの世界のモデルと § 5 の同値だけを使う。
+
+  | 項目 | 定理 | 仮定 | 仮定が要る理由 |
+  |---|---|---|---|
+  | 1 下限 | lower_end_realized_cons | 与件が範囲内、L < U | L < U を L ⩽ U に緩めると偽 (lower_eq_upper_not_reached_example: c₁ = c₂ = 1/2, p₁ = 0, p₂ = 1 で L = U = 1/2)。0 < c₁、0 < c₂ は範囲と L < U から出るので置かない (pos_of_data_lt) |
+  | 1 下限 (必要十分) | lower_cons_iff | 0 < c₁、0 < c₂ | 届く ⇔ 与件が範囲内で L < 1 − c₁(1 − p₁)、L < 1 − c₂(1 − p₂) (`LowerStrict`; lowerStrict_iff で c₁ < 1、c₂ < 1 と `TwoConds` の狭義形)。L < U ⇔ 0 < p₁、0 < p₂、`LowerStrict` (lt_iff_pos_lowerStrict) なので、L < U は十分だが必要ではない |
+  | 1 L = U のとき | lower_cons_iff_of_eq, p_zero_of_eq_of_sumStrict | 0 < c₁、0 < c₂、L = U | 届く ⇔ 与件が範囲内で `SumStrict`。このとき p₁ = 0 または p₂ = 0 (L が和に等しい)。届く例 lower_eq_upper_reached_example、届かない例 lower_eq_upper_not_reached_example |
+  | 2 和の上限 | sum_end_realized_cons, sum_cons_iff | 0 < c₁、0 < c₂、与件が範囲内、`SumStrict` | `SumStrict` の二つの狭義の不等式は必要十分 (sum_cons_iff)。片方が等号になると偽 (sum_tie_first_example・sum_tie_second_example; そこでは L < U は成り立つ)。L < U は要らない |
+  | 3 まとめ | upper_end_cons_iff, upper_cons_iff | 0 < c₁、0 < c₂ (、与件が範囲内) | ā₁ā₂h が整合な構造で e/h = U ⇔ `SumStrict` (このとき U = c₁p₁ + c₂p₂; U_eq_sum_of_sumStrict) |
+  | 4 数値例 | quarter_ends_realized_cons, quarter_lower_model, quarter_upper_model | c₁ = c₂ = 1/4、p₁ = p₂ = 1/2 | L = 1/8、和 = U = 1/4、ほかの二つ = 7/8 |
+  c の符号を問わない向き (どの構造でも): ā₁ā₂h が整合で e/h = L ならば `LowerStrict`
+  (lowerStrict_of_cons_lower)、e/h = U ならば `SumStrict` (sumStrict_of_cons_upper)。
+  0 < c₁、0 < c₂ は項目 2・3 の存在の向きに置いた仮定で、与件 e/a_r h = p_r の前提 a_r h が整合で
+  あることと同値である (cause_cons_iff_pos)。c₁ = 0 または c₂ = 0 の場合は § 5 と同じく扱っていない。 -/
+
+/-- 公理 13 本と (56) の与件を満たし、ā₁ā₂h が整合で、e/h = u となる構造がある
+(realized_cons_iff の左辺と同じ文)。 -/
+def RealizedCons (c₁ c₂ p₁ p₂ u : ℝ) : Prop :=
+  ∃ (S : Ops) (a₁ a₂ e h : S.P), Boole.SysK S ∧ GT12.DataS S a₁ a₂ e h c₁ c₂ p₁ p₂
+    ∧ S.pr e h = u ∧ S.cons (S.and_ (S.and_ (S.not_ a₁) (S.not_ a₂)) h)
+
+/-- 上限 U が和 c₁p₁ + c₂p₂ で決まり、ほかの二つ 1 − c₁(1 − p₁)、1 − c₂(1 − p₂) より狭義に小さい。 -/
+def SumStrict (c₁ c₂ p₁ p₂ : ℝ) : Prop :=
+  c₁ * p₁ + c₂ * p₂ < 1 - c₁ * (1 - p₁) ∧ c₁ * p₁ + c₂ * p₂ < 1 - c₂ * (1 - p₂)
+
+/-- 下限 L が 1 − c₁(1 − p₁)、1 − c₂(1 − p₂) のどちらよりも狭義に小さい。 -/
+def LowerStrict (c₁ c₂ p₁ p₂ : ℝ) : Prop :=
+  GT12.L c₁ c₂ p₁ p₂ < 1 - c₁ * (1 - p₁) ∧ GT12.L c₁ c₂ p₁ p₂ < 1 - c₂ * (1 - p₂)
+
+/-- realized_cons_iff を `RealizedCons` で書いた形。 -/
+theorem realizedCons_iff {c₁ c₂ p₁ p₂ u : ℝ} (hc₁ : 0 < c₁) (hc₂ : 0 < c₂) :
+    RealizedCons c₁ c₂ p₁ p₂ u
+      ↔ (p₁ ≤ 1 ∧ p₂ ≤ 1 ∧ GT12.L c₁ c₂ p₁ p₂ ≤ u ∧ u ≤ GT12.U c₁ c₂ p₁ p₂
+          ∧ u < 1 - c₁ * (1 - p₁) ∧ u < 1 - c₂ * (1 - p₂)) :=
+  realized_cons_iff hc₁ hc₂
+
+/-! ### 算術: 二つの狭義の条件の言い直し -/
+
+/-- `SumStrict` ⇔ c₁ + c₂p₂ < 1 かつ c₂ + c₁p₁ < 1。 -/
+theorem sumStrict_iff (c₁ c₂ p₁ p₂ : ℝ) :
+    SumStrict c₁ c₂ p₁ p₂ ↔ (c₁ + c₂ * p₂ < 1 ∧ c₂ + c₁ * p₁ < 1) := by
+  unfold SumStrict
+  constructor
+  · rintro ⟨h1, h2⟩
+    constructor <;> linarith
+  · rintro ⟨h1, h2⟩
+    constructor <;> linarith
+
+/-- `LowerStrict` ⇔ c₁ < 1、c₂ < 1、かつ `TwoConds` の二つの不等式が狭義で成り立つ。 -/
+theorem lowerStrict_iff (c₁ c₂ p₁ p₂ : ℝ) :
+    LowerStrict c₁ c₂ p₁ p₂
+      ↔ (c₁ < 1 ∧ c₂ < 1 ∧ c₁ * p₁ < 1 - c₂ * (1 - p₂) ∧ c₂ * p₂ < 1 - c₁ * (1 - p₁)) := by
+  unfold LowerStrict GT12.L
+  rw [max_lt_iff, max_lt_iff]
+  constructor
+  · rintro ⟨⟨h1, h2⟩, h3, h4⟩
+    exact ⟨by linarith, by linarith, h3, h2⟩
+  · rintro ⟨k1, k2, k3, k4⟩
+    exact ⟨⟨by linarith, k4⟩, k3, by linarith⟩
+
+/-- 三つの数の最小が後ろの二つのどちらよりも狭義に小さい ⇔ 先頭がその二つより狭義に小さい。 -/
+theorem min3_lt_iff (s A B : ℝ) :
+    (min s (min A B) < A ∧ min s (min A B) < B) ↔ (s < A ∧ s < B) := by
+  constructor
+  · rintro ⟨h1, h2⟩
+    rcases le_total s (min A B) with h | h
+    · rw [min_eq_left h] at h1 h2
+      exact ⟨h1, h2⟩
+    · rw [min_eq_right h] at h1 h2
+      rcases min_choice A B with e | e
+      · rw [e] at h1
+        exact absurd h1 (lt_irrefl _)
+      · rw [e] at h2
+        exact absurd h2 (lt_irrefl _)
+  · rintro ⟨h1, h2⟩
+    rw [min_eq_left (le_min h1.le h2.le)]
+    exact ⟨h1, h2⟩
+
+/-- U < 1 − c₁(1 − p₁) かつ U < 1 − c₂(1 − p₂) ⇔ `SumStrict`。 -/
+theorem upper_strict_iff (c₁ c₂ p₁ p₂ : ℝ) :
+    (GT12.U c₁ c₂ p₁ p₂ < 1 - c₁ * (1 - p₁) ∧ GT12.U c₁ c₂ p₁ p₂ < 1 - c₂ * (1 - p₂))
+      ↔ SumStrict c₁ c₂ p₁ p₂ :=
+  min3_lt_iff _ _ _
+
+/-- `SumStrict` のとき U = c₁p₁ + c₂p₂ (上限は和で決まる)。 -/
+theorem U_eq_sum_of_sumStrict {c₁ c₂ p₁ p₂ : ℝ} (hs : SumStrict c₁ c₂ p₁ p₂) :
+    GT12.U c₁ c₂ p₁ p₂ = c₁ * p₁ + c₂ * p₂ :=
+  min_eq_left (le_min hs.1.le hs.2.le)
+
+/-- 与件が範囲内なら L ⩽ c₁p₁ + c₂p₂。 -/
+theorem L_le_sum {c₁ c₂ p₁ p₂ : ℝ} (hd : Boole.Data c₁ c₂ p₁ p₂) :
+    GT12.L c₁ c₂ p₁ p₂ ≤ c₁ * p₁ + c₂ * p₂ := by
+  obtain ⟨k1, -, k3, -, k5, -, k7, -⟩ := hd
+  exact max_le (by linarith [mul_nonneg k3 k7]) (by linarith [mul_nonneg k1 k5])
+
+/-- 0 < c₁、0 < c₂ のとき、L < U ⇔ 0 < p₁、0 < p₂、かつ `LowerStrict`
+(L < c₁p₁ + c₂p₂ ⇔ 0 < p₁ かつ 0 < p₂)。 -/
+theorem lt_iff_pos_lowerStrict {c₁ c₂ p₁ p₂ : ℝ} (hc₁ : 0 < c₁) (hc₂ : 0 < c₂) :
+    GT12.L c₁ c₂ p₁ p₂ < GT12.U c₁ c₂ p₁ p₂
+      ↔ (0 < p₁ ∧ 0 < p₂ ∧ LowerStrict c₁ c₂ p₁ p₂) := by
+  have key : GT12.L c₁ c₂ p₁ p₂ < c₁ * p₁ + c₂ * p₂ ↔ (0 < p₁ ∧ 0 < p₂) := by
+    unfold GT12.L
+    rw [max_lt_iff]
+    constructor
+    · rintro ⟨h1, h2⟩
+      exact ⟨by nlinarith, by nlinarith⟩
+    · rintro ⟨h1, h2⟩
+      exact ⟨by linarith [mul_pos hc₂ h2], by linarith [mul_pos hc₁ h1]⟩
+  unfold LowerStrict GT12.U
+  rw [lt_min_iff, lt_min_iff, key]
+  tauto
+
+/-- 与件が範囲内で L < U ならば 0 < c₁、0 < c₂ (c_r = 0 なら L = c₁p₁ + c₂p₂ で L < U にならない)。 -/
+theorem pos_of_data_lt {c₁ c₂ p₁ p₂ : ℝ} (hd : Boole.Data c₁ c₂ p₁ p₂)
+    (hLU : GT12.L c₁ c₂ p₁ p₂ < GT12.U c₁ c₂ p₁ p₂) : 0 < c₁ ∧ 0 < c₂ := by
+  obtain ⟨k1, -, k3, -, -, -, -, -⟩ := hd
+  have hs : GT12.L c₁ c₂ p₁ p₂ < c₁ * p₁ + c₂ * p₂ := lt_of_lt_of_le hLU (min_le_left _ _)
+  unfold GT12.L at hs
+  obtain ⟨h1, h2⟩ := max_lt_iff.mp hs
+  constructor
+  · rcases k1.eq_or_lt with h | h
+    · rw [← h, zero_mul] at h2
+      linarith
+    · exact h
+  · rcases k3.eq_or_lt with h | h
+    · rw [← h, zero_mul] at h1
+      linarith
+    · exact h
+
+/-! ### どの構造でも成り立つ向き (c の符号を問わない) -/
+
+section GenericEnds
+
+variable {S : Ops}
+
+/-- ā₁ā₂h が整合な構造で e/h = L ならば `LowerStrict` (strict_of_cons_absent を u = L で)。 -/
+theorem lowerStrict_of_cons_lower (hS : Boole.SysK S) {a₁ a₂ e h : S.P} {c₁ c₂ p₁ p₂ : ℝ}
+    (hd : GT12.DataS S a₁ a₂ e h c₁ c₂ p₁ p₂)
+    (hcq : S.cons (S.and_ (S.and_ (S.not_ a₁) (S.not_ a₂)) h))
+    (hu : S.pr e h = GT12.L c₁ c₂ p₁ p₂) : LowerStrict c₁ c₂ p₁ p₂ := by
+  have k := strict_of_cons_absent hS hd hcq
+  rw [hu] at k
+  exact k
+
+/-- ā₁ā₂h が整合な構造で e/h = U ならば `SumStrict` (strict_of_cons_absent を u = U で)。 -/
+theorem sumStrict_of_cons_upper (hS : Boole.SysK S) {a₁ a₂ e h : S.P} {c₁ c₂ p₁ p₂ : ℝ}
+    (hd : GT12.DataS S a₁ a₂ e h c₁ c₂ p₁ p₂)
+    (hcq : S.cons (S.and_ (S.and_ (S.not_ a₁) (S.not_ a₂)) h))
+    (hu : S.pr e h = GT12.U c₁ c₂ p₁ p₂) : SumStrict c₁ c₂ p₁ p₂ := by
+  have k := strict_of_cons_absent hS hd hcq
+  rw [hu] at k
+  exact (upper_strict_iff c₁ c₂ p₁ p₂).mp k
+
+/-- 公理 13 本と与件を満たす構造では、a_r h が整合 ⇔ 0 < c_r (cons_iff_pos_s と範囲の公理)。
+0 < c₁、0 < c₂ という仮定は、与件 e/a_r h = p_r の前提が整合であることと同じである。 -/
+theorem cause_cons_iff_pos (hS : Boole.SysK S) {a₁ a₂ e h : S.P} {c₁ c₂ p₁ p₂ : ℝ}
+    (hd : GT12.DataS S a₁ a₂ e h c₁ c₂ p₁ p₂) :
+    (S.cons (S.and_ a₁ h) ↔ 0 < c₁) ∧ (S.cons (S.and_ a₂ h) ↔ 0 < c₂) := by
+  have hN := noX_of_sysK hS
+  obtain ⟨hc, rfl, rfl, -, -, -⟩ := hd
+  exact ⟨⟨fun k => lt_of_le_of_ne (hN.range_lo _ _) (Ne.symm ((cons_iff_pos_s hS a₁ h hc).mp k)),
+      fun k => (cons_iff_pos_s hS a₁ h hc).mpr k.ne'⟩,
+    ⟨fun k => lt_of_le_of_ne (hN.range_lo _ _) (Ne.symm ((cons_iff_pos_s hS a₂ h hc).mp k)),
+      fun k => (cons_iff_pos_s hS a₂ h hc).mpr k.ne'⟩⟩
+
+end GenericEnds
+
+/-! ### 項目 1: 下限 -/
+
+/-- **下限 (必要十分)**: 0 < c₁、0 < c₂ のとき、ā₁ā₂h が整合で e/h = L となる構造がある ⇔
+与件が範囲内で `LowerStrict`。 -/
+theorem lower_cons_iff {c₁ c₂ p₁ p₂ : ℝ} (hc₁ : 0 < c₁) (hc₂ : 0 < c₂) :
+    RealizedCons c₁ c₂ p₁ p₂ (GT12.L c₁ c₂ p₁ p₂)
+      ↔ (Boole.Data c₁ c₂ p₁ p₂ ∧ LowerStrict c₁ c₂ p₁ p₂) := by
+  constructor
+  · intro H
+    obtain ⟨h1, h2, h3, h4, h5, h6⟩ := (realizedCons_iff hc₁ hc₂).mp H
+    exact ⟨(interval_data_side hc₁ hc₂ h1 h2 h3 h4).1, h5, h6⟩
+  · rintro ⟨hd, h5, h6⟩
+    have hs := L_le_sum hd
+    obtain ⟨-, -, -, -, -, k6, -, k8⟩ := hd
+    exact (realizedCons_iff hc₁ hc₂).mpr
+      ⟨k6, k8, le_refl _, le_min hs (le_min h5.le h6.le), h5, h6⟩
+
+/-- 0 < c₁、0 < c₂ のとき、ā₁ā₂h が整合な構造が (どの u についてであれ) あれば、下限 L も
+ā₁ā₂h が整合な構造で届く。上端 U については成り立たない (sum_tie_first_example)。 -/
+theorem cons_model_exists_iff {c₁ c₂ p₁ p₂ : ℝ} (hc₁ : 0 < c₁) (hc₂ : 0 < c₂) :
+    (∃ u, RealizedCons c₁ c₂ p₁ p₂ u) ↔ RealizedCons c₁ c₂ p₁ p₂ (GT12.L c₁ c₂ p₁ p₂) := by
+  constructor
+  · rintro ⟨u, H⟩
+    obtain ⟨h1, h2, h3, h4, h5, h6⟩ := (realizedCons_iff hc₁ hc₂).mp H
+    exact (realizedCons_iff hc₁ hc₂).mpr
+      ⟨h1, h2, le_refl _, h3.trans h4, lt_of_le_of_lt h3 h5, lt_of_le_of_lt h3 h6⟩
+  · intro H
+    exact ⟨_, H⟩
+
+/-- **項目 1 下限は ā₁ā₂h が整合な構造でも届く**: 与件が範囲内で、区間が一点でない (L < U) とき、
+公理 13 本と (56) の与件を満たし、ā₁ā₂h が整合で、e/h = L = max(c₁p₁, c₂p₂) となる構造がある。
+0 < c₁、0 < c₂ は仮定から出る (pos_of_data_lt)。 -/
+theorem lower_end_realized_cons {c₁ c₂ p₁ p₂ : ℝ} (hd : Boole.Data c₁ c₂ p₁ p₂)
+    (hLU : GT12.L c₁ c₂ p₁ p₂ < GT12.U c₁ c₂ p₁ p₂) :
+    ∃ (S : Ops) (a₁ a₂ e h : S.P), Boole.SysK S ∧ GT12.DataS S a₁ a₂ e h c₁ c₂ p₁ p₂
+      ∧ S.pr e h = GT12.L c₁ c₂ p₁ p₂
+      ∧ S.cons (S.and_ (S.and_ (S.not_ a₁) (S.not_ a₂)) h) := by
+  obtain ⟨hc₁, hc₂⟩ := pos_of_data_lt hd hLU
+  exact (lower_cons_iff hc₁ hc₂).mpr ⟨hd, ((lt_iff_pos_lowerStrict hc₁ hc₂).mp hLU).2.2⟩
+
+/-! ### 項目 2・3: 和の上限と、上端のまとめ -/
+
+/-- **和の上限 (必要十分)**: 0 < c₁、0 < c₂ のとき、ā₁ā₂h が整合で e/h = c₁p₁ + c₂p₂ となる構造が
+ある ⇔ 与件が範囲内で `SumStrict`。 -/
+theorem sum_cons_iff {c₁ c₂ p₁ p₂ : ℝ} (hc₁ : 0 < c₁) (hc₂ : 0 < c₂) :
+    RealizedCons c₁ c₂ p₁ p₂ (c₁ * p₁ + c₂ * p₂)
+      ↔ (Boole.Data c₁ c₂ p₁ p₂ ∧ SumStrict c₁ c₂ p₁ p₂) := by
+  constructor
+  · intro H
+    obtain ⟨h1, h2, h3, h4, h5, h6⟩ := (realizedCons_iff hc₁ hc₂).mp H
+    exact ⟨(interval_data_side hc₁ hc₂ h1 h2 h3 h4).1, h5, h6⟩
+  · rintro ⟨hd, hs⟩
+    have hl := L_le_sum hd
+    obtain ⟨-, -, -, -, -, k6, -, k8⟩ := hd
+    exact (realizedCons_iff hc₁ hc₂).mpr
+      ⟨k6, k8, hl, (U_eq_sum_of_sumStrict hs).ge, hs.1, hs.2⟩
+
+/-- **項目 2 和の上限は ā₁ā₂h が整合な構造でも届く**: 0 < c₁、0 < c₂、与件が範囲内で、
+c₁p₁ + c₂p₂ < 1 − c₁(1 − p₁) かつ c₁p₁ + c₂p₂ < 1 − c₂(1 − p₂) ならば、公理 13 本と (56) の与件を
+満たし、ā₁ā₂h が整合で、e/h = c₁p₁ + c₂p₂ となる構造がある。L < U は仮定しない。 -/
+theorem sum_end_realized_cons {c₁ c₂ p₁ p₂ : ℝ} (hc₁ : 0 < c₁) (hc₂ : 0 < c₂)
+    (hd : Boole.Data c₁ c₂ p₁ p₂)
+    (h₁ : c₁ * p₁ + c₂ * p₂ < 1 - c₁ * (1 - p₁)) (h₂ : c₁ * p₁ + c₂ * p₂ < 1 - c₂ * (1 - p₂)) :
+    ∃ (S : Ops) (a₁ a₂ e h : S.P), Boole.SysK S ∧ GT12.DataS S a₁ a₂ e h c₁ c₂ p₁ p₂
+      ∧ S.pr e h = c₁ * p₁ + c₂ * p₂
+      ∧ S.cons (S.and_ (S.and_ (S.not_ a₁) (S.not_ a₂)) h) :=
+  (sum_cons_iff hc₁ hc₂).mpr ⟨hd, h₁, h₂⟩
+
+/-- **上端 (必要十分)**: 0 < c₁、0 < c₂ のとき、ā₁ā₂h が整合で e/h = U となる構造がある ⇔
+与件が範囲内で `SumStrict`。 -/
+theorem upper_cons_iff {c₁ c₂ p₁ p₂ : ℝ} (hc₁ : 0 < c₁) (hc₂ : 0 < c₂) :
+    RealizedCons c₁ c₂ p₁ p₂ (GT12.U c₁ c₂ p₁ p₂)
+      ↔ (Boole.Data c₁ c₂ p₁ p₂ ∧ SumStrict c₁ c₂ p₁ p₂) := by
+  constructor
+  · intro H
+    obtain ⟨h1, h2, h3, h4, h5, h6⟩ := (realizedCons_iff hc₁ hc₂).mp H
+    exact ⟨(interval_data_side hc₁ hc₂ h1 h2 h3 h4).1,
+      (upper_strict_iff c₁ c₂ p₁ p₂).mp ⟨h5, h6⟩⟩
+  · rintro ⟨hd, hs⟩
+    rw [U_eq_sum_of_sumStrict hs]
+    exact (sum_cons_iff hc₁ hc₂).mpr ⟨hd, hs⟩
+
+/-- **項目 3 まとめの同値**: 0 < c₁、0 < c₂ で与件が範囲内のとき、ā₁ā₂h が整合な構造で e/h = U と
+なるものがある ⇔ c₁p₁ + c₂p₂ < 1 − c₁(1 − p₁) かつ c₁p₁ + c₂p₂ < 1 − c₂(1 − p₂) (上限 U が和で
+決まり、ほかの二つより狭義に小さい)。 -/
+theorem upper_end_cons_iff {c₁ c₂ p₁ p₂ : ℝ} (hc₁ : 0 < c₁) (hc₂ : 0 < c₂)
+    (hd : Boole.Data c₁ c₂ p₁ p₂) :
+    (∃ (S : Ops) (a₁ a₂ e h : S.P), Boole.SysK S ∧ GT12.DataS S a₁ a₂ e h c₁ c₂ p₁ p₂
+        ∧ S.pr e h = GT12.U c₁ c₂ p₁ p₂
+        ∧ S.cons (S.and_ (S.and_ (S.not_ a₁) (S.not_ a₂)) h))
+      ↔ (c₁ * p₁ + c₂ * p₂ < 1 - c₁ * (1 - p₁) ∧ c₁ * p₁ + c₂ * p₂ < 1 - c₂ * (1 - p₂)) :=
+  ⟨fun H => ((upper_cons_iff hc₁ hc₂).mp H).2, fun hs => (upper_cons_iff hc₁ hc₂).mpr ⟨hd, hs⟩⟩
+
+/-! ### 項目 1 の続き: L = U のとき -/
+
+/-- **L = U のとき**: 0 < c₁、0 < c₂ で区間が一点 (L = U) ならば、ā₁ā₂h が整合で e/h = L となる
+構造がある ⇔ 与件が範囲内で `SumStrict` (一点の値が和で決まり、ほかの二つより狭義に小さい)。 -/
+theorem lower_cons_iff_of_eq {c₁ c₂ p₁ p₂ : ℝ} (hc₁ : 0 < c₁) (hc₂ : 0 < c₂)
+    (hLU : GT12.L c₁ c₂ p₁ p₂ = GT12.U c₁ c₂ p₁ p₂) :
+    RealizedCons c₁ c₂ p₁ p₂ (GT12.L c₁ c₂ p₁ p₂)
+      ↔ (Boole.Data c₁ c₂ p₁ p₂ ∧ SumStrict c₁ c₂ p₁ p₂) := by
+  rw [hLU]
+  exact upper_cons_iff hc₁ hc₂
+
+/-- L = U で `SumStrict` ならば p₁ = 0 または p₂ = 0 (max(c₁p₁, c₂p₂) = c₁p₁ + c₂p₂ から)。 -/
+theorem p_zero_of_eq_of_sumStrict {c₁ c₂ p₁ p₂ : ℝ} (hc₁ : 0 < c₁) (hc₂ : 0 < c₂)
+    (hLU : GT12.L c₁ c₂ p₁ p₂ = GT12.U c₁ c₂ p₁ p₂) (hs : SumStrict c₁ c₂ p₁ p₂) :
+    p₁ = 0 ∨ p₂ = 0 := by
+  rw [U_eq_sum_of_sumStrict hs] at hLU
+  unfold GT12.L at hLU
+  rcases le_total (c₁ * p₁) (c₂ * p₂) with h | h
+  · rw [max_eq_right h] at hLU
+    have h0 : c₁ * p₁ = 0 := by linarith
+    rcases mul_eq_zero.mp h0 with k | k
+    · exact absurd k hc₁.ne'
+    · exact Or.inl k
+  · rw [max_eq_left h] at hLU
+    have h0 : c₂ * p₂ = 0 := by linarith
+    rcases mul_eq_zero.mp h0 with k | k
+    · exact absurd k hc₂.ne'
+    · exact Or.inr k
+
+/-- **L = U でも届く例** (L < U は必要ではない): c₁ = c₂ = 1/4、p₁ = 1/2、p₂ = 0 で
+L = U = 1/8 (和 = 1/8、ほかの二つ = 7/8 と 3/4)。ā₁ā₂h が整合で e/h = 1/8 となる構造がある。 -/
+theorem lower_eq_upper_reached_example :
+    GT12.L (1/4) (1/4) (1/2) 0 = 1/8 ∧ GT12.U (1/4) (1/4) (1/2) 0 = 1/8
+      ∧ RealizedCons (1/4) (1/4) (1/2) 0 (1/8) := by
+  have hd : Boole.Data (1/4) (1/4) (1/2) 0 := by
+    unfold Boole.Data; norm_num
+  have hs : SumStrict (1/4) (1/4) (1/2) 0 := by
+    unfold SumStrict; norm_num
+  have hL : GT12.L (1/4) (1/4) (1/2) 0 = 1/8 := by
+    unfold GT12.L; norm_num
+  have hU : GT12.U (1/4) (1/4) (1/2) 0 = 1/8 := by
+    rw [U_eq_sum_of_sumStrict hs]; norm_num
+  have h := (upper_cons_iff (by norm_num) (by norm_num)).mpr ⟨hd, hs⟩
+  rw [hU] at h
+  exact ⟨hL, hU, h⟩
+
+/-- **L < U を L ⩽ U に緩めると項目 1 は偽**: c₁ = c₂ = 1/2、p₁ = 0、p₂ = 1 は範囲内で `TwoConds` を
+満たし (L = U = 1/2)、公理 13 本と与件を満たし e/h = 1/2 となる構造はあるが、ā₁ā₂h が整合な構造は
+どの u についても無い (c₂p₂ = 1 − c₁(1 − p₁) = 1/2)。 -/
+theorem lower_eq_upper_not_reached_example :
+    Boole.Data (1/2) (1/2) 0 1 ∧ TwoConds (1/2) (1/2) 0 1
+      ∧ GT12.L (1/2) (1/2) 0 1 = 1/2 ∧ GT12.U (1/2) (1/2) 0 1 = 1/2
+      ∧ (∃ (S : Ops) (a₁ a₂ e h : S.P), Boole.SysK S
+          ∧ GT12.DataS S a₁ a₂ e h (1/2) (1/2) 0 1 ∧ S.pr e h = 1/2)
+      ∧ ∀ u, ¬ RealizedCons (1/2) (1/2) 0 1 u := by
+  have hd : Boole.Data (1/2) (1/2) 0 1 := by
+    unfold Boole.Data; norm_num
+  have ht : TwoConds (1/2) (1/2) 0 1 := by
+    unfold TwoConds; norm_num
+  have hL : GT12.L (1/2) (1/2) 0 1 = 1/2 := by
+    unfold GT12.L; norm_num
+  have hU : GT12.U (1/2) (1/2) 0 1 = 1/2 := by
+    unfold GT12.U; norm_num
+  have lo := lower_end_realized (by norm_num) (by norm_num) hd ht
+  rw [hL] at lo
+  refine ⟨hd, ht, hL, hU, lo, ?_⟩
+  intro u H
+  obtain ⟨-, -, h3, -, h5, -⟩ := (realizedCons_iff (by norm_num) (by norm_num)).mp H
+  rw [hL] at h3
+  norm_num at h5
+  linarith
+
+/-! ### 項目 2 の仮定の必要性: 狭義の不等式の片方が等号になる与件 -/
+
+/-- **一つ目の狭義を落とすと項目 2 は偽**: c₁ = c₂ = 1/2、p₁ = 1/2、p₂ = 1 は範囲内で、
+和 = 1 − c₁(1 − p₁) = 3/4 = U、L = 1/2 < U。e/h = 3/4 となる構造はあるが、ā₁ā₂h が整合なものは無い。
+下限 1/2 は ā₁ā₂h が整合な構造で届く。 -/
+theorem sum_tie_first_example :
+    Boole.Data (1/2) (1/2) (1/2) 1
+      ∧ GT12.L (1/2) (1/2) (1/2) 1 = 1/2 ∧ GT12.U (1/2) (1/2) (1/2) 1 = 3/4
+      ∧ (1/2 : ℝ) * (1/2) + 1/2 * 1 = 3/4 ∧ (1 : ℝ) - 1/2 * (1 - 1/2) = 3/4
+      ∧ (∃ (S : Ops) (a₁ a₂ e h : S.P), Boole.SysK S
+          ∧ GT12.DataS S a₁ a₂ e h (1/2) (1/2) (1/2) 1 ∧ S.pr e h = 3/4)
+      ∧ ¬ RealizedCons (1/2) (1/2) (1/2) 1 (3/4)
+      ∧ RealizedCons (1/2) (1/2) (1/2) 1 (1/2) := by
+  have hd : Boole.Data (1/2) (1/2) (1/2) 1 := by
+    unfold Boole.Data; norm_num
+  have ht : TwoConds (1/2) (1/2) (1/2) 1 := by
+    unfold TwoConds; norm_num
+  have hL : GT12.L (1/2) (1/2) (1/2) 1 = 1/2 := by
+    unfold GT12.L; norm_num
+  have hU : GT12.U (1/2) (1/2) (1/2) 1 = 3/4 := by
+    unfold GT12.U; norm_num
+  have hi := upper_end_realized (by norm_num) (by norm_num) hd ht
+  rw [hU] at hi
+  have lo := lower_end_realized_cons hd (by rw [hL, hU]; norm_num)
+  rw [hL] at lo
+  refine ⟨hd, hL, hU, by norm_num, by norm_num, hi, ?_, lo⟩
+  intro H
+  obtain ⟨-, -, -, -, h5, -⟩ := (realizedCons_iff (by norm_num) (by norm_num)).mp H
+  norm_num at h5
+
+/-- **二つ目の狭義を落とすと項目 2 は偽**: c₁ = c₂ = 1/2、p₁ = 1、p₂ = 1/2 (上の例の添字を入れ替えた
+もの) で、和 = 1 − c₂(1 − p₂) = 3/4 = U。ā₁ā₂h が整合で e/h = 3/4 となる構造は無い。 -/
+theorem sum_tie_second_example :
+    Boole.Data (1/2) (1/2) 1 (1/2)
+      ∧ GT12.U (1/2) (1/2) 1 (1/2) = 3/4
+      ∧ (1/2 : ℝ) * 1 + 1/2 * (1/2) = 3/4 ∧ (1 : ℝ) - 1/2 * (1 - 1/2) = 3/4
+      ∧ ¬ RealizedCons (1/2) (1/2) 1 (1/2) (3/4) := by
+  have hd : Boole.Data (1/2) (1/2) 1 (1/2) := by
+    unfold Boole.Data; norm_num
+  have hU : GT12.U (1/2) (1/2) 1 (1/2) = 3/4 := by
+    unfold GT12.U; norm_num
+  refine ⟨hd, hU, by norm_num, by norm_num, ?_⟩
+  intro H
+  obtain ⟨-, -, -, -, -, h6⟩ := (realizedCons_iff (by norm_num) (by norm_num)).mp H
+  norm_num at h6
+
+/-! ### 項目 4: 数値例 c₁ = c₂ = 1/4、p₁ = p₂ = 1/2 -/
+
+/-- c₁ = c₂ = 1/4、p₁ = p₂ = 1/2 で L = 1/8。 -/
+theorem quarter_L : GT12.L (1/4) (1/4) (1/2) (1/2) = 1/8 := by
+  unfold GT12.L; norm_num
+
+/-- c₁ = c₂ = 1/4、p₁ = p₂ = 1/2 で `SumStrict` (和 1/4 < 7/8)。 -/
+theorem quarter_sumStrict : SumStrict (1/4) (1/4) (1/2) (1/2) := by
+  unfold SumStrict; norm_num
+
+/-- c₁ = c₂ = 1/4、p₁ = p₂ = 1/2 で U = 1/4 (和で決まる)。 -/
+theorem quarter_U : GT12.U (1/4) (1/4) (1/2) (1/2) = 1/4 := by
+  rw [U_eq_sum_of_sumStrict quarter_sumStrict]; norm_num
+
+/-- **項目 4 数値例**: c₁ = c₂ = 1/4、p₁ = p₂ = 1/2 (L = 1/8、和 = U = 1/4、
+1 − c_r(1 − p_r) = 7/8) で、公理 13 本と与件を満たし ā₁ā₂h が整合な構造に、e/h = 1/8 のものと
+e/h = 1/4 のものがある。 -/
+theorem quarter_ends_realized_cons :
+    (1 : ℝ) - 1/4 * (1 - 1/2) = 7/8
+    ∧ (∃ (S : Ops) (a₁ a₂ e h : S.P), Boole.SysK S
+        ∧ GT12.DataS S a₁ a₂ e h (1/4) (1/4) (1/2) (1/2) ∧ S.pr e h = 1/8
+        ∧ S.cons (S.and_ (S.and_ (S.not_ a₁) (S.not_ a₂)) h))
+    ∧ (∃ (S : Ops) (a₁ a₂ e h : S.P), Boole.SysK S
+        ∧ GT12.DataS S a₁ a₂ e h (1/4) (1/4) (1/2) (1/2) ∧ S.pr e h = 1/4
+        ∧ S.cons (S.and_ (S.and_ (S.not_ a₁) (S.not_ a₂)) h)) := by
+  have hd : Boole.Data (1/4) (1/4) (1/2) (1/2) := by
+    unfold Boole.Data; norm_num
+  have hLU : GT12.L (1/4) (1/4) (1/2) (1/2) < GT12.U (1/4) (1/4) (1/2) (1/2) := by
+    rw [quarter_L, quarter_U]; norm_num
+  have lo := lower_end_realized_cons hd hLU
+  rw [quarter_L] at lo
+  have hi : RealizedCons (1/4) (1/4) (1/2) (1/2) (GT12.U (1/4) (1/4) (1/2) (1/2)) :=
+    (upper_cons_iff (by norm_num) (by norm_num)).mpr ⟨hd, quarter_sumStrict⟩
+  rw [quarter_U] at hi
+  exact ⟨by norm_num, lo, hi⟩
+
+/-- 数値例の下限の構造を重みで書いたもの: 七つの世界の重み (λ, μ, ν, ρ, σ, τ, υ) =
+(1/8, 1/8, 0, 0, 0, 0, 3/4)。e/h = 1/8、ā₁ā₂h の重みは 3/4 > 0。 -/
+theorem quarter_lower_model :
+    Boole.SysK (M7 (1/8) (1/8) 0 0 0 0 (3/4))
+      ∧ GT12.DataS (M7 (1/8) (1/8) 0 0 0 0 (3/4)) A₁ A₂ Ev Finset.univ (1/4) (1/4) (1/2) (1/2)
+      ∧ (M7 (1/8) (1/8) 0 0 0 0 (3/4)).pr Ev Finset.univ = 1/8
+      ∧ (M7 (1/8) (1/8) 0 0 0 0 (3/4)).cons ((A₁ᶜ ∩ A₂ᶜ) ∩ Finset.univ : Finset W7) := by
+  have hE : Eqs (1/8) (1/8) 0 0 0 0 (3/4) (1/4 * (1/2)) (1/4 * (1/2)) (1/8) (1/4) (1/4) := by
+    unfold Eqs; norm_num
+  obtain ⟨hS, hD, hu, hc⟩ := seven_model (by norm_num) (by norm_num) (le_refl 0) (le_refl 0)
+    (le_refl 0) (le_refl 0) (by norm_num) hE (by norm_num) (by norm_num)
+  exact ⟨hS, hD, hu, hc.mpr (by norm_num)⟩
+
+/-- 数値例の和の上限の構造を重みで書いたもの: (λ, μ, ν, ρ, σ, τ, υ) =
+(0, 0, 1/8, 1/8, 1/8, 1/8, 1/2) (a₁a₂ の重みが 0 の構造)。e/h = 1/4、ā₁ā₂h の重みは 1/2 > 0。 -/
+theorem quarter_upper_model :
+    Boole.SysK (M7 0 0 (1/8) (1/8) (1/8) (1/8) (1/2))
+      ∧ GT12.DataS (M7 0 0 (1/8) (1/8) (1/8) (1/8) (1/2)) A₁ A₂ Ev Finset.univ
+          (1/4) (1/4) (1/2) (1/2)
+      ∧ (M7 0 0 (1/8) (1/8) (1/8) (1/8) (1/2)).pr Ev Finset.univ = 1/4
+      ∧ (M7 0 0 (1/8) (1/8) (1/8) (1/8) (1/2)).cons ((A₁ᶜ ∩ A₂ᶜ) ∩ Finset.univ : Finset W7) := by
+  have hE : Eqs 0 0 (1/8) (1/8) (1/8) (1/8) (1/2) (1/4 * (1/2)) (1/4 * (1/2)) (1/4) (1/4) (1/4) := by
+    unfold Eqs; norm_num
+  obtain ⟨hS, hD, hu, hc⟩ := seven_model (le_refl 0) (le_refl 0) (by norm_num) (by norm_num)
+    (by norm_num) (by norm_num) (by norm_num) hE (by norm_num) (by norm_num)
+  exact ⟨hS, hD, hu, hc.mpr (by norm_num)⟩
+
 end TP15x17.Sharp
 
-/-! ## § 8 依存公理の検査 (外れればコンパイルが落ちる) -/
+/-! ## § 9 依存公理の検査 (外れればコンパイルが落ちる) -/
 
 open Lean Elab Command in
 run_cmd liftCoreM do
@@ -1274,7 +1727,25 @@ run_cmd liftCoreM do
       ``TP15x17.Sharp.realized_cons_iff, ``TP15x17.Sharp.model_exists_iff,
       ``TP15x17.Sharp.lower_end_realized, ``TP15x17.Sharp.upper_end_realized,
       ``TP15x17.Sharp.half_endpoints_realized, ``TP15x17.Sharp.sys_of_sysK,
-      ``TP15x17.Sharp.every_value_realized_sys, ``TP15x17.Sharp.half_agrees_with_gt12] do
+      ``TP15x17.Sharp.every_value_realized_sys, ``TP15x17.Sharp.half_agrees_with_gt12,
+      -- § 8 (B74)
+      ``TP15x17.Sharp.realizedCons_iff, ``TP15x17.Sharp.sumStrict_iff,
+      ``TP15x17.Sharp.lowerStrict_iff, ``TP15x17.Sharp.min3_lt_iff,
+      ``TP15x17.Sharp.upper_strict_iff, ``TP15x17.Sharp.U_eq_sum_of_sumStrict,
+      ``TP15x17.Sharp.L_le_sum, ``TP15x17.Sharp.lt_iff_pos_lowerStrict,
+      ``TP15x17.Sharp.pos_of_data_lt, ``TP15x17.Sharp.lowerStrict_of_cons_lower,
+      ``TP15x17.Sharp.sumStrict_of_cons_upper, ``TP15x17.Sharp.cause_cons_iff_pos,
+      ``TP15x17.Sharp.lower_cons_iff, ``TP15x17.Sharp.cons_model_exists_iff,
+      ``TP15x17.Sharp.lower_end_realized_cons, ``TP15x17.Sharp.sum_cons_iff,
+      ``TP15x17.Sharp.sum_end_realized_cons, ``TP15x17.Sharp.upper_cons_iff,
+      ``TP15x17.Sharp.upper_end_cons_iff,
+      ``TP15x17.Sharp.lower_cons_iff_of_eq, ``TP15x17.Sharp.p_zero_of_eq_of_sumStrict,
+      ``TP15x17.Sharp.lower_eq_upper_reached_example,
+      ``TP15x17.Sharp.lower_eq_upper_not_reached_example,
+      ``TP15x17.Sharp.sum_tie_first_example, ``TP15x17.Sharp.sum_tie_second_example,
+      ``TP15x17.Sharp.quarter_L, ``TP15x17.Sharp.quarter_sumStrict, ``TP15x17.Sharp.quarter_U,
+      ``TP15x17.Sharp.quarter_ends_realized_cons, ``TP15x17.Sharp.quarter_lower_model,
+      ``TP15x17.Sharp.quarter_upper_model] do
     unless ← GT12.onlyStd n do
       throwError "{n} が Lean 標準以外の公理に依存している"
   -- K: KeynesI 担体の与件から出発する二つだけが KeynesI の公理に依る
@@ -1332,6 +1803,31 @@ run_cmd liftCoreM do
 #print axioms TP15x17.Sharp.upper_end_realized
 #print axioms TP15x17.Sharp.half_endpoints_realized
 #print axioms TP15x17.Sharp.half_agrees_with_gt12
+-- § 8 (B74): 下限と和の上限、ā₁ā₂h が整合な構造
+#print axioms TP15x17.Sharp.lowerStrict_iff
+#print axioms TP15x17.Sharp.sumStrict_iff
+#print axioms TP15x17.Sharp.upper_strict_iff
+#print axioms TP15x17.Sharp.lt_iff_pos_lowerStrict
+#print axioms TP15x17.Sharp.pos_of_data_lt
+#print axioms TP15x17.Sharp.lowerStrict_of_cons_lower
+#print axioms TP15x17.Sharp.sumStrict_of_cons_upper
+#print axioms TP15x17.Sharp.cause_cons_iff_pos
+#print axioms TP15x17.Sharp.lower_cons_iff
+#print axioms TP15x17.Sharp.cons_model_exists_iff
+#print axioms TP15x17.Sharp.lower_end_realized_cons
+#print axioms TP15x17.Sharp.sum_cons_iff
+#print axioms TP15x17.Sharp.sum_end_realized_cons
+#print axioms TP15x17.Sharp.upper_cons_iff
+#print axioms TP15x17.Sharp.upper_end_cons_iff
+#print axioms TP15x17.Sharp.lower_cons_iff_of_eq
+#print axioms TP15x17.Sharp.p_zero_of_eq_of_sumStrict
+#print axioms TP15x17.Sharp.lower_eq_upper_reached_example
+#print axioms TP15x17.Sharp.lower_eq_upper_not_reached_example
+#print axioms TP15x17.Sharp.sum_tie_first_example
+#print axioms TP15x17.Sharp.sum_tie_second_example
+#print axioms TP15x17.Sharp.quarter_ends_realized_cons
+#print axioms TP15x17.Sharp.quarter_lower_model
+#print axioms TP15x17.Sharp.quarter_upper_model
 -- KeynesI 担体と合わせた形 (K)
 #print axioms TP15x17.Sharp.conds_of_dataI
 #print axioms TP15x17.Sharp.data_then_conds_then_model
