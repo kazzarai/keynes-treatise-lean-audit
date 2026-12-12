@@ -3,13 +3,13 @@
 **結論**
 
 1. 第 II 部の式の行 825 行のうち (iii) (内容を持たない定理だけで支えられる行) は **0** 行。
-2. 第 III 部以外で (iii) に当たる行は **無い** (第 III 部は 11 行)。
-3. 型 D (命題の担体) の定理だけで支えられる行 (ii): 第 I 部 9・第 II 部 172・第 III 部 0・第 IV 部 1・第 V 部 0 行。
-4. 矛盾する組をもつファイルは 4 本: 型 B の `keynes_part_ii_phase6c_inconsistency`・`keynes_part_iii_phase9a`・`keynes_part_iii_phase9c` と、phase4 の `Naive.ax_mae_prop` (1 本で矛盾)。これら以外に型 B は無い (9b は型 B′ で 2 値の模型 T2 がある)。
+2. 第 III 部以外で (iii) に当たる行は **無い** (第 III 部は 0 行)。
+3. 型 D (命題の担体) の定理だけで支えられる行 (ii): 第 I 部 0・第 II 部 0・第 III 部 0・第 IV 部 0・第 V 部 0 行。
+4. 矛盾する組をもつファイルは 2 本: 型 B の `keynes_part_ii_phase6c_inconsistency` と、phase4 の `Naive.ax_mae_prop` (1 本で矛盾)。これら以外に型 B は無い (型 B′ のファイルも今は無い)。
 5. 型 A+・E+ の追加公理 (data・解析の命題・`ax_vii_i`) を足した組の無矛盾性は Lean で確かめていない (下の「未検査」の列)。
 
-- 作った元の記録: `check_20261203T140900Z.log`、`check_20261203T141320Z.log`、`check_20261203T141435Z.log`、`check_20261203T141637Z.log`、`check_20261203T142103Z.log`、`作業dir/dump1.log`、`作業dir/dump2.log` (phases/ 58 本は check_all を 4 群に分けた記録、others/ 3 本は別の 1 回; `dump1.log`・`dump2.log` は末尾に `#print axioms` の無い宣言を写しで問い合わせた記録。どれも git には入らない)。手順は末尾の「数える手順」。
-- 読み取りだけ: Lean ファイル・台帳・図鑑・summary.csv・README・tools/ は変えていない。試した断片 (T1〜T8) はリポジトリに置いていない。
+- 作った元の記録: `check_20261209T232744Z.log`、`作業dir/dump1.log`、`作業dir/dump2.log` (phases/ 64 本・others/ 12 本を check_all にかけた記録; `dump1.log`・`dump2.log` は末尾に `#print axioms` の無い宣言を写しで問い合わせた記録で、読んだ依存は §6 に写してある。どれも git には入らない)。手順は末尾の「数える手順」。
+- 道具 (`tools/axiom_base_usage.py`) は読み取りだけで、書くのはこの文書だけである (Lean ファイル・台帳・図鑑・summary.csv・README は変えない)。試した断片 (T1〜T8) はリポジトリに置いていない。関門 [9] は `check` で、この文書が今のファイル・台帳と合っているかを確かめる (比べる範囲は末尾の本文の冒頭)。
 
 ## 型の定義
 
@@ -17,17 +17,19 @@
 |---|---|---|
 | A | 内包の枠 (IProp, PrI)。`Cons` の前提つきの `ax_iii_taut`・`def_VIII_i` (修復版) を含み、文の公理はすべて phase6c と同文 | 無矛盾 (6c_model/finSys・12b/wSys) |
 | A+ | A に、phase6c に無い文の公理 (追加公理) を足したもの | 追加公理ごとに表の「根拠」 |
-| B | 内包の枠で、`ax_iii_taut` と `def_VIII_i` を両方とも但し書きなしで宣言 (修復前) | **矛盾**: `ax_iii_taut`・`def_VIII_i`・`def_IX_i` の 3 本 (と担体) から False (T1)。3 本の全部に依存する定理は内容を持たない。どの 1 本を除いても模型がある (T2・T6・T7) |
-| B′ | 内包の枠で、`def_VIII_i` を但し書きなしで宣言し、`ax_iii_taut` は無く、量化子の確実性の公理 (`ax_iii_all`・`ax_all_iand`、但し書きなし) を置く | 無矛盾 (T2: 命題 = Bool、a/h = [a]、iiff := 連言)。ただし模型は 2 値 |
+| B | 内包の枠で、`ax_iii_taut` と `def_VIII_i` を両方とも但し書きなしで宣言 (修復前) | **矛盾**: `ax_iii_taut`・`def_VIII_i`・`def_IX_i` の 3 本 (と担体) から False (T1)。3 本の全部に依存する定理は内容を持たない。どの 1 本を除いてもモデルがある (T2・T6・T7) |
+| B′ | 内包の枠で、`def_VIII_i` を但し書きなしで宣言し、`ax_iii_taut` は無く、量化子の確実性の公理 (`ax_iii_all`・`ax_all_iand`、但し書きなし) を置く | 無矛盾 (T2: 命題 = Bool、a/h = [a]、iiff := 連言)。ただしモデルは 2 値 |
 | C | 内包の枠で、`ax_iii_taut` も `def_VIII_i` も無い (Def. IX・Def. X・値域、または記号だけ) | 無矛盾 (6c_model/finSys の部分集合) |
-| C′ | C に、但し書きなしの確実性の公理 (`ax_cert_i`、または `ax_iii_pedantic` と公理としての `th_12_i`) を足したもの (`def_VIII_i` は無い) | 無矛盾 (T3・T5・8dp の 2 値の模型) |
+| C′ | C に、但し書きなしの確実性の公理 (`ax_cert_i`、または `ax_iii_pedantic` と公理としての `th_12_i`) を足したもの (`def_VIII_i` は無い) | 無矛盾 (T3・T5・8dp の 2 値のモデル) |
 | C+ | C に、順序・頻度・統計の前提などの追加公理を足したもの | 表の「根拠」 |
 | D | `Pr : Prop → Prop → ℝ` の枠 (`ax_iii_op`・`ax_iii_true` など) | 無矛盾 (7i_model/ext_all_consistent (a/h = [a]、V ≡ 0; 型 D の公理の和集合))。ただし propext と古典論理で a/h ∈ {0, 1} (7i_model/ext_forced、4/th_15_degeneracy) |
 | D★ | D の名前空間に「中間の値をとる命題がある」公理 (`Naive.ax_mae_prop`) | **矛盾**: `ax_mae_prop` **1 本だけ**で False (T4; Prop が 2 値なので a/h は高々 4 値)。`th_15_degeneracy` の公理 (`ax_iii_true`・`def_IX`) は要らない |
-| E | 確率の公理を置かない (実解析・有限模型・記号の計算だけ) | 公理なし |
+| E | 確率の公理を置かない (実解析・有限モデル・記号の計算だけ) | 公理なし |
 | E+ | 確率の担体を置かず、解析の命題 (de Moivre–Laplace など) を公理に置く | 未検査 (Mathlib に証明が無い) |
 
 「D・X」は、命題の担体 (型 D) の名前空間と、別の名前空間の内包の担体 (型 X) を同じファイルに置くもの (phase4・7g の `Keynes.Intensional`: `PrI` に値の存在の公理 1 本だけ; 根拠 T8 (IProp := ℚ、PrI a e := a; この名前空間に他の公理なし))。
+
+others/ の import つきのファイルの公理の組は、import したファイル (推移的に辿る) の組に自分の公理を足したもので、型は import したファイルの型の成分を合わせて書く (型 E は除く。自分の文の公理があれば内包の枠の成分に + を付け、A は A+ があればそれに含める。例: 「D・C+・A+」は型 D・C+ のファイルと型 A+ のファイルの両方を import する)。
 
 ## 1 ファイルごとの公理の組
 
@@ -36,20 +38,25 @@
 | ファイル | 型 | axiom 宣言 | 文の公理 | phase6c と同文でない文の公理 | #print axioms の行数 | 無 | 無? | 無矛盾の根拠 |
 |---|---|---|---|---|---|---|---|---|
 | `phases/keynes_misc_numerics.lean` | E | 0 | 0 | — | 9 | 0 | 0 | 公理なし |
-| `phases/keynes_part_i_phase12a_order.lean` | C+ | 28 | 17 | `ax_3_17_add_num`、`ax_3_17_mul_num`、`ax_3_20_incomp`、`ax_3_21_iii_AI`、`ax_3_21_iii_OA`、`ax_3_numD_ends`、`ax_3_numD_range`、`ax_3_num_I`、`ax_3_num_O`、`ax_3_num_order`、`ax_ivb_add_eq`、`ax_ivb_add_gt`、`ax_ivb_mul_eq`、`ax_ivb_mul_lt`、`ax_ivc_add`、`ax_ivc_mul`、`instPartialOrderDeg` | 48 | 0 | 0 | 12a/diagram_full (9 点の模型) |
-| `phases/keynes_part_i_phase13a_irrelevance.lean` | A | 21 | 13 | — | 42 | 0 | 0 | 13a/wSys (重み付き有限模型) |
-| `phases/keynes_part_i_phase13b_weight_lines.lean` | C′ | 16 | 9 | `ax_cert_i`、`ax_vi_compl_i`、`ax_vi_equiv_i`、`ax_vi_mono_i` | 12 | 0 | 0 | T5 (8dp/th_8dp_axiom_layer_model と同じ 2 値の模型) |
+| `phases/keynes_part_i_phase12a_order.lean` | C+ | 28 | 17 | `ax_3_17_add_num`、`ax_3_17_mul_num`、`ax_3_20_incomp`、`ax_3_21_iii_AI`、`ax_3_21_iii_OA`、`ax_3_numD_ends`、`ax_3_numD_range`、`ax_3_num_I`、`ax_3_num_O`、`ax_3_num_order`、`ax_ivb_add_eq`、`ax_ivb_add_gt`、`ax_ivb_mul_eq`、`ax_ivb_mul_lt`、`ax_ivc_add`、`ax_ivc_mul`、`instPartialOrderDeg` | 48 | 0 | 0 | 12a/diagram_full (9 点のモデル) |
+| `phases/keynes_part_i_phase13a_irrelevance.lean` | A | 21 | 13 | — | 42 | 0 | 0 | 13a/wSys (重み付き有限モデル) |
+| `phases/keynes_part_i_phase13b_weight_lines.lean` | C′ | 16 | 9 | `ax_cert_i`、`ax_vi_compl_i`、`ax_vi_equiv_i`、`ax_vi_mono_i` | 12 | 0 | 0 | T5 (8dp/th_8dp_axiom_layer_model と同じ 2 値のモデル) |
 | `phases/keynes_part_i_phase15a_ch05_ch08.lean` | A+ | 21 | 7 | `ax_truth_frequency`、`instPartialOrderDeg` | 25 | 0 | 0 | 読み: 6c の公理の部分集合 (6c_model/finSys) + KPr := FreqProb … (ax_truth_frequency の右辺) + Deg := Unit |
 | `phases/keynes_part_i_phase17_closing.lean` | C | 3 | 0 | — | 16 | 0 | 0 | 読み: 記号だけ (文の公理なし) |
-| `phases/keynes_part_i_phase8dp.lean` | C′ | 16 | 9 | `ax_cert_i`、`ax_vi_compl_i`、`ax_vi_equiv_i`、`ax_vi_mono_i` | 27 | 0 | 0 | 8dp/th_8dp_axiom_layer_model (2 値の模型) |
+| `phases/keynes_part_i_phase19a.lean` | A | 16 | 8 | — | 14 | 0 | 0 | 6c_model/finSys (部分集合) |
+| `phases/keynes_part_i_phase8dp.lean` | C′ | 16 | 9 | `ax_cert_i`、`ax_vi_compl_i`、`ax_vi_equiv_i`、`ax_vi_mono_i` | 27 | 0 | 0 | 8dp/th_8dp_axiom_layer_model (2 値のモデル) |
 | `phases/keynes_part_ii_phase10a.lean` | A | 21 | 13 | — | 36 | 0 | 0 | 6c_model/finSys・12b/wSys (同文) |
 | `phases/keynes_part_ii_phase10b.lean` | A | 21 | 13 | — | 101 | 0 | 0 | 6c_model/finSys・12b/wSys (同文) |
 | `phases/keynes_part_ii_phase10c.lean` | A | 21 | 13 | — | 121 | 0 | 0 | 6c_model/finSys・12b/wSys (同文) |
-| `phases/keynes_part_ii_phase10d.lean` | A | 21 | 13 | — | 119 | 0 | 0 | 6c_model/finSys・12b/wSys (同文) |
-| `phases/keynes_part_ii_phase10e.lean` | A+ | 22 | 14 | `ax_vii_i` | 47 | 0 | 0 | 未検査: ax_vii_i (すべての q < r で q/r を値にとる関係) を足した組の模型はまだ作っていない（未検査） (ファイル冒頭の注も同じ) |
+| `phases/keynes_part_ii_phase10d.lean` | A | 21 | 13 | — | 159 | 0 | 0 | 6c_model/finSys・12b/wSys (同文) |
+| `phases/keynes_part_ii_phase10e.lean` | A+ | 22 | 14 | `ax_vii_i` | 47 | 0 | 0 | 未検査: ax_vii_i (すべての q < r で q/r を値にとる関係) を足した組のモデルはまだ作っていない（未検査） (ファイル冒頭の注も同じ) |
 | `phases/keynes_part_ii_phase10f.lean` | A | 16 | 8 | — | 35 | 0 | 0 | 6c_model/finSys (部分集合) |
 | `phases/keynes_part_ii_phase10g.lean` | A | 21 | 13 | — | 19 | 0 | 0 | 6c_model/finSys・12b/wSys (同文) |
 | `phases/keynes_part_ii_phase10h.lean` | A | 21 | 13 | — | 60 | 0 | 0 | 6c_model/finSys・12b/wSys (同文) |
+| `phases/keynes_part_ii_phase10i.lean` | A | 16 | 8 | — | 44 | 0 | 0 | 6c_model/finSys (部分集合) |
+| `phases/keynes_part_ii_phase10j.lean` | A | 16 | 8 | — | 30 | 0 | 0 | 6c_model/finSys (部分集合) |
+| `phases/keynes_part_ii_phase10k.lean` | A | 17 | 9 | — | 46 | 0 | 0 | 6c_model/finSys (部分集合) |
+| `phases/keynes_part_ii_phase10l.lean` | A | 16 | 8 | — | 48 | 0 | 0 | 6c_model/finSys (部分集合) |
 | `phases/keynes_part_ii_phase12b_underdetermination.lean` | E | 0 | 0 | — | 22 | 0 | 0 | 公理なし |
 | `phases/keynes_part_ii_phase16a_boole_challenge.lean` | A | 21 | 13 | — | 48 | 0 | 0 | 6c_model/finSys・12b/wSys (同文) |
 | `phases/keynes_part_ii_phase2.lean` | D | 15 | 14 | — | 7 | 0 | 0 | 7i_model/ext_all_consistent (a/h = [a]、V ≡ 0; 型 D の公理の和集合) |
@@ -65,7 +72,7 @@
 | `phases/keynes_part_ii_phase6c_inconsistency.lean` | B | 12 | 5 | `ax_iii_taut`、`def_VIII_i` | 2 | 1 | 0 | 矛盾 (T1; ファイル自身の th_6c_old_inconsistent も) |
 | `phases/keynes_part_ii_phase6c_model.lean` | E | 0 | 0 | — | 19 | 0 | 0 | 公理なし |
 | `phases/keynes_part_ii_phase6c_necessity.lean` | E | 0 | 0 | — | 29 | 0 | 0 | 公理なし |
-| `phases/keynes_part_ii_phase6c_skeleton.lean` | C′ | 22 | 14 | `ax_iii_pedantic`、`ktaut_and_assoc`、`ktaut_and_comm`、`ktaut_and_idem`、`ktaut_and_true`、`ktaut_dneg`、`ktaut_subst`、`ktaut_true`、`th_12_i` | 3 | 0 | 0 | T3 (2 値の模型) |
+| `phases/keynes_part_ii_phase6c_skeleton.lean` | C′ | 22 | 14 | `ax_iii_pedantic`、`ktaut_and_assoc`、`ktaut_and_comm`、`ktaut_and_idem`、`ktaut_and_true`、`ktaut_dneg`、`ktaut_subst`、`ktaut_true`、`th_12_i` | 3 | 0 | 0 | T3 (2 値のモデル) |
 | `phases/keynes_part_ii_phase7a.lean` | D | 5 | 4 | — | 3 | 0 | 0 | 7i_model/ext_all_consistent (a/h = [a]、V ≡ 0; 型 D の公理の和集合) |
 | `phases/keynes_part_ii_phase7b.lean` | D | 7 | 6 | — | 8 | 0 | 0 | 7i_model/ext_all_consistent (a/h = [a]、V ≡ 0; 型 D の公理の和集合) |
 | `phases/keynes_part_ii_phase7c.lean` | D | 6 | 5 | — | 8 | 0 | 0 | 7i_model/ext_all_consistent (a/h = [a]、V ≡ 0; 型 D の公理の和集合) |
@@ -82,214 +89,36 @@
 | `phases/keynes_part_ii_phase9x.lean` | C | 10 | 5 | — | 71 | 0 | 0 | 6c_model/finSys (部分集合) |
 | `phases/keynes_part_ii_pilot.lean` | D | 7 | 6 | — | 2 | 0 | 0 | 7i_model/ext_all_consistent (a/h = [a]、V ≡ 0; 型 D の公理の和集合) |
 | `phases/keynes_part_iii_phase18_notation.lean` | C | 7 | 0 | — | 1 | 0 | 0 | 読み: 記号だけ (文の公理なし) |
-| `phases/keynes_part_iii_phase9a.lean` | B | 14 | 7 | `ax_iii_taut`、`def_VIII_i` | 60 | 27 | 0 | 矛盾 (T1) |
-| `phases/keynes_part_iii_phase9b.lean` | B′ | 17 | 8 | `ax_all_iand`、`ax_iii_all`、`def_VIII_i` | 28 | 0 | 0 | T2 (2 値の模型、iiff := 連言) |
-| `phases/keynes_part_iii_phase9c.lean` | B | 30 | 12 | `ax_22_10_instances_certain`、`ax_22_11_eps_finite`、`ax_22_17_CH_finite`、`ax_22_19_HH'_finite`、`ax_22_limited_independent_variety`、`ax_iii_taut`、`def_VIII_i` | 36 | 8 | 0 | 矛盾 (T1) |
+| `phases/keynes_part_iii_phase9a.lean` | A | 16 | 8 | — | 61 | 0 | 0 | 6c_model/finSys (部分集合) |
+| `phases/keynes_part_iii_phase9b.lean` | A+ | 19 | 9 | `ax_all_iand`、`ax_iii_all` | 85 | 0 | 0 | 9b/finSys (有限の世界の集合と事例の集合の上のモデル; 構造 Sys は ax_iii_all・ax_all_iand を含む文の公理 9 本の写し) |
+| `phases/keynes_part_iii_phase9c.lean` | A+ | 31 | 12 | `ax_22_10_instances_certain`、`ax_22_11_eps_finite`、`ax_22_17_CH_finite`、`ax_22_19_HH'_finite`、`ax_22_limited_independent_variety` | 94 | 0 | 0 | 未検査: 追加公理 5 本 (ax_22_*) を足した組のモデルはまだ作っていない（未検査） (9c/finSys_partII は §0 の公理 7 本だけのモデル) |
+| `phases/keynes_part_iv_phase19b.lean` | C | 8 | 4 | — | 1 | 0 | 0 | 6c_model/finSys (部分集合) |
 | `phases/keynes_part_iv_phase8a2.lean` | E | 0 | 0 | — | 36 | 0 | 0 | 公理なし |
 | `phases/keynes_part_iv_phase8a3_endpoints.lean` | E | 0 | 0 | — | 19 | 0 | 0 | 公理なし |
-| `phases/keynes_part_v_phase14a_bernoulli_premises.lean` | A+ | 27 | 17 | `ax_bernoulli_independence`、`ax_data_cons29`、`ax_equal_chance`、`ax_independence_ii` | 57 | 0 | 0 | 未検査: data の公理 4 本 (ax_data_cons29 ほか) を足した組の模型はまだ作っていない（未検査） (14a/wSys は公理 13 本だけの模型) |
+| `phases/keynes_part_v_phase14a_bernoulli_premises.lean` | A+ | 27 | 17 | `ax_bernoulli_independence`、`ax_data_cons29`、`ax_equal_chance`、`ax_independence_ii` | 57 | 0 | 0 | 未検査: data の公理 4 本 (ax_data_cons29 ほか) を足した組のモデルはまだ作っていない（未検査） (14a/wSys は公理 13 本だけのモデル) |
 | `phases/keynes_part_v_phase14b_bernoulli_analytic.lean` | E+ | 2 | 2 | `ax_normal_approx`、`ax_stirling_approx` | 70 | 0 | 0 | 未検査: 解析の命題 2 本 (局所・積分形の de Moivre–Laplace) を公理に置く |
 | `phases/keynes_part_v_phase15b_laplace.lean` | E+ | 1 | 1 | `ax_normal_approx` | 59 | 0 | 0 | 未検査: 解析の命題 1 本 (積分形の de Moivre–Laplace) を公理に置く |
 | `phases/keynes_part_v_phase15c_lexis_constructive.lean` | C+ | 10 | 1 | `ax_statistical_generalisation` | 95 | 0 | 0 | T8 (KnowsFreq := 偽 で ax_statistical_generalisation は空に成り立つ) |
-| `phases/keynes_part_v_phase16b_poisson_succession.lean` | A+ | 30 | 18 | `ax_data_consP`、`ax_data_consS`、`ax_poisson_approx`、`ax_poisson_independence`、`ax_succession_rule` | 145 | 0 | 0 | 未検査: data の公理と解析の命題 (ax_poisson_approx) を足した組の模型はまだ作っていない（未検査） |
-| `phases/keynes_part_v_phase16c_tchebycheff.lean` | A+ | 26 | 16 | `ax_data_consG`、`ax_gen_succ`、`ax_normal_approx` | 133 | 0 | 0 | 未検査: data の公理と解析の命題 (ax_normal_approx) を足した組の模型はまだ作っていない（未検査） |
+| `phases/keynes_part_v_phase16b_poisson_succession.lean` | A+ | 30 | 18 | `ax_data_consP`、`ax_data_consS`、`ax_poisson_approx`、`ax_poisson_independence`、`ax_succession_rule` | 145 | 0 | 0 | 未検査: data の公理と解析の命題 (ax_poisson_approx) を足した組のモデルはまだ作っていない（未検査） |
+| `phases/keynes_part_v_phase16c_tchebycheff.lean` | A+ | 26 | 16 | `ax_data_consG`、`ax_gen_succ`、`ax_normal_approx` | 133 | 0 | 0 | 未検査: data の公理と解析の命題 (ax_normal_approx) を足した組のモデルはまだ作っていない（未検査） |
 | `others/boole/boole_1854.lean` | E | 0 | 0 | — | 12 | 0 | 0 | 公理なし |
-| `others/boole/compare_keynes_56.lean` | A+ | 8 | 4 | `ax_data_cons`、`ax_exh`、`ax_ideal_ebar`、`ax_ideal_cross` | 35 | 0 | 0 | compare_keynes_56/boole_model (Boole の前提と Keynes の公理 13 本の模型) |
+| `others/boole/compare_keynes_56.lean` | A+ | 8 | 4 | `ax_data_cons`、`ax_exh`、`ax_ideal_ebar`、`ax_ideal_cross` | 35 | 0 | 0 | compare_keynes_56/boole_model (Boole の前提と Keynes の公理 13 本のモデル) |
 | `others/gt12/interval_decision.lean` | A+ | 0 | 0 | — | 51 | 0 | 0 | 公理なし (import した phase16a・compare_keynes_56 の公理に乗る) |
-| **phases/ 計** (58 本) | | **686** | **430** | | **1,949** | **37** | **0** | |
-| **others/ 計** (3 本) | | **8** | **4** | | **98** | **0** | **0** | |
+| `others/tp03/diagram_lattice.lean` | C+ | 0 | 0 | — | 32 | 0 | 0 | 公理なし (import した phase12a の公理に乗る) |
+| `others/tp15x17/interval_from_ch15.lean` | A+ | 0 | 0 | — | 22 | 0 | 0 | 公理なし (import した phase10e の公理に乗る) |
+| `others/tp15x17/interval_from_ch15_55.lean` | A+ | 0 | 0 | — | 22 | 0 | 0 | 公理なし (import した phase10e の公理に乗る) |
+| `others/tp15x17/limits_55_sharp.lean` | A+ | 0 | 0 | — | 41 | 0 | 0 | 公理なし (import した phase16a・compare_keynes_56 の公理に乗る) |
+| `others/tp15x17/sharp_check_7g.lean` | D・C+・A+ | 0 | 0 | — | 4 | 0 | 0 | 公理なし (import した phase16a・phase7g・compare_keynes_56 の公理に乗る) |
+| `others/tp15x17/statement_check_16a.lean` | A | 0 | 0 | — | 2 | 0 | 0 | 公理なし (import した phase16a の公理に乗る) |
+| `others/tp15x17/statement_check_16a_from55.lean` | A | 0 | 0 | — | 2 | 0 | 0 | 公理なし (import した phase16a の公理に乗る) |
+| `others/tp15x17/worked_check_7g.lean` | D・C+・A+ | 0 | 0 | — | 6 | 0 | 0 | 公理なし (import した phase10e・phase7g の公理に乗る) |
+| `others/tp17x20/problemX_pure_induction.lean` | D・A | 0 | 0 | — | 44 | 0 | 0 | 公理なし (import した phase6c・phase7h の公理に乗る) |
+| **phases/ 計** (64 本) | | **780** | **477** | | **2,288** | **2** | **0** | |
+| **others/ 計** (12 本) | | **8** | **4** | | **273** | **0** | **0** | |
 
 ## 2 矛盾する組と、その全部に依存する定理
 
-「依存する核」は #print axioms の列のうち `ax_iii_taut`・`def_VIII_i`・`def_IX_i` (phase4 は `ax_mae_prop`)。内容 **無** = 矛盾する組の全部に依存 (内容を持たない)、**無?** = 組の一部と追加公理に依存し、模型をまだ作っていないので決まらない (強い側に倒した)、**有** = 組の一部にしか依存しない (どの 1 本を除いても模型がある (T2・T6・T7) ので内容を持つ)。
-
-### `phases/keynes_part_iii_phase9a.lean` — 矛盾する組: {`ax_iii_taut`, `def_IX_i`, `def_VIII_i`} (T1)
-
-定理 78 本 (末尾の #print axioms 60 行と、末尾に無く写しで問い合わせた 18 本 (表の ‡)) のうち、無 28・無? 0・有 50。
-
-| 定理 | 内容 | 依存する核 | 依存する追加公理 |
-|---|---|---|---|
-| `KeynesI.th_13_10_i` | 無 | ax_iii_taut, def_IX_i, def_VIII_i | — |
-| `KeynesI.th_13_9_i` | 無 | ax_iii_taut, def_IX_i, def_VIII_i | — |
-| `KeynesI.pr_iand_itrue_evidence` | 有 | ax_iii_taut, def_VIII_i | — |
-| `KeynesI.pr_evidence_assoc` | 有 | ax_iii_taut, def_VIII_i | — |
-| `KeynesI.pr_evidence_comm` | 有 | ax_iii_taut, def_VIII_i | — |
-| `KeynesI.p_zero` | 有 | ax_iii_taut, def_VIII_i | — |
-| `KeynesI.J_succ` | 有 | — | — |
-| `KeynesI.Q_succ` | 有 | — | — |
-| `KeynesI.conj_certain` | 無 | ax_iii_taut, def_IX_i, def_VIII_i | — |
-| `KeynesI.th_20_10_src` | 有 | ax_iii_taut | — |
-| `KeynesI.th_20_11_first` | 無 | ax_iii_taut, def_IX_i, def_VIII_i | — |
-| `KeynesI.th_20_7_src` | 無 | ax_iii_taut, def_IX_i, def_VIII_i | — |
-| `KeynesI.th_20_6` | 無 | ax_iii_taut, def_IX_i, def_VIII_i | — |
-| `KeynesI.th_20_6_lines134` | 無 | ax_iii_taut, def_IX_i, def_VIII_i | — |
-| `KeynesI.joint_eq` | 有 | ax_iii_taut, def_VIII_i | — |
-| `KeynesI.th_20_6_cor` | 無 | ax_iii_taut, def_IX_i, def_VIII_i | — |
-| `KeynesI.th_20_6_src` | 無 | ax_iii_taut, def_IX_i, def_VIII_i | — |
-| `KeynesI.th_20_9_src` | 無 | ax_iii_taut, def_IX_i, def_VIII_i | — |
-| `KeynesI.th_20_9_iff` | 無 | ax_iii_taut, def_IX_i, def_VIII_i | — |
-| `KeynesI.th_20_9_needs_p_pos` | 無 | ax_iii_taut, def_IX_i, def_VIII_i | — |
-| `KeynesI.th_20_9_J_zero` | 無 | ax_iii_taut, def_IX_i, def_VIII_i | — |
-| `KeynesI.th_20_13_src` | 無 | ax_iii_taut, def_IX_i, def_VIII_i | — |
-| `KeynesI.th_S_III_1` | 有 | — | — |
-| `KeynesI.th_S_III_1_vacuous` | 有 | — | — |
-| `KeynesI.th_20_11_denom` | 無 | ax_iii_taut, def_IX_i, def_VIII_i | — |
-| `KeynesI.th_20_11_src` | 無 | ax_iii_taut, def_IX_i, def_VIII_i | — |
-| `KeynesI.th_20_11_den_zero` | 無 | ax_iii_taut, def_IX_i, def_VIII_i | — |
-| `KeynesI.limit_of_Q` | 無 | ax_iii_taut, def_IX_i, def_VIII_i | — |
-| `KeynesI.th_20_12_src` | 無 | ax_iii_taut, def_IX_i, def_VIII_i | — |
-| `KeynesI.th_20_12_p0_zero` | 無 | ax_iii_taut, def_IX_i, def_VIII_i | — |
-| `KeynesI.th_20_14` | 有 | — | — |
-| `KeynesI.th_20_16_le` | 有 | ax_iii_taut | — |
-| `KeynesI.th_20_16_src` | 有 | ax_iii_taut | — |
-| `KeynesI.Q_le_of_tail` | 有 | — | — |
-| `KeynesI.th_20_17_pow` | 有 | — | — |
-| `KeynesI.th_20_17_src` | 有 | — | — |
-| `KeynesI.th_20_17_bound` | 有 | ax_iii_taut | — |
-| `KeynesI.th_20_15` | 無 | ax_iii_taut, def_IX_i, def_VIII_i | — |
-| `KeynesI.th_20_15_src` | 無 | ax_iii_taut, def_IX_i, def_VIII_i | — |
-| `KeynesI.th_20_19_src` | 無 | ax_iii_taut, def_IX_i, def_VIII_i | — |
-| `KeynesI.th_20_18_src` | 有 | — | — |
-| `KeynesI.th_20_20_src` | 無 | ax_iii_taut, def_IX_i, def_VIII_i | — |
-| `KeynesI.th_20_20_Js_zero` | 無 | ax_iii_taut, def_IX_i, def_VIII_i | — |
-| `KeynesI.th_E_III_2_not_lt` | 有 | — | — |
-| `KeynesI.th_22_254_eq_exact` | 有 | ax_iii_taut | — |
-| `KeynesI.th_E_III_2_refutes_F20_16` | 有 | ax_iii_taut | — |
-| `KeynesI.th_22_254_eq_src` | 無 | ax_iii_taut, def_IX_i, def_VIII_i | — |
-| `KeynesI.th_E_III_2_eq_imp_le` | 有 | — | — |
-| `KeynesI.pr_self_evidence` | 有 | ax_iii_taut, def_VIII_i | — |
-| `KeynesI.th_6c_axioms_inconsistent` | 無 | ax_iii_taut, def_IX_i, def_VIII_i | — |
-| `ErratumE_III_1.relations` | 有 | — | — |
-| `ErratumE_III_1.printed_line2_false` | 有 | — | — |
-| `ErratumE_III_1.corrected_line2_holds` | 有 | — | — |
-| `Witness_F20_9_J.relations` | 有 | — | — |
-| `Witness_F20_9_J.hypotheses_hold_conclusion_fails` | 有 | — | — |
-| `Witness_F20_11_den.relations` | 有 | — | — |
-| `Witness_F20_11_den.denominator_zero_formula_fails` | 有 | — | — |
-| `Witness_F20_20_Js.relations` | 有 | — | — |
-| `Witness_F20_20_Js.hypotheses_hold` | 有 | — | — |
-| `Witness_F20_20_Js.conclusion_fails` | 有 | — | — |
-| `KeynesI.Instances` ‡ | 有 | — | — |
-| `KeynesI.J_nonneg` ‡ | 有 | — | — |
-| `KeynesI.J_zero` ‡ | 有 | ax_iii_taut | — |
-| `KeynesI.Q_nonneg` ‡ | 有 | — | — |
-| `KeynesI.Q_zero` ‡ | 有 | ax_iii_taut | — |
-| `KeynesI.denom_ge_p0` ‡ | 有 | — | — |
-| `KeynesI.itrue_certain` ‡ | 有 | ax_iii_taut | — |
-| `KeynesI.p` ‡ | 有 | — | — |
-| `KeynesI.p_nonneg` ‡ | 有 | — | — |
-| `KeynesI.q_nonneg` ‡ | 有 | — | — |
-| `KeynesI.subst_taut` ‡ | 有 | ax_iii_taut, def_VIII_i | — |
-| `KeynesI.th_12_i` ‡ | 有 | def_VIII_i | — |
-| `KeynesI.th_13_1_i` ‡ | 無 | ax_iii_taut, def_IX_i, def_VIII_i | — |
-| `KeynesI.y` ‡ | 有 | — | — |
-| `KeynesI.y_le_one` ‡ | 有 | — | — |
-| `KeynesI.y_nonneg` ‡ | 有 | — | — |
-| `Witness_F20_20_Js.p` ‡ | 有 | — | — |
-| `Witness_F20_20_Js.y` ‡ | 有 | — | — |
-
-### `phases/keynes_part_iii_phase9c.lean` — 矛盾する組: {`ax_iii_taut`, `def_IX_i`, `def_VIII_i`} (T1)
-
-定理 96 本 (末尾の #print axioms 36 行と、末尾に無く写しで問い合わせた 60 本 (表の ‡)) のうち、無 17・無? 0・有 79。
-
-| 定理 | 内容 | 依存する核 | 依存する追加公理 |
-|---|---|---|---|
-| `KeynesI.th_22_1` | 有 | ax_iii_taut, def_VIII_i | — |
-| `KeynesI.th_22_2` | 有 | — | — |
-| `KeynesI.th_22_4` | 有 | — | — |
-| `KeynesI.th_22_9_src` | 有 | — | ax_22_limited_independent_variety |
-| `KeynesI.th_22_9` | 無 | ax_iii_taut, def_IX_i, def_VIII_i | ax_22_10_instances_certain, ax_22_limited_independent_variety |
-| `KeynesI.th_22_10` | 無 | ax_iii_taut, def_IX_i, def_VIII_i | ax_22_10_instances_certain |
-| `KeynesI.th_22_11_src` | 無 | ax_iii_taut, def_IX_i, def_VIII_i | ax_22_10_instances_certain, ax_22_11_eps_finite, ax_22_limited_independent_variety |
-| `KeynesI.cor_22_11_chXX` | 無 | ax_iii_taut, def_IX_i, def_VIII_i | — |
-| `KeynesI.th_22_12` | 無 | ax_iii_taut, def_IX_i, def_VIII_i | ax_22_10_instances_certain, ax_22_limited_independent_variety |
-| `KeynesI.th_22_12_analogy` | 有 | — | — |
-| `KeynesI.th_22_17` | 有 | — | — |
-| `KeynesI.th_22_18` | 有 | — | ax_22_17_CH_finite |
-| `KeynesI.th_22_19` | 有 | — | ax_22_19_HH'_finite |
-| `KeynesI.notes_viii_certain_add_l` | 無 | ax_iii_taut, def_IX_i, def_VIII_i | — |
-| `KeynesI.def_viii_l_imp_src` | 無 | ax_iii_taut, def_IX_i, def_VIII_i | — |
-| `KeynesI.def_viii_l_dep` | 無 | ax_iii_taut, def_IX_i, def_VIII_i | — |
-| `KeynesI.def_ix_dep` | 有 | def_IX_i | — |
-| `KeynesI.def_x_src_symm` | 有 | — | — |
-| `KeynesI.E_III_4_countermodel` | 有 | — | — |
-| `KeynesI.E_III_4_corrected_imp_printed` | 有 | — | — |
-| `KeynesI.E_III_4_old_hyp_false` | 有 | — | — |
-| `KeynesI.E_III_4_corrected_holds_example` | 有 | — | — |
-| `KeynesI.finPr_range` | 有 | — | — |
-| `KeynesI.finPr_VIII` | 有 | — | — |
-| `KeynesI.finPr_IX` | 有 | — | — |
-| `KeynesI.finPr_X_left` | 有 | — | — |
-| `KeynesI.finPr_X_right` | 有 | — | — |
-| `KeynesI.finPr_taut` | 有 | — | — |
-| `KeynesI.finSys_partII` | 有 | — | — |
-| `KeynesI.F22_18_needs_premisses` | 有 | — | — |
-| `KeynesI.indep_ax_22_liv` | 有 | — | — |
-| `KeynesI.indep_ax_22_9` | 有 | — | — |
-| `KeynesI.indep_ax_22_10` | 有 | — | — |
-| `KeynesI.indep_ax_22_11` | 有 | — | — |
-| `KeynesI.indep_ax_22_17` | 有 | — | — |
-| `KeynesI.indep_ax_22_19` | 有 | — | — |
-| `KeynesI.E_III_4_corrected_fails` ‡ | 有 | — | — |
-| `KeynesI.E_III_4_printed_holds` ‡ | 有 | — | — |
-| `KeynesI.Notes_ii.Def_iii` ‡ | 有 | — | — |
-| `KeynesI.Notes_ii.DepForProb` ‡ | 有 | — | — |
-| `KeynesI.Notes_ii.LawOfCausation` ‡ | 有 | — | — |
-| `KeynesI.Notes_ii.NecCause` ‡ | 有 | — | — |
-| `KeynesI.Notes_ii.NecCauseUnder` ‡ | 有 | — | — |
-| `KeynesI.Notes_ii.PossNecCause` ‡ | 有 | — | — |
-| `KeynesI.Notes_ii.PossNecCauseUnder` ‡ | 有 | — | — |
-| `KeynesI.Notes_ii.PossSuffCause` ‡ | 有 | — | — |
-| `KeynesI.Notes_ii.PossSuffCauseUnder_src` ‡ | 有 | — | — |
-| `KeynesI.Notes_ii.SuffCause` ‡ | 有 | — | — |
-| `KeynesI.Notes_ii.SuffCauseUnder` ‡ | 有 | — | — |
-| `KeynesI.Y_le_pow` ‡ | 有 | ax_iii_taut | — |
-| `KeynesI.Y_pow` ‡ | 有 | ax_iii_taut | — |
-| `KeynesI.Y_succ` ‡ | 有 | — | — |
-| `KeynesI.Y_zero` ‡ | 有 | ax_iii_taut | — |
-| `KeynesI.certain_add_premiss` ‡ | 無 | ax_iii_taut, def_IX_i, def_VIII_i | — |
-| `KeynesI.certain_iand` ‡ | 無 | ax_iii_taut, def_IX_i, def_VIII_i | — |
-| `KeynesI.conjFin_component_certain` ‡ | 有 | ax_iii_taut, def_VIII_i | — |
-| `KeynesI.conjInst_certain` ‡ | 無 | ax_iii_taut, def_IX_i, def_VIII_i | — |
-| `KeynesI.def_ix` ‡ | 有 | — | — |
-| `KeynesI.def_viii_src` ‡ | 有 | — | — |
-| `KeynesI.dep_for_prob` ‡ | 有 | — | — |
-| `KeynesI.envOf_val` ‡ | 有 | — | — |
-| `KeynesI.evalB_conjVars` ‡ | 有 | — | — |
-| `KeynesI.finPr_empty` ‡ | 有 | — | — |
-| `KeynesI.finPr_empty_concl` ‡ | 有 | — | — |
-| `KeynesI.finPr_eq_one_iff` ‡ | 有 | — | — |
-| `KeynesI.finPr_eq_one_iff'` ‡ | 有 | — | — |
-| `KeynesI.finPr_eq_one_mono` ‡ | 有 | — | — |
-| `KeynesI.finPr_one_zero` ‡ | 有 | — | — |
-| `KeynesI.finPr_singleton_self` ‡ | 有 | — | — |
-| `KeynesI.finPr_zero_one` ‡ | 有 | — | — |
-| `KeynesI.finPr_zero_univ_card` ‡ | 有 | — | — |
-| `KeynesI.gen_le_instance` ‡ | 有 | — | — |
-| `KeynesI.inductive_method` ‡ | 有 | — | — |
-| `KeynesI.interp_conjVars` ‡ | 有 | — | — |
-| `KeynesI.itrue_certain` ‡ | 有 | ax_iii_taut | — |
-| `KeynesI.lower_bound_tendsto` ‡ | 有 | — | — |
-| `KeynesI.mem_finInterp` ‡ | 有 | — | — |
-| `KeynesI.p_0` ‡ | 有 | — | — |
-| `KeynesI.p_zero` ‡ | 有 | ax_iii_taut, def_VIII_i | — |
-| `KeynesI.pn_den_pos` ‡ | 有 | — | — |
-| `KeynesI.pn_eq` ‡ | 無 | ax_iii_taut, def_IX_i, def_VIII_i | — |
-| `KeynesI.pn_formula` ‡ | 無 | ax_iii_taut, def_IX_i, def_VIII_i | — |
-| `KeynesI.pr_decompose` ‡ | 有 | def_IX_i | — |
-| `KeynesI.pr_iand_certain` ‡ | 無 | ax_iii_taut, def_IX_i, def_VIII_i | — |
-| `KeynesI.pr_iand_comm` ‡ | 有 | ax_iii_taut, def_VIII_i | — |
-| `KeynesI.pr_iand_itrue` ‡ | 有 | ax_iii_taut, def_VIII_i | — |
-| `KeynesI.pr_iand_le_left` ‡ | 有 | — | — |
-| `KeynesI.pr_iand_le_right` ‡ | 有 | — | — |
-| `KeynesI.pr_premiss_itrue` ‡ | 有 | ax_iii_taut, def_VIII_i | — |
-| `KeynesI.subst_taut` ‡ | 有 | ax_iii_taut, def_VIII_i | — |
-| `KeynesI.taut_conj_component` ‡ | 有 | — | — |
-| `KeynesI.th_12_i` ‡ | 有 | def_VIII_i | — |
-| `KeynesI.th_13_1_i` ‡ | 無 | ax_iii_taut, def_IX_i, def_VIII_i | — |
-| `KeynesI.th_22_11_limit` ‡ | 無 | ax_iii_taut, def_IX_i, def_VIII_i | — |
-| `KeynesI.th_22_12_instances` ‡ | 無 | ax_iii_taut, def_IX_i, def_VIII_i | — |
-| `KeynesI.y_zero` ‡ | 有 | ax_iii_taut, def_VIII_i | — |
+「依存する核」は #print axioms の列のうち `ax_iii_taut`・`def_VIII_i`・`def_IX_i` (phase4 は `ax_mae_prop`)。内容 **無** = 矛盾する組の全部に依存 (内容を持たない)、**無?** = 組の一部と追加公理に依存し、モデルをまだ作っていないので決まらない (強い側に倒した)、**有** = 組の一部にしか依存しない (どの 1 本を除いてもモデルがある (T2・T6・T7) ので内容を持つ)。
 
 ### `phases/keynes_part_ii_phase6c_inconsistency.lean` — 矛盾する組: {`ax_iii_taut`, `def_IX_i`, `def_VIII_i`} (T1)
 
@@ -330,26 +159,26 @@
 
 | 部 | 判定 | 行数 | (i) | (ii) 型 D だけ | (ii) ファイルの型で | (iii) 内容なしだけ | 名前なし | (i) のうち型 B・B′ のファイルだけ | 未検査の追加公理 |
 |---|---|---|---|---|---|---|---|---|---|
-| I | ✓ | 35 | 28 | 7 | 7 | 0 | 0 | 0 | 0 |
-| I | ≈ | 16 | 14 | 2 | 2 | 0 | 0 | 0 | 0 |
+| I | ✓ | 37 | 37 | 0 | 0 | 0 | 0 | 0 | 0 |
+| I | ≈ | 14 | 14 | 0 | 0 | 0 | 0 | 0 | 0 |
 | I | ✎ | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | I | 外 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
-| I | **計** | **53** | **44** | **9** | **9** | **0** | **0** | **0** | **0** |
+| I | **計** | **53** | **53** | **0** | **0** | **0** | **0** | **0** | **0** |
 | I | (定・未) | 定 32 ・ 未 17 | | | | | | | |
-| II | ✓ | 475 | 383 | 92 | 98 | 0 | 0 | 0 | 1 |
-| II | ≈ | 271 | 194 | 77 | 80 | 0 | 0 | 0 | 0 |
-| II | ✎ | 28 | 25 | 3 | 6 | 0 | 0 | 0 | 0 |
-| II | **計** | **774** | **602** | **172** | **184** | **0** | **0** | **0** | **1** |
+| II | ✓ | 502 | 502 | 0 | 6 | 0 | 0 | 0 | 1 |
+| II | ≈ | 241 | 241 | 0 | 3 | 0 | 0 | 0 | 0 |
+| II | ✎ | 31 | 31 | 0 | 3 | 0 | 0 | 0 | 0 |
+| II | **計** | **774** | **774** | **0** | **12** | **0** | **0** | **0** | **1** |
 | II | (定・未) | 定 42 ・ 未 9 | | | | | | | |
-| III | ✓ | 42 | 36 | 0 | 0 | 6 | 0 | 35 | 2 |
-| III | ≈ | 12 | 7 | 0 | 0 | 5 | 0 | 4 | 0 |
-| III | ✎ | 4 | 4 | 0 | 0 | 0 | 0 | 4 | 0 |
-| III | **計** | **58** | **47** | **0** | **0** | **11** | **0** | **43** | **2** |
+| III | ✓ | 42 | 42 | 0 | 0 | 0 | 0 | 0 | 2 |
+| III | ≈ | 12 | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
+| III | ✎ | 4 | 4 | 0 | 0 | 0 | 0 | 0 | 0 |
+| III | **計** | **58** | **58** | **0** | **0** | **0** | **0** | **0** | **2** |
 | III | (定・未) | 定 4 ・ 未 10 | | | | | | | |
-| IV | ✓ | 6 | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| IV | ≈ | 12 | 11 | 1 | 1 | 0 | 0 | 0 | 0 |
+| IV | ✓ | 7 | 7 | 0 | 0 | 0 | 0 | 0 | 0 |
+| IV | ≈ | 11 | 11 | 0 | 0 | 0 | 0 | 0 | 0 |
 | IV | ✎ | 2 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
-| IV | **計** | **20** | **19** | **1** | **1** | **0** | **0** | **0** | **0** |
+| IV | **計** | **20** | **20** | **0** | **0** | **0** | **0** | **0** | **0** |
 | IV | (定・未) | 定 10 ・ 未 5 | | | | | | | |
 | V | ✓ | 32 | 32 | 0 | 0 | 0 | 0 | 0 | 0 |
 | V | ≈ | 11 | 11 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -358,31 +187,17 @@
 | V | **計** | **64** | **64** | **0** | **0** | **0** | **0** | **0** | **6** |
 | V | (定・未) | 定 76 ・ 未 1 | | | | | | | |
 
-### (iii) に当たる行 (11 行)
+### (iii) に当たる行 (0 行)
 
-| 部 | 台帳の行 | 判定 | 引いた宣言 (内容) |
-|---|---|---|---|
-| III | ch20-011 | ≈ | `9a/th_20_6_cor` (無) |
-| III | ch20-012 | ✓ | `9a/th_20_6_lines134` (無) |
-| III | ch20-013 | ≈ | `9a/th_20_7_src` (無) |
-| III | ch20-018 | ✓ | `9a/th_20_9_src` (無) |
-| III | ch20-019 | ✓ | `9a/th_20_9_src` (無) |
-| III | ch20-023 | ≈ | `9a/th_20_11_first` (無)、`9a/th_20_7_src` (無) |
-| III | ch20-026 | ≈ | `9a/th_20_11_src` (無) |
-| III | ch20-028 | ✓ | `9a/th_20_13_src` (無) |
-| III | ch20-029 | ✓ | `9a/th_20_13_src` (無) |
-| III | ch20-031 | ✓ | `9a/th_20_15_src` (無) |
-| III | ch20-032 | ≈ | `9a/th_20_15_src` (無) |
+なし。
 
-### (ii) に当たる行 (182 行)
+### (ii) に当たる行 (0 行)
 
-- 第 I 部 (9): ch04-052、ch04-053、ch04-055、ch04-056、ch04-058、ch06-003、ch08-006、ch08-025、ch08-027
-- 第 II 部 (172): ch10-018、ch10-019、ch10-024、ch10-025、ch10-026、ch10-027、ch10-028、ch10-029、ch10-035、ch10-036、ch10-037、ch10-038、ch10-039、ch10-040、ch10-041、ch12-008、ch12-009、ch12-016、ch12-017、ch12-030、ch12-031、ch12-034、ch12-036、ch12-070、ch12-071、ch13-021、ch13-022、ch13-023、ch13-024、ch13-025、ch13-026、ch13-033、ch13-034、ch13-035、ch13-040、ch13-041、ch13-042、ch13-049、ch13-050、ch13-051、ch13-056、ch13-057、ch13-061、ch13-062、ch13-070、ch13-071、ch13-079、ch13-080、ch13-092、ch13-093、ch13-094、ch13-095、ch13-102、ch13-103、ch13-111、ch13-112、ch13-113、ch13-114、ch13-119、ch13-120、ch13-122、ch13-123、ch13-127、ch13-128、ch13-130、ch13-131、ch13-132、ch13-133、ch13-138、ch13-142、ch13-146、ch13-147、ch13-148、ch13-158、ch13-159、ch13-160、ch13-164、ch13-165、ch13-166、ch14-009、ch14-010、ch14-011、ch14-014、ch14-016、ch14-017、ch14-018、ch14-019、ch14-020、ch14-021、ch14-022、ch14-023、ch14-024、ch14-026、ch14-035、ch14-036、ch14-039、ch14-040、ch14-041、ch14-044、ch14-045、ch14-046、ch14-047、ch14-048、ch14-051、ch14-052、ch14-053、ch14-054、ch14-068、ch14-069、ch14-076、ch14-077、ch14-080、ch14-081、ch14-097、ch14-099、ch14-100、ch14-102、ch14-106、ch14-107、ch14-108、ch14-109、ch14-110、ch14-111、ch14-112、ch14-121、ch14-123、ch14-126、ch14-127、ch14-129、ch14-132、ch14-133、ch14-137、ch14-140、ch14-141、ch14-143、ch14-145、ch14-146、ch14-147、ch14-151、ch14-155、ch14-157、ch14-176、ch14-181、ch14-187、ch14-188、ch15-031、ch15-032、ch15-041、ch15-044、ch15-045、ch15-049、ch16-002、ch17-052、ch17-053、ch17-055、ch17-056、ch17-061、ch17-062、ch17-063、ch17-064、ch17-065、ch17-066、ch17-071、ch17-073、ch17-074、ch17-076、ch17-078、ch17-086、ch17-087、ch17-088、ch17-090、ch17-092
-- 第 IV 部 (1): ch25-004
+なし。
 
-### (i) のうち型 B・B′ のファイルの宣言 (組の一部だけに依存) だけで支えられる行 (43 行)
+### (i) のうち型 B・B′ のファイルの宣言 (組の一部だけに依存) だけで支えられる行 (0 行)
 
-ch19-008、ch19-014、ch19-021、ch19-022、ch19-024、ch19-025、ch19-026、ch20-002、ch20-003、ch20-004、ch20-007、ch20-008、ch20-009、ch20-010、ch20-014、ch20-020、ch20-021、ch20-022、ch20-033、ch20-034、ch22-019、ch22-020、ch22-021、notes-001、notes-002、notes-003、notes-004、notes-005、notes-006、notes-007、notes-008、notes-009、notes-010、notes-011、notes-012、notes-013、notes-014、notes-015、notes-016、notes-017、notes-018、notes-019、notes-020
+なし。
 
 ### 名前なしの行 (0 行)
 
@@ -398,6 +213,9 @@ Lean 欄の略号の短い形 (接尾辞の最初の成分; 例 `phase13b` = `ph
 
 断片はリポジトリに置いていない。T1・T4 は該当ファイルの写しの末尾に定理を足し、T2・T3・T5〜T7 は `import Mathlib` だけの
 単独のファイルで、どれも `lake env lean` で通した (error 0、`sorryAx` なし)。T8 は読みだけで決まるので Lean の断片を作っていない。
+
+T1〜T8 は B58 (2026-12-03) の時点のファイルで試した記録で、そのあと試し直していない。9a・9b・9c はそのあと修復版 (`Cons` の前提つき)
+の公理に載せ直したので、下の「9a」「9b」「9c」は当時のファイルを指す。今のファイルの型は表 1 のとおりで、型 B のファイルは §2 に挙げたものだけである。
 
 - **T1 (型 B は矛盾する)**: 9a・9c・6c_inconsistency の写しの末尾 (名前空間 `KeynesI` / `KeynesI_old`) に `b58_T1_false : False` を足した。
   ⊥ := `inot itrue` (= `interp _ Form.fls`)、k := `iand ⊥ itrue`。`ax_iii_taut` を恒真式 `fls ↔ (fls ∧ var 0)` (env 0 := q)・`fls ↔ fls` と前提 `itrue` に当て、
@@ -421,14 +239,17 @@ Lean 欄の略号の短い形 (接尾辞の最初の成分; 例 `phase13b` = `ph
   IProp := ℚ、`PrI a e := a` で満たされる (a := p/n)。15c の `ax_statistical_generalisation` は前提 `KnowsFreq h S φ` を持つので、
   `KnowsFreq` := 偽 で空に成り立つ (この 2 つは読みで決まるので Lean の断片は作っていない)。
 
-T2・T6・T7 により、9a の組 {`ax_iii_taut`, `def_VIII_i`, `def_IX_i`} はどの 1 本を除いても模型がある。したがって 9a で 3 本の一部にしか依存しない定理は、
-その依存の組に模型があり、内容を持つ。9c は追加公理 (§3 の `ax_22_*`) を持ち、T2・T6・T7 の模型はそれを満たさない (T2・T6 は前提によらない 2 値なので、
+T2・T6・T7 により、9a の組 {`ax_iii_taut`, `def_VIII_i`, `def_IX_i`} はどの 1 本を除いてもモデルがある。したがって 9a で 3 本の一部にしか依存しない定理は、
+その依存の組にモデルがあり、内容を持つ。9c は追加公理 (§3 の `ax_22_*`) を持ち、T2・T6・T7 のモデルはそれを満たさない (T2・T6 は前提によらない 2 値なので、
 `ax_22_10` (x_r/gh = 1) と `ax_22_11` (x_r/…ḡh = 1 − ε、ε > 0) を同時には満たさない; T7 は ε > 0 を満たさない)。
 
 ## 5 迷って強い側 (内容を持たない側) に倒した箇所
 
+1 の「9c」と 2 の `th_6c_axioms_inconsistent` は B58 の時点のファイルを指す (上の §4 の注; 今のファイルに宣言として残る矛盾の定理は
+6c_inconsistency の `th_6c_old_inconsistent` だけである)。規則そのものは今も同じで、当たる定理の数は下の「集計」に出る。
+
 1. 型 B のファイルで、但し書きなしの `ax_iii_taut` か `def_VIII_i` の一方と、追加公理 (9c の `ax_22_*`) の両方に依存する定理: 矛盾する組の全部には依存しないが、
-   その組に模型が見つかっていない (前提によらない 2 値の模型 T2・T6 は `ax_22_10` と `ax_22_11` を同時に満たせず、前提で値の変わる有限の頻度模型は
+   その組にモデルが見つかっていない (前提によらない 2 値のモデル T2・T6 は `ax_22_10` と `ax_22_11` を同時に満たせず、前提で値の変わる有限の頻度モデルは
    但し書きなしの双条件 Def. VIII を満たさない: a = b = 空で h が空でないとき左辺は 1、右辺は空の前提の約定値)。内容 **無?** として (iii) の側に数えた。
 2. 矛盾する組には、ファイル自身の矛盾の定理 (`th_6c_axioms_inconsistent` など、Def. X を通る) の依存ではなく、T1 の最小の組 (3 本) を使った。
    Def. X に依存しない定理も「無」になりうる側である。
@@ -436,25 +257,114 @@ T2・T6・T7 により、9a の組 {`ax_iii_taut`, `def_VIII_i`, `def_IX_i`} は
 
 集計: 1 に当たる定理 (内容 無?) は 0 本。2 で、ファイル自身の矛盾の定理の依存 (Def. X を含む) なら「有」になるが最小の組で「無」とした定理 (Def. X に依存しない) は 0 本。3 で変わる定理は `collapse` だけ (もともと「無」) で、差は 0 本。
 
+## 6 末尾に #print axioms の無い宣言の依存 (写しで問い合わせた記録)
+
+台帳の式行が引く宣言と、矛盾する組をもつファイルの定理のうち、ファイルの末尾に `#print axioms` の無いもの 60 本 (21 ファイル) の依存。道具の `dump` が、ファイルの写しの末尾に `#print axioms` を足して `lake env lean` にかけた出力 (`dump1.log`・`dump2.log`) を写した。
+
+関門 [9] の `check` (水準 logs) は、関門 [1] の記録 (各ファイルの末尾の `#print axioms` の出力) とこの表から文書の全文を作り直して比べる。この表の宣言の集合が、今のファイル・台帳から決まるものと同じであることは確かめるが、第 3 列 (公理の列) は関門 [1] の記録に無いので、確かめずにそのまま使う。第 3 列まで確かめるには、`dump` を打ち直して `check` に `dump1.log`・`dump2.log` も渡す (水準 full; 手で打つ)。
+
+| ファイル | 宣言 | #print axioms の公理の列 |
+|---|---|---|
+| `phases/keynes_part_i_phase12a_order.lean` | `KeynesOrderIII.th_3_21_iv_printed_refuted` | `KeynesOrderIII.Deg`, `KeynesOrderIII.dO`, `KeynesOrderIII.instPartialOrderDeg` |
+| `phases/keynes_part_ii_phase10c.lean` | `KeynesI.Printed46Line2` | `propext`, `Classical.choice`, `KeynesI.IProp`, `KeynesI.PrI`, `KeynesI.iand`, `Quot.sound` |
+| `phases/keynes_part_ii_phase10f.lean` | `KeynesXI.AbsCertain` | `propext`, `Classical.choice`, `KeynesXI.Cons`, `KeynesXI.IProp`, `KeynesXI.PrI`, `Quot.sound` |
+| `phases/keynes_part_ii_phase10f.lean` | `KeynesXI.AbsImpossible` | `propext`, `Classical.choice`, `KeynesXI.Cons`, `KeynesXI.IProp`, `KeynesXI.PrI`, `Quot.sound` |
+| `phases/keynes_part_ii_phase10f.lean` | `KeynesXI.AssInf` | `propext`, `Classical.choice`, `KeynesXI.Cons`, `KeynesXI.IProp`, `KeynesXI.PrI`, `KeynesXI.iand`, `Quot.sound` |
+| `phases/keynes_part_ii_phase10f.lean` | `KeynesXI.GenNotRequiresWithin` | `propext`, `Classical.choice`, `KeynesXI.Cons`, `KeynesXI.IProp`, `KeynesXI.PrI`, `Quot.sound` |
+| `phases/keynes_part_ii_phase10f.lean` | `KeynesXI.HypInf` | `propext`, `Classical.choice`, `KeynesXI.Cons`, `KeynesXI.IProp`, `KeynesXI.PrI`, `KeynesXI.iand`, `Quot.sound` |
+| `phases/keynes_part_ii_phase10f.lean` | `KeynesXI.NotRequires` | `propext`, `Classical.choice`, `KeynesXI.Cons`, `KeynesXI.IProp`, `KeynesXI.PrI`, `Quot.sound` |
+| `phases/keynes_part_ii_phase10f.lean` | `KeynesXI.NotRequiresWithin` | `propext`, `Classical.choice`, `KeynesXI.Cons`, `KeynesXI.IProp`, `KeynesXI.PrI`, `Quot.sound` |
+| `phases/keynes_part_ii_phase10f.lean` | `KeynesXI.groupOf` | `propext`, `Classical.choice`, `KeynesXI.IProp`, `KeynesXI.PrI`, `Quot.sound` |
+| `phases/keynes_part_ii_phase10i.lean` | `KeynesI.NonCertain` | `propext`, `Classical.choice`, `KeynesI.IProp`, `KeynesI.PrI`, `Quot.sound` |
+| `phases/keynes_part_ii_phase10i.lean` | `KeynesI.NonImpossible` | `propext`, `Classical.choice`, `KeynesI.IProp`, `KeynesI.PrI`, `Quot.sound` |
+| `phases/keynes_part_ii_phase10k.lean` | `KeynesI.Independent` | `propext`, `Classical.choice`, `KeynesI.IProp`, `KeynesI.PrI`, `KeynesI.iand`, `Quot.sound` |
+| `phases/keynes_part_ii_phase10k.lean` | `KeynesI.coef2` | `propext`, `Classical.choice`, `KeynesI.IProp`, `KeynesI.PrI`, `KeynesI.iand`, `Quot.sound` |
+| `phases/keynes_part_ii_phase10l.lean` | `KeynesI.Boole58` | `propext`, `Classical.choice`, `KeynesI.Cons`, `KeynesI.IProp`, `KeynesI.PrI`, `KeynesI.iand`, `KeynesI.inot`, `KeynesI.itrue`, `Quot.sound` |
+| `phases/keynes_part_ii_phase10l.lean` | `KeynesI_model.Ops.Boole58` | `propext`, `Classical.choice`, `Quot.sound` |
+| `phases/keynes_part_ii_phase2.lean` | `Keynes.Irrelevant` | `propext`, `Classical.choice`, `Keynes.Pr`, `Quot.sound` |
+| `phases/keynes_part_ii_phase2.lean` | `Keynes.NonCertain` | `propext`, `Classical.choice`, `Keynes.Pr`, `Quot.sound` |
+| `phases/keynes_part_ii_phase2.lean` | `Keynes.NonImpossible` | `propext`, `Classical.choice`, `Keynes.Pr`, `Quot.sound` |
+| `phases/keynes_part_ii_phase3a.lean` | `Keynes.Independent` | `propext`, `Classical.choice`, `Keynes.Pr`, `Quot.sound` |
+| `phases/keynes_part_ii_phase3a.lean` | `Keynes.th_24_1` | `propext`, `Classical.choice`, `Keynes.Pr`, `Keynes.ax_iii_op`, `Keynes.def_IX`, `Quot.sound` |
+| `phases/keynes_part_ii_phase3b.lean` | `Keynes.Infl` | `propext`, `Classical.choice`, `Keynes.Pr`, `Quot.sound` |
+| `phases/keynes_part_ii_phase6a.lean` | `Keynes.th_14_38_full` | `propext`, `Classical.choice`, `Keynes.Pr`, `Keynes.def_XI`, `Keynes.def_X_left`, `Keynes.def_X_right`, `Quot.sound` |
+| `phases/keynes_part_ii_phase6a.lean` | `Keynes.th_24` | `propext`, `Classical.choice`, `Keynes.Pr`, `Keynes.ax_iii_op`, `Keynes.def_IX`, `Quot.sound` |
+| `phases/keynes_part_ii_phase6b.lean` | `Keynes.th_13_8_conj` | `propext`, `Classical.choice`, `Keynes.Pr`, `Keynes.ax_range_lo`, `Keynes.def_IX`, `Quot.sound` |
+| `phases/keynes_part_ii_phase6b.lean` | `Keynes.th_24` | `propext`, `Classical.choice`, `Keynes.Pr`, `Keynes.ax_iii_op`, `Keynes.def_IX`, `Quot.sound` |
+| `phases/keynes_part_ii_phase6c_inconsistency.lean` | `KeynesI_old.itrue_certain` | `propext`, `Classical.choice`, `KeynesI_old.IProp`, `KeynesI_old.PrI`, `KeynesI_old.ax_iii_taut`, `KeynesI_old.iand`, `KeynesI_old.iiff`, `KeynesI_old.inot`, `KeynesI_old.ior`, `KeynesI_old.itrue`, `Quot.sound` |
+| `phases/keynes_part_ii_phase6c_inconsistency.lean` | `KeynesI_old.subst_taut` | `propext`, `Classical.choice`, `KeynesI_old.IProp`, `KeynesI_old.PrI`, `KeynesI_old.ax_iii_taut`, `KeynesI_old.def_VIII_i`, `KeynesI_old.def_X_left_i`, `KeynesI_old.def_X_right_i`, `KeynesI_old.iand`, `KeynesI_old.iiff`, `KeynesI_old.inot`, `KeynesI_old.ior`, `KeynesI_old.itrue`, `Quot.sound` |
+| `phases/keynes_part_ii_phase6c_inconsistency.lean` | `KeynesI_old.th_12_i` | `propext`, `Classical.choice`, `KeynesI_old.IProp`, `KeynesI_old.PrI`, `KeynesI_old.def_VIII_i`, `KeynesI_old.def_X_left_i`, `KeynesI_old.def_X_right_i`, `KeynesI_old.iand`, `KeynesI_old.iiff`, `Quot.sound` |
+| `phases/keynes_part_ii_phase6c_inconsistency.lean` | `KeynesI_old.th_13_1_i` | `propext`, `Classical.choice`, `KeynesI_old.IProp`, `KeynesI_old.PrI`, `KeynesI_old.ax_iii_taut`, `KeynesI_old.def_IX_i`, `KeynesI_old.def_VIII_i`, `KeynesI_old.def_X_left_i`, `KeynesI_old.def_X_right_i`, `KeynesI_old.iand`, `KeynesI_old.iiff`, `KeynesI_old.inot`, `KeynesI_old.ior`, `KeynesI_old.itrue`, `Quot.sound` |
+| `phases/keynes_part_ii_phase7g.lean` | `Keynes.th_24` | `propext`, `Classical.choice`, `Keynes.Pr`, `Keynes.ax_iii_op`, `Keynes.def_IX`, `Quot.sound` |
+| `phases/keynes_part_ii_phase7i.lean` | `Keynes.coef2` | `propext`, `Classical.choice`, `Keynes.Pr`, `Quot.sound` |
+| `phases/keynes_part_ii_phase7i.lean` | `Keynes.th_24` | `propext`, `Classical.choice`, `Keynes.Pr`, `Keynes.ax_iii_op`, `Keynes.def_IX`, `Quot.sound` |
+| `phases/keynes_part_ii_phase8a.lean` | `KeynesWeight.c` | `propext`, `Classical.choice`, `Quot.sound` |
+| `phases/keynes_part_ii_phase9x.lean` | `KeynesI.IndepGiven` | `propext`, `choice`, `KeynesI.IProp`, `KeynesI.PrI`, `KeynesI.iand`, `KeynesI.itrue`, `Quot.sound` |
+| `phases/keynes_part_ii_phase9x.lean` | `KeynesLawOfError.amean` | `propext`, `choice`, `Quot.sound` |
+| `phases/keynes_part_iii_phase9a.lean` | `KeynesI.Instances` | `propext`, `Classical.choice`, `KeynesI.IProp`, `KeynesI.PrI`, `KeynesI.iand`, `Quot.sound` |
+| `phases/keynes_part_iii_phase9a.lean` | `KeynesI.p` | `propext`, `Classical.choice`, `KeynesI.IProp`, `KeynesI.PrI`, `KeynesI.iand`, `KeynesI.itrue`, `Quot.sound` |
+| `phases/keynes_part_iii_phase9a.lean` | `KeynesI.y` | `propext`, `Classical.choice`, `KeynesI.IProp`, `KeynesI.PrI`, `KeynesI.iand`, `KeynesI.itrue`, `Quot.sound` |
+| `phases/keynes_part_iii_phase9a.lean` | `Witness_F20_20_Js.p` | `propext`, `Classical.choice`, `Quot.sound` |
+| `phases/keynes_part_iii_phase9a.lean` | `Witness_F20_20_Js.y` | `propext`, `Classical.choice`, `Quot.sound` |
+| `phases/keynes_part_iii_phase9b.lean` | `KeynesIII.A` | `propext`, `KeynesIII.IProp`, `KeynesIII.Inst`, `KeynesIII.iand`, `KeynesIII.itrue` |
+| `phases/keynes_part_iii_phase9b.lean` | `KeynesIII.Abar` | `propext`, `KeynesIII.IProp`, `KeynesIII.Inst`, `KeynesIII.iand`, `KeynesIII.inot`, `KeynesIII.ior`, `KeynesIII.itrue` |
+| `phases/keynes_part_iii_phase9c.lean` | `KeynesI.Notes_ii.Def_iii` | `propext`, `Classical.choice`, `Quot.sound` |
+| `phases/keynes_part_iii_phase9c.lean` | `KeynesI.Notes_ii.DepForProb` | `propext`, `Classical.choice`, `Quot.sound` |
+| `phases/keynes_part_iii_phase9c.lean` | `KeynesI.Notes_ii.LawOfCausation` | `propext`, `Classical.choice`, `Quot.sound` |
+| `phases/keynes_part_iii_phase9c.lean` | `KeynesI.Notes_ii.NecCause` | `propext`, `Classical.choice`, `Quot.sound` |
+| `phases/keynes_part_iii_phase9c.lean` | `KeynesI.Notes_ii.NecCauseUnder` | `propext`, `Classical.choice`, `Quot.sound` |
+| `phases/keynes_part_iii_phase9c.lean` | `KeynesI.Notes_ii.PossNecCause` | `propext`, `Classical.choice`, `Quot.sound` |
+| `phases/keynes_part_iii_phase9c.lean` | `KeynesI.Notes_ii.PossNecCauseUnder` | `propext`, `Classical.choice`, `Quot.sound` |
+| `phases/keynes_part_iii_phase9c.lean` | `KeynesI.Notes_ii.PossSuffCause` | `propext`, `Classical.choice`, `Quot.sound` |
+| `phases/keynes_part_iii_phase9c.lean` | `KeynesI.Notes_ii.PossSuffCauseUnder_src` | `propext`, `Classical.choice`, `Quot.sound` |
+| `phases/keynes_part_iii_phase9c.lean` | `KeynesI.Notes_ii.SuffCause` | `propext`, `Classical.choice`, `Quot.sound` |
+| `phases/keynes_part_iii_phase9c.lean` | `KeynesI.Notes_ii.SuffCauseUnder` | `propext`, `Classical.choice`, `Quot.sound` |
+| `phases/keynes_part_iii_phase9c.lean` | `KeynesI.def_ix` | `propext`, `Classical.choice`, `KeynesI.IProp`, `KeynesI.PrI`, `KeynesI.iand`, `KeynesI.inot`, `Quot.sound` |
+| `phases/keynes_part_iii_phase9c.lean` | `KeynesI.def_viii_src` | `propext`, `Classical.choice`, `KeynesI.IProp`, `KeynesI.PrI`, `KeynesI.iand`, `KeynesI.inot`, `Quot.sound` |
+| `phases/keynes_part_iii_phase9c.lean` | `KeynesI.dep_for_prob` | `propext`, `Classical.choice`, `KeynesI.IProp`, `KeynesI.PrI`, `KeynesI.iand`, `KeynesI.inot`, `Quot.sound` |
+| `phases/keynes_part_iii_phase9c.lean` | `KeynesI.p_0` | `propext`, `Classical.choice`, `KeynesI.IProp`, `KeynesI.Obj_`, `KeynesI.PrI`, `KeynesI.f_`, `KeynesI.gen`, `KeynesI.h_`, `KeynesI.φ_`, `Quot.sound` |
+| `phases/keynes_part_iv_phase8a2.lean` | `KeynesCh26.czuberRisk_one` | `propext`, `Classical.choice`, `Quot.sound` |
+| `phases/keynes_part_v_phase16c_tchebycheff.lean` | `KeynesXXIXd.th_29_091` | `propext` |
+
 ## 数える手順 (この文書を作ったスクリプトの全文)
 
-下の本文を `axiom_base_usage.py` として保存し、冒頭の docstring の 1〜3 を打つ。
+下は道具の本体 `tools/axiom_base_usage.py` の写しである (同じであることは `check` が確かめる)。冒頭の docstring の 1〜3 を打つ。
 
 ```python
 #!/usr/bin/env python3
 """axiom_base_usage — phases/ と others/ のすべての定理が乗っている公理の組の型と、矛盾する組への依存、
-台帳の行の支えを、ソースの axiom 宣言・#print axioms の出力・台帳から数える (B58)。
+台帳の行の支えを、ソースの axiom 宣言・#print axioms の出力・台帳から数える (B58; B75 で tools/ に出した)。
 
-使い方 (リポジトリの根で。この本文は docs/全数台帳/axiom_base_usage.md の末尾に写してある):
-  1. bash tools/check_all.sh            (または phases/ を何群かに分けて回す) → logs/check_<日時>.log
+使い方 (リポジトリの根で。本体は tools/axiom_base_usage.py。同じ本文を docs/全数台帳/axiom_base_usage.md の
+末尾に写してあり、写しが本体と同じであることは下の check が確かめる):
+  1. bash tools/check_all.sh            (または phases/・others/ を何群かに分けて回す) → logs/check_<日時>.log
        各群が logs/progress.json を上書きするので、作業前の内容に戻す。
-  2. python3 -I -B axiom_base_usage.py dump <作業dir> 1 logs/check_<日時>.log ...   (続けて 1 を 2 に替えてもう 1 回)
+  2. python3 -I -B tools/axiom_base_usage.py dump <作業dir> 1 logs/check_<日時>.log ...   (続けて 1 を 2 に替えてもう 1 回)
        末尾に #print axioms の無い宣言 (台帳の式行が引く定理・def と、矛盾する組をもつファイルの全定理) に
        ついて、ファイルの写しを <作業dir> に置いて末尾に #print axioms を足し、lake env lean にかけた出力を
        check_all の記録と同じ形で <作業dir>/dump1.log・dump2.log に書く (phases/ は変えない; 前景の打ち切りを避けて 2 回に分ける)。
-  3. python3 -I -B axiom_base_usage.py render <out.md> logs/check_<日時>.log ... <作業dir>/dump1.log <作業dir>/dump2.log
+  3. python3 -I -B tools/axiom_base_usage.py render <out.md> logs/check_<日時>.log ... <作業dir>/dump1.log <作業dir>/dump2.log
        同じ宣言が複数の記録に現れたら先に挙げた記録を使う (check_all の記録を先に、dump*.log を後に)。
+       dump*.log から読んだ依存は、文書の §6 の表に写す (下の check の水準 logs が使う)。
   作業dir は使い終えたら消す (check_all の段階 [8] は作業ツリー全体を見る)。
+検査 (何も書かない。違えば STALE の行を出して終了コード 1。関門 tools/check_all.sh の [9] が呼ぶ):
+  python3 -I -B tools/axiom_base_usage.py check <out.md> [logs/check_<日時>.log ...] [<作業dir>/dump1.log <作業dir>/dump2.log]
+       渡した記録で決まる範囲を、今の phases/・others/・台帳から作り直した内容と比べる (どの水準でも、末尾の写しが
+       本体と同じであることを確かめる):
+       static (記録なし、または記録が全ファイルに届かない): 型の定義、表 1 の型・axiom 宣言・文の公理・追加公理・根拠の列、
+              矛盾する組をもつファイルの見出し、§3 の部・判定ごとの行数、名前なしの行、略号の扱い、§4・§5 の文。
+       logs   (全ファイルの check_all の記録; dump*.log は渡さない): **全文** (「作った元の記録」の行の記録の名前を除く)。
+              結論の数、表 1、§2、§3 の集計の列と行の一覧、§5 の「集計」も、渡した記録から作り直して 1 字ずつ比べる。
+              ただし、末尾に #print axioms の無い宣言 (§6 の表) の依存は check_all の記録に出ないので、文書の §6 の表の
+              第 3 列をそのまま使う。§6 の宣言の集合が、今のファイル・台帳・記録から決まる「写しで問い合わせる宣言」と
+              同じであることは確かめる (足りなければ STALE; 余れば全文が合わない)。
+       full   (dump*.log も渡し、依存の分からない宣言が無い): 全文。§6 の第 3 列も dump*.log から作り直して比べる。
+       関門は引数なしで全体を回したとき logs (その回の記録 1 本)、ファイルを指定して回したとき static で呼ぶ。
+       **logs の水準で確かめない部分** (B75 r1 の裁定 5): §6 の表の第 3 列 (末尾に #print axioms の無い宣言の公理の列) だけ。
+       これは関門 [1] が取る記録 (各ファイルの末尾の #print axioms の出力) に無く、確かめるには dump がファイルの写しを
+       lake env lean にもう一度かける (同じ Lean ファイルを二度回す) ので、関門には入れていない (full は手で打つ)。
+       したがって、§6 の宣言の証明を書き換えて依存が変わったのに dump・render をし直さなかった場合、その宣言を引く
+       §2 の ‡ の行・§3 の行の別と、それを数えた集計は、関門では古いまま通る。それ以外の食い違いは logs の水準で RED になる。
 判定の規則は render() の docstring と文書の「規則」節を参照。
 """
 import glob
@@ -483,49 +393,55 @@ SYMBOL_CODOMAIN = {"Type", "Prop", "ℝ", "ℚ", "IProp", "Deg", "FProp", "Optio
 
 # ---- 手で決める表 (根拠は文書の各節。表の各項は render が実在を確かめる) -------------------------
 # 矛盾する組: ファイル → [(組の短い名前の集合, 根拠)]。宣言の完全名は「そのファイルの名前空間 + 短い名前」で引く
+# (B75: 9a・9c は修復版 (Cons の前提つきの ax_iii_taut; def_VIII_i は置かない) に載せ直してあり、型 B でないので外した。
+#  render は、T1 の組を挙げたファイルが型 B であること、型 B のファイルがこの表にあることを確かめる)
 CONTRA = {
-    "phases/keynes_part_iii_phase9a.lean": [({"ax_iii_taut", "def_VIII_i", "def_IX_i"}, "T1")],
-    "phases/keynes_part_iii_phase9c.lean": [({"ax_iii_taut", "def_VIII_i", "def_IX_i"}, "T1")],
     "phases/keynes_part_ii_phase6c_inconsistency.lean": [({"ax_iii_taut", "def_VIII_i", "def_IX_i"}, "T1")],
     "phases/keynes_part_ii_phase4.lean": [({"Naive.ax_mae_prop"}, "T4")],
 }
-# 型 B のファイルで、矛盾する組の一部 + 追加公理に依存する定理の内容は、模型 (T2・T6・T7) が追加公理を
+# 型 B のファイルで、矛盾する組の一部 + 追加公理に依存する定理の内容は、モデル (T2・T6・T7) が追加公理を
 # 含まないので決まっていない。迷ったら強い側に倒す: 内容を持たない側に数える (文書の「迷った箇所」)
 B_EXTRA_UNDECIDED = True
 # 公理の組が無矛盾である根拠 (型 → ファイルごとの根拠の表は TYPE_EVIDENCE)
 TYPE_EVIDENCE = {
-    "phases/keynes_part_i_phase12a_order.lean": "12a/diagram_full (9 点の模型)",
-    "phases/keynes_part_i_phase13a_irrelevance.lean": "13a/wSys (重み付き有限模型)",
-    "phases/keynes_part_i_phase13b_weight_lines.lean": "T5 (8dp/th_8dp_axiom_layer_model と同じ 2 値の模型)",
+    "phases/keynes_part_i_phase12a_order.lean": "12a/diagram_full (9 点のモデル)",
+    "phases/keynes_part_i_phase13a_irrelevance.lean": "13a/wSys (重み付き有限モデル)",
+    "phases/keynes_part_i_phase13b_weight_lines.lean": "T5 (8dp/th_8dp_axiom_layer_model と同じ 2 値のモデル)",
     "phases/keynes_part_i_phase15a_ch05_ch08.lean": "読み: 6c の公理の部分集合 (6c_model/finSys) + KPr := FreqProb … (ax_truth_frequency の右辺) + Deg := Unit",
     "phases/keynes_part_i_phase17_closing.lean": "読み: 記号だけ (文の公理なし)",
-    "phases/keynes_part_i_phase8dp.lean": "8dp/th_8dp_axiom_layer_model (2 値の模型)",
+    "phases/keynes_part_i_phase19a.lean": "6c_model/finSys (部分集合)",
+    "phases/keynes_part_i_phase8dp.lean": "8dp/th_8dp_axiom_layer_model (2 値のモデル)",
     "phases/keynes_part_ii_phase10a.lean": "6c_model/finSys・12b/wSys (同文)",
     "phases/keynes_part_ii_phase10b.lean": "6c_model/finSys・12b/wSys (同文)",
     "phases/keynes_part_ii_phase10c.lean": "6c_model/finSys・12b/wSys (同文)",
     "phases/keynes_part_ii_phase10d.lean": "6c_model/finSys・12b/wSys (同文)",
-    "phases/keynes_part_ii_phase10e.lean": "未検査: ax_vii_i (すべての q < r で q/r を値にとる関係) を足した組の模型はまだ作っていない（未検査） (ファイル冒頭の注も同じ)",
+    "phases/keynes_part_ii_phase10e.lean": "未検査: ax_vii_i (すべての q < r で q/r を値にとる関係) を足した組のモデルはまだ作っていない（未検査） (ファイル冒頭の注も同じ)",
     "phases/keynes_part_ii_phase10f.lean": "6c_model/finSys (部分集合)",
     "phases/keynes_part_ii_phase10g.lean": "6c_model/finSys・12b/wSys (同文)",
     "phases/keynes_part_ii_phase10h.lean": "6c_model/finSys・12b/wSys (同文)",
+    "phases/keynes_part_ii_phase10i.lean": "6c_model/finSys (部分集合)",
+    "phases/keynes_part_ii_phase10j.lean": "6c_model/finSys (部分集合)",
+    "phases/keynes_part_ii_phase10k.lean": "6c_model/finSys (部分集合)",
+    "phases/keynes_part_ii_phase10l.lean": "6c_model/finSys (部分集合)",
     "phases/keynes_part_ii_phase16a_boole_challenge.lean": "6c_model/finSys・12b/wSys (同文)",
     "phases/keynes_part_ii_phase6c.lean": "6c_model/finSys・12b/wSys",
-    "phases/keynes_part_ii_phase6c_skeleton.lean": "T3 (2 値の模型)",
+    "phases/keynes_part_ii_phase6c_skeleton.lean": "T3 (2 値のモデル)",
     "phases/keynes_part_ii_phase9x.lean": "6c_model/finSys (部分集合)",
     "phases/keynes_part_iii_phase18_notation.lean": "読み: 記号だけ (文の公理なし)",
-    "phases/keynes_part_iii_phase9b.lean": "T2 (2 値の模型、iiff := 連言)",
-    "phases/keynes_part_iii_phase9a.lean": "矛盾 (T1)",
-    "phases/keynes_part_iii_phase9c.lean": "矛盾 (T1)",
+    "phases/keynes_part_iii_phase9a.lean": "6c_model/finSys (部分集合)",
+    "phases/keynes_part_iii_phase9b.lean": "9b/finSys (有限の世界の集合と事例の集合の上のモデル; 構造 Sys は ax_iii_all・ax_all_iand を含む文の公理 9 本の写し)",
+    "phases/keynes_part_iii_phase9c.lean": "未検査: 追加公理 5 本 (ax_22_*) を足した組のモデルはまだ作っていない（未検査） (9c/finSys_partII は §0 の公理 7 本だけのモデル)",
+    "phases/keynes_part_iv_phase19b.lean": "6c_model/finSys (部分集合)",
     "phases/keynes_part_ii_phase6c_inconsistency.lean": "矛盾 (T1; ファイル自身の th_6c_old_inconsistent も)",
-    "phases/keynes_part_v_phase14a_bernoulli_premises.lean": "未検査: data の公理 4 本 (ax_data_cons29 ほか) を足した組の模型はまだ作っていない（未検査） (14a/wSys は公理 13 本だけの模型)",
+    "phases/keynes_part_v_phase14a_bernoulli_premises.lean": "未検査: data の公理 4 本 (ax_data_cons29 ほか) を足した組のモデルはまだ作っていない（未検査） (14a/wSys は公理 13 本だけのモデル)",
     "phases/keynes_part_v_phase14b_bernoulli_analytic.lean": "未検査: 解析の命題 2 本 (局所・積分形の de Moivre–Laplace) を公理に置く",
     "phases/keynes_part_v_phase15b_laplace.lean": "未検査: 解析の命題 1 本 (積分形の de Moivre–Laplace) を公理に置く",
     "phases/keynes_part_v_phase15c_lexis_constructive.lean": "T8 (KnowsFreq := 偽 で ax_statistical_generalisation は空に成り立つ)",
-    "phases/keynes_part_v_phase16b_poisson_succession.lean": "未検査: data の公理と解析の命題 (ax_poisson_approx) を足した組の模型はまだ作っていない（未検査）",
-    "phases/keynes_part_v_phase16c_tchebycheff.lean": "未検査: data の公理と解析の命題 (ax_normal_approx) を足した組の模型はまだ作っていない（未検査）",
-    "others/boole/compare_keynes_56.lean": "compare_keynes_56/boole_model (Boole の前提と Keynes の公理 13 本の模型)",
-    "others/gt12/interval_decision.lean": "自分の公理なし (import した phase16a・compare_keynes_56 の公理に乗る)",
-    # 型 D (命題の担体) の公理はすべて 7i_model/ext_all_consistent が一つの模型で満たす (a/h = [a])
+    "phases/keynes_part_v_phase16b_poisson_succession.lean": "未検査: data の公理と解析の命題 (ax_poisson_approx) を足した組のモデルはまだ作っていない（未検査）",
+    "phases/keynes_part_v_phase16c_tchebycheff.lean": "未検査: data の公理と解析の命題 (ax_normal_approx) を足した組のモデルはまだ作っていない（未検査）",
+    "others/boole/compare_keynes_56.lean": "compare_keynes_56/boole_model (Boole の前提と Keynes の公理 13 本のモデル)",
+    # others/ の import つきで自分の公理を置かないファイルの根拠の文は、import したファイルから作る (import_evidence)
+    # 型 D (命題の担体) の公理はすべて 7i_model/ext_all_consistent が一つのモデルで満たす (a/h = [a])
 }
 D_EVIDENCE = "7i_model/ext_all_consistent (a/h = [a]、V ≡ 0; 型 D の公理の和集合)"
 INTENSIONAL_SUB_EVIDENCE = "T8 (IProp := ℚ、PrI a e := a; この名前空間に他の公理なし)"
@@ -550,6 +466,9 @@ TRIALS_MD = r"""
 断片はリポジトリに置いていない。T1・T4 は該当ファイルの写しの末尾に定理を足し、T2・T3・T5〜T7 は `import Mathlib` だけの
 単独のファイルで、どれも `lake env lean` で通した (error 0、`sorryAx` なし)。T8 は読みだけで決まるので Lean の断片を作っていない。
 
+T1〜T8 は B58 (2026-12-03) の時点のファイルで試した記録で、そのあと試し直していない。9a・9b・9c はそのあと修復版 (`Cons` の前提つき)
+の公理に載せ直したので、下の「9a」「9b」「9c」は当時のファイルを指す。今のファイルの型は表 1 のとおりで、型 B のファイルは §2 に挙げたものだけである。
+
 - **T1 (型 B は矛盾する)**: 9a・9c・6c_inconsistency の写しの末尾 (名前空間 `KeynesI` / `KeynesI_old`) に `b58_T1_false : False` を足した。
   ⊥ := `inot itrue` (= `interp _ Form.fls`)、k := `iand ⊥ itrue`。`ax_iii_taut` を恒真式 `fls ↔ (fls ∧ var 0)` (env 0 := q)・`fls ↔ fls` と前提 `itrue` に当て、
   `def_VIII_i` の → で `PrI (iand ⊥ q) k = 1` (すべての q) と `PrI ⊥ k = 1` を得る。`def_IX_i ⊥ itrue k` に q := `inot itrue`・`itrue` を入れると 1 + 1 = 1。
@@ -572,14 +491,17 @@ TRIALS_MD = r"""
   IProp := ℚ、`PrI a e := a` で満たされる (a := p/n)。15c の `ax_statistical_generalisation` は前提 `KnowsFreq h S φ` を持つので、
   `KnowsFreq` := 偽 で空に成り立つ (この 2 つは読みで決まるので Lean の断片は作っていない)。
 
-T2・T6・T7 により、9a の組 {`ax_iii_taut`, `def_VIII_i`, `def_IX_i`} はどの 1 本を除いても模型がある。したがって 9a で 3 本の一部にしか依存しない定理は、
-その依存の組に模型があり、内容を持つ。9c は追加公理 (§3 の `ax_22_*`) を持ち、T2・T6・T7 の模型はそれを満たさない (T2・T6 は前提によらない 2 値なので、
+T2・T6・T7 により、9a の組 {`ax_iii_taut`, `def_VIII_i`, `def_IX_i`} はどの 1 本を除いてもモデルがある。したがって 9a で 3 本の一部にしか依存しない定理は、
+その依存の組にモデルがあり、内容を持つ。9c は追加公理 (§3 の `ax_22_*`) を持ち、T2・T6・T7 のモデルはそれを満たさない (T2・T6 は前提によらない 2 値なので、
 `ax_22_10` (x_r/gh = 1) と `ax_22_11` (x_r/…ḡh = 1 − ε、ε > 0) を同時には満たさない; T7 は ε > 0 を満たさない)。
 
 ## 5 迷って強い側 (内容を持たない側) に倒した箇所
 
+1 の「9c」と 2 の `th_6c_axioms_inconsistent` は B58 の時点のファイルを指す (上の §4 の注; 今のファイルに宣言として残る矛盾の定理は
+6c_inconsistency の `th_6c_old_inconsistent` だけである)。規則そのものは今も同じで、当たる定理の数は下の「集計」に出る。
+
 1. 型 B のファイルで、但し書きなしの `ax_iii_taut` か `def_VIII_i` の一方と、追加公理 (9c の `ax_22_*`) の両方に依存する定理: 矛盾する組の全部には依存しないが、
-   その組に模型が見つかっていない (前提によらない 2 値の模型 T2・T6 は `ax_22_10` と `ax_22_11` を同時に満たせず、前提で値の変わる有限の頻度模型は
+   その組にモデルが見つかっていない (前提によらない 2 値のモデル T2・T6 は `ax_22_10` と `ax_22_11` を同時に満たせず、前提で値の変わる有限の頻度モデルは
    但し書きなしの双条件 Def. VIII を満たさない: a = b = 空で h が空でないとき左辺は 1、右辺は空の前提の約定値)。内容 **無?** として (iii) の側に数えた。
 2. 矛盾する組には、ファイル自身の矛盾の定理 (`th_6c_axioms_inconsistent` など、Def. X を通る) の依存ではなく、T1 の最小の組 (3 本) を使った。
    Def. X に依存しない定理も「無」になりうる側である。
@@ -594,6 +516,43 @@ def short(full):
 
 def lean_files():
     return sorted(glob.glob("phases/*.lean")) + sorted(glob.glob("others/**/*.lean", recursive=True))
+
+
+def direct_imports(path):
+    """path が import する phases/・others/ のファイル (書いてある順)。"""
+    out = []
+    for m in re.findall(r"^import\s+((?:phases|others)\.\S+)", open(path, encoding="utf-8").read(), re.M):
+        out.append(m.replace(".", "/") + ".lean")
+    return out
+
+
+def all_imports(path, seen=None):
+    """path が import するファイルを推移的に辿った列 (path 自身は含めない)。"""
+    seen = [] if seen is None else seen
+    for g in direct_imports(path):
+        if g not in seen:
+            seen.append(g)
+            all_imports(g, seen)
+    return seen
+
+
+def file_label(f, files):
+    """文の中でファイルを指す短い名前。phases/ は phase + 接尾辞の最初の成分 (他と重なるときは接尾辞の全部)、others/ は語幹。"""
+    stem = os.path.basename(f)[:-5]
+    if not f.startswith("phases/") or "phase" not in stem:
+        return stem
+    suf = stem.split("phase", 1)[-1]
+    head = suf.split("_")[0]
+    same = [g for g in files if g.startswith("phases/") and "phase" in os.path.basename(g)
+            and os.path.basename(g)[:-5].split("phase", 1)[-1].split("_")[0] == head]
+    return "phase" + (head if len(same) == 1 else suf)
+
+
+def import_evidence(f, info, files):
+    """others/ の import つきで自分の公理を置かないファイルの根拠の文: import した (推移的) ファイルのうち公理を置くものを挙げる。"""
+    deps = [g for g in all_imports(f) if info[g]["axs"]]
+    deps = sorted(g for g in deps if g.startswith("phases/")) + [g for g in deps if not g.startswith("phases/")]
+    return "公理なし (import した " + "・".join(file_label(g, files) for g in deps) + " の公理に乗る)"
 
 
 def scan_axioms(path):
@@ -709,6 +668,9 @@ def abbrev_map(files):
     return ab
 
 
+# check 用: dump*.log を渡さないとき、末尾に #print axioms の無い宣言の依存を文書の §6 の表から取ったもの
+# (ファイル → {宣言の完全名: [公理の完全名]})。render が check_all の記録の後ろに足す
+EXTRA_DEPS = {}
 SHORT_AB = set()
 SHORT_USED = []
 UNKNOWN_AB = []
@@ -795,15 +757,7 @@ def do_dump(workdir, half, logs):
     files = lean_files()
     D = {f: decls(f) for f in files}
     per = read_logs(logs)
-    need = {}
-    for hits in cited(ledger_rows(), files, D).values():
-        for f, full, k in hits:
-            if k != "axiom" and full not in per.get(f, {}):
-                need.setdefault(f, set()).add(full)
-    for f in CONTRA:
-        for full, k in D[f].items():
-            if k in ("theorem", "lemma") and full not in per.get(f, {}):
-                need.setdefault(f, set()).add(full)
+    need = need_decls(files, D, per)
     os.makedirs(workdir, exist_ok=True)
     todo = sorted(need)
     # 前景の打ち切り (10 分) を避けるため、2 回に分けて打てる (dump1 / dump2 は前半・後半)
@@ -845,10 +799,10 @@ def file_frames(files):
         s = {short(n): t for n, t in stmts_i}
         cons = lambda k: k in s and "Cons" in s[k]
         extras = sorted(n for n, t in stmts_i if ref.get(short(n)) != t)
-        imports = re.findall(r"^import\s+(?:phases|others)\.", open(f, encoding="utf-8").read(), re.M)
+        imports = direct_imports(f)
         if imports:
-            # others/ の比較ファイル: import した phase16a (型 A) の公理に、自分の追加公理を足す
-            ty = "A+" if stmts_i or any("compare" in x for x in re.findall(r"^import\s+(\S+)", open(f, encoding="utf-8").read(), re.M)) else "A"
+            # others/ の比較ファイル: import したファイルの公理に、自分の追加公理を足す。型は下で import 先の型から決める
+            ty = None
             extras = [n for n, _ in stmts_i]
         elif not axs:
             ty = "E"
@@ -869,13 +823,43 @@ def file_frames(files):
             ty = "E+" if not has_d else "D"
         else:
             ty = "C+"
+        if imports and has_d:
+            sys.exit(f"{f} は import つきで、命題の担体の公理も置く (型を人の目で決める)")
         if has_d and ty not in ("D",):
             ty = "D・" + ty
         if f in CONTRA and has_d:
             ty = ty.replace("D", "D★", 1)
         info[f] = {"axs": axs, "frame": frame, "type": ty, "extras": extras, "stmts": len(stmts_i)
                    + sum(1 for n, t in axs if frame[n] == "D" and not is_symbol(t)),
-                   "prop_ns": prop_ns, "iprop_ns": iprop_ns}
+                   "prop_ns": prop_ns, "iprop_ns": iprop_ns, "own_i": bool(stmts_i), "imports": imports}
+
+    def import_type(f, stack=()):
+        """import つきのファイルの型: import したファイル (推移的) の型の成分 (「・」で分けたもの; E は除く) を合わせる。
+        自分の文の公理があれば、内包の枠の成分に + を付ける。A は A+ があれば A+ に含める。D の成分を先に置く。"""
+        if info[f]["type"] is not None:
+            return info[f]["type"]
+        comps = []
+        for g in info[f]["imports"]:
+            if g in stack:
+                continue
+            if g not in info:
+                sys.exit(f"{f} が import する {g} が無い")
+            for c in import_type(g, stack + (f,)).split("・"):
+                if c != "E" and c not in comps:
+                    comps.append(c)
+        if info[f]["own_i"]:
+            if not [c for c in comps if not c.startswith("D")]:
+                sys.exit(f"{f} は自分の文の公理を置くが、import 先に内包の枠の公理が無い (型を人の目で決める)")
+            comps = [c if c.startswith("D") or c.endswith("+") else c + "+" for c in comps]
+            comps = [c for i, c in enumerate(comps) if c not in comps[:i]]
+        if "A+" in comps and "A" in comps:
+            comps.remove("A")
+        comps = [c for c in comps if c.startswith("D")] + [c for c in comps if not c.startswith("D")]
+        info[f]["type"] = "・".join(comps) or "E"
+        return info[f]["type"]
+
+    for f in files:
+        import_type(f)
     return info
 
 
@@ -919,11 +903,26 @@ def classify(f, full, kind, deps, info, D):
     return content, ty
 
 
-def render(out, logs):
+def need_decls(files, D, per):
+    """末尾に #print axioms の無い宣言 (dump が写しで問い合わせるもの): ファイル → 完全名の集合。
+    台帳の式行が引く宣言 (axiom を除く) と、矛盾する組をもつファイルの全定理のうち、記録 per に無いもの。"""
+    need = {}
+    for hits in cited(ledger_rows(), files, D).values():
+        for f, full, k in hits:
+            if k != "axiom" and full not in per.get(f, {}):
+                need.setdefault(f, set()).add(full)
+    for f in CONTRA:
+        for full, k in D[f].items():
+            if k in ("theorem", "lemma") and full not in per.get(f, {}):
+                need.setdefault(f, set()).add(full)
+    return need
+
+
+def render(out, logs, partial=False):
     """規則: (1) 宣言の依存 = #print axioms の公理の列 (axiom を直に引くときはその公理 1 本)。
     (2) 内容: そのファイルの矛盾する組 (CONTRA) の全部が依存に入っていれば「無」。型 B のファイルで、
         矛盾する組の一部 (ax_iii_taut・def_VIII_i・def_IX_i のどれか) と表 base の外の文の公理 (追加公理) の
-        両方に依存するものは、模型 (T2・T6・T7) が追加公理を含まないので決まらない — 強い側に倒して「無?」。
+        両方に依存するものは、モデル (T2・T6・T7) が追加公理を含まないので決まらない — 強い側に倒して「無?」。
     (3) 型: 依存に命題の担体 (Pr : Prop → Prop → ℝ と同じ名前空間) の公理があれば D、Lean の 3 公理のほかに
         依存が無ければ E、それ以外はファイルの (内包の枠の) 型。
     (4) 台帳の行 (式行で判定が ✓ ≈ ✎ 外): Lean 欄の名前 (check_ledger_refs.py と同じ抽出) の宣言のうち、
@@ -934,16 +933,32 @@ def render(out, logs):
     per = read_logs(logs)
     global per_main
     per_main = read_logs([p for p in logs if not os.path.basename(p).startswith("dump")])
+    for f, d in EXTRA_DEPS.items():
+        for n, deps in d.items():
+            per.setdefault(f, {}).setdefault(n, deps)
     info = file_frames(files)
     missing = [f for f in files if f not in per_main]
-    if missing:
+    if missing and not partial:
         sys.exit("記録に現れないファイル: " + ", ".join(missing))
     for f, sets in CONTRA.items():
         for names, _ in sets:
             for n in names:
                 if not any(a == n or a.endswith("." + n) for a, _ in info[f]["axs"]):
                     sys.exit(f"CONTRA の {n} が {f} に axiom として無い")
+    # 表 CONTRA が今のファイルに合っているか: T1 の組 (ax_iii_taut を含む) を挙げたファイルは型 B (但し書きなし) で
+    # あること、型 B のファイルは表にあること。修復版に載せ直したファイルを表に残すと、無矛盾な組を矛盾と数えてしまう
+    for f, sets in CONTRA.items():
+        if any("ax_iii_taut" in names for names, _ in sets) and info[f]["type"] != "B":
+            sys.exit(f"CONTRA の {f} は型 {info[f]['type']} で、型 B でない (但し書きつきに載せ直したなら表から外す)")
     for f in files:
+        if info[f]["type"] == "B" and f not in CONTRA:
+            sys.exit(f"型 B の {f} が CONTRA に無い")
+    for f in list(TYPE_EVIDENCE) + list(UNVERIFIED_EXTRA):
+        if f not in info:
+            sys.exit(f"手で決める表の {f} が無い")
+    for f in files:
+        if info[f]["imports"] and not info[f]["axs"]:
+            continue  # 根拠の文は import したファイルから作る (import_evidence)
         if info[f]["type"] not in ("E", "D") and f not in TYPE_EVIDENCE and not info[f]["type"].startswith(("D・", "D★・")):
             sys.exit(f"TYPE_EVIDENCE に {f} ({info[f]['type']}) が無い")
     for f, names in UNVERIFIED_EXTRA.items():
@@ -954,8 +969,15 @@ def render(out, logs):
     cites = cited(rows, files, D)
     nodep = sorted({(f, full) for hs in cites.values() for f, full, k in hs
                     if k != "axiom" and full not in per.get(f, {})})
-    if nodep:
+    if nodep and not partial:
         sys.exit("依存の分からない宣言 (dump を先に打つ): " + ", ".join(f"{f}:{n}" for f, n in nodep))
+    # check 用 (partial): 記録が足りないとき、どこまで比べられるか (static / logs / full) と、依存の分からない宣言
+    need = need_decls(files, D, per) if partial else {}
+    global CHECK_STATE
+    CHECK_STATE = {"missing": missing, "need": need, "unknown_rows": set(), "counted_rows": set()}
+    # §6 の表: 写しで問い合わせる宣言 (check_all の記録だけでは依存の分からないもの) と、その依存 (記録に現れた順)
+    need_main = need_decls(files, D, per_main)
+    dumped = [(f, n, per[f][n]) for f in files for n in per.get(f, {}) if n in need_main.get(f, ())]
     # 宣言ごとの (内容, 型, 未検査の追加公理への依存)
     memo = {}
 
@@ -988,7 +1010,7 @@ def render(out, logs):
     # ---- 2. 矛盾する組をもつファイルの定理ごとの一覧
     contra_lists = {}
     for f in CONTRA:
-        ent = dict(per[f])
+        ent = dict(per.get(f, {}))
         lst = []
         for full, deps in ent.items():
             k = D[f].get(full, "theorem")
@@ -1003,6 +1025,8 @@ def render(out, logs):
                 NOX.append((f, full))
             if c == "無?":
                 UNDECIDED.append((f, full))
+        # check 用 (partial): 写しで問い合わせるはずの宣言は、名前だけを ‡ の行として置く
+        lst += [(full, "?", [], [], True) for full in sorted(need.get(f, ()))]
         contra_lists[f] = lst
     # ---- 3. 台帳の行
     tab = {}
@@ -1014,6 +1038,11 @@ def render(out, logs):
         if mark not in {s for _, s in MARKS}:
             continue
         js = [(h, judge(*h)) for h in cites.get(rid, [])]
+        CHECK_STATE["counted_rows"].add(rid)
+        if any(j is None for _, j in js):
+            # check 用 (partial): 引いた宣言の依存が記録に無い行は、(i)(ii)(iii) の別を比べない
+            CHECK_STATE["unknown_rows"].add(rid)
+            continue
         js = [(h, j) for h, j in js if j is not None]
         if not js:
             t["none"] += 1
@@ -1037,11 +1066,11 @@ def render(out, logs):
         # 比べ: 型をファイルの型で当てはめたときの (ii) (内容を持つ宣言がすべて型 D のファイルにある行)
         if good and all(j[3] == "D" for _, j in good):
             t["ii_file"] = t.get("ii_file", 0) + 1
-    return ftab, contra_lists, tab, lists, rows, info, per, files
+    return ftab, contra_lists, tab, lists, rows, info, per, files, dumped
 
 
 def write_md(out, logs, res):
-    ftab, contra_lists, tab, lists, rows, info, per, files = res
+    ftab, contra_lists, tab, lists, rows, info, per, files, _ = res
     o = []
     P = lambda s: o.append(s)
     marks = [s for _, s in MARKS]
@@ -1061,14 +1090,19 @@ def write_md(out, logs, res):
                                           if nonIII else " **無い**") + f" (第 III 部は {iii['III']} 行)。")
     P("3. 型 D (命題の担体) の定理だけで支えられる行 (ii): " + "・".join(f"第 {p} 部 {dd[p]}" for p in parts) + " 行。")
     nB = [f for f in files if info[f]["type"] == "B"]
+    nB1 = [f for f in files if info[f]["type"] == "B′"]
     P(f"4. 矛盾する組をもつファイルは {len(CONTRA)} 本: 型 B の " + "・".join(f"`{os.path.basename(f)[:-5]}`" for f in nB)
-      + " と、phase4 の `Naive.ax_mae_prop` (1 本で矛盾)。これら以外に型 B は無い (9b は型 B′ で 2 値の模型 T2 がある)。")
+      + " と、phase4 の `Naive.ax_mae_prop` (1 本で矛盾)。これら以外に型 B は無い"
+      + (" (" + "・".join(f"`{os.path.basename(f)[:-5]}`" for f in nB1) + " は型 B′ で 2 値のモデル T2 がある)" if nB1
+         else " (型 B′ のファイルも今は無い)") + "。")
     P("5. 型 A+・E+ の追加公理 (data・解析の命題・`ax_vii_i`) を足した組の無矛盾性は Lean で確かめていない (下の「未検査」の列)。")
     P("")
     logs_s = "、".join(f"`{x}`" for x in sorted({os.path.basename(p) if p.startswith('logs/') else '作業dir/' + os.path.basename(p) for p in logs}))
-    P(f"- 作った元の記録: {logs_s} (phases/ 58 本は check_all を 4 群に分けた記録、others/ 3 本は別の 1 回; "
-      "`dump1.log`・`dump2.log` は末尾に `#print axioms` の無い宣言を写しで問い合わせた記録。どれも git には入らない)。手順は末尾の「数える手順」。")
-    P("- 読み取りだけ: Lean ファイル・台帳・図鑑・summary.csv・README・tools/ は変えていない。試した断片 (T1〜T8) はリポジトリに置いていない。")
+    n_ph = sum(1 for f in files if f.startswith("phases/"))
+    P(f"- 作った元の記録: {logs_s} (phases/ {n_ph} 本・others/ {len(files) - n_ph} 本を check_all にかけた記録; "
+      "`dump1.log`・`dump2.log` は末尾に `#print axioms` の無い宣言を写しで問い合わせた記録で、読んだ依存は §6 に写してある。どれも git には入らない)。手順は末尾の「数える手順」。")
+    P("- 道具 (`tools/axiom_base_usage.py`) は読み取りだけで、書くのはこの文書だけである (Lean ファイル・台帳・図鑑・summary.csv・README は変えない)。"
+      "試した断片 (T1〜T8) はリポジトリに置いていない。関門 [9] は `check` で、この文書が今のファイル・台帳と合っているかを確かめる (比べる範囲は末尾の本文の冒頭)。")
     P("")
     # ---- 型の定義
     P("## 型の定義")
@@ -1077,18 +1111,22 @@ def write_md(out, logs, res):
     P("|---|---|---|")
     P("| A | 内包の枠 (IProp, PrI)。`Cons` の前提つきの `ax_iii_taut`・`def_VIII_i` (修復版) を含み、文の公理はすべて phase6c と同文 | 無矛盾 (6c_model/finSys・12b/wSys) |")
     P("| A+ | A に、phase6c に無い文の公理 (追加公理) を足したもの | 追加公理ごとに表の「根拠」 |")
-    P("| B | 内包の枠で、`ax_iii_taut` と `def_VIII_i` を両方とも但し書きなしで宣言 (修復前) | **矛盾**: `ax_iii_taut`・`def_VIII_i`・`def_IX_i` の 3 本 (と担体) から False (T1)。3 本の全部に依存する定理は内容を持たない。どの 1 本を除いても模型がある (T2・T6・T7) |")
-    P("| B′ | 内包の枠で、`def_VIII_i` を但し書きなしで宣言し、`ax_iii_taut` は無く、量化子の確実性の公理 (`ax_iii_all`・`ax_all_iand`、但し書きなし) を置く | 無矛盾 (T2: 命題 = Bool、a/h = [a]、iiff := 連言)。ただし模型は 2 値 |")
+    P("| B | 内包の枠で、`ax_iii_taut` と `def_VIII_i` を両方とも但し書きなしで宣言 (修復前) | **矛盾**: `ax_iii_taut`・`def_VIII_i`・`def_IX_i` の 3 本 (と担体) から False (T1)。3 本の全部に依存する定理は内容を持たない。どの 1 本を除いてもモデルがある (T2・T6・T7) |")
+    P("| B′ | 内包の枠で、`def_VIII_i` を但し書きなしで宣言し、`ax_iii_taut` は無く、量化子の確実性の公理 (`ax_iii_all`・`ax_all_iand`、但し書きなし) を置く | 無矛盾 (T2: 命題 = Bool、a/h = [a]、iiff := 連言)。ただしモデルは 2 値 |")
     P("| C | 内包の枠で、`ax_iii_taut` も `def_VIII_i` も無い (Def. IX・Def. X・値域、または記号だけ) | 無矛盾 (6c_model/finSys の部分集合) |")
-    P("| C′ | C に、但し書きなしの確実性の公理 (`ax_cert_i`、または `ax_iii_pedantic` と公理としての `th_12_i`) を足したもの (`def_VIII_i` は無い) | 無矛盾 (T3・T5・8dp の 2 値の模型) |")
+    P("| C′ | C に、但し書きなしの確実性の公理 (`ax_cert_i`、または `ax_iii_pedantic` と公理としての `th_12_i`) を足したもの (`def_VIII_i` は無い) | 無矛盾 (T3・T5・8dp の 2 値のモデル) |")
     P("| C+ | C に、順序・頻度・統計の前提などの追加公理を足したもの | 表の「根拠」 |")
     P("| D | `Pr : Prop → Prop → ℝ` の枠 (`ax_iii_op`・`ax_iii_true` など) | 無矛盾 (" + D_EVIDENCE + ")。ただし propext と古典論理で a/h ∈ {0, 1} (7i_model/ext_forced、4/th_15_degeneracy) |")
     P("| D★ | D の名前空間に「中間の値をとる命題がある」公理 (`Naive.ax_mae_prop`) | **矛盾**: `ax_mae_prop` **1 本だけ**で False (T4; Prop が 2 値なので a/h は高々 4 値)。`th_15_degeneracy` の公理 (`ax_iii_true`・`def_IX`) は要らない |")
-    P("| E | 確率の公理を置かない (実解析・有限模型・記号の計算だけ) | 公理なし |")
+    P("| E | 確率の公理を置かない (実解析・有限モデル・記号の計算だけ) | 公理なし |")
     P("| E+ | 確率の担体を置かず、解析の命題 (de Moivre–Laplace など) を公理に置く | 未検査 (Mathlib に証明が無い) |")
     P("")
     P("「D・X」は、命題の担体 (型 D) の名前空間と、別の名前空間の内包の担体 (型 X) を同じファイルに置くもの "
       "(phase4・7g の `Keynes.Intensional`: `PrI` に値の存在の公理 1 本だけ; 根拠 " + INTENSIONAL_SUB_EVIDENCE + ")。")
+    P("")
+    P("others/ の import つきのファイルの公理の組は、import したファイル (推移的に辿る) の組に自分の公理を足したもので、"
+      "型は import したファイルの型の成分を合わせて書く (型 E は除く。自分の文の公理があれば内包の枠の成分に + を付け、A は A+ があればそれに含める。"
+      "例: 「D・C+・A+」は型 D・C+ のファイルと型 A+ のファイルの両方を import する)。")
     P("")
     # ---- 1. ファイルの表
     P("## 1 ファイルごとの公理の組")
@@ -1107,8 +1145,8 @@ def write_md(out, logs, res):
             ev = D_EVIDENCE + "; `Keynes.Intensional` は " + INTENSIONAL_SUB_EVIDENCE + ("; `Naive.ax_mae_prop` は矛盾 (T4)" if f in CONTRA else "")
         elif ty == "E":
             ev = "公理なし" + ("; " + TYPE_EVIDENCE[f] if f in TYPE_EVIDENCE else "")
-        if f.startswith("others/") and not inf["axs"]:
-            ev = "公理なし (import した phase16a・compare_keynes_56 の公理に乗る)" if "import phases" in open(f, encoding="utf-8").read() else ev
+        if inf["imports"] and not inf["axs"]:
+            ev = import_evidence(f, info, files)
         ex = "、".join(f"`{short(n)}`" for n in inf["extras"]) or "—"
         P(f"| `{f}` | {ty} | {len(inf['axs'])} | {inf['stmts']} | {ex} | {n_print} | {cnt['無']} | {cnt['無?']} | {ev} |")
     sp = [x for x in ftab if x[0].startswith("phases/")]
@@ -1121,8 +1159,8 @@ def write_md(out, logs, res):
     P("## 2 矛盾する組と、その全部に依存する定理")
     P("")
     P("「依存する核」は #print axioms の列のうち `ax_iii_taut`・`def_VIII_i`・`def_IX_i` (phase4 は `ax_mae_prop`)。"
-      "内容 **無** = 矛盾する組の全部に依存 (内容を持たない)、**無?** = 組の一部と追加公理に依存し、模型をまだ作っていないので決まらない (強い側に倒した)、"
-      "**有** = 組の一部にしか依存しない (どの 1 本を除いても模型がある (T2・T6・T7) ので内容を持つ)。")
+      "内容 **無** = 矛盾する組の全部に依存 (内容を持たない)、**無?** = 組の一部と追加公理に依存し、モデルをまだ作っていないので決まらない (強い側に倒した)、"
+      "**有** = 組の一部にしか依存しない (どの 1 本を除いてもモデルがある (T2・T6・T7) ので内容を持つ)。")
     for f in CONTRA:
         lst = contra_lists[f]
         sets = "; ".join("{" + ", ".join(f"`{n}`" for n in sorted(names)) + "} (" + ev + ")" for names, ev in CONTRA[f])
@@ -1181,6 +1219,8 @@ def write_md(out, logs, res):
         ids = [rid for q, rid, _ in lists.get("ii", []) if q == p]
         if ids:
             P(f"- 第 {p} 部 ({len(ids)}): " + "、".join(ids))
+    if not lists.get("ii"):
+        P("なし。")
     P("")
     P(f"### (i) のうち型 B・B′ のファイルの宣言 (組の一部だけに依存) だけで支えられる行 ({len(lists['Bpart'])} 行)")
     P("")
@@ -1204,6 +1244,195 @@ def write_md(out, logs, res):
     return o
 
 
+CHECK_STATE = {}
+SCRIPT_HEAD = "\n## 数える手順 (この文書を作ったスクリプトの全文)\n"
+DUMP_HEAD = "\n## 6 末尾に #print axioms の無い宣言の依存 (写しで問い合わせた記録)\n"
+NO_AXIOMS = "(公理に依存しない)"
+
+
+def dump_table(dumped):
+    """§6: 写しで問い合わせた宣言の依存の表 (dump*.log から読んだもの; check の水準 logs はこの表を読み戻して使う)。"""
+    o = [DUMP_HEAD,
+         f"台帳の式行が引く宣言と、矛盾する組をもつファイルの定理のうち、ファイルの末尾に `#print axioms` の無いもの {len(dumped)} 本 "
+         f"({len({f for f, _, _ in dumped})} ファイル) の依存。道具の `dump` が、ファイルの写しの末尾に `#print axioms` を足して `lake env lean` に"
+         "かけた出力 (`dump1.log`・`dump2.log`) を写した。",
+         "",
+         "関門 [9] の `check` (水準 logs) は、関門 [1] の記録 (各ファイルの末尾の `#print axioms` の出力) とこの表から文書の全文を作り直して比べる。"
+         "この表の宣言の集合が、今のファイル・台帳から決まるものと同じであることは確かめるが、第 3 列 (公理の列) は関門 [1] の記録に無いので、"
+         "確かめずにそのまま使う。第 3 列まで確かめるには、`dump` を打ち直して `check` に `dump1.log`・`dump2.log` も渡す (水準 full; 手で打つ)。",
+         "",
+         "| ファイル | 宣言 | #print axioms の公理の列 |",
+         "|---|---|---|"]
+    for f, n, deps in dumped:
+        o.append(f"| `{f}` | `{n}` | " + (", ".join(f"`{a}`" for a in deps) if deps else NO_AXIOMS) + " |")
+    return "\n".join(o) + "\n"
+
+
+def parse_dump_table(text):
+    """文書の §6 の表を読み戻す: ファイル → {宣言の完全名: [公理の完全名]} (表の順)。"""
+    body = text.split(SCRIPT_HEAD, 1)[0]
+    out = {}
+    if DUMP_HEAD not in body:
+        return out
+    for ln in body.split(DUMP_HEAD, 1)[1].split("\n"):
+        if ln.startswith("| `"):
+            c = cells_of(ln)
+            out.setdefault(c[0].strip("`"), {})[c[1].strip("`")] = re.findall(r"`([^`]+)`", c[2])
+    return out
+
+
+def full_text(out, logs, partial=False):
+    """文書の全文 (書かない)。partial は check 用で、記録が足りなくても止まらない。"""
+    res = render(out, logs, partial)
+    o = write_md(out, logs, res)
+    tail = TRIALS_MD + (
+        f"\n集計: 1 に当たる定理 (内容 無?) は {len(UNDECIDED)} 本"
+        + (" (" + "、".join(f"`{n}`" for _, n in UNDECIDED) + ")" if UNDECIDED else "")
+        + f"。2 で、ファイル自身の矛盾の定理の依存 (Def. X を含む) なら「有」になるが最小の組で「無」とした定理 (Def. X に依存しない) は {len(NOX)} 本"
+        + (" (" + "、".join(f"`{os.path.basename(f)[:-5].split('phase')[-1]}/{short(n)}`" for f, n in NOX) + ")" if NOX else "")
+        + "。3 で変わる定理は `collapse` だけ (もともと「無」) で、差は 0 本。\n") + dump_table(res[-1])
+    src = open(os.path.abspath(__file__), encoding="utf-8").read()
+    return ("\n".join(o) + tail + SCRIPT_HEAD + "\n"
+            "下は道具の本体 `tools/axiom_base_usage.py` の写しである (同じであることは `check` が確かめる)。冒頭の docstring の 1〜3 を打つ。\n\n"
+            "```python\n" + src + "```\n")
+
+
+def cells_of(line):
+    return [c.strip() for c in line.strip().strip("|").split("|")]
+
+
+def project(text, level):
+    """check 用: 文書のうち、水準 level (static / logs) の記録で決まる部分だけを行の列にする。
+    返り値: (行の列, 行ID → (ii)・(iii)・none の別; 載っていない行は (i))。"""
+    body = text.split(SCRIPT_HEAD, 1)[0]
+    out, cls, sec, sub, marked = [], {}, "head", "", []
+
+    def flush():
+        # §2 の ‡ の行 (写しで問い合わせた宣言) は、ファイルごとに名前の集合だけを比べる
+        if marked:
+            out.extend("‡ " + n for n in sorted(marked))
+            del marked[:]
+
+    for ln in body.split("\n"):
+        if ln.startswith("## "):
+            flush()
+            sec, sub = ln, ""
+            out.append(ln)
+            continue
+        if ln.startswith("### "):
+            flush()
+            sub = ln
+        if sec == "head":
+            if not re.match(r"^(1|2|3)\. |^- 作った元の記録: ", ln):
+                out.append(ln)
+        elif sec.startswith("## 1 "):
+            if level == "static" and ln.startswith("| ") and not ln.startswith("| ファイル"):
+                c = cells_of(ln)
+                c[5:8] = ["*", "*", "*"]
+                ln = " | ".join(c)
+            out.append(ln)
+        elif sec.startswith("## 2 "):
+            if ln.startswith("定理 "):
+                continue
+            if ln.startswith("| `"):
+                if "‡" in cells_of(ln)[0]:
+                    marked.append(cells_of(ln)[0].replace(" ‡", ""))
+                    continue
+                if level == "static":
+                    continue
+            out.append(ln)  # 見出し (ファイルと矛盾する組) は static でも比べる
+        elif sec.startswith("## 3 "):
+            if sub.startswith("### (iii) "):
+                if ln.startswith("| ") and not ln.startswith(("| 部", "|---")):
+                    cls[cells_of(ln)[1]] = "iii"
+            elif sub.startswith("### (ii) "):
+                m = re.match(r"^- 第 \S+ 部 \(\d+\): (.*)$", ln)
+                if m:
+                    for rid in m.group(1).split("、"):
+                        cls[rid] = "ii"
+            elif sub.startswith("### (i) "):
+                pass
+            elif sub.startswith("### 名前なしの行"):
+                if ln and not ln.startswith("###") and ln != "なし。":
+                    for x in ln.split("、"):
+                        cls[x.split(" ")[0]] = "none"
+            elif sub.startswith("### 略号の扱い"):
+                out.append(ln)
+            elif ln.startswith("| ") and not ln.startswith("| 部"):
+                c = cells_of(ln)
+                out.append(" | ".join(c if c[1] == "(定・未)" else c[:3]))
+            else:
+                out.append(ln)
+        elif sec.startswith("## 6 "):
+            continue  # §6 の表 (写しで問い合わせた宣言) は、全ファイルの記録が無いと宣言の集合も決まらない
+        else:
+            if not ln.startswith("集計: "):
+                out.append(ln)
+    flush()
+    if level == "static":
+        # 記録なしでは ‡ の集合 (末尾に #print axioms の無い宣言) も決まらない
+        out = [x for x in out if not x.startswith("‡ ")]
+    return out, cls
+
+
+def first_diff(a, b):
+    """行の列 a・b の最初の違い (違う字の前後だけ)。"""
+    k = next((i for i, (x, y) in enumerate(zip(a, b)) if x != y), min(len(a), len(b)))
+    x, y = (a[k] if k < len(a) else "(行なし)"), (b[k] if k < len(b) else "(行なし)")
+    c = next((i for i, (p, q) in enumerate(zip(x, y)) if p != q), min(len(x), len(y)))
+    lo = max(0, c - 30)
+    return f"文書「{x[lo:c + 40]}」 / 作り直し「{y[lo:c + 40]}」"
+
+
+def do_check(out, logs):
+    """書かずに比べる。違えば STALE の行を出して 1 を返す。"""
+    old = open(out, encoding="utf-8", newline="").read() if os.path.exists(out) else ""
+    has_dump = any(os.path.basename(p).startswith("dump") for p in logs)
+    EXTRA_DEPS.clear()
+    if logs and not has_dump:
+        # 関門の呼び方: 末尾に #print axioms の無い宣言の依存は、文書の §6 の表から取る (冒頭の「logs」)
+        EXTRA_DEPS.update(parse_dump_table(old))
+    new = full_text(out, logs, partial=True)
+    missing, need = CHECK_STATE["missing"], CHECK_STATE["need"]
+    level = "static" if missing else ("full" if has_dump and not need else "logs")
+    whole = not missing and not need  # 全文を作り直せた
+    bad = []
+    src = open(os.path.abspath(__file__), encoding="utf-8").read()
+    emb = old.split(SCRIPT_HEAD, 1)[-1]
+    emb = emb.split("```python\n", 1)[-1]
+    if not emb.endswith("```\n") or emb[:-len("```\n")] != src:
+        bad.append("末尾の写しが tools/axiom_base_usage.py の本文と違う")
+    if whole:
+        norm = lambda t: re.sub(r"(?m)^- 作った元の記録: .*? \(phases/", "- 作った元の記録: (phases/", t)
+        if norm(old) != norm(new):
+            bad.append("全文が違う (最初の違い: " + first_diff(norm(old).split("\n"), norm(new).split("\n")) + ")")
+    else:
+        if not missing:
+            names = sorted(f"{os.path.basename(f)[:-5]}:{n}" for f, ns in need.items() for n in ns)
+            bad.append(f"依存の分からない宣言が {len(names)} 本ある ("
+                       + ("dump*.log に無い" if has_dump else "文書の §6 の表に無い; dump を打って render し直す") + "): "
+                       + "、".join(names[:8]) + (f" ほか {len(names) - 8} 本" if len(names) > 8 else ""))
+        (a, ca), (b, cb) = project(old, level), project(new, level)
+        if a != b:
+            bad.append(f"{level} の水準で比べる部分が違う (最初の違い: " + first_diff(a, b) + ")")
+        counted, unknown = CHECK_STATE["counted_rows"], CHECK_STATE["unknown_rows"]
+        gone = sorted(r for r in ca if r not in counted)
+        if gone:
+            bad.append("§3 の一覧に、今の台帳で判定が ✓ ≈ ✎ 外 の式行でない行がある: " + "、".join(gone[:8]))
+        diff = sorted(r for r in counted - unknown if ca.get(r, "i") != cb.get(r, "i"))
+        if diff:
+            bad.append("§3 の行の (i)(ii)(iii) の別が違う: " + "、".join(f"{r} (文書 {ca.get(r, 'i')} / 作り直し {cb.get(r, 'i')})" for r in diff[:8])
+                       + (f" ほか {len(diff) - 8} 行" if len(diff) > 8 else ""))
+    for x in bad:
+        print("STALE", out + ":", x, "(tools/axiom_base_usage.py の冒頭の手順で作り直す)")
+    print(f"axiom_base_usage: check level={level}",
+          "text=" + ("whole" if whole else "part"),
+          "dump=" + ("logs" if has_dump else f"document({sum(len(d) for d in EXTRA_DEPS.values())})" if EXTRA_DEPS else "none"),
+          f"rows={len(CHECK_STATE['counted_rows']) - len(CHECK_STATE['unknown_rows'])}/{len(CHECK_STATE['counted_rows'])}",
+          f"STALE={len(bad)}" if bad else "match")
+    return 1 if bad else 0
+
+
 def main():
     a = sys.argv[1:]
     if a and a[0] == "dump":
@@ -1211,21 +1440,13 @@ def main():
         return
     if a and a[0] == "render":
         out, logs = a[1], a[2:]
-        res = render(out, logs)
-        o = write_md(out, logs, res)
-        tail = TRIALS_MD + (
-            f"\n集計: 1 に当たる定理 (内容 無?) は {len(UNDECIDED)} 本"
-            + (" (" + "、".join(f"`{n}`" for _, n in UNDECIDED) + ")" if UNDECIDED else "")
-            + f"。2 で、ファイル自身の矛盾の定理の依存 (Def. X を含む) なら「有」になるが最小の組で「無」とした定理 (Def. X に依存しない) は {len(NOX)} 本"
-            + (" (" + "、".join(f"`{os.path.basename(f)[:-5].split('phase')[-1]}/{short(n)}`" for f, n in NOX) + ")" if NOX else "")
-            + "。3 で変わる定理は `collapse` だけ (もともと「無」) で、差は 0 本。\n")
-        src = open(os.path.abspath(__file__), encoding="utf-8").read()
+        text = full_text(out, logs)
         with open(out, "w", encoding="utf-8", newline="") as fh:
-            fh.write("\n".join(o) + tail + "\n## 数える手順 (この文書を作ったスクリプトの全文)\n\n"
-                     "下の本文を `axiom_base_usage.py` として保存し、冒頭の docstring の 1〜3 を打つ。\n\n"
-                     "```python\n" + src + "```\n")
+            fh.write(text)
         print("written", out)
         return
+    if a and a[0] == "check" and len(a) >= 2:
+        sys.exit(do_check(a[1], a[2:]))
     sys.exit(__doc__)
 
 

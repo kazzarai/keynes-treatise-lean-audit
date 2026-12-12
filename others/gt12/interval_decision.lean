@@ -19,25 +19,25 @@ others/boole/compare_keynes_56 (B46・B47) の定理に載せる。
   u := e/h。L := max(c₁p₁, c₂p₂)、U := min(c₁p₁ + c₂p₂, 1 − c₁(1 − p₁), 1 − c₂(1 − p₂))
   ((56.1) の区間、th_17_56_1_i の結論の形と同じ並び)。
   投資の規準: 必要確率 k (供給価格 ÷ 見込み収益)。Invest u k := k ≤ u。
-  モデルの側では data を DataS、公理 13 本を Boole.SysK (compare_keynes_56) で書く。
+  モデル (公理を満たす構造) の側では data を DataS、公理 13 本を Boole.SysK (compare_keynes_56) で書く。
 
 ## 定理名と依頼の項目の対応 (依存公理の欄: K = KeynesI の公理と Lean 標準の公理のみ、
-## 模 = Lean 標準の公理のみ (モデル・算術)、B = Boole.ax_* を含む)
+## モ = Lean 標準の公理のみ (モデル・算術)、B = Boole.ax_* を含む)
   | 項目 | 定理 | 依存 |
   |---|---|---|
   | 1 内側 | interval_i, invest_of_le_L, not_invest_of_U_lt, L_le_U_of_data | K |
-  | 2 沈黙 | silence, silence_half, endpoints_realized | 模 |
+  | 2 沈黙 | silence, silence_half, endpoints_realized | モ |
   | 3 慣行 (定義) | Convention, convention_decides | K |
-  | 3(a) Boole の理想的条件 | conv_boole_value, conv_boole (i), conv_boole_consistent (ii), conv_boole_not_forced (iii) | K / 模 / 模 |
+  | 3(a) Boole の理想的条件 | conv_boole_value, conv_boole (i), conv_boole_consistent (ii), conv_boole_not_forced (iii) | K / モ / モ |
   | 3(a) data 版 | conv_boole_data | **B** (これだけ) |
-  | 3(b) 排反 ea₁a₂/h = 0 | excl_of_disjoint, conv_excl_value, conv_excl (i), conv_excl_consistent (ii), conv_excl_not_forced (iii) | K / K / K / 模 / 模 |
-  | 3(c) 独立 + e/a₁a₂h = w | conv_indep_value, conv_indep (i), conv_indep_consistent (ii), conv_indep_not_forced (iii) | K / K / 模 / 模 |
+  | 3(b) 排反 ea₁a₂/h = 0 | excl_of_disjoint, conv_excl_value, conv_excl (i), conv_excl_consistent (ii), conv_excl_not_forced (iii) | K / K / K / モ / モ |
+  | 3(c) 独立 + e/a₁a₂h = w | conv_indep_value, conv_indep (i), conv_indep_consistent (ii), conv_indep_not_forced (iii) | K / K / モ / モ |
   | 3 慣行を替えると u が飛ぶ | conventions_disagree, conventions_flip_decision | K |
-  | 4(i) 区間内・単調 | blood_in_interval, blood_mono, blood_in_interval_i | 模 / 模 / K |
-  | 4(ii) 閾値の式 | blood_threshold | 模 |
-  | 4(iii) data 不変で反転 | blood_flip, blood_flip_exists | 模 |
-  | 4(iv) ζ は定まらない | zeta_unique, zeta_not_determined | 模 |
-  | 5 数値例 | half_L, half_U, boole_half_solution, boole_half_unique, boole_half_value, half_excl_value, half_indep_value, half_threshold, half_blood_mid, boole_half_zeta, boole_half_invest | 模 (boole_half_value・half_excl_value・half_indep_value は K) |
+  | 4(i) 区間内・単調 | blood_in_interval, blood_mono, blood_in_interval_i | モ / モ / K |
+  | 4(ii) 閾値の式 | blood_threshold | モ |
+  | 4(iii) data 不変で反転 | blood_flip, blood_flip_exists | モ |
+  | 4(iv) ζ は定まらない | zeta_unique, zeta_not_determined | モ |
+  | 5 数値例 | half_L, half_U, boole_half_solution, boole_half_unique, boole_half_value, half_excl_value, half_indep_value, half_threshold, half_blood_mid, boole_half_zeta, boole_half_invest | モ (boole_half_value・half_excl_value・half_indep_value は K) |
   § 8 の run_cmd が上の依存の区別を検査し、外れればコンパイルが落ちる。
 
 ## 読み
@@ -598,7 +598,7 @@ run_cmd liftCoreM do
       throwError "{n} が Boole の公理に依存している"
     unless ← GT12.usesPrefix `KeynesI n do
       throwError "{n} が KeynesI の公理に依存していない (K 欄の想定と違う)"
-  -- 模: Lean 標準の公理のみ (モデル・算術)
+  -- モ: Lean 標準の公理のみ (モデル・算術)
   for n in [``GT12.half_L, ``GT12.half_U, ``GT12.data_m1, ``GT12.data_m2, ``GT12.u_m1,
       ``GT12.u_m2, ``GT12.endpoints_realized, ``GT12.silence_half, ``GT12.silence,
       ``GT12.conv_boole_consistent, ``GT12.conv_boole_not_forced, ``GT12.excl_m1,
@@ -622,7 +622,7 @@ run_cmd liftCoreM do
 #print axioms GT12.L_le_U_of_data
 #print axioms GT12.invest_of_le_L
 #print axioms GT12.not_invest_of_U_lt
--- 2 沈黙 (模)
+-- 2 沈黙 (モ)
 #print axioms GT12.half_L
 #print axioms GT12.half_U
 #print axioms GT12.data_m1

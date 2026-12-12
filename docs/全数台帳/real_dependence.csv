@@ -339,125 +339,165 @@ keynes_part_ii_phase10c.lean,printed_46_2_prop_false,C,linarith norm_num,2104,C
 keynes_part_ii_phase10c.lean,printed_46_line2_false,C,linarith norm_num,2127,C
 keynes_part_ii_phase10c.lean,corrected_46_line2_holds,E,norm_num×3,2137,E
 keynes_part_ii_phase10c.lean,coefficients_unrelated,E,norm_num,2155,E
-keynes_part_ii_phase10d.lean,itrue_certain,A,,128,A
-keynes_part_ii_phase10d.lean,true_conj,B,ring mul_*,131,B
-keynes_part_ii_phase10d.lean,th_13_1_i,C,linarith,141,C
-keynes_part_ii_phase10d.lean,taut_neg_zero,C,linarith,146,C
-keynes_part_ii_phase10d.lean,conj_neg_cert_zero,C,linarith mul_*,152,C
-keynes_part_ii_phase10d.lean,th_12_i_short,C,linarith×3,159,C
-keynes_part_ii_phase10d.lean,subst_taut,A,,188,C
-keynes_part_ii_phase10d.lean,th_24_i,C,linarith,194,C
-keynes_part_ii_phase10d.lean,conj_assoc_i,A,,215,C
-keynes_part_ii_phase10d.lean,conj_swap_i,A,,223,C
-keynes_part_ii_phase10d.lean,conj_dneg_i,A,,231,C
-keynes_part_ii_phase10d.lean,th_17_56_raw_i,C,linarith ring,242,C
-keynes_part_ii_phase10d.lean,th_17_56_l002,B,ring×2,274,B
-keynes_part_ii_phase10d.lean,th_17_56_l004,C,linarith mul_*,285,C
-keynes_part_ii_phase10d.lean,th_17_56_l005,C,linarith×3,304,C
-keynes_part_ii_phase10d.lean,th_17_56_l014,D,零因子なし・簡約 ring mul_*,329,D
-keynes_part_ii_phase10d.lean,th_17_56_l017,C,linarith,340,C
-keynes_part_ii_phase10d.lean,th_17_56_l018,C,linarith×2 eq_div_*×2,348,C
-keynes_part_ii_phase10d.lean,th_17_56_l021,B,mul_*,365,B
-keynes_part_ii_phase10d.lean,th_17_56_l023,A,,373,A
-keynes_part_ii_phase10d.lean,th_17_56_l025,C,linarith×3 順序付き環の補題,379,C
-keynes_part_ii_phase10d.lean,th_17_56_l035,B,ring×2,400,B
-keynes_part_ii_phase10d.lean,th_17_56_l036,C,linarith,413,C
-keynes_part_ii_phase10d.lean,th_17_57_l039,C,linarith mul_*,436,C
-keynes_part_ii_phase10d.lean,th_17_57_l040,C,linarith mul_*,448,C
-keynes_part_ii_phase10d.lean,th_17_57_l041,C,linarith field_simp,462,C
-keynes_part_ii_phase10d.lean,th_17_57_l042,C,linarith ring,474,C
-keynes_part_ii_phase10d.lean,th_17_57_l043,C,linarith,491,C
-keynes_part_ii_phase10d.lean,th_17_57_l044,B,ring,500,B
-keynes_part_ii_phase10d.lean,th_17_57_l045,B,ring,511,B
-keynes_part_ii_phase10d.lean,th_17_57_l046,C,linarith,523,C
-keynes_part_ii_phase10d.lean,nb_succ,A,,547,A
-keynes_part_ii_phase10d.lean,th_17_57_l047,C,linarith,553,C
-keynes_part_ii_phase10d.lean,th_17_57_l048,A,,563,C
-keynes_part_ii_phase10d.lean,th_17_57_l049,B,ring,570,C
-keynes_part_ii_phase10d.lean,th_17_57_l050,B,ring,581,C
-keynes_part_ii_phase10d.lean,th_17_57_l051,C,linarith×2,592,C
-keynes_part_ii_phase10d.lean,th_17_57_l054,B,ring,611,C
-keynes_part_ii_phase10d.lean,th_17_57_l057,A,,622,B
-keynes_part_ii_phase10d.lean,term57_i,C,linarith ring×2,630,C
-keynes_part_ii_phase10d.lean,th_17_57_l058,A,,642,C
-keynes_part_ii_phase10d.lean,th_17_57_l059,B,ring,653,C
-keynes_part_ii_phase10d.lean,one_sub_prod_le_sum,C,linarith nlinarith×2 順序付き環の補題,665,C
-keynes_part_ii_phase10d.lean,nterm_bounds,C,linarith 順序付き環の補題×3,681,C
-keynes_part_ii_phase10d.lean,th_17_57_l067,C,linarith×4 順序付き環の補題 ring,699,C
-keynes_part_ii_phase10d.lean,term57_4_i,C,linarith×2 ring×2 mul_*,739,C
-keynes_part_ii_phase10d.lean,th_17_57_l069,C,linarith×3 零因子なし・簡約 mul_*×2,762,C
-keynes_part_ii_phase10d.lean,th_17_57_l070,B,ring mul_*,784,C
-keynes_part_ii_phase10d.lean,th_17_57_l072,C,linarith×2 順序付き環の補題 ring le_trans,807,C
-keynes_part_ii_phase10d.lean,xc_succ,A,,842,A
-keynes_part_ii_phase10d.lean,th_17_58_l079,C,linarith×3 eq_div_* ring,866,C
-keynes_part_ii_phase10d.lean,q58,A,,884,C
-keynes_part_ii_phase10d.lean,chain_pos58,B,mul_*,889,B
-keynes_part_ii_phase10d.lean,chain_neg58,B,ring sq_*×2,901,C
-keynes_part_ii_phase10d.lean,closed58,C,linarith×3 field_simp ring sq_*,912,C
-keynes_part_ii_phase10d.lean,th_17_58_l080,C,linarith,931,C
-keynes_part_ii_phase10d.lean,th_17_58_l081,B,ring,940,C
-keynes_part_ii_phase10d.lean,th_17_58_l082,D,field_simp,951,C
-keynes_part_ii_phase10d.lean,th_17_58_l083,C,linarith ring,966,C
-keynes_part_ii_phase10d.lean,th_17_58_l084,C,linarith field_simp sq_*,983,C
-keynes_part_ii_phase10d.lean,th_17_58_l085,A,,995,C
-keynes_part_ii_phase10d.lean,y_ratio58,D,eq_div_*,1008,D
-keynes_part_ii_phase10d.lean,th_17_58_l093,C,linarith×3 field_simp div_* 順序付き環の補題×3 順序付き環の補題(除算) ring sq_*,1022,C
-keynes_part_ii_phase10d.lean,th_17_58_l095,C,linarith×4 nlinarith×4 div_*×3 順序付き環の補題×2 順序付き環の補題(除算)×3,1045,C
-keynes_part_ii_phase10d.lean,th_17_58_l096,D,eq_div_* ring,1065,D
-keynes_part_ii_phase10d.lean,th_17_58_l098,C,linarith×4 field_simp div_* eq_div_* 順序付き環の補題×3 順序付き環の補題(除算) ring×2,1079,C
-keynes_part_ii_phase10d.lean,th_17_58_l098_printed_fails,E,norm_num×4,1102,C
-keynes_part_ii_phase10d.lean,cards,A,,1135,A
-keynes_part_ii_phase10d.lean,th_17_57_pairwise_only,E,norm_num,1148,E
-keynes_part_ii_phase10d.lean,th_17_57_l059_printed_fails,E,norm_num,1159,E
-keynes_part_ii_phase10d.lean,th_17_57_l070_printed_fails,E,norm_num,1170,E
-keynes_part_ii_phase10d.lean,th_17_57_l072_printed_fails,E,norm_num,1184,E
-keynes_part_ii_phase10d.lean,th_17_U8_l109,A,,1202,A
-keynes_part_ii_phase10d.lean,stationary_general,D,零因子なし・簡約 Real.*×11 ring mul_*×2 Finset.sum_*×2,1222,D
-keynes_part_ii_phase10d.lean,const_on_pos,A′,順序付き環の補題,1248,A′
-keynes_part_ii_phase10d.lean,hasDerivAt_abs_sub,C,abs_*×4 div_*×3 norm_num×2 順序付き環の補題×4 sub_*×2,1258,C
-keynes_part_ii_phase10d.lean,i6_deriv,C,linarith×5 零因子なし・簡約 Real.*×8 ring×4 mul_* sub_*×3,1271,C
-keynes_part_ii_phase10d.lean,i6_integrate,C,linarith×2 div_* ring×2,1311,C
-keynes_part_ii_phase10d.lean,i6_sign,C,linarith positivity×2 le_or_lt abs_*×4 field_simp Real.*×12,1335,C
-keynes_part_ii_phase10d.lean,th_17_N1_l114,C,linarith eq_div_* 型変換 Finset.sum_*×2,1356,C
-keynes_part_ii_phase10d.lean,th_17_i_l122,C,linarith Real.*×3 ring,1368,C
-keynes_part_ii_phase10d.lean,th_17_i_l125,E,Real.*×6 ring×2 mul_*,1388,E
-keynes_part_ii_phase10d.lean,th_17_i_l132,C,linarith 零因子なし・簡約 Real.*×3 順序付き環の補題×2 sub_* sq_*,1408,C
-keynes_part_ii_phase10d.lean,th_17_i_l135,E,Real.*×5 ring,1425,E
-keynes_part_ii_phase10d.lean,th_17_ii_l136,D,field_simp Real.*×21 順序付き環の補題 ring×2 sub_* Finset.sum_*×2,1433,D
-keynes_part_ii_phase10d.lean,th_17_ii_l141,C,linarith field_simp div_* Real.*×9 順序付き環の補題(除算) ring×2 mul_*,1468,C
-keynes_part_ii_phase10d.lean,th_17_ii_l144,E,Real.*×11,1492,E
-keynes_part_ii_phase10d.lean,th_17_ii_l147,C,linarith field_simp Real.*×14 ring×2 mul_*,1501,C
-keynes_part_ii_phase10d.lean,th_17_ii_l150,E,Real.*×20 ring,1525,E
-keynes_part_ii_phase10d.lean,th_17_ii_l152,D,零因子なし・簡約×3 Real.*×2 ring mul_*×2 sq_*,1538,D
-keynes_part_ii_phase10d.lean,th_17_ii_l154,D,div_* Real.*×10 順序付き環の補題(除算) ring mul_*,1554,D
-keynes_part_ii_phase10d.lean,th_17_ii_l157,E,Real.*×8 add_*,1567,E
-keynes_part_ii_phase10d.lean,th_17_ii_l160,D,field_simp Real.*×16 ring,1583,D
-keynes_part_ii_phase10d.lean,ii9_identify,C,linarith field_simp Real.*×9,1603,C
-keynes_part_ii_phase10d.lean,th_17_ii_l161_printed_fails,C,linarith div_* 零因子なし・簡約 norm_num Real.*×23 順序付き環の補題×4 mul_* sq_*,1621,C
-keynes_part_ii_phase10d.lean,th_17_ii_l161,E,Real.*×9 ring,1642,D
-keynes_part_ii_phase10d.lean,th_17_iii_l164,C,linarith field_simp×2 Real.*×4 ring×2 mul_*,1659,C
-keynes_part_ii_phase10d.lean,th_17_iv_l170,C,abs_*×5 Finset.sum_*,1681,C
-keynes_part_ii_phase10d.lean,th_17_iv_l173,C,abs_*×3 Real.*×2 ring,1697,C
-keynes_part_ii_phase10d.lean,th_17_iv_l174,C,linarith abs_*×3 sq_abs field_simp Real.*×2 ring×2 sub_* sq_*,1711,C
-keynes_part_ii_phase10d.lean,th_17_iv_l178,C,abs_*×2 Real.*×2,1735,C
-keynes_part_ii_phase10d.lean,th_17_vi_l187,C,sq_abs 零因子なし・簡約×2 norm_num Real.*×4 ring mul_* sq_*×2,1744,C
-keynes_part_ii_phase10d.lean,th_17_vi_l188,C,abs_*×4 零因子なし・簡約 Real.*×6 sq_*,1761,C
-keynes_part_ii_phase10d.lean,th_17_vi_l189,D,零因子なし・簡約×2 norm_num Real.*×4 ring mul_* sq_*,1775,D
-keynes_part_ii_phase10d.lean,th_17_vi_l192,C,abs_*×3 sq_abs div_* 型変換 Real.*×5 ring sub_* sq_*,1790,C
-keynes_part_ii_phase10d.lean,th_17_3_l201,C,abs_* sq_abs 零因子なし・簡約×2 norm_num Real.*×2 ring mul_* sq_*×2,1802,C
-keynes_part_ii_phase10d.lean,th_17_N2_l212_printed_fails,E,norm_num,1815,E
-keynes_part_ii_phase10d.lean,th_17_N2_l212,D,field_simp ring,1831,D
-keynes_part_ii_phase10d.lean,th_17_N3_l215_printed_fails,E,norm_num ring×2,1844,E
-keynes_part_ii_phase10d.lean,th_17_N3_l215,C,linarith sub_*×2 Finset.sum_*×2,1857,C
-keynes_part_ii_phase10d.lean,th_17_N4_l216_printed_fails,C,linarith×2 norm_num Real.*×3 順序付き環の補題,1883,C
-keynes_part_ii_phase10d.lean,th_17_N4_l216,C,abs_*×5 field_simp×2 Real.*×5 順序付き環の補題 ring,1892,C
-keynes_part_ii_phase10d.lean,th_17_N4_l217_printed_fails,C,linarith×2 norm_num Real.*×3 ring×3,1907,C
-keynes_part_ii_phase10d.lean,th_17_N4_l217,C,linarith abs_*×5 Real.*×2,1926,C
-keynes_part_ii_phase10d.lean,th_17_N5_l222,C,linarith field_simp×2 型変換 ring Finset.sum_*×2,1935,C
-keynes_part_ii_phase10d.lean,th_17_N5_l223,C,linarith×2 field_simp×3 零因子なし・簡約×2 型変換 順序付き環の補題×2 ring×3 mul_*×2 sub_* sq_* Finset.sum_*×6,1946,C
-keynes_part_ii_phase10d.lean,th_17_N5_l224,D,field_simp 型変換 Finset.sum_*×4,1993,C
-keynes_part_ii_phase10d.lean,th_17_N6_l226,A,,2018,A
-keynes_part_ii_phase10d.lean,th_17_N7_l230,D,零因子なし・簡約×2 norm_num Real.*×2 ring mul_* sq_*,2036,D
+keynes_part_ii_phase10d.lean,itrue_certain,A,,135,A
+keynes_part_ii_phase10d.lean,true_conj,B,ring mul_*,138,B
+keynes_part_ii_phase10d.lean,th_13_1_i,C,linarith,148,C
+keynes_part_ii_phase10d.lean,taut_neg_zero,C,linarith,153,C
+keynes_part_ii_phase10d.lean,conj_neg_cert_zero,C,linarith mul_*,159,C
+keynes_part_ii_phase10d.lean,th_12_i_short,C,linarith×3,166,C
+keynes_part_ii_phase10d.lean,subst_taut,A,,195,C
+keynes_part_ii_phase10d.lean,th_24_i,C,linarith,201,C
+keynes_part_ii_phase10d.lean,conj_assoc_i,A,,222,C
+keynes_part_ii_phase10d.lean,conj_swap_i,A,,230,C
+keynes_part_ii_phase10d.lean,conj_dneg_i,A,,238,C
+keynes_part_ii_phase10d.lean,th_17_56_raw_i,C,linarith ring,249,C
+keynes_part_ii_phase10d.lean,th_17_56_l002,B,ring×2,281,B
+keynes_part_ii_phase10d.lean,th_17_56_l004,C,linarith mul_*,292,C
+keynes_part_ii_phase10d.lean,th_17_56_l005,C,linarith×3,311,C
+keynes_part_ii_phase10d.lean,th_17_56_l014,D,零因子なし・簡約 ring mul_*,336,D
+keynes_part_ii_phase10d.lean,th_17_56_l017,C,linarith,347,C
+keynes_part_ii_phase10d.lean,th_17_56_l018,C,linarith×2 eq_div_*×2,355,C
+keynes_part_ii_phase10d.lean,th_17_56_l021,B,mul_*,372,B
+keynes_part_ii_phase10d.lean,th_17_56_l023,A,,380,A
+keynes_part_ii_phase10d.lean,th_17_56_l025,C,linarith×3 順序付き環の補題,386,C
+keynes_part_ii_phase10d.lean,th_17_56_l035,B,ring×2,407,B
+keynes_part_ii_phase10d.lean,th_17_56_l036,C,linarith,420,C
+keynes_part_ii_phase10d.lean,th_17_57_l039,C,linarith mul_*,443,C
+keynes_part_ii_phase10d.lean,th_17_57_l040,C,linarith mul_*,455,C
+keynes_part_ii_phase10d.lean,th_17_57_l041,C,linarith field_simp,469,C
+keynes_part_ii_phase10d.lean,th_17_57_l042,C,linarith ring,481,C
+keynes_part_ii_phase10d.lean,th_17_57_l043,C,linarith,498,C
+keynes_part_ii_phase10d.lean,th_17_57_l044,B,ring,507,B
+keynes_part_ii_phase10d.lean,th_17_57_l045,B,ring,518,B
+keynes_part_ii_phase10d.lean,th_17_57_l046,C,linarith,530,C
+keynes_part_ii_phase10d.lean,nb_succ,A,,554,A
+keynes_part_ii_phase10d.lean,th_17_57_l047,C,linarith,560,C
+keynes_part_ii_phase10d.lean,th_17_57_l048,A,,570,C
+keynes_part_ii_phase10d.lean,th_17_57_l049,B,ring,577,C
+keynes_part_ii_phase10d.lean,th_17_57_l050,B,ring,588,C
+keynes_part_ii_phase10d.lean,th_17_57_l051,C,linarith×2,599,C
+keynes_part_ii_phase10d.lean,th_17_57_l054,B,ring,618,C
+keynes_part_ii_phase10d.lean,th_17_57_l057,A,,629,B
+keynes_part_ii_phase10d.lean,term57_i,C,linarith ring×2,637,C
+keynes_part_ii_phase10d.lean,th_17_57_l058,A,,649,C
+keynes_part_ii_phase10d.lean,th_17_57_l059,B,ring,660,C
+keynes_part_ii_phase10d.lean,one_sub_prod_le_sum,C,linarith nlinarith×2 順序付き環の補題,672,C
+keynes_part_ii_phase10d.lean,nterm_bounds,C,linarith 順序付き環の補題×3,688,C
+keynes_part_ii_phase10d.lean,th_17_57_l067,C,linarith×4 順序付き環の補題 ring,706,C
+keynes_part_ii_phase10d.lean,term57_4_i,C,linarith×2 ring×2 mul_*,746,C
+keynes_part_ii_phase10d.lean,th_17_57_l069,C,linarith×3 零因子なし・簡約 mul_*×2,769,C
+keynes_part_ii_phase10d.lean,th_17_57_l070,B,ring mul_*,791,C
+keynes_part_ii_phase10d.lean,th_17_57_l072,C,linarith×2 順序付き環の補題 ring le_trans,814,C
+keynes_part_ii_phase10d.lean,xc_succ,A,,864,A
+keynes_part_ii_phase10d.lean,neg078_of_general,A,,906,A
+keynes_part_ii_phase10d.lean,neg081_of_general,A,,912,A
+keynes_part_ii_phase10d.lean,th_17_58_l079,C,linarith×3 eq_div_* ring,924,C
+keynes_part_ii_phase10d.lean,q58,A,,943,C
+keynes_part_ii_phase10d.lean,chain_pos58,B,mul_*,949,B
+keynes_part_ii_phase10d.lean,chain_neg58,B,ring sq_*×2,962,C
+keynes_part_ii_phase10d.lean,closed58,C,linarith×3 field_simp ring sq_*,975,C
+keynes_part_ii_phase10d.lean,th_17_58_l080,C,linarith,994,C
+keynes_part_ii_phase10d.lean,th_17_58_l081,B,ring,1003,C
+keynes_part_ii_phase10d.lean,th_17_58_l082,D,field_simp,1014,C
+keynes_part_ii_phase10d.lean,th_17_58_l083,C,linarith ring,1032,C
+keynes_part_ii_phase10d.lean,th_17_58_l084,C,linarith field_simp sq_*,1049,C
+keynes_part_ii_phase10d.lean,th_17_58_l085,A,,1062,C
+keynes_part_ii_phase10d.lean,y_ratio58,D,eq_div_*,1076,D
+keynes_part_ii_phase10d.lean,th_17_58_l093,C,linarith×3 field_simp div_* 順序付き環の補題×3 順序付き環の補題(除算) ring sq_*,1090,C
+keynes_part_ii_phase10d.lean,th_17_58_l095,C,linarith×4 nlinarith×4 div_*×3 順序付き環の補題×2 順序付き環の補題(除算)×3,1113,C
+keynes_part_ii_phase10d.lean,th_17_58_l096,D,eq_div_* ring,1133,D
+keynes_part_ii_phase10d.lean,th_17_58_l098,C,linarith×4 field_simp div_* eq_div_* 順序付き環の補題×3 順序付き環の補題(除算) ring×2,1147,C
+keynes_part_ii_phase10d.lean,th_17_58_l098_printed_fails,E,norm_num×4,1173,C
+keynes_part_ii_phase10d.lean,boole58_old_degenerate,C,linarith,1203,C
+keynes_part_ii_phase10d.lean,boole58_old_inconsistent,C,linarith×3 nlinarith div_*×2 順序付き環の補題×2 順序付き環の補題(除算)×2,1225,C
+keynes_part_ii_phase10d.lean,pr_of_card_zero,A,,1336,A
+keynes_part_ii_phase10d.lean,pr_of_card_ne_zero,A,,1339,A
+keynes_part_ii_phase10d.lean,cons_iff_card,A,,1343,A
+keynes_part_ii_phase10d.lean,pr_eq_one_iff,D,div_* 型変換×2,1347,D
+keynes_part_ii_phase10d.lean,card_ne_zero_of_pr_eq_one,A,,1359,A
+keynes_part_ii_phase10d.lean,card_ne_zero_of_inter,A,,1364,A
+keynes_part_ii_phase10d.lean,subset_miff_iff,A,,1370,A
+keynes_part_ii_phase10d.lean,model_def_IX_i,E,型変換 add_*×2,1390,E
+keynes_part_ii_phase10d.lean,model_def_X_left_i,D,field_simp 型変換×2,1408,D
+keynes_part_ii_phase10d.lean,model_def_X_right_i,A,,1430,D
+keynes_part_ii_phase10d.lean,model_def_XI_i,D,eq_div_*,1437,D
+keynes_part_ii_phase10d.lean,model_ax_range_lo_i,C,positivity le_refl,1441,C
+keynes_part_ii_phase10d.lean,model_ax_range_hi_i,D,div_* 型変換×2 順序付き環の補題(除算),1448,D
+keynes_part_ii_phase10d.lean,model_def_VIII_i,A,,1456,D
+keynes_part_ii_phase10d.lean,model_def_VIII_i_src,A,,1465,D
+keynes_part_ii_phase10d.lean,finOps_interp,A,,1497,A
+keynes_part_ii_phase10d.lean,mem_finInterp,A,,1509,A
+keynes_part_ii_phase10d.lean,model_ax_iii_taut,A,,1525,D
+keynes_part_ii_phase10d.lean,model_cons_true,A,,1533,A
+keynes_part_ii_phase10d.lean,model_cons_of_pos_src,D,div_* 型変換×2 順序付き環の補題(除算),1536,D
+keynes_part_ii_phase10d.lean,model_cons_of_pos,A,,1547,A
+keynes_part_ii_phase10d.lean,model_cons_iff_taut,A,,1559,A
+keynes_part_ii_phase10d.lean,finSys,A,,1570,C
+keynes_part_ii_phase10d.lean,pr_eq,A,,1592,A
+keynes_part_ii_phase10d.lean,keynesOps_interp,A,,1606,A
+keynes_part_ii_phase10d.lean,keynesSys,A,,1619,D
+keynes_part_ii_phase10d.lean,keynesOps_xc,A,,1638,A
+keynes_part_ii_phase10d.lean,keynesOps_Boole58_iff,A,,1646,A
+keynes_part_ii_phase10d.lean,sys,A,,1681,C
+keynes_part_ii_phase10d.lean,pr_one_of_subset,A,,1684,D
+keynes_part_ii_phase10d.lean,satisfies,E,norm_num×21,1688,D
+keynes_part_ii_phase10d.lean,satisfies_general,E,norm_num×12,1749,D
+keynes_part_ii_phase10d.lean,boole58_satisfiable,E,norm_num×4,1772,C
+keynes_part_ii_phase10d.lean,model_old_neg078_fails,E,norm_num×5,1781,E
+keynes_part_ii_phase10d.lean,l098_values,E,norm_num×2,1801,E
+keynes_part_ii_phase10d.lean,l098_printed_fails,E,norm_num×2,1814,C
+keynes_part_ii_phase10d.lean,cards,A,,1851,A
+keynes_part_ii_phase10d.lean,th_17_57_pairwise_only,E,norm_num,1864,E
+keynes_part_ii_phase10d.lean,th_17_57_l059_printed_fails,E,norm_num,1875,E
+keynes_part_ii_phase10d.lean,th_17_57_l070_printed_fails,E,norm_num,1886,E
+keynes_part_ii_phase10d.lean,th_17_57_l072_printed_fails,E,norm_num,1900,E
+keynes_part_ii_phase10d.lean,th_17_U8_l109,A,,1918,A
+keynes_part_ii_phase10d.lean,stationary_general,D,零因子なし・簡約 Real.*×11 ring mul_*×2 Finset.sum_*×2,1938,D
+keynes_part_ii_phase10d.lean,const_on_pos,A′,順序付き環の補題,1964,A′
+keynes_part_ii_phase10d.lean,hasDerivAt_abs_sub,C,abs_*×4 div_*×3 norm_num×2 順序付き環の補題×4 sub_*×2,1974,C
+keynes_part_ii_phase10d.lean,i6_deriv,C,linarith×5 零因子なし・簡約 Real.*×8 ring×4 mul_* sub_*×3,1987,C
+keynes_part_ii_phase10d.lean,i6_integrate,C,linarith×2 div_* ring×2,2027,C
+keynes_part_ii_phase10d.lean,i6_sign,C,linarith positivity×2 le_or_lt abs_*×4 field_simp Real.*×12,2051,C
+keynes_part_ii_phase10d.lean,th_17_N1_l114,C,linarith eq_div_* 型変換 Finset.sum_*×2,2072,C
+keynes_part_ii_phase10d.lean,th_17_i_l122,C,linarith Real.*×3 ring,2084,C
+keynes_part_ii_phase10d.lean,th_17_i_l125,E,Real.*×6 ring×2 mul_*,2104,E
+keynes_part_ii_phase10d.lean,th_17_i_l132,C,linarith 零因子なし・簡約 Real.*×3 順序付き環の補題×2 sub_* sq_*,2124,C
+keynes_part_ii_phase10d.lean,th_17_i_l135,E,Real.*×5 ring,2141,E
+keynes_part_ii_phase10d.lean,th_17_ii_l136,D,field_simp Real.*×21 順序付き環の補題 ring×2 sub_* Finset.sum_*×2,2149,D
+keynes_part_ii_phase10d.lean,th_17_ii_l141,C,linarith field_simp div_* Real.*×9 順序付き環の補題(除算) ring×2 mul_*,2184,C
+keynes_part_ii_phase10d.lean,th_17_ii_l144,E,Real.*×11,2208,E
+keynes_part_ii_phase10d.lean,th_17_ii_l147,C,linarith field_simp Real.*×14 ring×2 mul_*,2217,C
+keynes_part_ii_phase10d.lean,th_17_ii_l150,E,Real.*×20 ring,2241,E
+keynes_part_ii_phase10d.lean,th_17_ii_l152,D,零因子なし・簡約×3 Real.*×2 ring mul_*×2 sq_*,2254,D
+keynes_part_ii_phase10d.lean,th_17_ii_l154,D,div_* Real.*×10 順序付き環の補題(除算) ring mul_*,2270,D
+keynes_part_ii_phase10d.lean,th_17_ii_l157,E,Real.*×8 add_*,2283,E
+keynes_part_ii_phase10d.lean,th_17_ii_l160,D,field_simp Real.*×16 ring,2299,D
+keynes_part_ii_phase10d.lean,ii9_identify,C,linarith field_simp Real.*×9,2319,C
+keynes_part_ii_phase10d.lean,th_17_ii_l161_printed_fails,C,linarith div_* 零因子なし・簡約 norm_num Real.*×23 順序付き環の補題×4 mul_* sq_*,2337,C
+keynes_part_ii_phase10d.lean,th_17_ii_l161,E,Real.*×9 ring,2358,D
+keynes_part_ii_phase10d.lean,th_17_iii_l164,C,linarith field_simp×2 Real.*×4 ring×2 mul_*,2375,C
+keynes_part_ii_phase10d.lean,th_17_iv_l170,C,abs_*×5 Finset.sum_*,2397,C
+keynes_part_ii_phase10d.lean,th_17_iv_l173,C,abs_*×3 Real.*×2 ring,2413,C
+keynes_part_ii_phase10d.lean,th_17_iv_l174,C,linarith abs_*×3 sq_abs field_simp Real.*×2 ring×2 sub_* sq_*,2427,C
+keynes_part_ii_phase10d.lean,th_17_iv_l178,C,abs_*×2 Real.*×2,2451,C
+keynes_part_ii_phase10d.lean,th_17_vi_l187,C,sq_abs 零因子なし・簡約×2 norm_num Real.*×4 ring mul_* sq_*×2,2460,C
+keynes_part_ii_phase10d.lean,th_17_vi_l188,C,abs_*×4 零因子なし・簡約 Real.*×6 sq_*,2477,C
+keynes_part_ii_phase10d.lean,th_17_vi_l189,D,零因子なし・簡約×2 norm_num Real.*×4 ring mul_* sq_*,2491,D
+keynes_part_ii_phase10d.lean,th_17_vi_l192,C,abs_*×3 sq_abs div_* 型変換 Real.*×5 ring sub_* sq_*,2506,C
+keynes_part_ii_phase10d.lean,th_17_3_l201,C,abs_* sq_abs 零因子なし・簡約×2 norm_num Real.*×2 ring mul_* sq_*×2,2518,C
+keynes_part_ii_phase10d.lean,th_17_N2_l212_printed_fails,E,norm_num,2531,E
+keynes_part_ii_phase10d.lean,th_17_N2_l212,D,field_simp ring,2547,D
+keynes_part_ii_phase10d.lean,th_17_N3_l215_printed_fails,E,norm_num ring×2,2560,E
+keynes_part_ii_phase10d.lean,th_17_N3_l215,C,linarith sub_*×2 Finset.sum_*×2,2573,C
+keynes_part_ii_phase10d.lean,th_17_N4_l216_printed_fails,C,linarith×2 norm_num Real.*×3 順序付き環の補題,2599,C
+keynes_part_ii_phase10d.lean,th_17_N4_l216,C,abs_*×5 field_simp×2 Real.*×5 順序付き環の補題 ring,2608,C
+keynes_part_ii_phase10d.lean,th_17_N4_l217_printed_fails,C,linarith×2 norm_num Real.*×3 ring×3,2623,C
+keynes_part_ii_phase10d.lean,th_17_N4_l217,C,linarith abs_*×5 Real.*×2,2642,C
+keynes_part_ii_phase10d.lean,th_17_N5_l222,C,linarith field_simp×2 型変換 ring Finset.sum_*×2,2651,C
+keynes_part_ii_phase10d.lean,th_17_N5_l223,C,linarith×2 field_simp×3 零因子なし・簡約×2 型変換 順序付き環の補題×2 ring×3 mul_*×2 sub_* sq_* Finset.sum_*×6,2662,C
+keynes_part_ii_phase10d.lean,th_17_N5_l224,D,field_simp 型変換 Finset.sum_*×4,2709,C
+keynes_part_ii_phase10d.lean,th_17_N6_l226,A,,2734,A
+keynes_part_ii_phase10d.lean,th_17_N7_l230,D,零因子なし・簡約×2 norm_num Real.*×2 ring mul_* sq_*,2752,D
 keynes_part_ii_phase10e.lean,itrue_certain,A,,135,A
 keynes_part_ii_phase10e.lean,true_conj,B,ring mul_*,138,B
 keynes_part_ii_phase10e.lean,th_13_1_i,C,linarith,148,C
@@ -657,6 +697,318 @@ keynes_part_ii_phase10h.lean,th_16_r122,D,div_* 零因子なし・簡約 ring mu
 keynes_part_ii_phase10h.lean,th_16_r125,C,linarith eq_div_*,1200,C
 keynes_part_ii_phase10h.lean,th_16_r126,C,linarith,1216,C
 keynes_part_ii_phase10h.lean,th_16_r129,C,linarith×2 div_* eq_div_* Real.*×4 順序付き環の補題 ring,1248,C
+keynes_part_ii_phase10i.lean,itrue_certain,A,,119,A
+keynes_part_ii_phase10i.lean,true_conj,B,ring mul_*,122,B
+keynes_part_ii_phase10i.lean,th_13_1_i,C,linarith,132,C
+keynes_part_ii_phase10i.lean,taut_neg_zero,C,linarith,137,C
+keynes_part_ii_phase10i.lean,conj_neg_cert_zero,C,linarith mul_*,143,C
+keynes_part_ii_phase10i.lean,eq_of_cert_iff,C,linarith×3,150,C
+keynes_part_ii_phase10i.lean,subst_taut,A,,179,C
+keynes_part_ii_phase10i.lean,conj_comm_i,A,,194,C
+keynes_part_ii_phase10i.lean,conj_le_left_i,C,linarith,201,C
+keynes_part_ii_phase10i.lean,conj_le_right_i,A,,207,C
+keynes_part_ii_phase10i.lean,le_of_taut,C,linarith,212,C
+keynes_part_ii_phase10i.lean,th_24_i,C,linarith,222,C
+keynes_part_ii_phase10i.lean,pr_not,C,linarith,241,C
+keynes_part_ii_phase10i.lean,disj_zero,C,linarith,245,C
+keynes_part_ii_phase10i.lean,bayes_mul,A,,253,B
+keynes_part_ii_phase10i.lean,falsum_zero,C,linarith,265,C
+keynes_part_ii_phase10i.lean,conj_disjL_zero,C,linarith,269,C
+keynes_part_ii_phase10i.lean,interp_slotA,A,,323,A
+keynes_part_ii_phase10i.lean,interp_slotB,A,,334,A
+keynes_part_ii_phase10i.lean,eval_slot,A,,345,A
+keynes_part_ii_phase10i.lean,taut_slot,A,,358,A
+keynes_part_ii_phase10i.lean,cert_ctx,A,le_antisymm,367,C
+keynes_part_ii_phase10i.lean,subst_ctx,A,,379,C
+keynes_part_ii_phase10i.lean,prem_subst,D,零因子なし・簡約 mul_*,387,C
+keynes_part_ii_phase10i.lean,th_12_r008,C,linarith,408,C
+keynes_part_ii_phase10i.lean,th_12_r009,C,linarith,417,C
+keynes_part_ii_phase10i.lean,th_12_r017,A,,430,C
+keynes_part_ii_phase10i.lean,th_12_r031,C,linarith,442,C
+keynes_part_ii_phase10i.lean,th_12_r034,B,mul_*,448,B
+keynes_part_ii_phase10i.lean,th_12_r036,B,add_*,453,B
+keynes_part_ii_phase10i.lean,th_12_r070,A,,465,A
+keynes_part_ii_phase10i.lean,th_12_r071,A,,470,A
+keynes_part_ii_phase10i.lean,independent_intro,A,,475,A
+keynes_part_ii_phase10i.lean,th_14_36_i,A,,481,B
+keynes_part_ii_phase10i.lean,th_10_r018,A,,487,A
+keynes_part_ii_phase10i.lean,th_10_r019,A,,493,A
+keynes_part_ii_phase10i.lean,th_10_r024,B,sub_*,501,C
+keynes_part_ii_phase10i.lean,disjL_sum,B,ring,509,C
+keynes_part_ii_phase10i.lean,th_8_i,C,linarith 零因子なし・簡約 mul_*,528,C
+keynes_part_ii_phase10i.lean,th_9_i,C,linarith×2,541,C
+keynes_part_ii_phase10i.lean,list_sum_mul_right,B,add_*,548,B
+keynes_part_ii_phase10i.lean,exclExh_premiss,A,,554,C
+keynes_part_ii_phase10i.lean,exclExh_sum,A,,559,C
+keynes_part_ii_phase10i.lean,th_10_r025,B,ring,573,C
+keynes_part_ii_phase10i.lean,th_10_r027,D,零因子なし・簡約 ring mul_*,587,C
+keynes_part_ii_phase10i.lean,th_10_r029,D,零因子なし・簡約 mul_*×2,604,D
+keynes_part_ii_phase10i.lean,th_10_r035,D,div_*×2 mul_*,617,D
+keynes_part_ii_phase10i.lean,th_10_r041,D,eq_div_* ring mul_*×2 add_*,631,D
+keynes_part_ii_phase10j.lean,itrue_certain,A,,107,A
+keynes_part_ii_phase10j.lean,true_conj,B,ring mul_*,110,B
+keynes_part_ii_phase10j.lean,th_13_1_i,C,linarith,120,C
+keynes_part_ii_phase10j.lean,taut_neg_zero,C,linarith,125,C
+keynes_part_ii_phase10j.lean,conj_neg_cert_zero,C,linarith mul_*,131,C
+keynes_part_ii_phase10j.lean,conj_le_left_i,C,linarith,138,C
+keynes_part_ii_phase10j.lean,conj_le_right_i,A′,順序付き環の補題,144,A′
+keynes_part_ii_phase10j.lean,eq_of_cert_iff,C,linarith×3,149,C
+keynes_part_ii_phase10j.lean,subst_taut,A,,178,C
+keynes_part_ii_phase10j.lean,conj_comm_i,A,,184,C
+keynes_part_ii_phase10j.lean,le_of_taut,C,linarith,191,C
+keynes_part_ii_phase10j.lean,prem_drop_cert,C,linarith×2 mul_*,201,C
+keynes_part_ii_phase10j.lean,self_cert,C,linarith 零因子なし・簡約 mul_*,212,C
+keynes_part_ii_phase10j.lean,th_13_r021,A,,226,A
+keynes_part_ii_phase10j.lean,th_13_r022,A,,230,A
+keynes_part_ii_phase10j.lean,th_13_r023,A,,237,A′
+keynes_part_ii_phase10j.lean,th_13_r025,C,linarith,246,C
+keynes_part_ii_phase10j.lean,th_13_r026,C,linarith,252,C
+keynes_part_ii_phase10j.lean,th_13_r033,D,零因子なし・簡約 mul_*,258,D
+keynes_part_ii_phase10j.lean,th_13_r041,C,linarith 順序付き環の補題 mul_*,263,C
+keynes_part_ii_phase10j.lean,th_13_r042,B,mul_*,272,C
+keynes_part_ii_phase10j.lean,th_13_r050,C,linarith,279,C
+keynes_part_ii_phase10j.lean,th_13_r051,D,零因子なし・簡約 mul_*,286,C
+keynes_part_ii_phase10j.lean,th_13_r057,C,linarith×2,296,C
+keynes_part_ii_phase10j.lean,th_13_r062,B,ring mul_*×2,305,C
+keynes_part_ii_phase10j.lean,th_13_r071,A,,316,C
+keynes_part_ii_phase10j.lean,th_13_r080,A,,325,C
+keynes_part_ii_phase10j.lean,th_13_r092,C,linarith,334,C
+keynes_part_ii_phase10j.lean,th_13_r093,C,linarith,341,C
+keynes_part_ii_phase10j.lean,th_13_r095,D,零因子なし・簡約 ring mul_*,349,D
+keynes_part_ii_phase10j.lean,th_13_r103,B,ring,364,B
+keynes_part_ii_phase10j.lean,th_13_r112,D,零因子なし・簡約 mul_*,370,D
+keynes_part_ii_phase10j.lean,th_13_r114,C,linarith×2 ring mul_*,379,C
+keynes_part_ii_phase10j.lean,th_13_r120,A,,398,C
+keynes_part_ii_phase10j.lean,th_13_r123,C,linarith×2,404,C
+keynes_part_ii_phase10j.lean,th_13_r128,A,,420,C
+keynes_part_ii_phase10j.lean,th_13_r131,A,,426,C
+keynes_part_ii_phase10j.lean,th_13_r132,C,linarith norm_num,436,C
+keynes_part_ii_phase10j.lean,th_13_r138,B,ring mul_*,450,C
+keynes_part_ii_phase10j.lean,th_13_r142,C,linarith,458,C
+keynes_part_ii_phase10j.lean,th_13_r148,C,linarith×2 ring×2 mul_*,473,C
+keynes_part_ii_phase10j.lean,th_13_r160,A,,503,C
+keynes_part_ii_phase10j.lean,th_13_r166,C,linarith ring×2,510,C
+keynes_part_ii_phase10k.lean,itrue_certain,A,,110,A
+keynes_part_ii_phase10k.lean,true_conj,B,ring mul_*,113,B
+keynes_part_ii_phase10k.lean,th_13_1_i,C,linarith,123,C
+keynes_part_ii_phase10k.lean,taut_neg_zero,C,linarith,128,C
+keynes_part_ii_phase10k.lean,conj_neg_cert_zero,C,linarith mul_*,134,C
+keynes_part_ii_phase10k.lean,th_12_i_short,C,linarith×3,141,C
+keynes_part_ii_phase10k.lean,subst_taut,A,,170,C
+keynes_part_ii_phase10k.lean,th_24_i,C,linarith,195,C
+keynes_part_ii_phase10k.lean,pos_of_cons,A,,216,A
+keynes_part_ii_phase10k.lean,pr_not,C,linarith,220,C
+keynes_part_ii_phase10k.lean,pr_comm,A,,224,C
+keynes_part_ii_phase10k.lean,conj_le_left,C,linarith,231,C
+keynes_part_ii_phase10k.lean,conj_le_right,A,,235,C
+keynes_part_ii_phase10k.lean,th_8_i,C,linarith 零因子なし・簡約 mul_*,239,C
+keynes_part_ii_phase10k.lean,th_9_i,C,linarith×2,252,C
+keynes_part_ii_phase10k.lean,bayes_mul,A,,260,B
+keynes_part_ii_phase10k.lean,zero_of_disj_zero,C,linarith,265,C
+keynes_part_ii_phase10k.lean,disj_zero,C,linarith,273,C
+keynes_part_ii_phase10k.lean,pr_split,C,linarith,281,C
+keynes_part_ii_phase10k.lean,not_cons_falsum,C,linarith,294,C
+keynes_part_ii_phase10k.lean,not_self_zero,A,,305,C
+keynes_part_ii_phase10k.lean,self_cert_src,C,linarith,313,C
+keynes_part_ii_phase10k.lean,falsum_zero,C,linarith,335,C
+keynes_part_ii_phase10k.lean,conj_disjL_zero,C,linarith,339,C
+keynes_part_ii_phase10k.lean,disjL_sum,B,ring,361,C
+keynes_part_ii_phase10k.lean,list_sum_mul_right,B,add_*,374,B
+keynes_part_ii_phase10k.lean,list_sum_neg,B,ring,379,B
+keynes_part_ii_phase10k.lean,list_sum_zero,A,,384,A
+keynes_part_ii_phase10k.lean,exclExh_premiss,A,,391,C
+keynes_part_ii_phase10k.lean,exclExh_sum,A,,396,C
+keynes_part_ii_phase10k.lean,th_25_i,C,linarith ring,401,C
+keynes_part_ii_phase10k.lean,interp_formConj,A,,434,A
+keynes_part_ii_phase10k.lean,interp_formDisj,A,,445,A
+keynes_part_ii_phase10k.lean,evalB_formConj,A,,456,A
+keynes_part_ii_phase10k.lean,evalB_formDisj,A,,464,A
+keynes_part_ii_phase10k.lean,taut_conj_disj,A,,473,A
+keynes_part_ii_phase10k.lean,taut_conj_conjL,A,,489,A
+keynes_part_ii_phase10k.lean,map_getD_range,A,,517,A
+keynes_part_ii_phase10k.lean,vars1_interp,A,,527,A
+keynes_part_ii_phase10k.lean,vars1_ne_nil,A,,533,A
+keynes_part_ii_phase10k.lean,conj_disjL_distrib,A,,536,C
+keynes_part_ii_phase10k.lean,conjL_map_conj,A,,555,C
+keynes_part_ii_phase10k.lean,ne_nil_of_mem_subsNE,A,,582,A
+keynes_part_ii_phase10k.lean,subsNE_map,A,,592,A
+keynes_part_ii_phase10k.lean,ieSum_cons,B,ring×3 sq_*×2,605,C
+keynes_part_ii_phase10k.lean,ie_aux,B,ring,626,C
+keynes_part_ii_phase10k.lean,th_14_r010,C,linarith,643,C
+keynes_part_ii_phase10k.lean,th_14_r011,A,,648,C
+keynes_part_ii_phase10k.lean,th_14_r014,C,linarith,653,C
+keynes_part_ii_phase10k.lean,th_14_r016,C,linarith,662,C
+keynes_part_ii_phase10k.lean,th_14_r017,A,,682,C
+keynes_part_ii_phase10k.lean,th_14_r019,A,,688,C
+keynes_part_ii_phase10k.lean,th_14_r022,A,,695,C
+keynes_part_ii_phase10k.lean,th_14_r023,A,,702,C
+keynes_part_ii_phase10k.lean,th_14_r035,D,field_simp,709,C
+keynes_part_ii_phase10k.lean,th_14_r036,C,linarith,725,C
+keynes_part_ii_phase10k.lean,th_14_r039,A,,736,C
+keynes_part_ii_phase10k.lean,th_14_r041,A,,740,C
+keynes_part_ii_phase10k.lean,th_14_r046,A,,745,C
+keynes_part_ii_phase10k.lean,th_14_r048,C,linarith,750,C
+keynes_part_ii_phase10k.lean,th_14_r052,C,linarith ring,758,C
+keynes_part_ii_phase10k.lean,conj_disj_distrib,A,,767,C
+keynes_part_ii_phase10k.lean,th_14_r054,C,linarith×2 零因子なし・簡約 ring mul_*,777,C
+keynes_part_ii_phase10k.lean,th_14_r069,C,linarith×2 零因子なし・簡約 mul_*,799,C
+keynes_part_ii_phase10k.lean,th_14_r077,D,零因子なし・簡約 ring mul_*,813,D
+keynes_part_ii_phase10k.lean,th_14_r081,C,linarith 順序付き環の補題×2 mul_*,824,C
+keynes_part_ii_phase10k.lean,th_14_r097,A,,846,B
+keynes_part_ii_phase10k.lean,chain_pow,B,sq_*,856,B
+keynes_part_ii_phase10k.lean,th_14_r100,A,,867,B
+keynes_part_ii_phase10k.lean,th_14_r102,D,div_*×2 eq_div_*×2,877,D
+keynes_part_ii_phase10k.lean,th_14_r112,D,eq_div_*×2 ring×3,891,D
+keynes_part_ii_phase10k.lean,th_14_r121,D,eq_div_*,915,C
+keynes_part_ii_phase10k.lean,th_14_r123,D,eq_div_*,927,C
+keynes_part_ii_phase10k.lean,th_14_r127,D,div_* norm_num ring mul_*,939,C
+keynes_part_ii_phase10k.lean,th_14_r129,D,field_simp mul_*,967,C
+keynes_part_ii_phase10k.lean,th_14_r132,D,div_*×2 ring mul_* le_trans×2 le_antisymm,978,C
+keynes_part_ii_phase10k.lean,th_14_r133,C,linarith×2 div_* 零因子なし・簡約 mul_*×2,992,C
+keynes_part_ii_phase10k.lean,th_14_r137,C,linarith×2 div_* 零因子なし・簡約×2 mul_*×5,1007,C
+keynes_part_ii_phase10k.lean,prodL_cons,A,,1032,A
+keynes_part_ii_phase10k.lean,prodL_mul,B,ring,1035,B
+keynes_part_ii_phase10k.lean,prodL_div,D,div_*,1040,D
+keynes_part_ii_phase10k.lean,prodL_const,B,ring sq_*,1045,B
+keynes_part_ii_phase10k.lean,prodL_congr,A,,1049,A
+keynes_part_ii_phase10k.lean,prodL_ne_zero,D,零因子なし・簡約 mul_*,1056,D
+keynes_part_ii_phase10k.lean,conjL_le,A,le_trans,1065,C
+keynes_part_ii_phase10k.lean,coefL_joint,C,linarith div_*×2 ring,1077,C
+keynes_part_ii_phase10k.lean,th_14_r140,A,,1091,C
+keynes_part_ii_phase10k.lean,th_14_r141,B,mul_*,1096,C
+keynes_part_ii_phase10k.lean,th_14_r143,B,ring,1100,C
+keynes_part_ii_phase10k.lean,th_14_r145,B,ring,1110,C
+keynes_part_ii_phase10k.lean,th_14_r146,A,,1127,C
+keynes_part_ii_phase10k.lean,th_14_r147,B,mul_*,1149,C
+keynes_part_ii_phase10k.lean,th_14_r151,D,div_*×3 零因子なし・簡約 ring×2 mul_*×2 le_trans×3 le_antisymm×2,1155,C
+keynes_part_ii_phase10k.lean,th_14_r155,D,div_*×2 零因子なし・簡約×2 ring mul_*×2,1180,D
+keynes_part_ii_phase10k.lean,th_14_r157,A,,1196,C
+keynes_part_ii_phase10k.lean,th_14_r176,A,,1210,C
+keynes_part_ii_phase10k.lean,prod_inverse,B,ring×2 sq_*,1215,B
+keynes_part_ii_phase10k.lean,prod_d_xh,C,linarith field_simp,1234,C
+keynes_part_ii_phase10k.lean,th_14_r181,D,field_simp eq_div_*,1245,C
+keynes_part_ii_phase10k.lean,th_14_r187,D,field_simp 零因子なし・簡約 sq_*,1262,D
+keynes_part_ii_phase10k.lean,cum_point,C,linarith field_simp×2 ring,1283,C
+keynes_part_ii_phase10k.lean,th_14_r188,D,div_*×3 mul_*,1303,C
+keynes_part_ii_phase10l.lean,itrue_certain,A,,123,A
+keynes_part_ii_phase10l.lean,true_conj,B,ring mul_*,126,B
+keynes_part_ii_phase10l.lean,th_13_1_i,C,linarith,136,C
+keynes_part_ii_phase10l.lean,taut_neg_zero,C,linarith,141,C
+keynes_part_ii_phase10l.lean,conj_neg_cert_zero,C,linarith mul_*,147,C
+keynes_part_ii_phase10l.lean,eq_of_cert_iff,C,linarith×3,154,C
+keynes_part_ii_phase10l.lean,subst_taut,A,,183,C
+keynes_part_ii_phase10l.lean,conj_comm_i,A,,189,C
+keynes_part_ii_phase10l.lean,conj_assoc_i,A,,196,C
+keynes_part_ii_phase10l.lean,conj_le_left_i,C,linarith,204,C
+keynes_part_ii_phase10l.lean,conj_le_right_i,A,,210,C
+keynes_part_ii_phase10l.lean,conj_lower_i,C,linarith,215,C
+keynes_part_ii_phase10l.lean,th_15_r031,A,,226,C
+keynes_part_ii_phase10l.lean,th_15_r032,A,,231,C
+keynes_part_ii_phase10l.lean,th_15_51_i,A,,237,C
+keynes_part_ii_phase10l.lean,xc_succ,A,,248,A
+keynes_part_ii_phase10l.lean,th_15_r041,C,linarith×2 norm_num 型変換×2,255,C
+keynes_part_ii_phase10l.lean,th_15_r041_strict_fails,E,norm_num×2,273,E
+keynes_part_ii_phase10l.lean,quad_i,C,linarith,287,C
+keynes_part_ii_phase10l.lean,th_15_r044,C,linarith,301,C
+keynes_part_ii_phase10l.lean,th_15_r045,C,linarith,308,C
+keynes_part_ii_phase10l.lean,th_15_r044_strict_fails,E,norm_num,316,C
+keynes_part_ii_phase10l.lean,th_15_r045_strict_fails,E,norm_num,331,C
+keynes_part_ii_phase10l.lean,th_15_r049,C,linarith,346,C
+keynes_part_ii_phase10l.lean,th_16_r002,A,,355,B
+keynes_part_ii_phase10l.lean,nb_succ,A,,370,A
+keynes_part_ii_phase10l.lean,decomp57_base,B,ring,376,B
+keynes_part_ii_phase10l.lean,decomp57_step,B,ring,386,C
+keynes_part_ii_phase10l.lean,decomp57,C,linarith×2,403,C
+keynes_part_ii_phase10l.lean,th_17_r053,B,ring,422,C
+keynes_part_ii_phase10l.lean,th_17_r055,A,,431,C
+keynes_part_ii_phase10l.lean,term57_i,C,linarith ring×2,443,C
+keynes_part_ii_phase10l.lean,th_17_r056,C,linarith,458,C
+keynes_part_ii_phase10l.lean,term57_mut,B,ring,469,C
+keynes_part_ii_phase10l.lean,th_17_r061,A,,482,C
+keynes_part_ii_phase10l.lean,th_17_r056_n2,E,norm_num ring×2,495,C
+keynes_part_ii_phase10l.lean,nterm_bounds,C,linarith 順序付き環の補題×3,514,C
+keynes_part_ii_phase10l.lean,bound57_lo,C,linarith,532,C
+keynes_part_ii_phase10l.lean,bound57_hi,C,linarith 順序付き環の補題,542,C
+keynes_part_ii_phase10l.lean,th_17_r062,A,,558,C
+keynes_part_ii_phase10l.lean,th_17_r063,A,,564,C
+keynes_part_ii_phase10l.lean,th_17_r064,C,linarith,570,C
+keynes_part_ii_phase10l.lean,th_17_r065,A,,581,C
+keynes_part_ii_phase10l.lean,th_17_r066,C,linarith,594,C
+keynes_part_ii_phase10l.lean,term57_4_i,C,linarith×2 ring×2 mul_*,607,C
+keynes_part_ii_phase10l.lean,line57_4,B,mul_*,629,C
+keynes_part_ii_phase10l.lean,telescope57,B,ring×2,648,B
+keynes_part_ii_phase10l.lean,th_17_r071,A,,666,C
+keynes_part_ii_phase10l.lean,th_17_r073,D,eq_div_*,681,D
+keynes_part_ii_phase10l.lean,th_17_r074,A,,688,D
+keynes_part_ii_phase10l.lean,neg078_of_general,A,,746,A
+keynes_part_ii_phase10l.lean,neg081_of_general,A,,751,A
+keynes_part_ii_phase10l.lean,th_17_r076,C,linarith×3 eq_div_* ring,758,C
+keynes_part_ii_phase10l.lean,q58,A,,772,C
+keynes_part_ii_phase10l.lean,chain_neg58,B,ring sq_*×2,777,C
+keynes_part_ii_phase10l.lean,th_17_r078,C,linarith×3 field_simp ring sq_*,791,C
+keynes_part_ii_phase10l.lean,y_ratio58,D,eq_div_*,810,D
+keynes_part_ii_phase10l.lean,th_17_r086,A,,823,C
+keynes_part_ii_phase10l.lean,th_17_r088,A,,834,C
+keynes_part_ii_phase10l.lean,th_17_r092,C,linarith×4 nlinarith div_*×3 順序付き環の補題×8 順序付き環の補題(除算)×3 ring,848,C
+keynes_part_ii_phase10l.lean,boole58_old_degenerate,C,linarith×2,905,C
+keynes_part_ii_phase10l.lean,boole58_old_inconsistent,C,linarith×3 nlinarith div_*×2 順序付き環の補題×2 順序付き環の補題(除算)×2,924,C
+keynes_part_ii_phase10l.lean,pr_of_card_zero,A,,1067,A
+keynes_part_ii_phase10l.lean,pr_of_card_ne_zero,A,,1070,A
+keynes_part_ii_phase10l.lean,cons_iff_card,A,,1074,A
+keynes_part_ii_phase10l.lean,pr_eq_one_iff,D,div_* 型変換×2,1078,D
+keynes_part_ii_phase10l.lean,card_ne_zero_of_pr_eq_one,A,,1090,A
+keynes_part_ii_phase10l.lean,card_ne_zero_of_inter,A,,1095,A
+keynes_part_ii_phase10l.lean,subset_miff_iff,A,,1101,A
+keynes_part_ii_phase10l.lean,model_def_IX_i,E,型変換 add_*×2,1120,E
+keynes_part_ii_phase10l.lean,model_def_X_left_i,D,field_simp 型変換×2,1137,D
+keynes_part_ii_phase10l.lean,model_def_X_right_i,A,,1158,D
+keynes_part_ii_phase10l.lean,model_def_XI_i,D,eq_div_*,1164,D
+keynes_part_ii_phase10l.lean,model_ax_range_lo_i,C,positivity le_refl,1167,C
+keynes_part_ii_phase10l.lean,model_ax_range_hi_i,D,div_* 型変換×2 順序付き環の補題(除算),1173,D
+keynes_part_ii_phase10l.lean,model_def_VIII_i,A,,1180,D
+keynes_part_ii_phase10l.lean,model_def_VIII_i_src,A,,1188,D
+keynes_part_ii_phase10l.lean,finOps_interp,A,,1220,A
+keynes_part_ii_phase10l.lean,mem_finInterp,A,,1230,A
+keynes_part_ii_phase10l.lean,model_ax_iii_taut,A,,1245,D
+keynes_part_ii_phase10l.lean,model_cons_true,A,,1252,A
+keynes_part_ii_phase10l.lean,model_cons_of_pos_src,D,div_* 型変換×2 順序付き環の補題(除算),1254,D
+keynes_part_ii_phase10l.lean,model_cons_of_pos,A,,1264,A
+keynes_part_ii_phase10l.lean,model_cons_iff_taut,A,,1275,A
+keynes_part_ii_phase10l.lean,finSys,A,,1286,C
+keynes_part_ii_phase10l.lean,pr_eq,A,,1309,A
+keynes_part_ii_phase10l.lean,pr_top,E,norm_num×2,1313,E
+keynes_part_ii_phase10l.lean,model_52_eq,E,norm_num×2,1319,E
+keynes_part_ii_phase10l.lean,model_53_eq,E,norm_num×3,1325,E
+keynes_part_ii_phase10l.lean,not_52_strict,A,lt_irrefl,1334,C
+keynes_part_ii_phase10l.lean,not_53_strict,A,lt_irrefl,1344,C
+keynes_part_ii_phase10l.lean,not_53_strict_second,A,lt_irrefl,1356,C
+keynes_part_ii_phase10l.lean,vA1,E,norm_num×2,1383,E
+keynes_part_ii_phase10l.lean,vA2,E,norm_num×2,1385,E
+keynes_part_ii_phase10l.lean,vA3,E,norm_num×2,1387,E
+keynes_part_ii_phase10l.lean,vA1A2,E,norm_num×2,1389,E
+keynes_part_ii_phase10l.lean,vA2A1,E,norm_num×2,1391,E
+keynes_part_ii_phase10l.lean,vA1A3,E,norm_num×2,1393,E
+keynes_part_ii_phase10l.lean,vA3A1,E,norm_num×2,1395,E
+keynes_part_ii_phase10l.lean,vA2A3,E,norm_num×2,1397,E
+keynes_part_ii_phase10l.lean,vA3A2,E,norm_num×2,1399,E
+keynes_part_ii_phase10l.lean,vN2A3,E,norm_num×2,1401,E
+keynes_part_ii_phase10l.lean,vE,E,norm_num×2,1403,E
+keynes_part_ii_phase10l.lean,vEA1,E,norm_num×2,1405,E
+keynes_part_ii_phase10l.lean,vEA2,E,norm_num×2,1407,E
+keynes_part_ii_phase10l.lean,vEA3,E,norm_num×2,1409,E
+keynes_part_ii_phase10l.lean,vEN3,E,norm_num×2,1411,E
+keynes_part_ii_phase10l.lean,vM2,E,norm_num×2,1414,E
+keynes_part_ii_phase10l.lean,vM3,E,norm_num×2,1418,E
+keynes_part_ii_phase10l.lean,model_57_pairwise_only,E,norm_num,1425,E
+keynes_part_ii_phase10l.lean,model_57_1_printed_fails,E,norm_num,1436,E
+keynes_part_ii_phase10l.lean,model_57_3_printed_fails,E,norm_num,1460,E
+keynes_part_ii_phase10l.lean,model_57_4_printed_fails,E,norm_num,1474,E
+keynes_part_ii_phase10l.lean,pr_one_of_subset,A,,1500,D
+keynes_part_ii_phase10l.lean,model_boole58,E,norm_num×21,1504,D
+keynes_part_ii_phase10l.lean,model_neg078_general,E,norm_num×6,1576,D
+keynes_part_ii_phase10l.lean,model_neg081_general,E,norm_num×6,1586,D
+keynes_part_ii_phase10l.lean,boole58_satisfiable,E,norm_num×4,1599,C
+keynes_part_ii_phase10l.lean,model_old_neg078_fails,E,norm_num×3,1609,E
 keynes_part_ii_phase12b_underdetermination.lean,mu_nonneg,A′,順序付き環の補題,144,A′
 keynes_part_ii_phase12b_underdetermination.lean,mu_pos,A′,順序付き環の補題,148,A′
 keynes_part_ii_phase12b_underdetermination.lean,prw_of_empty,A,,151,A
@@ -695,6 +1047,84 @@ keynes_part_ii_phase12b_underdetermination.lean,underdetermined,E,norm_num,483,C
 keynes_part_ii_phase12b_underdetermination.lean,not_determined,C,linarith,494,C
 keynes_part_ii_phase12b_underdetermination.lean,every_interior_value,C,linarith div_* ring,505,C
 keynes_part_ii_phase12b_underdetermination.lean,zero_weight_breaks,A,,521,A
+keynes_part_ii_phase16a_boole_challenge.lean,itrue_certain,A,,195,A
+keynes_part_ii_phase16a_boole_challenge.lean,true_conj,B,ring mul_*,198,B
+keynes_part_ii_phase16a_boole_challenge.lean,th_13_1_i,C,linarith,208,C
+keynes_part_ii_phase16a_boole_challenge.lean,taut_neg_zero,C,linarith,213,C
+keynes_part_ii_phase16a_boole_challenge.lean,conj_neg_cert_zero,C,linarith mul_*,219,C
+keynes_part_ii_phase16a_boole_challenge.lean,th_12_i_short,C,linarith×3,226,C
+keynes_part_ii_phase16a_boole_challenge.lean,subst_taut,A,,255,C
+keynes_part_ii_phase16a_boole_challenge.lean,th_24_i,C,linarith,261,C
+keynes_part_ii_phase16a_boole_challenge.lean,th_14_38_full_i,A,,281,D
+keynes_part_ii_phase16a_boole_challenge.lean,th_17_56_raw_i,C,linarith ring,291,C
+keynes_part_ii_phase16a_boole_challenge.lean,th_17_56_l004_i,C,linarith mul_*,326,C
+keynes_part_ii_phase16a_boole_challenge.lean,th_17_56_l004_cited,C,linarith mul_*,345,C
+keynes_part_ii_phase16a_boole_challenge.lean,th_17_56_l014_i,D,零因子なし・簡約 ring mul_*,363,D
+keynes_part_ii_phase16a_boole_challenge.lean,th_17_56_l016_i,C,linarith,375,C
+keynes_part_ii_phase16a_boole_challenge.lean,th_17_56_l016_cited,C,linarith,392,C
+keynes_part_ii_phase16a_boole_challenge.lean,th_17_56_l017_i,C,linarith,402,C
+keynes_part_ii_phase16a_boole_challenge.lean,th_17_56_l017_cited,C,linarith,409,C
+keynes_part_ii_phase16a_boole_challenge.lean,th_17_56_l018_i,B,mul_*×2,418,D
+keynes_part_ii_phase16a_boole_challenge.lean,th_17_56_l019_cited,C,positivity div_*×2 eq_div_* ring,432,C
+keynes_part_ii_phase16a_boole_challenge.lean,th_17_56_l019_i,A,,445,C
+keynes_part_ii_phase16a_boole_challenge.lean,th_17_56_l021_i,B,mul_*,460,B
+keynes_part_ii_phase16a_boole_challenge.lean,th_17_56_l022_cited,D,eq_div_* ring,469,D
+keynes_part_ii_phase16a_boole_challenge.lean,th_17_56_l022_i,C,linarith,478,C
+keynes_part_ii_phase16a_boole_challenge.lean,th_17_56_l023_i,A,,493,A
+keynes_part_ii_phase16a_boole_challenge.lean,th_17_56_l024_cited,C,linarith,500,C
+keynes_part_ii_phase16a_boole_challenge.lean,th_17_56_l024_i,A,,506,C
+keynes_part_ii_phase16a_boole_challenge.lean,th_17_56_l025_i,C,linarith×3 順序付き環の補題,517,C
+keynes_part_ii_phase16a_boole_challenge.lean,th_17_56_l025_cited,C,linarith×3,539,C
+keynes_part_ii_phase16a_boole_challenge.lean,th_17_56_l026_i,C,linarith,553,C
+keynes_part_ii_phase16a_boole_challenge.lean,th_17_56_l027_i,C,linarith,561,C
+keynes_part_ii_phase16a_boole_challenge.lean,th_17_56_l027_cited,C,linarith,577,C
+keynes_part_ii_phase16a_boole_challenge.lean,th_17_56_1_cited,C,linarith×2 max/min×4,593,C
+keynes_part_ii_phase16a_boole_challenge.lean,th_17_56_1_i,C,linarith max/min×3,604,C
+keynes_part_ii_phase16a_boole_challenge.lean,th_17_56_2_cited,C,linarith 順序付き環の補題×2,620,C
+keynes_part_ii_phase16a_boole_challenge.lean,th_17_56_2_i,A,,633,C
+keynes_part_ii_phase16a_boole_challenge.lean,th_17_56_3_cited,A,,642,A
+keynes_part_ii_phase16a_boole_challenge.lean,th_17_56_3_i,C,linarith,648,C
+keynes_part_ii_phase16a_boole_challenge.lean,th_17_56_4_cited,C,linarith×2 順序付き環の補題,659,C
+keynes_part_ii_phase16a_boole_challenge.lean,th_17_56_4_i,A,,669,C
+keynes_part_ii_phase16a_boole_challenge.lean,th_17_56_l035_i,B,ring×2,683,B
+keynes_part_ii_phase16a_boole_challenge.lean,th_17_56_l036_cited,B,ring,696,B
+keynes_part_ii_phase16a_boole_challenge.lean,th_17_56_l036_i,A,,702,C
+keynes_part_ii_phase16a_boole_challenge.lean,th_17_56_5_cited,C,linarith 順序付き環の補題×2,714,C
+keynes_part_ii_phase16a_boole_challenge.lean,th_17_56_5_i,A,,726,C
+keynes_part_ii_phase16a_boole_challenge.lean,mu_nonneg,A′,順序付き環の補題,809,A′
+keynes_part_ii_phase16a_boole_challenge.lean,mu_pos,A′,順序付き環の補題,812,A′
+keynes_part_ii_phase16a_boole_challenge.lean,prw_of_empty,A,,819,A
+keynes_part_ii_phase16a_boole_challenge.lean,prw_of_ne,A,,822,A
+keynes_part_ii_phase16a_boole_challenge.lean,ne_empty_of_cons,A,,825,A
+keynes_part_ii_phase16a_boole_challenge.lean,ne_empty_of_inter,A,,828,A
+keynes_part_ii_phase16a_boole_challenge.lean,prw_eq_one_iff,C,linarith div_* Finset.sum_*,833,C
+keynes_part_ii_phase16a_boole_challenge.lean,ne_empty_of_prw_eq_one,A,,851,A
+keynes_part_ii_phase16a_boole_challenge.lean,subset_miff_iff,A,,856,A
+keynes_part_ii_phase16a_boole_challenge.lean,model_def_IX,B,add_*×2 Finset.sum_*,873,B
+keynes_part_ii_phase16a_boole_challenge.lean,model_def_XI,D,eq_div_*,886,D
+keynes_part_ii_phase16a_boole_challenge.lean,model_range_lo,D,div_* 順序付き環の補題(除算) le_refl,890,D
+keynes_part_ii_phase16a_boole_challenge.lean,model_range_hi,D,div_* 順序付き環の補題 順序付き環の補題(除算),897,D
+keynes_part_ii_phase16a_boole_challenge.lean,model_def_VIII,A,,906,C
+keynes_part_ii_phase16a_boole_challenge.lean,model_def_VIII_src,A,,915,C
+keynes_part_ii_phase16a_boole_challenge.lean,wOps_interp,A,,947,A
+keynes_part_ii_phase16a_boole_challenge.lean,mem_finInterp,A,,958,A
+keynes_part_ii_phase16a_boole_challenge.lean,model_iii_taut,A,,978,C
+keynes_part_ii_phase16a_boole_challenge.lean,model_cons_tru,A,,985,A
+keynes_part_ii_phase16a_boole_challenge.lean,model_pos_src,D,div_* 順序付き環の補題(除算),988,D
+keynes_part_ii_phase16a_boole_challenge.lean,model_pos,A,,995,A
+keynes_part_ii_phase16a_boole_challenge.lean,model_iff_taut,A,,1004,A
+keynes_part_ii_phase16a_boole_challenge.lean,wSysNoX,A,,1016,C
+keynes_part_ii_phase16a_boole_challenge.lean,wt₄_pos,C,positivity norm_num,1041,C
+keynes_part_ii_phase16a_boole_challenge.lean,noX_sys,A,,1051,C
+keynes_part_ii_phase16a_boole_challenge.lean,m_u,E,norm_num,1058,E
+keynes_part_ii_phase16a_boole_challenge.lean,m_c₁,E,norm_num,1065,E
+keynes_part_ii_phase16a_boole_challenge.lean,m_c₂,E,norm_num,1072,E
+keynes_part_ii_phase16a_boole_challenge.lean,m_p₁,E,norm_num,1079,E
+keynes_part_ii_phase16a_boole_challenge.lean,m_p₂,E,norm_num,1087,E
+keynes_part_ii_phase16a_boole_challenge.lean,m_exh,A,,1095,A
+keynes_part_ii_phase16a_boole_challenge.lean,model_56_1_fails,C,max/min norm_num le_trans,1101,C
+keynes_part_ii_phase16a_boole_challenge.lean,model_18_fails,E,norm_num×2,1112,C
+keynes_part_ii_phase16a_boole_challenge.lean,model_def_X_left_fails,E,norm_num,1125,E
 keynes_part_ii_phase2.lean,th_24,C,linarith,150,C
 keynes_part_ii_phase2.lean,th_24_1,C,linarith,162,C
 keynes_part_ii_phase2.lean,th_13_1,C,linarith,180,C

@@ -4,6 +4,10 @@
 使い方: python3 -I tools/real_dependence.py                  (引数なし。リポジトリの根から。csv・md を書く)
         python3 -I tools/real_dependence.py --write-ledger   (台帳 ch12–17 に列「ℝ 依存」を足す)
         python3 -I tools/real_dependence.py --write-readme   (台帳 README の小表を、この出力の数字で差し替える)
+        python3 -I tools/real_dependence.py --check          (何も書かない。csv・md・台帳 ch12–17 の列「ℝ 依存」・
+                                                              台帳 README の小表が、今の phases/ と台帳から作り直した
+                                                              内容と一致するかだけを調べる。違えば名前を挙げて終了コード 1。
+                                                              関門 tools/check_all.sh の [9] が呼ぶ)
 対象: phases/keynes_part_ii_*.lean の theorem・lemma・example (行頭に置かれたもの) と axiom。
 分類 (排他。複数に当たるときは C > D > E > A′ > B > A):
   C  線形順序 (le_total・lt_or_le・linarith・nlinarith・positivity・abs_*・max/min など。比較可能性を使う)
@@ -19,6 +23,7 @@ class は宣言の文面と証明の字面に現れる語だけで決める。cl
 """
 import csv
 import glob
+import io
 import os
 import re
 import sys
@@ -270,7 +275,9 @@ ABBREV = {
     "8a": "phase8a", "8b": "phase8b", "8c": "phase8c", "8d": "phase8d", "9x": "phase9x",
     "10a": "phase10a", "10b": "phase10b", "10c": "phase10c", "10d": "phase10d", "10e": "phase10e",
     "10f": "phase10f", "10g": "phase10g", "10h": "phase10h",
+    "10i": "phase10i", "10j": "phase10j", "10k": "phase10k", "10l": "phase10l",
     "12b": "phase12b_underdetermination",
+    "16a": "phase16a_boole_challenge", "phase16a_boole_challenge": "phase16a_boole_challenge",
 }
 
 
@@ -332,9 +339,9 @@ NOT_COUNTED = ("参考", "裸記号")  # 台帳で数えない行 (補則 1・3)
 
 
 def ledger_pass(rows, axioms, write):
-    """台帳 ch12–17 の各行の「ℝ 依存」。返り値: (章別の本数, 行ごとの情報の列)。"""
+    """台帳 ch12–17 の各行の「ℝ 依存」。返り値: (章別の本数, 行ごとの情報の列, {台帳のパス: 列を付けた本文})。"""
     idx = build_index(rows, axioms)
-    by_ch, infos = {}, []
+    by_ch, infos, texts = {}, [], {}
     for ch in range(12, 18):
         path = os.path.join(LEDGER, f"ch{ch}.md")
         with open(path, encoding="utf-8") as fh:
@@ -397,12 +404,14 @@ def ledger_pass(rows, axioms, write):
             by_ch.setdefault(f"ch{ch}", {}).setdefault(val, 0)
             by_ch[f"ch{ch}"][val] += 1
             infos.append({"id": cells[0], "item": d.get("項目ID", ""), "val": val, "items": items, "why": why,
+                          "mi": lean.startswith("未"),
                           "paren_only": paren_only, "val_out": SHOW.get(best_out, best_out) if best_out else "—"})
             out.append("| " + " | ".join(cells[:len(hdr)] + [val]) + " |")
+        texts[path] = "\n".join(out)
         if write:
             with open(path, "w", encoding="utf-8") as fh:
-                fh.write("\n".join(out))
-    return by_ch, infos
+                fh.write(texts[path])
+    return by_ch, infos, texts
 
 
 def ranges(ids):
@@ -419,7 +428,12 @@ NOTE_EX = "✎ 行は反例 (数値モデル) の E を含むため強めに出�
 README_HEAD = "## ℝ 依存 A〜E の本数 (第II部)"
 
 
-def readme_section(n_files, n_rows, tot, tot_t, by_ch):
+def mi_valued(infos):
+    """Lean 欄が「未」なのに値の付いた行 (括弧の中に定理名を挙げた行) の行 ID の列。"""
+    return [x["id"] for x in infos if x["mi"] and x["val"] != "—"]
+
+
+def readme_section(n_files, n_rows, tot, tot_t, by_ch, n_mi):
     gt = {k: 0 for k in ["A", "A′", "B", "C", "D", "E", "—"]}
     for c in by_ch.values():
         for k in gt:
@@ -430,7 +444,9 @@ def readme_section(n_files, n_rows, tot, tot_t, by_ch):
         f"`tools/real_dependence.py` が `phases/keynes_part_ii_*.lean` の theorem・lemma・example {n_rows:,} 本を分類した値 "
         "(洗い出しのみ、判定ではない)。複数に当たるときは C > D > E > A′ > B > A (A′ = 順序付き環、比較可能性は不要)。"
         "台帳 ch12–ch17 の各行の「ℝ 依存」列は、その行の Lean 欄が指す定理・公理の class_trans (呼び先と公理の使用まで辿った最強値) で、"
-        "定義のみ・境界の記録・数えない行・未対応は「—」。定義と内訳は `real_dependence.md`・`real_dependence.csv`。", "",
+        "定義のみ・境界の記録・数えない行・未対応は「—」"
+        f" (ただし Lean 欄が「未」でも、括弧の中に定理名を挙げた行にはその定理の値が付く: 今は {n_mi} 行。"
+        "`real_dependence.md` の「括弧の中の定理名から拾った台帳の行」)。定義と内訳は `real_dependence.md`・`real_dependence.csv`。", "",
         "表の数字は `python3 -I tools/real_dependence.py --write-ledger --write-readme` の出力を写したもの (手で直さない)。", "",
         "| 単位 | A 順序のみ | A′ 順序付き環 | B 加法・乗法 | C 線形順序 | D 体の構造 | E 数値 | — | 計 |",
         "|---|---|---|---|---|---|---|---|---|",
@@ -442,7 +458,8 @@ def readme_section(n_files, n_rows, tot, tot_t, by_ch):
     return "\n".join(lines)
 
 
-def write_readme(text):
+def readme_body(text):
+    """台帳 README の本文のうち、小表の節を text に差し替えたもの (書かない)。"""
     path = os.path.join(LEDGER, "README.md")
     with open(path, encoding="utf-8") as fh:
         body = fh.read()
@@ -453,21 +470,31 @@ def write_readme(text):
         body = body[:a] + text + ("\n" + body[b:] if m else "")
     else:
         body = body.rstrip("\n") + "\n\n" + text
+    return path, body
+
+
+def write_readme(text):
+    path, body = readme_body(text)
     with open(path, "w", encoding="utf-8") as fh:
         fh.write(body)
 
 
 def main():
-    write_ledger = "--write-ledger" in sys.argv
+    check = "--check" in sys.argv
+    write_ledger = "--write-ledger" in sys.argv and not check
     rows, per_file_grep, axioms = collect()
     add_transitive(rows, axioms)
     out_csv = os.path.join(LEDGER, "real_dependence.csv")
-    with open(out_csv, "w", encoding="utf-8", newline="") as fh:
-        w = csv.writer(fh, lineterminator="\n")
-        w.writerow(["file", "theorem", "class", "tactics", "line", "class_trans"])
-        for r in rows:
-            w.writerow([r["file"], r["theorem"], SHOW.get(r["class"], r["class"]), r["tactics"], r["line"],
-                        SHOW.get(r["class_trans"], r["class_trans"])])
+    buf = io.StringIO()
+    w = csv.writer(buf, lineterminator="\n")
+    w.writerow(["file", "theorem", "class", "tactics", "line", "class_trans"])
+    for r in rows:
+        w.writerow([r["file"], r["theorem"], SHOW.get(r["class"], r["class"]), r["tactics"], r["line"],
+                    SHOW.get(r["class_trans"], r["class_trans"])])
+    csv_text = buf.getvalue()
+    if not check:
+        with open(out_csv, "w", encoding="utf-8", newline="") as fh:
+            fh.write(csv_text)
 
     files = sorted({r["file"] for r in rows} | set(per_file_grep))
     cnt = {f: {c: 0 for c in ORDER} for f in files}
@@ -482,7 +509,7 @@ def main():
     SEQ = "APBCDE"  # 表の列順 (内部記号。P = A′)
     HD = "A | A′ | B | C | D | E"
 
-    by_ch, infos = ledger_pass(rows, axioms, write_ledger)
+    by_ch, infos, ledger_texts = ledger_pass(rows, axioms, write_ledger)
 
     md = []
     md.append("# ℝ 依存の洗い出し (第II部、B32)\n")
@@ -607,7 +634,10 @@ def main():
     md.append("## 括弧の中の定理名から拾った台帳の行\n")
     md.append("台帳の Lean 欄は括弧の中の定理名も拾う (括弧を消さない、裁定 F32.11)。括弧の外だけで拾った旧版と比べて、"
               "拾う参照が増えた行を挙げる (値が変わった行は → で示す)。"
-              "Lean 欄が「未」でも括弧内に定理名があれば拾って値を付ける (強い側に倒す裁定、2026-10-30。例: ch14-156・ch17-134)。\n")
+              "Lean 欄が「未」でも括弧内に定理名があれば拾って値を付ける (強い側に倒す裁定、2026-10-30)。\n")
+    mi_ids = mi_valued(infos)
+    md.append(f"今の台帳で、Lean 欄が「未」で値の付いた行は {len(mi_ids)} 行" + (": " + ranges(mi_ids) if mi_ids else "")
+              + "。これらの行の値は、行を支える定理の分類ではなく、Lean 欄に名前の挙がった定理の分類である (判定は 未 のまま)。\n")
     pr = [x for x in infos if x["paren_only"]]
     md.append(f"{len(pr)} 行。\n")
     md.append("| 行ID | 項目ID | 括弧の中から拾った定理・公理 | 旧版の値 → 新しい値 |\n|---|---|---|---|")
@@ -625,11 +655,26 @@ def main():
     for f, names in grouped.items():
         md.append(f"- **{f[:-5]}** ({len(names)}): " + "・".join(names))
     md.append("")
-    with open(os.path.join(LEDGER, "real_dependence.md"), "w", encoding="utf-8") as fh:
-        fh.write("\n".join(md).replace("\n\n\n", "\n\n") + "\n")
-
-    if "--write-readme" in sys.argv:
-        write_readme(readme_section(len(files), len(rows), tot, tot_t, by_ch))
+    out_md = os.path.join(LEDGER, "real_dependence.md")
+    md_text = "\n".join(md).replace("\n\n\n", "\n\n") + "\n"
+    section = readme_section(len(files), len(rows), tot, tot_t, by_ch, len(mi_valued(infos)))
+    stale = []
+    if check:
+        # 書かずに比べる: csv・md・台帳 ch12–17 (列「ℝ 依存」を付けた本文)・台帳 README (小表の節)
+        want = {out_csv: csv_text, out_md: md_text}
+        want.update(ledger_texts)
+        readme_path, readme_text = readme_body(section)
+        want[readme_path] = readme_text
+        for path, text in want.items():
+            # 書くときと同じく、改行は変換せずに比べる
+            with open(path, encoding="utf-8", newline="") as fh:
+                if fh.read() != text:
+                    stale.append(os.path.relpath(path, ROOT))
+    else:
+        with open(out_md, "w", encoding="utf-8") as fh:
+            fh.write(md_text)
+        if "--write-readme" in sys.argv:
+            write_readme(section)
 
     print(f"theorems={len(rows)} grep={sum(per_file_grep.values())} files={len(files)}")
     print("direct:", " ".join(f"{SHOW.get(c, c)}={tot[c]}" for c in SEQ))
@@ -638,7 +683,18 @@ def main():
     bad = [f for f in files if n_of[f] != per_file_grep[f]]
     for f in bad:
         print("MISMATCH", f, n_of[f], per_file_grep[f])
-    return 1 if bad else 0
+    # 略号表 ABBREV が今のファイル構成に合っているか: 第II部のどのファイルも、どれかの略号が指していること
+    # (表に無いファイルの定理は、台帳の Lean 欄が挙げても拾われない)
+    known = set(ABBREV.values())
+    noab = [f for f in files if f[len("keynes_part_ii_"):-5] not in known]
+    for f in noab:
+        print("NOABBREV", f, "(tools/real_dependence.py の表 ABBREV に略号を足す)")
+    bad = bad + noab
+    for path in stale:
+        print("STALE", path, "(tools/real_dependence.py --write-ledger --write-readme で作り直す)")
+    if check:
+        print("real_dependence: check", "STALE=%d" % len(stale) if stale else "match")
+    return 1 if bad or stale else 0
 
 
 if __name__ == "__main__":
