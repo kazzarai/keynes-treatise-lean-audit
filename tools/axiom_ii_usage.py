@@ -7,7 +7,9 @@
     phases/ を何群かに分けて回した記録を並べてもよい (同じファイルが 2 度現れたら後に挙げた記録を使う)。
     phases_dir のすべての *.lean が記録に現れなければ止まる (終了コード 1)。
 出力: <out.md> (手で書かない)。--check は書き換えず、作り直した内容と一致するかだけを調べる (違えば終了コード 1)。
-    入力が check_all 自身の記録なので、関門 (tools/check_all.sh) には入れない。
+    --check は「作った元の記録」の行のうち記録の名前 (回すたびに変わる) だけは比べない。
+    関門 (tools/check_all.sh) の [9] は、引数なしで全体を回したときに、その回の記録を渡して --check で呼ぶ
+    (ファイルを指定して回したときは全 phases の記録が無いので呼ばない)。
 
 列:
     (A) 前提側の置換の公理: 公理 (ii) (folio 135) 「(a ≡ b)/h = 1 ならば x/ah = x/bh」の中身を持つ公理。
@@ -153,7 +155,7 @@ def render(files, per, sc):
     o = ["# 公理 (ii) の中身 (前提側の置換) への依存の再集計 (全 phases)", "",
          f"- 作った元の記録: {'、'.join(f'`logs/{x}`' for x in logs)} ({len(files)} ファイル; git には入らない)。"
          "再生成: `bash tools/check_all.sh` の後に `python3 -I tools/axiom_ii_usage.py phases docs/全数台帳/axiom_ii_usage.md "
-         "logs/check_<日時>.log` (関門には入れていない)。",
+         "logs/check_<日時>.log` (関門 [9] は、引数なしで全体を回したとき、その回の記録で `--check` する)。",
          "- 公理 (ii) (folio 135): (a ≡ b)/h = 1 ならば x/ah = x/bh。前提 (証拠) の側の置換。"
          "列は名前ではなく中身で分ける。",
          "- (A) 前提側の置換の公理: 型が「前提の同値 → 同じ結論の確率が等しい」の形の公理 (下の表 A; 名前が (ii) でないものも含む)。"
@@ -199,6 +201,15 @@ def render(files, per, sc):
     return "\n".join(o), tot
 
 
+def first_diff(a, b):
+    """行の列 a・b の最初の違い (違う字の前後だけ)。"""
+    k = next((i for i, (x, y) in enumerate(zip(a, b)) if x != y), min(len(a), len(b)))
+    x, y = (a[k] if k < len(a) else "(行なし)"), (b[k] if k < len(b) else "(行なし)")
+    c = next((i for i, (p, q) in enumerate(zip(x, y)) if p != q), min(len(x), len(y)))
+    lo = max(0, c - 30)
+    return f"文書「{x[lo:c + 40]}」 / 作り直し「{y[lo:c + 40]}」"
+
+
 def main():
     args = sys.argv[1:]
     check = "--check" in args
@@ -218,9 +229,12 @@ def main():
         sys.exit("記録に現れない phase: " + ", ".join(missing))
     new, tot = render(files, per, sc)
     if check:
-        old = open(out, encoding="utf-8").read() if os.path.exists(out) else None
-        if old != new:
-            sys.exit(f"{out} が記録から作り直した内容と一致しない (tools/axiom_ii_usage.py で作り直す)")
+        old = open(out, encoding="utf-8", newline="").read() if os.path.exists(out) else ""
+        # 記録の名前は回すたびに変わるので比べない (ファイル数から後ろは比べる)
+        norm = lambda t: re.sub(r"(?m)^- 作った元の記録: .*? \((\d+ ファイル;)", r"- 作った元の記録: (\1", t)
+        if norm(old) != norm(new):
+            sys.exit(f"STALE {out}: 記録から作り直した内容と一致しない (最初の違い: "
+                     + first_diff(norm(old).split("\n"), norm(new).split("\n")) + "; tools/axiom_ii_usage.py で作り直す)")
     else:
         with open(out, "w", encoding="utf-8", newline="") as f:
             f.write(new)
