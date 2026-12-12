@@ -1,11 +1,11 @@
 /-
-# others/tp14x17/inverse_probability.lean — 逆確率: 「ブールの挑戦問題」と Bayes の定理は、どこが同じでどこが違うか (B77)
+# others/tp14x17/inverse_probability.lean — 逆確率: 「ブールの挑戦問題」(56) と第 14 章 (38)・(38.1) は、どこが同じでどこが違うか (B77)
 
 ## 位置づけ
 Keynes の式の検証そのものではなく、報告者が足す定理である (台帳の行は無く、判定数に数えない)。
-問い: 逆確率とは何か。Bayes の定理で逆確率が求められる場合と、第 17 章 (56) の挑戦問題とは、何が
-同じで何が違うか。いまの教科書の Bayes の定理を Keynes の記法で書いたもの (第 14 章 (38)・(38.1)) と
-挑戦問題 (第 17 章 (56)) とを、同じ公理 (phase16a の 13 本) の上に並べ、一致する所と分かれる所を
+問い: 逆確率とは何か。第 14 章 (38)・(38.1) で逆確率が求められる場合と、第 17 章 (56) の挑戦問題とは、
+何が同じで何が違うか。第 14 章 §6 の (38) と (38.1) (いわゆる Bayes の定理の形) と、挑戦問題
+(第 17 章 (56)) とを、同じ公理 (phase16a の 13 本) の上に並べ、一致する所と分かれる所を
 定理と反例で示す。
 
 ## 頁で確かめたこと (1921 年初版の頁画像 folio 148・149・186〜189)
@@ -52,19 +52,20 @@ a₁/h = c₁、a₂/h = c₂、e/a₁h = p₁、e/a₂h = p₂、e/ā₁ā₂h 
 `GT12.DataI` (KeynesI 担体)・`GT12.DataS` (構造の上) で、Cons h を含む)、u = e/h、y = ea₁a₂/h、
 z = a₁a₂/eh。逆確率は a₁/eh・a₂/eh。L = max(c₁p₁, c₂p₂)、
 U = min(c₁p₁ + c₂p₂, 1 − c₁(1 − p₁), 1 − c₂(1 − p₂)) は (56.1) の下限・上限 (`GT12.L`・`GT12.U`)。
-「教科書の値」は c₁p₁/(c₁p₁ + c₂p₂) ((38.1) の右辺に p_r := c_r、q_r := p_r を入れたもの)。
+「(38.1) の値」は c₁p₁/(c₁p₁ + c₂p₂) (第 14 章 (38.1) の右辺に p_r := c_r、q_r := p_r を入れたもの。
+(38.1) の前件 a₁/bh + a₂/bh = 1 が成り立つときの値)。
 依存の欄の K は phase16a の公理 (`KeynesI.*`) の上の定理、標 は Lean 標準の公理 3 本だけの定理
 (公理 13 本を満たすどの構造でも、の形か、構造の存在、算術)。
 
 ## 同じ所と違う所
 | 同じ所 (乗法の定義 X. の反転) | 違う所 (分母 u = e/h を決めるもの) |
 |---|---|
-| a/bh . b/h = b/ah . a/h は但し書き無しで成り立つ (inv_mul)。(38) の証明の一行でも (56) の「Now」の行でも同じ式 | Bayes の定理 (38.1) は a₁/bh + a₂/bh = 1 を仮定に取り、分母 b/h = p₁q₁ + p₂q₂ が決まる (bayes_38_1)。挑戦問題の与件からは a₁/eh + a₂/eh = 1 + z しか出ない (sum_one_iff_z_zero) |
-| b/h ≠ 0 のとき a/bh = b/ah . a/h ÷ b/h (bayes_step = th_14_38_full_i)。ch17-018 の a_r/eh = c_r p_r/u はこの文に a := a_r、b := e を入れたもの (challenge_step、l018_iff_steps、inverse_l018 = th_17_56_l018_i) | 逆確率は教科書の値の (1 + z) 倍 (inverse_with_z)。u(1 + z) = c₁p₁ + c₂p₂ (u_mul_one_add_z)。教科書の値になる ⇔ z = 0 ⇔ u = c₁p₁ + c₂p₂ (inverse_of_z_zero、z_zero_iff_u_eq_sum) |
+| a/bh . b/h = b/ah . a/h は但し書き無しで成り立つ (inv_mul)。(38) の証明の一行でも (56) の「Now」の行でも同じ式 | (38.1) は a₁/bh + a₂/bh = 1 を仮定に取り、分母 b/h = p₁q₁ + p₂q₂ が決まる (bayes_38_1)。挑戦問題の与件からは a₁/eh + a₂/eh = 1 + z しか出ない (sum_one_iff_z_zero) |
+| b/h ≠ 0 のとき a/bh = b/ah . a/h ÷ b/h (bayes_step = th_14_38_full_i)。ch17-018 の a_r/eh = c_r p_r/u はこの文に a := a_r、b := e を入れたもの (challenge_step、l018_iff_steps、inverse_l018 = th_17_56_l018_i) | u ≠ 0 のとき逆確率 a_r/eh は (38.1) の値の (1 + z) 倍 (inverse_with_z)。u(1 + z) = c₁p₁ + c₂p₂ (u_mul_one_add_z; u ≠ 0 は要らない)。u ≠ 0 のとき z = 0 ⇔ u = c₁p₁ + c₂p₂ (z_zero_iff_u_eq_sum)、z = 0 ⇔ a₁/eh + a₂/eh = 1 (sum_one_iff_z_zero)。u ≠ 0 で z = 0 ならば a_r/eh は (38.1) の値 (inverse_of_z_zero; 定理はこの向きだけで、逆向きは定理にしていない) |
 | 比 a₁/eh ÷ a₂/eh = c₁p₁ ÷ c₂p₂ は与件だけで決まり、y にも z にも e/ā₁ā₂h = 0 にも依らない (ratio_data_only、ratio_cross、ratio_s)。(38) の比の形は挑戦問題でもそのまま成り立つ (ratio_38、ratio_from_38) | 与件だけでは逆確率は決まらない (inverse_not_determined、half_same_ratio_different_inverse)。起こる値はちょうど c₁p₁/U ⩽ a₁/eh ⩽ c₁p₁/L (inverse_limits_i、inverse_realized_iff) |
 | 依存する公理は Def. X の両形と、割る段の Def. XI だけ ((38)・(38.1) の但し書き「bh が整合」から b/h ≠ 0 を出す所で cons_of_pos_src が加わる)。公理 (iii.) の恒真式の図式も Def. IX も使わない (末尾の run_cmd (4)) | 分母の側は Def. IX・補完律 (1)・(24) を経て公理 (iii.) の恒真式の図式に依存する (末尾の run_cmd (5)) |
-| 排反 a₁a₂/h = 0 から z = 0 を出すのも同じ反転の一段 (z_zero_of_excl) | 教科書の形に戻る条件: (1) 原因が排反 (excl_inverse_i; c₁ + c₂ ⩽ 1 の与件でしか起こりえない、excl_possible_iff)、(2) 二分割で q = e/ā₁h が与えられる (bayes_two_i; 挑戦問題の与件は q を qLo ⩽ q ⩽ qHi にしか縛らない、q_limits_i、q_realized_iff) |
-| | 教科書の値は限界の内側には来ない: U が和で決まるとき下の端、そうでなければ限界の外 (textbook_le_lower_limit、excl_is_lower_end_i、nine_textbook_outside) |
+| 排反 a₁a₂/h = 0 から z = 0 を出すのも同じ反転の一段 (z_zero_of_excl) | (38.1) の形に戻る条件: (1) 原因が排反 (excl_inverse_i; c₁ + c₂ ⩽ 1 の与件でしか起こりえない、excl_possible_iff)、(2) 二分割で q = e/ā₁h が与えられる (bayes_two_i; 挑戦問題の与件は q を qLo ⩽ q ⩽ qHi にしか縛らない、q_limits_i、q_realized_iff) |
+| | (38.1) の値は限界の内側には来ない: U が和で決まるとき下の端、そうでなければ限界の外 (textbook_le_lower_limit、excl_is_lower_end_i、nine_textbook_outside) |
 
 ## 項目と定理 (依頼の A・B・C)
 | 項 | 内容 | 定理 | 依存 |
@@ -73,9 +74,9 @@ U = min(c₁p₁ + c₂p₂, 1 − c₁(1 − p₁), 1 − c₂(1 − p₂)) は
 | A1 | 既にある定理との文の一致 | run_cmd (1)(2)(3): inverse_l018 の型 = th_17_56_l018_i の型、th_17_56_l018_i の証明は th_14_38_full_i を呼び依存公理の集合も等しい。10d/th_17_56_l018・10k/th_14_r102 とは付属ファイルで | — |
 | A2 | 比は与件だけで決まる | ratio_data_only、ratio_from_38 (ratio_38 から)、ratio_shape、ratio_cross | K |
 | A2 | 構造の上 | inv_mul_s、inverse_eq_s、ratio_s | 標 |
-| B3 | 排反ならば教科書の形 | z_zero_of_excl、excl_inverse_i (th_17_56_l004_i と l018_i)、excl_sum_s | K・標 |
+| B3 | 排反ならば (38.1) の形 | z_zero_of_excl、excl_inverse_i (th_17_56_l004_i と l018_i)、excl_sum_s | K・標 |
 | B3 | 排反が起こりうる与件 | conj_ge_s、excl_possible_iff | 標 |
-| B4 | 全確率の式と二分割の Bayes | total_prob_i、bayes_two_i、total_prob_s | K・標 |
+| B4 | 全確率の式と二分割の (38.1) | total_prob_i、bayes_two_i、total_prob_s | K・標 |
 | B4 | q = e/ā₁h の範囲 | q_limits_i、q_range_iff、q_limits_in_range、q_realized_iff | K・標 |
 | B5 | 与件だけでは決まらない | inverse_not_determined、half_same_ratio_different_inverse | 標 |
 | B6 | 逆確率の限界 | inverse_limits_i、inverse_limits_s | K・標 |
@@ -83,7 +84,7 @@ U = min(c₁p₁ + c₂p₂, 1 − c₁(1 − p₁), 1 − c₂(1 − p₂)) は
 | B6 | ā₁ā₂h が整合な構造 | inverse_lower_strict (Sharp.strict_of_cons_absent から)、inverse_lower_end_cons_iff、inverse_realized_cons_iff | 標 |
 | B7 | z の値と限界、u の限界との対応 | u_mul_one_add_z、z_formula_i、z_limits_i、z_eq_s、u_z_correspondence、z_realized_iff | K・標 |
 | B7 | z = 0 と排反、(38.1) の前件 | bayes_38_1、sum_one_iff_z_zero、inverse_of_z_zero、inverse_with_z、z_zero_iff_u_eq_sum、quarter_z_zero_not_excl | K・標 |
-| B8 | 教科書の値は限界のどこか | textbook_le_lower_limit、U_eq_sum_of_add_le_one、excl_is_lower_end_i、excl_is_lower_end_s | K・標 |
+| B8 | (38.1) の値は限界のどこか | textbook_le_lower_limit、U_eq_sum_of_add_le_one、excl_is_lower_end_i、excl_is_lower_end_s | K・標 |
 | C9 | c = 4/5、p = 9/10 | nine_limits、nine_ends_realized、nine_no_excl、nine_lower_not_reached_cons、nine_upper_reached_cons、nine_textbook_outside、nine_q | 標 |
 | C10 | c = 1/4、p = 1/2 | quarter_limits、quarter_excl_model、quarter_upper_model、quarter_z_zero_not_excl、quarter_q | 標 |
 
@@ -93,7 +94,7 @@ U = min(c₁p₁ + c₂p₂, 1 − c₁(1 − p₁), 1 − c₂(1 − p₂)) は
 * **A2**: 依頼文の但し書き c₂p₂ ≠ 0 は仮定に置いていない。c₂p₂ = 0 のときは a₂/eh = 0 で、両辺とも
   Lean の除法の約定 (x/0 = 0) の 0 になる。約定に依らない形は ratio_cross。
 * **B3**: 排反 a₁a₂/h = 0 は z = 0 より強い (quarter_z_zero_not_excl: z = 0 だが a₁a₂/h = 1/8)。
-  教科書の形に要るのは z = 0 のほうである。
+  (38.1) の形を出すのに使うのは z = 0 のほうである (inverse_of_z_zero)。
 * **B4**: qLo = max(0, c₂p₂ − c₁p₁)/(1 − c₁)、qHi = min(c₂p₂, 1 − c₁, 1 − c₁p₁ − c₂(1 − p₂))/(1 − c₁)。
 * **B6**: 0 < c₁、0 < c₂、0 < p₁ のとき、起こる逆確率はちょうど c₁p₁/U ⩽ v ⩽ c₁p₁/L。ā₁ā₂h が整合な
   構造に限ると、u < 1 − c_r(1 − p_r) に当たる二つの狭義の不等式が加わる (inverse_realized_cons_iff)。
@@ -102,11 +103,11 @@ U = min(c₁p₁ + c₂p₂, 1 − c₁(1 − p₁), 1 − c₂(1 − p₂)) は
   0 で満たす構造) を「起こる」に数えるかは、others/README.md の limits_55_sharp の行にある暫定の扱い
   (数えない) に従えば inverse_realized_cons_iff のほうを読む。
 * **B7**: u の下限は z の上限に、u の上限は z の下限に当たる (u_z_correspondence)。
-* **B8**: 教科書の値 ⩽ c₁p₁/U で、等しい ⇔ U = c₁p₁ + c₂p₂ (0 < c₁p₁、0 < U)。c₁ + c₂ ⩽ 1 の与件では
-  U は和で決まる (U_eq_sum_of_add_le_one) ので、教科書の値は下の端。U が和より狭義に小さい与件では、
-  教科書の値は限界の外 (下) にある。内側に来る与件は無い。
+* **B8**: (38.1) の値 ⩽ c₁p₁/U で、等しい ⇔ U = c₁p₁ + c₂p₂ (0 < c₁p₁、0 < U)。c₁ + c₂ ⩽ 1 の与件では
+  U は和で決まる (U_eq_sum_of_add_le_one) ので、(38.1) の値は下の端。U が和より狭義に小さい与件では、
+  (38.1) の値は限界の外 (下) にある。内側に来る与件は無い。
 * **C9**: 18/25 ⩽ u ⩽ 23/25、18/23 ⩽ a₁/eh ⩽ 1 (依頼文の手計算と一致)。a₁a₂/h ⩾ 3/5 で排反は
-  起こりえない。教科書の値 1/2 は限界の外。ā₁ā₂h が整合な構造では 18/23 < a₁/eh で、1 は届く。
+  起こりえない。(38.1) の値 1/2 は限界の外。ā₁ā₂h が整合な構造では 18/23 < a₁/eh で、1 は届く。
   q の限界は 0 と 1 (与件は q を縛らない)。
 * **C10**: 1/8 ⩽ u ⩽ 1/4、1/2 ⩽ a₁/eh ⩽ 1。排反の構造で a₁/eh = 1/2 (下の端、ā₁ā₂h は整合)。
   q の限界は 0 と 1/6。
@@ -141,10 +142,10 @@ U = min(c₁p₁ + c₂p₂, 1 − c₁(1 − p₁), 1 − c₂(1 − p₂)) は
 | u ≠ 0 | A2 の比 (ratio_data_only、ratio_s) | 偽。ratio_needs_u_ne_zero。(38) の但し書き「bh が整合」を落とした形も同じ与件で偽。分母を払った ratio_cross は但し書き無し |
 | a₁h、a₂h が整合 ((38) の但し書き) | ratio_38、ratio_from_38 | 証明に使っていない (印刷の但し書きとして置いた。整合でないときは Lean の除法の約定で値が決まる場合を含む) |
 | bh が整合 ((38.1)) | bayes_38_1 | 偽。bayes_38_1_needs_cons |
-| a₁/bh + a₂/bh = 1 ((38.1) の前件) | bayes_38_1 | 挑戦問題では z = 0 と同値 (sum_one_iff_z_zero)。z ≠ 0 なら教科書の値にならない (inverse_with_z、quarter_upper_model: a₁/eh = 1 ≠ 1/2) |
+| a₁/bh + a₂/bh = 1 ((38.1) の前件) | bayes_38_1 | 挑戦問題では z = 0 と同値 (sum_one_iff_z_zero; Cons h、e/h ≠ 0、e/ā₁ā₂h = 0 のもとで)。z ≠ 0 のとき a_r/eh は (38.1) の値の (1 + z) 倍になる (inverse_with_z。例 quarter_upper_model: a₁/eh = 1、(38.1) の値は 1/2) |
 | e/ā₁ā₂h = 0 | sum_one_iff_z_zero、excl_inverse_i ほか B の定理 | 偽。excl_needs_exh、sum_one_iff_needs (a) |
 | e/h ≠ 0 | sum_one_iff_z_zero | 偽。sum_one_iff_needs (b) |
-| a₁a₂/h = 0 (排反) | excl_inverse_i、excl_is_lower_end_i | 教科書の値に決まらない。inverse_not_determined、quarter_upper_model |
+| a₁a₂/h = 0 (排反) | excl_inverse_i、excl_is_lower_end_i | (38.1) の値に決まらない。inverse_not_determined、quarter_upper_model |
 | u ≠ 0 | B6 の限界 (inverse_limits_i、inverse_limits_s) | 偽。limits_need_u_ne_zero (c₁ = c₂ = 1、p₁ = p₂ = 0) |
 | u ≠ 0 | B7 (z_formula_i、z_limits_i、z_zero_iff_u_eq_sum、z_eq_s) | 偽。z_needs_u_ne_zero。分母を払った u_mul_one_add_z は但し書き無し |
 | 0 < p₁ | inverse_realized_iff、z_realized_iff、inverse_realized_cons_iff | 偽。realized_iff_needs_p_pos (inverse_realized_iff について示した) |
@@ -279,7 +280,7 @@ theorem U_eq_sum_of_add_le_one {c₁ c₂ p₁ p₂ : ℝ} (hd : Boole.Data c₁
   unfold GT12.U
   exact min_eq_left (le_min (by linarith) (by linarith))
 
-/-- **B8 (算術)**: 教科書の値 c₁p₁/(c₁p₁ + c₂p₂) は、逆確率の下の限界 c₁p₁/U を超えない。
+/-- **B8 (算術)**: (38.1) の値 c₁p₁/(c₁p₁ + c₂p₂) は、逆確率の下の限界 c₁p₁/U を超えない。
 等しいのは U が和で決まるとき、かつそのときに限る (0 < c₁p₁、0 < U)。 -/
 theorem textbook_le_lower_limit {c₁ c₂ p₁ p₂ : ℝ} (hN : 0 < c₁ * p₁)
     (hU : 0 < GT12.U c₁ c₂ p₁ p₂) :
@@ -305,7 +306,7 @@ theorem inv_mul (a b h : IProp) :
     PrI a (iand b h) * PrI b h = PrI b (iand a h) * PrI a h := by
   rw [← def_X_left_i a b h, def_X_right_i a b h]
 
-/-- **A1 (Bayes の反転)**: b/h ≠ 0 のとき InvStep a b h (th_14_38_full_i そのもの)。 -/
+/-- **A1 ((38) の反転)**: b/h ≠ 0 のとき InvStep a b h (th_14_38_full_i そのもの)。 -/
 theorem bayes_step (a b h : IProp) (hb : PrI b h ≠ 0) : InvStep a b h :=
   th_14_38_full_i a b h hb
 
@@ -407,7 +408,7 @@ theorem inverse_eq_i {a₁ a₂ e h : IProp} {c₁ c₂ p₁ p₂ : ℝ}
 /-- **(38.1) (folio 148–149)** If a₁/h = p₁, a₂/h = p₂, b/a₁h = q₁, b/a₂h = q₂, and
 a₁/bh + a₂/bh = 1, then a₁/bh = p₁q₁/(p₁q₁ + p₂q₂) and a₂/bh = p₂q₂/(p₁q₁ + p₂q₂)。phase10k の
 th_14_r112 (台帳 ch14-106〜112) と同じ文を phase16a の公理の上で述べたもの (付属ファイルが文の
-一致を検査する)。いまの教科書の Bayes の定理 (二つの仮説) に当たる。 -/
+一致を検査する)。 -/
 theorem bayes_38_1 (a₁ a₂ b h : IProp) (p₁ p₂ q₁ q₂ : ℝ)
     (hp₁ : PrI a₁ h = p₁) (hp₂ : PrI a₂ h = p₂)
     (hq₁ : PrI b (iand a₁ h) = q₁) (hq₂ : PrI b (iand a₂ h) = q₂)
@@ -436,7 +437,7 @@ theorem sum_one_iff_z_zero (a₁ a₂ e h : IProp) (hc : Cons h) (hu0 : PrI e h 
   have h017 := th_17_56_l017_i a₁ a₂ e h hceh h016
   constructor <;> intro k <;> linarith
 
-/-- **B3・B7 (z = 0 のとき教科書の形)**: 挑戦問題の与件に z = a₁a₂/eh = 0 を足すと、(38.1) が
+/-- **B3・B7 (z = 0 のとき (38.1) の形)**: 挑戦問題の与件に z = a₁a₂/eh = 0 を足すと、(38.1) が
 そのまま当てはまり、a_r/eh = c_r p_r/(c₁p₁ + c₂p₂)。 -/
 theorem inverse_of_z_zero (a₁ a₂ e h : IProp) (c₁ c₂ p₁ p₂ : ℝ) (hc : Cons h)
     (hc₁ : PrI a₁ h = c₁) (hc₂ : PrI a₂ h = c₂)
@@ -456,9 +457,9 @@ theorem z_zero_of_excl (a₁ a₂ e h : IProp) (hu0 : PrI e h ≠ 0)
   rw [hexcl, mul_zero] at k
   exact (mul_eq_zero.mp k).resolve_right hu0
 
-/-- **B3 (教科書の形に戻る条件 (1): 原因が排反)**: 挑戦問題の与件に a₁a₂/h = 0 を足すと、
+/-- **B3 ((38.1) の形に戻る条件 (1): 原因が排反)**: 挑戦問題の与件に a₁a₂/h = 0 を足すと、
 u = c₁p₁ + c₂p₂ (ch17-004、th_17_56_l004_i) で、u ≠ 0 のとき a_r/eh = c_r p_r/(c₁p₁ + c₂p₂)。
-仮説が排反で、事象のもとで尽くされている場合の Bayes の定理である。 -/
+仮説が排反で、事象のもとで尽くされている場合の (38.1) の形である。 -/
 theorem excl_inverse_i (a₁ a₂ e h : IProp) (c₁ c₂ p₁ p₂ u : ℝ) (hc : Cons h)
     (hc₁ : PrI a₁ h = c₁) (hc₂ : PrI a₂ h = c₂)
     (hp₁ : PrI e (iand a₁ h) = p₁) (hp₂ : PrI e (iand a₂ h) = p₂) (hu : PrI e h = u)
@@ -472,7 +473,7 @@ theorem excl_inverse_i (a₁ a₂ e h : IProp) (c₁ c₂ p₁ p₂ u : ℝ) (hc
   rw [hsum] at k1 k2
   exact ⟨hsum, k1, k2⟩
 
-/-- **B7 (逆確率は教科書の値の (1 + z) 倍)**: 挑戦問題の与件のもとで (u ≠ 0)、
+/-- **B7 (逆確率は (38.1) の値の (1 + z) 倍)**: 挑戦問題の与件のもとで (u ≠ 0)、
 a_r/eh = c_r p_r/(c₁p₁ + c₂p₂) . (1 + z)、z = a₁a₂/eh (ch17-018 と ch17-019)。 -/
 theorem inverse_with_z (a₁ a₂ e h : IProp) (c₁ c₂ p₁ p₂ u z : ℝ) (hc : Cons h)
     (hc₁ : PrI a₁ h = c₁) (hc₂ : PrI a₂ h = c₂)
@@ -499,7 +500,7 @@ theorem total_prob_i (a e h : IProp) (hc : Cons h) :
   rw [show PrI (inot a) h = 1 - PrI a h by linarith] at x2
   linear_combination x1 + x2 - s
 
-/-- **B4 (教科書の形に戻る条件 (2): 二分割 {a₁, ā₁} で e/ā₁h = q が与えられている)**:
+/-- **B4 ((38.1) の形に戻る条件 (2): 二分割 {a₁, ā₁} で e/ā₁h = q が与えられている)**:
 u = c₁p₁ + (1 − c₁)q、u ≠ 0 のとき a₁/eh = c₁p₁/(c₁p₁ + (1 − c₁)q)。第二の原因 a₂ も与件
 e/ā₁ā₂h = 0 も使わない。 -/
 theorem bayes_two_i (a₁ e h : IProp) (c₁ p₁ q u : ℝ) (hc : Cons h) (hc₁ : PrI a₁ h = c₁)
@@ -1299,7 +1300,7 @@ theorem nine_upper_reached_cons :
   rw [(inverse_eq_s hS hD hu0).1, hu]
   norm_num
 
-/-- **C9 (教科書の値は限界の外)**: c₁p₁/(c₁p₁ + c₂p₂) = 1/2 < 18/23。 -/
+/-- **C9 ((38.1) の値は限界の外)**: c₁p₁/(c₁p₁ + c₂p₂) = 1/2 < 18/23。 -/
 theorem nine_textbook_outside :
     (4/5 : ℝ) * (9/10) / (4/5 * (9/10) + 4/5 * (9/10)) = 1/2 ∧ (1/2 : ℝ) < 18/23 := by
   constructor <;> norm_num

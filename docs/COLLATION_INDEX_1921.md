@@ -74,7 +74,7 @@
 | 14 | (36) | 148 | 3a | E |  |
 | 14 | (37) | 148 | 6b → 7i th_14_37_src | E | 7f Lean deviated from print; re-stated in printed form (7i) |
 | 14 | (38) | 148 | 3a | E |  |
-| 14 | (38.1) | 148 | 3d → 7i th_14_38_1_src | E | 7f Lean deviated from print; re-stated in printed form (7i) |
+| 14 | (38.1) | 148 | 3d → 7i th_14_38_1_src | E | 7f Lean deviated from print; re-stated in printed form (7i); relation to the problem (56): note † below this table (B77: others/tp14x17/inverse_probability.lean) |
 | 14 | (39) | 150 | 7b | E |  |
 | 14 | (40) | 150 | 7b | E |  |
 | 14 | (41) | 150 | 3b | E |  |
@@ -101,12 +101,12 @@
 | 15 | (53) | 162 | P4 | S | printed strict <; inclusive ≤ verified (P4); strictness fails at y=x (7i) |
 | 15 | (54) | 162 | P4 | E |  |
 | 15 | (55) | 163 | P4→7g | E | Gutenberg tex garbled here; Lean follows the 1921 image |
-| 17 | (56) | 186 | P5 | E |  |
+| 17 | (56) | 186 | P5 | E | relation to (38.1): note † below this table (B77: others/tp14x17/inverse_probability.lean) |
 | 17 | (56.1) | 188 | P5 | E | Gutenberg tex garbled here; Lean follows the 1921 image; the upper limits 1 − c_r(1 − p_r) hold only strictly (u < 1 − c_r(1 − p_r)) in structures where ā₁ā₂h is consistent (B69: others/tp15x17/limits_55_sharp.lean, strict_of_cons_absent); the printed ⩽ is not an error |
-| 17 | (56.2) | 189 | P5 | S | printed strict <; inclusive verified (P5); equality attainable |
-| 17 | (56.3) | 189 | P5 | E |  |
+| 17 | (56.2) | 189 | P5 | S | printed strict <; inclusive verified (P5); equality attainable; a narrower limit follows from the same problem: u(1 − p₁p₂) ⩽ p₁ + p₂ − 2p₁p₂ (B76: others/tp15x17/variants_56_2_to_56_5.lean, narrow_56_2_from_55), and for 0 ⩽ p_r < 1, p₁ + p₂ > 0 the values of u that occur (with a_r h consistent, 0 < c_r) are exactly 0 < u ⩽ (p₁ + p₂ − 2p₁p₂)/(1 − p₁p₂) (others/tp15x17/variants_56_sharp.lean, real2_iff), which is below p₁ + p₂ when 0 < p₁, 0 < p₂ (others/tp15x17/variants_56_arith.lean, M2_lt_sum); this is not recorded as a printed error |
+| 17 | (56.3) | 189 | P5 | E | the page reads "one of the à priori probabilities c₂ is to be eliminated" (folio 189): only c₂ is eliminated and p₂ stays known, though the printed limits do not contain p₂. On that reading a further upper limit follows from the same problem: u ⩽ p₂ + c₁p₁(1 − p₂) (B76: others/tp15x17/variants_56_2_to_56_5.lean, narrow_56_3_from_55; the values that occur for 0 < c₁, 0 ⩽ p₁ ⩽ 1, 0 < p₂ < 1: others/tp15x17/variants_56_sharp.lean, real3B_iff). If c₂ and p₂ are both taken as unknown, the printed limits are exactly the values that occur (real3A_iff; 0 < c₁, 0 ⩽ p₁ ⩽ 1); this is not recorded as a printed error |
 | 17 | (56.4) | 189 | P5 → 7i th_17_56_4_src | E | 7f Lean deviated from print; re-stated in printed form (7i) |
-| 17 | (56.5) | 189 | P5 | S | printed strict >; inclusive verified (P5); equality attainable |
+| 17 | (56.5) | 189 | P5 | S | printed strict >; inclusive verified (P5); equality attainable; the print gives one lower limit; from the same problem (the data of (56) and a₁/a₂h = a₁/h) narrower limits follow, three lower and three upper: max(c₁p₁, c₂p₂, c₁p₁ + c₂p₂ − c₁c₂) ⩽ u ⩽ min(c₁p₁ + c₂p₂, c₂p₂ + c₁(1 − c₂), c₁p₁ + c₂(1 − c₁)) (B76: Lim5 in others/tp15x17/variants_56_arith.lean; others/tp15x17/variants_56_2_to_56_5.lean, narrow_56_5_from_55), and for 0 < c₁, 0 < c₂ these are exactly the values of u that occur (others/tp15x17/variants_56_sharp.lean, real5_iff); this is not recorded as a printed error |
 | 17 | (57) | 189 | P5→7h | E | Gutenberg tex garbled here; Lean follows the 1921 image |
 | 17 | (57.1) | 190 | 6a → 7i th_17_57_1_src | E | 7f Lean deviated from print; re-stated in printed form (7i) |
 | 17 | (57.2) | 191 | P5 → 7i th_17_57_2_src | E | 7f Lean deviated from print; re-stated in printed form (7i) |
@@ -118,6 +118,13 @@
 | 17 | (58.1) | 193 | P5→7h | E |  |
 | 17 | (58.2) | 193 | P5→7h | F | numerator lacks a factor (1−q); refuted at a=1/2,p=3/4,n=2 (7i Erratum58); corrected (1−q)^2 verified (7h core, 7i) |
 | 17 | (58.3) | 193 | P5→7h | F | closed form exponent n should be n−1; refuted at n=1 (7i Erratum58); t_n·f(n)=a verified (7h) |
+
+† (38.1) と挑戦問題 (56) の関係 (B77 の所見 F-B77.1〜4、B78 で注記; 分類と本数は動かない)。根拠は `others/tp14x17/inverse_probability.lean` (名前空間 `TP14x17`) の定理で、Keynes の式ではなく報告者が足したものである (Keynes は (56) で (38)・(38.1) を引いていない)。記号は folio 188 のとおり: a₁/h = c₁、a₂/h = c₂、e/a₁h = p₁、e/a₂h = p₂、e/ā₁ā₂h = 0、u = e/h、z = a₁a₂/eh、y = ea₁a₂/h。「(38.1) の値」は c₁p₁/(c₁p₁ + c₂p₂) を指す: (38.1) (いわゆる Bayes の定理の形) の右辺に p_r := c_r、q_r := p_r を入れたもので、(38.1) の前件 a₁/bh + a₂/bh = 1 が成り立つときの値である。L・U は (56.1) の下限・上限。
+
+- **F-B77.1** (38.1) の前件 a₁/bh + a₂/bh = 1 は、挑戦問題 (b := e) では z = 0 にあたる: Cons h、e/h ≠ 0、e/ā₁ā₂h = 0 のとき、a₁/eh + a₂/eh = 1 ⇔ a₁a₂/eh = 0 (`sum_one_iff_z_zero`)。u ≠ 0 のとき逆確率 a_r/eh は (38.1) の値の (1 + z) 倍で (`inverse_with_z`)、z = 0 ならば (38.1) の値になる (`inverse_of_z_zero`; 定理はこの向きだけ)。u の側では、u ≠ 0 のとき z = 0 ⇔ u = c₁p₁ + c₂p₂ (`z_zero_iff_u_eq_sum`); このうち「y = 0 ならば u = c₁p₁ + c₂p₂」は既記録 (`others/gt12/interval_decision.lean` の `conv_excl_value`; y = uz (台帳 ch17-021) なので、u ≠ 0 では y = 0 と z = 0 は同じ条件) で、B77 が足したのは逆確率 a_r/eh の側と、(38.1) の前件との対応である。
+- **F-B77.2** (38.1) の値は、逆確率の限界 c₁p₁/U ⩽ a₁/eh ⩽ c₁p₁/L (`inverse_limits_i`; u ≠ 0。0 < c₁、0 < c₂、0 < p₁ のとき、公理 13 本と与件を満たし a₁/eh = v となる構造がある ⇔ p₁ ⩽ 1、p₂ ⩽ 1、L ⩽ U で v がこの限界のなかにある: `inverse_realized_iff`) の内側に来ない: 0 < c₁p₁、0 < U のとき (38.1) の値 ⩽ c₁p₁/U で、等しい ⇔ U = c₁p₁ + c₂p₂ (`textbook_le_lower_limit`)。U = c₁p₁ + c₂p₂ のとき下の端、それ以外は限界の外 (下) にある (数値例 c₁ = c₂ = 4/5、p₁ = p₂ = 9/10: 限界は 18/23 ⩽ a₁/eh ⩽ 1 で、(38.1) の値は 1/2; `nine_limits`・`nine_textbook_outside`)。0 < c₁p₁ を落とすと同値は偽 (`textbook_iff_needs_pos`)。
+- **F-B77.3** 0 < c₁、0 < c₂ のとき、公理 13 本と (56) の与件を満たし a₁a₂/h = 0 となる構造がある ⇔ 与件が範囲内 (0 ⩽ c_r ⩽ 1、0 ⩽ p_r ⩽ 1) で c₁ + c₂ ⩽ 1 (`excl_possible_iff`)。その与件では U = c₁p₁ + c₂p₂ (`U_eq_sum_of_add_le_one`) で、F-B77.2 の「下の端」の場合にあたる。同じ不等式 c₁ + c₂ ⩽ 1 は、(56.4) の連鎖の二行目「⩽ c₁p₁ + 1 − c₁」を一行目の c₁p₁ + c₂ との不等式として文字どおりに読むときに要る条件でもある (既記録は数値例 `others/tp15x17/variants_56_arith.lean` の `chain_56_4_numeric`: c₁ = c₂ = 4/5、p₁ = 9/10 でこの不等式は偽; phase16a の `th_17_56_4_i` と `others/tp15x17/variants_56_2_to_56_5.lean` の `lim_56_4_from_55` は二行目を u の上界と読んでいる)。
+- **F-B77.4** z = 0 であっても a₁a₂/h = 0 とはかぎらない: c₁ = c₂ = 1/4、p₁ = p₂ = 1/2 の与件を満たし、z = a₁a₂/eh = 0、a₁/eh = 1/2 で、a₁a₂/h = 1/8 となる構造がある (`quarter_z_zero_not_excl`)。逆に a₁a₂/h = 0 かつ e/h ≠ 0 ならば z = 0 (`z_zero_of_excl`)。これは `others/gt12/interval_decision.lean` の `excl_of_disjoint` (a₁a₂/h = 0 ならば y = ea₁a₂/h = 0) の逆向きが成り立たないことにあたる (上の構造では z = 0 なので y = uz = 0 だが、a₁a₂/h = 1/8)。
 
 ## 6c (内包版、B09 修復 2026-10-20) — T: 前提の補充 (台帳100項目の外)
 
@@ -149,6 +156,8 @@ Phase 6c (`phases/keynes_part_ii_phase6c.lean`) states the following on the inte
 | 20 | F20.9 `p_n > p_{n−1} so long as y_n ≠ 1` (F20.9-a) | 236 | 9a th_20_9_src / th_20_9_iff / th_20_9_needs_p_pos / th_20_9_J_zero / Witness_F20_9_J | S または C | Keynes が明示しない前提 p_{n−1} > 0 と x_1…x_{n−1}/h ≠ 0 (前提が不可能でない) を付して検証。p_{n−1} = 0 なら (y_n ≠ 0 のもとで) p_n = 0 で狭義不等号は破れる (th_20_9_needs_p_pos、公理群の中)。x_1…x_{n−1}/h = 0 なら p_0 = 0 で p_n は定まらない (th_20_9_J_zero、数値例 Witness_F20_9_J)。脚注 F20.13 (folio 236) は同文の再掲 |
 
 phase9a の末尾は、phase6c 由来の公理群 (`def_VIII_i` と `ax_iii_taut` を不整合な証拠に適用) が矛盾を導くこと (`th_6c_axioms_inconsistent`) を記録する。修復は phase6c の管轄で裁定待ち。
+
+その後 (B78 で注記): 上の文は初版の phase9a についての記録である。phase6c は B09 (2026-10-20; 上の「6c (内包版、B09 修復 2026-10-20)」の節) で修復され、phase9a は 2026-12 にその修復版の公理 (修復版の部分集合) へ載せ直された。`th_6c_axioms_inconsistent` は修復版の上では証明できないので、いまの phase9a には無い。修復前の写しから False が出る経路は `phases/keynes_part_ii_phase6c_inconsistency.lean` の `th_6c_old_inconsistent` に、修復版の無矛盾性は `phases/keynes_part_ii_phase6c_model.lean` の有限モデルに記録がある (phase9a 末尾の節「公理群の整合性 (2026-12 載せ直し後)」)。
 ## 第 III 部 (Phase 9c: 第 XXII 章 folio 251–264、Notes (ii.) folio 276–277) — 候補行
 
 上の 100 項目 (第 II 部) とは別に数える。分類の確定 (S → F の格上げ、T の採否) は保留中。

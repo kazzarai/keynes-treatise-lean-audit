@@ -25,6 +25,15 @@
 - 単体の検査: `bash tools/check_all.sh others/boole/compare_keynes_56.lean`
   (phases/ のファイルを渡さないときは logs/progress.json を書き換えない)。
 
+## 文の一致を型のハッシュ値でつなぐ場合 (B77 の裁定)
+
+tp14x17/inverse_probability.lean (phase16a の側) と、付属の tp14x17/statement_check_10k.lean・
+statement_check_10d.lean (phase10k・phase10d の側) は、同時に import できない二つの側の文が同じである
+ことを、型の構造のハッシュ値 (`Expr.hash`) を同じ定数で両側から検査してつないでいる。付属ファイルの
+なかでは、述べ直した文の型が phase10k・phase10d の定理の型と構文上 (定義の展開なしに) 一致することを
+直接比べている。**型のハッシュ値でつなぐやり方は、構文上の一致そのものの検査ではない** (二つの側の
+型を直接比べてはいない。片側の文だけが変われば落ちる、という検査である)。
+
 ## 内容
 
 | ファイル | 名前空間 | 中身 |
