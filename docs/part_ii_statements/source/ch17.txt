@@ -1,0 +1,357 @@
+# Chapter XVII -- formulae (56)-(58.3).  1921 folios 186-194.
+
+=== f-56
+name: (56)
+label: (56)
+kind: formula
+item: (56)
+chapter: 17
+folio: 186 187 188
+section: 2
+rows: ch17-001 ch17-006 ch17-007 ch17-008 ch17-009 ch17-010 ch17-011 ch17-012 ch17-013 ch17-019 ch17-020 ch17-021 ch17-022
+seen: img_all/folio_186.png; hires/folio_186.png crop (130,1880)-(1330,2060); img_all/folio_187.png; hires/folio_187.png crop (130,150)-(1330,420); img_all/folio_188.png; hires/folio_188.png crops (130,420)-(1330,1500), (130,1480)-(1330,2020)
+check: agrees
+cite: by (24). || (24) || f-24 || 188
+note: The item is a problem. The first paragraph is the problem as printed under the number (folios 186--187). At the first \kOmit{} the page discusses Boole's solution (folios 187--188). The second paragraph is the notation with which the solution opens, and the third is its result (folio 188); at the second \kOmit{} the page gives the steps between them (ledger rows ch17-014 to ch17-018), which are not transcribed.
+---
+The \textit{\`a priori} probabilities of two causes $\mathrm{A}_1$ and $\mathrm{A}_2$ are $c_1$ and $c_2$ respectively. The probability that if the cause $\mathrm{A}_1$ occur, an event $\mathrm{E}$ will accompany it (whether as a consequence of $\mathrm{A}_1$ or not), is $p_1$, and the probability that $\mathrm{E}$ will accompany $\mathrm{A}_2$, if $\mathrm{A}_2$ present itself, is $p_2$. Moreover, the event $\mathrm{E}$ cannot appear in the absence of both the causes $\mathrm{A}_1$ and $\mathrm{A}_2$. Required the probability of the event $\mathrm{E}$.
+
+\kOmit
+
+Let $a_1$, $a_2$, $e$ assert the occurrences of the two causes and the event respectively, and let $h$ be the \textit{data} of the problem.
+
+Then we have $a_1/h=c_1$, $a_2/h=c_2$, $e/a_1h=p_1$, $e/a_2h=p_2$ : we require $e/h$. Let $e/h=u$, and let $a_1a_2/eh=z$. Since the event cannot occur in the absence of both the causes,
+\[ e/\bar{a}_1\bar{a}_2h=0. \]
+\kOmit
+\[ \therefore\ u=\frac{c_1p_1+c_2p_2}{1+z}, \]
+where $z$ is the probability after the event that \textit{both} the causes were present.
+
+If we write $ea_1a_2/h=y$,
+\[ y=a_1a_2/eh\mathbin{.}e/h=uz, \]
+so that
+\[ u=(c_1p_1+c_2p_2)-y. \]
+
+=== f-56.1
+name: (56.1)
+label: (56.1).
+kind: formula
+item: (56.1)
+chapter: 17
+folio: 188 189
+section: 2
+rows: ch17-029
+seen: img_all/folio_188.png; hires/folio_188.png crop (130,1480)-(1330,2020); img_all/folio_189.png; hires/folio_189.png crop (130,150)-(1330,1300)
+check: agrees
+cite: by (24.2) and (4). || (24.2) || f-24.2 || 188
+cite: by (24.2) and (4). || (4) || f-4 || 188
+note: At \kOmit{} the page gives the steps from `then, since $y\geqslant 0$, $u\leqslant c_1p_1+c_2p_2$' to `$\geqslant c_2p_2$' (folio 188, ledger rows ch17-023 to ch17-028), which are not transcribed. The page continues after the limits: `It will be seen that these numerical limits are the same as the limits obtained by Boole for the roots of his equations.'
+---
+Suppose that we wish to find limits for the solution which are independent of $y$ and $z$ :
+
+\kOmit
+
+$\therefore$ $u$ lies between
+\[ \text{the greatest of }\left\{\begin{array}{l}c_1p_1\\c_2p_2\end{array}\right.\text{ and the least of }\left\{\begin{array}{l}c_1p_1+c_2p_2\\1-c_1(1-p_1)\\1-c_2(1-p_2).\end{array}\right. \]
+
+=== f-56.2
+name: (56.2)
+label: (56.2)
+kind: formula
+item: (56.2)
+chapter: 17
+folio: 189
+section: 2
+rows: ch17-030
+seen: img_all/folio_189.png; hires/folio_189.png crop (130,150)-(1330,1300)
+check: agrees
+ledger: ch17-030 || The print has the strict sign $<$. The ledger judges that equality can be reached and that only the inclusive form holds.
+---
+Suppose that the \textit{\`a priori} probabilities of the causes $c_1$ and $c_2$ are to be eliminated. The only limit we then have is $u<p_1+p_2$.
+
+=== f-56.3
+name: (56.3)
+label: (56.3)
+kind: formula
+item: (56.3)
+chapter: 17
+folio: 189
+section: 2
+rows: ch17-031
+seen: img_all/folio_189.png; hires/folio_189.png crop (130,150)-(1330,1300)
+check: agrees
+note: The paragraph continues: `If, therefore, $c_1$ is large, $u$ does not differ widely from $c_1p_1$.'
+---
+Suppose that one of the \textit{\`a priori} probabilities $c_2$ is to be eliminated. We then have limits $c_1p_1\leqslant u\leqslant 1-c_1+c_1p_1$.
+
+=== f-56.4
+name: (56.4)
+label: (56.4)
+kind: formula
+item: (56.4)
+chapter: 17
+folio: 189
+section: 2
+rows: ch17-032 ch17-033
+seen: img_all/folio_189.png; hires/folio_189.png crop (130,150)-(1330,1300)
+check: agrees
+note: The page continues: `If therefore $c_1$ is large or $c_2$ small, $u$ does not differ widely from $c_1p_1$.'
+---
+Suppose $p_2$ is to be eliminated. We then have
+\begin{align*}
+c_1p_1\leqslant u&\leqslant c_1p_1+c_2\\
+&\leqslant c_1p_1+1-c_1.
+\end{align*}
+
+=== f-56.5
+name: (56.5)
+label: (56.5)
+kind: formula
+item: (56.5)
+chapter: 17
+folio: 189
+section: 2
+rows: ch17-034 ch17-037
+seen: img_all/folio_189.png; hires/folio_189.png crops (130,150)-(1330,1300), (130,1280)-(1330,2300)
+check: agrees
+note: At \kOmit{} the page gives two lines introduced by `For' ($y=ea_1a_2/h=\ldots$ and $\therefore\ u=c_1p_1+c_2p_2-c_1c_2\mathbin{.}e/a_1a_2h$, ledger rows ch17-035, ch17-036), which are not transcribed.
+ledger: ch17-037 || The print has the strict sign $>$. The ledger judges that equality can be reached and that only the inclusive form holds.
+---
+If $a_1/a_2h=a_1/h$, \textit{i.e.} if our knowledge of each of the causes is independent, we have a closer approximation.
+
+\kOmit
+\[ \therefore\ u>c_1p_1+c_2p_2-c_1c_2. \]
+
+=== f-57
+name: (57)
+label: (57)
+kind: formula
+item: (57)
+chapter: 17
+folio: 189 190
+section: 2
+rows: ch17-038 ch17-039 ch17-053 ch17-054 ch17-055
+seen: img_all/folio_189.png; hires/folio_189.png crop (130,1280)-(1330,2300); img_all/folio_190.png; hires/folio_190.png crops (130,150)-(1330,920), (130,900)-(1330,2100), (560,1255)-(1335,1373) zoom 2, (780,1270)-(960,1370) zoom 6
+check: agrees
+examined: hires/folio_190.png crops (560,1255)-(1335,1373) zoom 2, (780,1270)-(960,1370) zoom 6, (830,1295)-(890,1345) zoom 16, (690,1280)-(800,1350) zoom 10 ; the pixels of (700,1290)-(900,1350), (1180,1290)-(1280,1340), (850,1195)-(930,1240), (850,1860)-(940,1900), (990,1955)-(1080,1995) || The end of the equation tagged (iii.): is a stop printed after n_r, before the tag? Read: no stop. In the cut at zoom 6 a small mark is seen at the right of the index r. Pixel by pixel, the index r is 13 wide (x 859-871); its right-hand part (x 868-871, y 1320-1324, 4 by 5) stands one pixel clear of the stem. That part stands at the height and in the place of the terminal of the letter r as it is printed in c_r (x 728-732) and p_r (x 762-767) of the same line and in the n_r of the line `Let ... = n_r ;' (x 886-890); in those three the terminal is joined to the stem and the letter is 12 wide. In `m_r,' of (57.1) the terminal of the r is likewise clear of the stem (x 893-895, by two to three pixels) and the comma follows it. Without that part the r of (iii.) would have no terminal, so the mark is read as part of the letter. Nothing is printed between x 872 and the tag (iii.). For comparison, a stop printed after an index r, in `m_r.' at the end of (57.1) on the same page, is a round dot 5 to 6 wide and 6 high that begins 5 to the right of the letter (x 1046-1051, the r ending at x 1041), and the two stops of `(iii.).' are 7 wide and 7 high. The equation tagged (ii.) likewise has no stop before its tag. The ledger row ch17-055 ends with a stop; ledger_comparison.md lists the difference. The reading rests on one scan of the page (a two-level image).
+mention: We may now generalise (56) || (56) || f-56 || 189
+note: The item is a problem. The first paragraph is the problem as printed under the number (folio 189). Of the solution (folios 189--190) the three equations that the page tags (i.), (ii.) and (iii.) are transcribed, with the sentence that introduces $n_r$. At the first \kOmit{} the page has a paragraph on Boole's problem VI. ending `The solution is as follows :'; at the second it gives the steps between (i.) and (ii.) (ledger rows ch17-040 to ch17-052). The tags (i.), (ii.), (iii.) belong to this solution and are not the axioms of Chapter XII.
+note: In (ii.) and in the definition of $n_r$ the long bar is printed over $\bar{a}_1\ldots\bar{a}_{r-1}$, above the bars of the single letters.
+---
+We may now generalise (56) and discuss the case of $n$ causes. If an event can only happen as a consequence of one \textit{or more} of certain causes $\mathrm{A}_1$, $\mathrm{A}_2$, $\ldots$ $\mathrm{A}_n$, and if $c_1$ is the \textit{\`a priori} probability of the cause $\mathrm{A}_1$ and $p_1$ the probability that, if the cause $\mathrm{A}_1$ be known to exist, the event $\mathrm{E}$ will occur : required the probability of $\mathrm{E}$.
+
+\kOmit
+\[ e/h=e\bar{a}_1/h+ea_1/h=e\bar{a}_1/h+e/a_1h\mathbin{.}a_1/h=e\bar{a}_1/h+c_1p_1 \tag*{(i.)} \]
+\kOmit
+\[ \therefore\ e/h=\sum_{1}^{n}c_rp_r-\sum_{2}^{n}e\overline{\bar{a}_1\ldots\bar{a}_{r-1}}a_r/h \tag*{(ii.).} \]
+Let
+\[ e\overline{\bar{a}_1\ldots\bar{a}_{r-1}}a_r/h=n_r\ ; \]
+then
+\[ e/h=\sum_{1}^{n}c_rp_r-\sum_{2}^{n}n_r \tag*{(iii.).} \]
+
+=== f-57.1
+name: (57.1)
+label: (57.1)
+kind: formula
+item: (57.1)
+chapter: 17
+folio: 190
+section: 2
+rows: ch17-056 ch17-060 ch17-061
+seen: img_all/folio_190.png; hires/folio_190.png crops (130,900)-(1330,2100), (330,1585)-(1335,1920) zoom 2
+check: agrees
+note: At \kOmit{} the page gives, directly after `then', three lines that transform $e\overline{\bar{a}_1\ldots\bar{a}_{r-1}}a_r/h$ (ledger rows ch17-057 to ch17-059), which are not transcribed.
+ledger: ch17-059 ch17-061 || The antecedent is printed as $a_r/a_sh=a_r/h=c_r$. The ledger judges that this condition, taken for each pair of causes, does not suffice for the last equation, which needs the independence of the causes taken together.
+ledger: ch17-060 || In the definition of $m_r$ the long bar is printed over $\bar{a}_1\ldots\bar{a}_{r-1}$, above the bars of the single letters, as in (57). The ledger transcription of this row does not show the long bar.
+ledger: ch17-058 ch17-059 || In the lines left out at \kOmit{} the same long bar is printed in the term $e/\overline{\bar{a}_1\ldots\bar{a}_{r-1}}a_rh$ of the second line and in the same term at the end of the third. (Inside the braces of the second line $\bar{a}_1\ldots\bar{a}_{r-1}/a_rh$ is printed without a long bar.) The ledger transcriptions of these two rows do not show the long bar; for ch17-058 the remarks column of the ledger states it in words.
+---
+If our knowledge of the several causes is independent, if, that is to say, our knowledge of the existence of any one of them is not relevant to the probability of the existence of any other, so that $a_r/a_sh=a_r/h=c_r$, then
+
+\kOmit
+
+Let
+\[ e/\overline{\bar{a}_1\ldots\bar{a}_{r-1}}a_rh=m_r, \]
+then
+\[ e/h=\sum_{r=1}^{r=n}c_rp_r-\sum_{r=2}^{r=n}c_r[1-\prod_{s=1}^{s=r-1}(1-c_s)]m_r. \]
+
+=== f-57.2
+name: (57.2)
+label: (57.2)
+kind: formula
+item: (57.2)
+chapter: 17
+folio: 191
+section: 2
+rows: ch17-062 ch17-063 ch17-064 ch17-065
+seen: img_all/folio_191.png; hires/folio_191.png crop (130,150)-(1330,1200)
+check: agrees
+note: `equation (i.)' and `equation (ii.)' are the equations so tagged in (57), not the axioms of Chapter XII.
+---
+From equation (i.) it follows that $e/h\geqslant c_1p_1$ and $e/h\leqslant 1-c_1(1-p_1)$ ; and from equation (ii.) that $e/h\leqslant\sum\limits_{1}^{n}c_rp_r$ ;
+
+$\therefore$ $e/h$ lies between
+\[ \text{the greatest of }\left\{\begin{array}{l}c_1p_1\\ \vdots\\c_np_n\end{array}\right.\text{ and the least of }\left\{\begin{array}{l}\sum\limits_{1}^{n}c_rp_r\\1-c_1(1-p_1)\\ \vdots\\1-c_n(1-p_n).\end{array}\right. \]
+
+=== f-57.3
+name: (57.3)
+label: (57.3)
+kind: formula
+item: (57.3)
+chapter: 17
+folio: 191
+section: 2
+rows: ch17-066 ch17-067
+seen: img_all/folio_191.png; hires/folio_191.png crop (130,150)-(1330,1200)
+check: agrees
+cite: it follows from (57.1) that || (57.1) || f-57.1 || 191
+ledger: ch17-066 || The ledger judges that the printed condition of (57.1), on which this limit rests, does not suffice (see the note to (57.1)).
+---
+Further, if the causes are independent it follows from (57.1) that
+\[ e/h\geqslant\sum_{1}^{n}c_rp_r-\sum_{2}^{n}c_r[1-\prod_{1}^{r-1}(1-c_s)], \]
+so that $e/h$ lies between
+\[ \text{the greatest of }\left\{\begin{array}{l}\sum\limits_{1}^{n}c_rp_r-\sum\limits_{2}^{n}c_r[1-\prod\limits_{1}^{r-1}(1-c_s)]\\c_1p_1\\ \vdots\\c_np_n\end{array}\right.\text{ and the least of }\left\{\begin{array}{l}\sum\limits_{1}^{n}c_rp_r\\1-c_1(1-p_1)\\ \vdots\\1-c_n(1-p_n).\end{array}\right. \]
+
+=== f-57.4
+name: (57.4)
+label: (57.4)
+kind: formula
+item: (57.4)
+chapter: 17
+folio: 191
+section: 2
+rows: ch17-068 ch17-069 ch17-070 ch17-071
+seen: img_all/folio_191.png; hires/folio_191.png crops (130,150)-(1330,1200), (130,1180)-(1330,2260)
+check: agrees
+ledger: ch17-070 ch17-071 || The ledger judges that the equation rests on (57.1) and that the printed condition of (57.1) does not suffice for it (see the note to (57.1)).
+---
+Now consider the case in which $p_1=p_2=\ldots=p_n=1$, \textit{i.e.} in which any of the causes would be sufficient, and in which the causes are independent. Then $m_r=1$ ; so that
+\begin{align*}
+e/h&=\sum_{r=1}^{r=n}c_r-\sum_{r=2}^{r=n}c_r[1-\prod_{s=1}^{s=r-1}(1-c_s)]\\
+&=1-(1-c_1)(1-c_2)\ldots(1-c_n).
+\end{align*}
+
+=== f-57.5
+name: (57.5)
+label: (57.5)
+kind: formula
+item: (57.5)
+chapter: 17
+folio: 191
+section: 2
+rows: ch17-072
+seen: img_all/folio_191.png; hires/folio_191.png crop (130,1180)-(1330,2260)
+check: agrees
+footnote: 1 || Boole arrives at this result, \textit{Laws of Thought}, p.~345, but I doubt his proof.
+ledger: ch17-072 || The sign printed is $=$. The ledger reads the equation as an approximation, squares and products of the $c$'s being neglected.
+---
+Let $c_1$, $c_2\ldots c_n$ be small quantities so that their squares and products may be neglected.
+
+Then
+\[ e/h=\Sigma c_rp_r, \]
+\textit{i.e.} the smaller the probabilities of the causes the more do they approach the condition of being mutually exclusive.\textsuperscript{1}
+
+=== f-57.6
+name: (57.6)
+label: (57.6)
+kind: formula
+item: (57.6)
+chapter: 17
+folio: 191
+section: 2
+rows: ch17-073 ch17-074
+seen: img_all/folio_191.png; hires/folio_191.png crops (130,1180)-(1330,2260), (130,1740)-(1330,1860) zoom 2
+check: agrees
+note: The spelling `\textit{\`a post\`eriori}', with an accent on the $e$, is as printed here; in (58.3) the word is printed without it. The page continues: `(This is Boole's problem IX., p.~357).'
+---
+The \textit{\`a post\`eriori} probability of a particular cause $a_r$ after the event has been observed is
+\begin{align*}
+a_r/eh&=\frac{e/a_rh\mathbin{.}a_r/h}{e/h}\\
+&=\frac{p_rc_r}{e/h}.
+\end{align*}
+
+=== f-58
+name: (58)
+label: (58)
+kind: formula
+item: (58)
+chapter: 17
+folio: 192 193
+section: 2
+rows: ch17-075 ch17-076 ch17-077 ch17-078 ch17-086
+seen: img_all/folio_192.png; hires/folio_192.png crop (130,150)-(1330,1080); img_all/folio_193.png; hires/folio_193.png crop (130,150)-(1330,1250)
+check: agrees
+footnote: 1 || This assumption, which is tacitly introduced by Boole, is not generally justifiable. I use it here, as my main purpose is to illustrate a method. The same problem, \textit{without} this assumption, will be discussed in dealing with Pure Induction.
+note: The item is a problem. The first paragraph is the problem as printed under the number; the second is the notation and the assumption with which the solution opens (folio 192); the last line is its result (folio 193). At the first \kOmit{} the page has three sentences on Boole's problem X.; at the second it gives the steps of the solution (ledger rows ch17-079 to ch17-085), which are not transcribed.
+---
+The probability of the occurrence of a certain natural phenomenon under given circumstances is $p$. There is also a probability $a$ of a permanent cause of the phenomenon, \textit{i.e.} of a cause which would always produce the event under the circumstances supposed. What is the probability that the phenomenon, being observed $n$ times, will occur the $n+1^{th}$ ?
+
+\kOmit
+
+If $x_r$ asserts the occurrence of the event at the $r^{th}$ trial and $t$ the existence of the `\,permanent cause\,' we have
+\[ x_r/h=p,\ t/h=a,\ x_r/th=1, \]
+and we require
+\[ x_{n+1}/x_1\ldots x_nh=y_{n+1}. \]
+It is also assumed that if there is \textit{no} permanent cause the probability of $x_s$ is not affected by the observations $x_r$, etc., \textit{i.e.}
+\[ x_s/x_r\ldots x_t\bar{t}h=x_s/\bar{t}h,{}^{1} \]
+\kOmit
+
+so that
+\[ y_{n+1}=\frac{a+(p-a)\left(\dfrac{p-a}{1-a}\right)^{n}}{a+(p-a)\left(\dfrac{p-a}{1-a}\right)^{n-1}}. \]
+
+=== f-58.1
+name: (58.1)
+label: (58.1)
+kind: formula
+item: (58.1)
+chapter: 17
+folio: 193
+section: 2
+rows: ch17-087 ch17-088
+seen: img_all/folio_193.png; hires/folio_193.png crop (130,150)-(1330,1250)
+check: agrees
+---
+If $p=a$, $y_n=1$ ; for if an event can only occur as the result of a permanent cause, a single occurrence makes future occurrences certain under similar conditions.
+
+=== f-58.2
+name: (58.2)
+label: (58.2)
+kind: formula
+item: (58.2)
+chapter: 17
+folio: 193
+section: 2
+rows: ch17-089 ch17-090 ch17-091 ch17-092 ch17-093 ch17-094 ch17-095
+seen: img_all/folio_193.png; hires/folio_193.png crops (130,150)-(1330,1250), (130,1230)-(1330,2300), (1130,740)-(1370,900) zoom 4
+check: agrees
+unread: After the first formula, at the right of the closing square bracket and below the level of the bar of the fraction, the page has one small faint mark. Whether it is a comma cannot be read. The transcription gives a comma, as row ch17-089 of the ledger does.
+ledger: ch17-089 || The ledger judges that the numerator of the first formula, as printed, lacks a factor $\bigl(1-\frac{p-a}{1-a}\bigr)$ (the square of that bracket is needed).
+---
+\[ y_{n+1}-y_n=\frac{a(p-a)\left(\dfrac{p-a}{1-a}\right)^{n-2}\left(1-\dfrac{p-a}{1-a}\right)}{\left[a+(p-a)\left(\dfrac{p-a}{1-a}\right)^{n-1}\right]\left[a+(p-a)\left(\dfrac{p-a}{1-a}\right)^{n-2}\right]}, \]
+(by easy algebra) ;
+
+and $p$ is always $>a$ and $<1$.
+
+So that $(p-a)\left(\dfrac{p-a}{1-a}\right)^{r}$ is positive and decreases as $r$ increases,
+\[ \therefore\ y_{n+1}>y_n. \]
+As $n$ increases $y_n=1-\epsilon$, where
+\[ \epsilon=(p-a)\left[1-\left(\frac{p-a}{1-a}\right)\right]\frac{\left(\dfrac{p-a}{1-a}\right)^{n-2}}{a+(p-a)\left(\dfrac{p-a}{1-a}\right)^{n-2}}, \]
+so that for any value of $\eta$ however small a value of $n$ can be found such that $\epsilon<\eta$ so long as $a$ is not zero.
+
+=== f-58.3
+name: (58.3)
+label: (58.3)
+kind: formula
+item: (58.3)
+chapter: 17
+folio: 193 194
+section: 2
+rows: ch17-096 ch17-097 ch17-098
+seen: img_all/folio_193.png; hires/folio_193.png crop (130,1230)-(1330,2300); hires/folio_194.png crop (130,150)-(1330,500)
+check: agrees
+ledger: ch17-097 ch17-098 || The exponent of $\bigl(\frac{p-a}{1-a}\bigr)$ in $t_n$ and in $\epsilon'$ is printed as $n$. The ledger judges that it should be $n-1$.
+---
+$t_n$ the \textit{\`a posteriori} probability of a permanent cause after $n$ successful observations is
+\[ t/x_1\ldots x_nh=\frac{x_1\ldots x_n/th\mathbin{.}t/h}{x_1\ldots x_n/h}=\frac{a}{y_1y_2\ldots y_n}, \]
+\textit{i.e.}
+\[ t_n=\frac{a}{a+(p-a)\left(\dfrac{p-a}{1-a}\right)^{n}}, \]
+\[ t_n=1-\epsilon',\text{ where }\epsilon'=\frac{(p-a)\left(\dfrac{p-a}{1-a}\right)^{n}}{a+(p-a)\left(\dfrac{p-a}{1-a}\right)^{n}}. \]
+So that $t_n$ approaches the limit unity as $n$ increases, so long as $a$ is not zero.

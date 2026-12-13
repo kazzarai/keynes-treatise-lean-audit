@@ -1,0 +1,179 @@
+# Chapter XV -- definitions XVII-XIX, axiom (vii.), formulae (50)-(55).  1921 folios 158-163.
+
+=== def-XVII
+name: Def. XVII
+label: XVII.
+kind: definition
+item: Def. XVII
+chapter: 15
+folio: 158
+section: 2
+rows: ch15-001
+seen: img_all/folio_158.png; hires/folio_158.png crop (130,1380)-(1330,1760)
+check: agrees
+---
+$a/h+\{a/h+[a/h+(a/h+\ldots r\text{ terms})]\}=r\mathbin{.}a/h$. \hfill Def.
+
+=== def-XVIII
+name: Def. XVIII
+label: XVIII.
+kind: definition
+item: Def. XVIII
+chapter: 15
+folio: 158
+section: 2
+rows: ch15-002 ch15-003
+seen: img_all/folio_158.png; hires/folio_158.png crop (130,1380)-(1330,1760)
+check: agrees
+---
+If $r\mathbin{.}a/h=b/f$, then $a/h=\dfrac{1}{r}\mathbin{.}b/f$. \hfill Def.
+
+=== def-XIX
+name: Def. XIX
+label: XIX.
+kind: definition
+item: Def. XIX
+chapter: 15
+folio: 158
+section: 2
+rows: ch15-004 ch15-005
+seen: img_all/folio_158.png; hires/folio_158.png crop (130,1380)-(1330,1760)
+check: agrees
+---
+If $b/f=q\mathbin{.}c/g$, then $\dfrac{1}{r}\mathbin{.}b/f=\dfrac{q}{r}c/g$. \hfill Def.
+
+=== ax-vii
+name: Ax. (vii.)
+label: (vii.)
+kind: axiom
+item: Ax. (vii.)
+chapter: 15
+folio: 159
+section: 2
+rows: ch15-012 ch15-013
+seen: img_all/folio_159.png; hires/folio_159.png crop (130,150)-(1330,1000)
+check: agrees
+---
+If $q$ and $r$ are any finite integers and $q<r$, there exists a relation of probability which can be expressed, by means of the convention of the foregoing definitions, as $\dfrac{q}{r}$.
+
+=== f-50
+name: (50)
+label: (50)
+kind: formula
+item: (50)
+chapter: 15
+folio: 159
+section: 3
+rows: ch15-014 ch15-015 ch15-016
+seen: img_all/folio_159.png; hires/folio_159.png crop (130,150)-(1330,1000)
+check: agrees
+cite: which exists by (vii.), || (vii.) || ax-vii || 159
+cite: by (XIX.), || (XIX.) || def-XIX || 159
+cite: by (XIX.). || (XIX.) || def-XIX || 159
+cite: This probability exists in virtue of (vii.). || (vii.) || ax-vii || 159
+---
+If $a/f=\dfrac{1}{m}$ and $b/h=\dfrac{1}{n}$, $a/f+b/h=\dfrac{m+n}{mn}$.
+
+=== f-51
+name: (51)
+label: (51)
+kind: formula
+item: (51)
+chapter: 15
+folio: 162
+section: 6
+rows: ch15-031 ch15-032
+seen: img_all/folio_162.png; hires/folio_162.png crop (130,150)-(1330,1420)
+check: agrees
+cite: by (24.2), || (24.2) || f-24.2 || 162
+cite: by X. || X. || def-X || 162
+cite: by (2) and (3), || (2) || f-2 || 162
+cite: by (2) and (3), || (3) || f-3 || 162
+footnote: 1 || In this and the following theorems the term `\,between\,' includes the limits.
+---
+$xy/h$ always lies between\textsuperscript{1} $x/h$ and $x/h+y/h-1$ and between $y/h$ and $x/h+y/h-1$.
+
+=== f-52
+name: (52)
+label: (52)
+kind: formula
+item: (52)
+chapter: 15
+folio: 162
+section: 6
+rows: ch15-041
+seen: img_all/folio_162.png; hires/folio_162.png crop (130,150)-(1330,1420)
+check: agrees
+cite: For by (51) || (51) || f-51 || 162
+ledger: ch15-041 || The print says `always greater than'. The ledger judges that the strict relation fails in a case of equality and that only `not less than' holds.
+---
+$x_1x_2\ldots x_{n+1}/h$ is always greater than $\sum\limits_{1}^{n+1}x_r/h-n$.
+
+=== f-53
+name: (53)
+label: (53)
+kind: formula
+item: (53)
+chapter: 15
+folio: 162
+section: 6
+rows: ch15-044 ch15-045
+seen: img_all/folio_162.png; hires/folio_162.png crop (130,150)-(1330,1420)
+check: agrees
+cite: For as in (51) || (51) || f-51 || 162
+ledger: ch15-044 ch15-045 || The print says `always less than'. The ledger judges that the strict relation fails in a case of equality and that only `not greater than' holds.
+---
+$xy/h+\bar{x}\bar{y}/h$ is always less than $x/h-y/h+1$, and less than $y/h-x/h+1$.
+
+=== f-54
+name: (54)
+label: (54)
+kind: formula
+item: (54)
+chapter: 15
+folio: 162
+section: 6
+rows: ch15-049
+seen: img_all/folio_162.png
+check: agrees
+mention: its close connection with conclusions (51) and (53) is obvious || (51) || f-51 || 162
+mention: its close connection with conclusions (51) and (53) is obvious || (53) || f-53 || 162
+note: The page continues: `This proposition, which follows immediately from the above, is really out of place here.'
+---
+$xy/h-\bar{x}\bar{y}/h=x/h+y/h-1$.
+
+=== f-55
+name: (55)
+label: (55)
+kind: formula
+item: (55)
+chapter: 15
+folio: 163
+section: 7
+rows: ch15-050 ch15-051 ch15-052 ch15-053 ch15-054 ch15-055 ch15-056 ch15-067 ch15-068
+seen: img_all/folio_163.png; hires/folio_163.png crop (130,600)-(1330,2000)
+check: agrees
+note: At \kOmit{} the page gives the elimination (from `From (i.) and (iii.)' to the line before `Hence we have :', ledger rows ch15-057 to ch15-066), which is not transcribed. The numbers (i.) to (vi.) cited there are the tags of the six equations of this example, not the axioms of Chapter XII.
+---
+A general method of solving these problems when we can throw our equations into a linear shape so far as all symbols of probability are concerned, is best shown in the following example :---
+
+Suppose we have
+\begin{align*}
+\lambda+\nu&=a\tag*{(i.)}\\
+\lambda+\sigma&=b\tag*{(ii.)}\\
+\lambda+\nu+\sigma&=c\tag*{(iii.)}\\
+\lambda+\mu+\nu+\rho&=d\tag*{(iv.)}\\
+\lambda+\mu+\sigma+\tau&=e\tag*{(v.)}\\
+\lambda+\mu+\nu+\rho+\sigma+\tau+\upsilon&=1\tag*{(vi.)}
+\end{align*}
+where $\lambda$, $\mu$, $\nu$, $\rho$, $\sigma$, $\tau$, $\upsilon$ represent probabilities which are to be eliminated, and limits are to be found for $c$ in terms of the standard probabilities $a$, $b$, $d$, $e$, and 1.
+
+$\lambda$, $\mu$, etc., must all lie between 0 and 1.
+
+\kOmit
+
+Hence we have :
+
+Upper limits of $c$ :---$b+1-e$, $a+1-d$, $a+b$ (whichever is least) ;
+
+Lower limits of $c$ :---$a$, $b$ (whichever is greatest).
