@@ -1,0 +1,41 @@
+項目	除いた区分	拾い方	種類	略号	ファイル	完全名	行	#print axioms の公理	#print axioms の記号	これを使う宣言	除いた理由
+Ax. (i.)	別の番号	台帳の記録	定理	10i	phases/keynes_part_ii_phase10i.lean	KeynesI.th_12_r017	430	—	—	—	公理 (ii.) の宣言。台帳 ch12 の章頭の同じ文に「公理 (i) の但し書き Cons h・Cons (iand a h) を足す」とあるので拾われる (但し書きを使う側で、公理 (i.) の宣言ではない)
+Ax. (i.)	別の番号	台帳の記録	公理	P2	phases/keynes_part_ii_phase2.lean	Keynes.ax_ii	80	—	—	—	公理 (ii.) の宣言。台帳 ch12 の章頭の同じ文に「公理 (i) の但し書き Cons h・Cons (iand a h) を足す」とあるので拾われる (但し書きを使う側で、公理 (i.) の宣言ではない)
+Ax. (i.)	別の番号	台帳の記録	公理	3a	phases/keynes_part_ii_phase3a.lean	Keynes.ax_ii	57	—	—	—	公理 (ii.) の宣言。台帳 ch12 の章頭の同じ文に「公理 (i) の但し書き Cons h・Cons (iand a h) を足す」とあるので拾われる (但し書きを使う側で、公理 (i.) の宣言ではない)
+Ax. (i.)	別の番号	台帳の記録	公理	3b	phases/keynes_part_ii_phase3b.lean	Keynes.ax_ii	56	—	—	—	公理 (ii.) の宣言。台帳 ch12 の章頭の同じ文に「公理 (i) の但し書き Cons h・Cons (iand a h) を足す」とあるので拾われる (但し書きを使う側で、公理 (i.) の宣言ではない)
+Ax. (i.)	別の番号	台帳の記録	公理	3c	phases/keynes_part_ii_phase3c.lean	Keynes.ax_ii	53	—	—	—	公理 (ii.) の宣言。台帳 ch12 の章頭の同じ文に「公理 (i) の但し書き Cons h・Cons (iand a h) を足す」とあるので拾われる (但し書きを使う側で、公理 (i.) の宣言ではない)
+Ax. (iv. a)	別の番号	台帳の記録	公理	P2	phases/keynes_part_ii_phase2.lean	Keynes.def_XII	133	—	—	—	定義 XII の公理。台帳 ch12 の章頭の同じ文に Def. XII と Ax. (iv. a) が並ぶので拾われる
+Ax. (iv. a)	別の番号	台帳の記録	公理	3a	phases/keynes_part_ii_phase3a.lean	Keynes.def_XII	81	—	—	—	定義 XII の公理。台帳 ch12 の章頭の同じ文に Def. XII と Ax. (iv. a) が並ぶので拾われる
+Ax. (iv. a)	別の番号	台帳の記録	公理	3b	phases/keynes_part_ii_phase3b.lean	Keynes.def_XII	74	—	—	—	定義 XII の公理。台帳 ch12 の章頭の同じ文に Def. XII と Ax. (iv. a) が並ぶので拾われる
+Ax. (iv. a)	別の番号	台帳の記録	公理	3c	phases/keynes_part_ii_phase3c.lean	Keynes.def_XII	71	—	—	—	定義 XII の公理。台帳 ch12 の章頭の同じ文に Def. XII と Ax. (iv. a) が並ぶので拾われる
+Ax. (iv. a)	モデルの上の検算	モデルの検算	定理	7i_model	phases/keynes_part_ii_phase7i_model.lean	KeynesExtModel.m_ax_iva_add	158	なし	なし	7i_model/KeynesExtModel.ext2_consistent、7i_model/KeynesExtModel.ext_all_consistent	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Ax. (iv. a)	モデルの上の検算	モデルの検算	定理	7i_model	phases/keynes_part_ii_phase7i_model.lean	KeynesExtModel.m_ax_iva_mul	155	なし	なし	7i_model/KeynesExtModel.ext2_consistent、7i_model/KeynesExtModel.ext_all_consistent	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Ax. (iv. a)	別の番号	台帳の記録	公理	pilot	phases/keynes_part_ii_pilot.lean	Keynes.def_XII	92	—	—	—	定義 XII の公理。台帳 ch12 の章頭の同じ文に Def. XII と Ax. (iv. a) が並ぶので拾われる
+Ax. (v.)	モデルの上の検算	モデルの検算	定理	7i_model	phases/keynes_part_ii_phase7i_model.lean	KeynesExtModel.m_ax_v	167	なし	なし	7i_model/KeynesExtModel.ext2_consistent、7i_model/KeynesExtModel.ext_all_consistent	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Ax. (vi.)	別の番号	名前	公理	13b	phases/keynes_part_i_phase13b_weight_lines.lean	KeynesWeightVIlines.ax_vi_compl_i	131	—	—	—	第 VI 章 (推論の重み) の公理。名前の vi は章の番号で、第 XII 章の公理 (vi.) ではない
+Ax. (vi.)	別の番号	名前	公理	13b	phases/keynes_part_i_phase13b_weight_lines.lean	KeynesWeightVIlines.ax_vi_equiv_i	134	—	—	—	第 VI 章 (推論の重み) の公理。名前の vi は章の番号で、第 XII 章の公理 (vi.) ではない
+Ax. (vi.)	別の番号	名前	公理	13b	phases/keynes_part_i_phase13b_weight_lines.lean	KeynesWeightVIlines.ax_vi_mono_i	124	—	—	—	第 VI 章 (推論の重み) の公理。名前の vi は章の番号で、第 XII 章の公理 (vi.) ではない
+Ax. (vi.)	別の番号	名前	公理	8dp	phases/keynes_part_i_phase8dp.lean	KeynesWeightVIp.ax_vi_compl_i	197	—	—	—	第 VI 章 (推論の重み) の公理。名前の vi は章の番号で、第 XII 章の公理 (vi.) ではない
+Ax. (vi.)	別の番号	名前	公理	8dp	phases/keynes_part_i_phase8dp.lean	KeynesWeightVIp.ax_vi_equiv_i	200	—	—	—	第 VI 章 (推論の重み) の公理。名前の vi は章の番号で、第 XII 章の公理 (vi.) ではない
+Ax. (vi.)	別の番号	名前	公理	8dp	phases/keynes_part_i_phase8dp.lean	KeynesWeightVIp.ax_vi_mono_i	190	—	—	—	第 VI 章 (推論の重み) の公理。名前の vi は章の番号で、第 XII 章の公理 (vi.) ではない
+Ax. (vi.)	モデルの上の検算	モデルの検算	定理	7i_model	phases/keynes_part_ii_phase7i_model.lean	KeynesExtModel.m_ax_vi	170	なし	なし	7i_model/KeynesExtModel.ext2_consistent、7i_model/KeynesExtModel.ext_all_consistent	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Ax. (vi.)	モデルの上の検算	モデルの検算	定理	7i_model	phases/keynes_part_ii_phase7i_model.lean	KeynesExtModel.m_ax_vi_compl	217	なし	なし	7i_model/KeynesExtModel.ext_all_consistent	モデルの上の検算で、文は第 VI 章 (推論の重み) の公理のもの (名前の vi は章の番号で、第 XII 章の公理 (vi.) ではない)
+Ax. (vi.)	モデルの上の検算	モデルの検算	定理	7i_model	phases/keynes_part_ii_phase7i_model.lean	KeynesExtModel.m_ax_vi_equiv	220	なし	なし	7i_model/KeynesExtModel.ext_all_consistent	モデルの上の検算で、文は第 VI 章 (推論の重み) の公理のもの (名前の vi は章の番号で、第 XII 章の公理 (vi.) ではない)
+Ax. (vi.)	モデルの上の検算	モデルの検算	定理	7i_model	phases/keynes_part_ii_phase7i_model.lean	KeynesExtModel.m_ax_vi_mono	214	なし	なし	7i_model/KeynesExtModel.ext_all_consistent	モデルの上の検算で、文は第 VI 章 (推論の重み) の公理のもの (名前の vi は章の番号で、第 XII 章の公理 (vi.) ではない)
+Ax. (vi.)	別の番号	名前	公理	8d	phases/keynes_part_ii_phase8d.lean	KeynesWeightVI.ax_vi_compl	62	—	—	—	第 VI 章 (推論の重み) の公理。名前の vi は章の番号で、第 XII 章の公理 (vi.) ではない
+Ax. (vi.)	別の番号	名前	公理	8d	phases/keynes_part_ii_phase8d.lean	KeynesWeightVI.ax_vi_equiv	67	—	—	—	第 VI 章 (推論の重み) の公理。名前の vi は章の番号で、第 XII 章の公理 (vi.) ではない
+Ax. (vi.)	別の番号	名前	公理	8d	phases/keynes_part_ii_phase8d.lean	KeynesWeightVI.ax_vi_mono	53	—	—	—	第 VI 章 (推論の重み) の公理。名前の vi は章の番号で、第 XII 章の公理 (vi.) ではない
+Def. XI	モデルの上の検算	モデルの検算	定理	13a	phases/keynes_part_i_phase13a_irrelevance.lean	KeynesIrr_model.model_def_XI_i	713	なし	なし	13a/KeynesIrr_model.wSys	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. XI	モデルの上の検算	docstring+モデルの検算	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI_model.model_def_XI_i	1437	なし	なし	10d/KeynesI_model.finSys	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. XI	別の番号	docstring	定義	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.Independent	240	—	—	—	第 X 章 folio 120 の一覧の番号 XI (Independence)。第 XII 章の番号では XIII で、定義 XI (除法) ではない
+Def. XI	モデルの上の検算	モデルの検算	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI_model.model_def_XI_i	1164	なし	なし	10l/KeynesI_model.finSys	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. XI	モデルの上の検算	docstring+モデルの検算	定理	12b	phases/keynes_part_ii_phase12b_underdetermination.lean	KeynesI_underdet.model_def_XI_i	254	なし	なし	12b/KeynesI_underdet.wSys	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. XI	モデルの上の検算	モデルの検算	定理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.NoX.model_def_XI	886	なし	なし	16a/KeynesI.NoX.wSysNoX	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. XI	モデルの上の検算	docstring+モデルの検算	定理	6c_model	phases/keynes_part_ii_phase6c_model.lean	KeynesI_model.model_def_XI_i	229	なし	なし	6c_model/KeynesI_model.finSys	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. XI	モデルの上の検算	モデルの検算	定理	7i_model	phases/keynes_part_ii_phase7i_model.lean	KeynesExtModel.m_def_XI	173	なし	なし	7i_model/KeynesExtModel.ext2_consistent、7i_model/KeynesExtModel.ext_all_consistent	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. XI	モデルの上の検算	docstring+モデルの検算	定理	14a	phases/keynes_part_v_phase14a_bernoulli_premises.lean	KeynesXXIX_model.model_def_XI_i	962	なし	なし	14a/KeynesXXIX_model.wSys	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. XII	別の番号	docstring	定義	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.Irrelevant	246	—	—	—	第 X 章 folio 120 の一覧の番号 XII (Irrelevance)。第 XII 章の番号では XIV で、定義 XII (減法) ではない
+Def. XII	別の番号	docstring	定理	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.th_10_XII	250	—	—	—	第 X 章 folio 120 の一覧の番号 XII (Irrelevance)。第 XII 章の番号では XIV で、定義 XII (減法) ではない
+Def. XII	別の番号	docstring	定理	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.th_10_XII_indep	270	—	—	—	第 X 章 folio 120 の一覧の番号 XII (Irrelevance)。第 XII 章の番号では XIV で、定義 XII (減法) ではない
+Def. XII	別の番号	docstring	定理	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.th_10_XII_symm	258	—	—	—	第 X 章 folio 120 の一覧の番号 XII (Irrelevance)。第 XII 章の番号では XIV で、定義 XII (減法) ではない
+Def. XII	モデルの上の検算	モデルの検算	定理	7i_model	phases/keynes_part_ii_phase7i_model.lean	KeynesExtModel.m_def_XII	177	なし	なし	7i_model/KeynesExtModel.ext2_consistent、7i_model/KeynesExtModel.ext_all_consistent	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
