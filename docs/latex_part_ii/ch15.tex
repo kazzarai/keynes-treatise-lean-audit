@@ -1,0 +1,433 @@
+% 道具 tools/latex_part_ii.py が作る。手で直さない。
+\KChapter{15}{第 XV 章 Numerical Measurement and Approximation of Probabilities}{158}{163}
+\KSumBegin
+\KSum{rows}{68}
+\KSum{f}{62}
+\KSum{n}{6}
+\KSum{b}{0}
+\KSum{r}{0}
+\KSum{conv}{68}
+\KSum{over}{0}
+\KSum{unconv}{0}
+\KSum{ok}{49}
+\KSum{eq}{8}
+\KSum{err}{5}
+\KSum{def}{0}
+\KSum{mi}{0}
+\KSumEnd
+\KErrBegin{5}
+\KErr{ch15-041}{162}{(52)}
+\KErr{ch15-042}{162}{(52)}
+\KErr{ch15-043}{162}{(52)}
+\KErr{ch15-044}{162}{(53)}
+\KErr{ch15-045}{162}{(53)}
+\KErrEnd
+\KDiscBegin
+\KSrcColl{main}{15}{(51)}{162}{P4}{E}{Gutenberg tex garbled here; Lean follows the 1921 image}
+\KSrcColl{main}{15}{(52)}{162}{P4}{S}{printed strict >; inclusive ≥ verified (P4); strictness fails when both propositions certain (7i)}
+\KSrcColl{main}{15}{(53)}{162}{P4}{S}{printed strict <; inclusive ≤ verified (P4); strictness fails at y=x (7i)}
+\KSrcColl{main}{15}{(55)}{163}{P4→7g}{E}{Gutenberg tex garbled here; Lean follows the 1921 image}
+\KSrcLedger{ch15.md}{第 3 回}{(52)(53) は ✎ (修正形 ≥・≤、反駁 7i の strict\KU{}fails)。}
+\KSrcLedger{ch15.md}{第 4 回}{(f) (52) の証明行の狭義 > は ⊤ の場合に等号で破れるので、反駁と ≥ 形を置く (✎、COLLATION の分類 S と同じ)。(g) (vii.) の「finite integers」は自然数で読む (整数で字義どおり読むと範囲の公理と両立しない: \textasciigrave{}th\KU{}15\KU{}vii\KU{}int\KU{}reading\KU{}fails\textasciigrave{})。}
+\KSrcLedger{ch15.md}{第 5 回}{(52)(53) の印刷形 (狭義の不等号) の反駁は、公理からの導出 (x = h = ⊤) に加えて、修復版の公理群 13 本を満たす 4 世界の有限モデル (KeynesI\KU{}model、phase6c\KU{}model と同形) でも置いた。}
+\KDiscEnd
+\KRowsBegin
+\KRow{ch15-001}{158}{2}{本文}{表示}{XVII.}{式}
+\KFormD{a/h + \{a/h + [a/h + (a/h + \ldots  r\KT{ terms})]\} = r \mathbin{.} a/h.}
+\KAnchor{XVII. … Def.}
+\KVerdict{≈ 4/th\KU{}ax\KU{}xviii\KU{}absorbed (一般形: a/h を実数 P とし、反復和を def addTimes で)}
+\KRemark{phase4 はこれを「Ax.XVIII」と呼ぶ (印刷は定義 XVII) — Lean 側の番号ずれ、所見候補}
+\KRowEnd
+\KRow{ch15-002}{158}{2}{本文}{行内}{XVIII.}{式}
+\KFormI{r \mathbin{.} a/h = b/f,}
+\KAnchor{XVIII. If r . a/h = b/f, then}
+\KVerdict{✓ 10e/th\KU{}15\KU{}def\KU{}XVIII (前提 H; r . a/h を ℝ の積で、r ≠ 0)}
+\KRemark{前件。phase4 は「Ax.XIX」と呼ぶ}
+\KRowEnd
+\KRow{ch15-003}{158}{2}{本文}{行内}{XVIII.}{式}
+\KFormI{a/h = (1/r) \mathbin{.} b/f.}
+\KPrint{built-up fraction in print}
+\KAnchor{then a/h = (1/r) . b/f. Def.}
+\KVerdict{✓ 10e/th\KU{}15\KU{}def\KU{}XVIII (結論)}
+\KRemark{後件 (分数)}
+\KRowEnd
+\KRow{ch15-004}{158}{2}{本文}{行内}{XIX.}{式}
+\KFormI{b/f = q \mathbin{.} c/g,}
+\KAnchor{XIX. If b/f = q . c/g, then}
+\KVerdict{✓ 10e/th\KU{}15\KU{}def\KU{}XIX (前提 H)}
+\KRemark{前件}
+\KRowEnd
+\KRow{ch15-005}{158}{2}{本文}{行内}{XIX.}{式}
+\KFormI{(1/r) \mathbin{.} b/f = (q/r) c/g.}
+\KPrint{built-up fraction in print}
+\KAnchor{then (1/r) . b/f = (q/r) c/g. Def.}
+\KVerdict{✓ 10e/th\KU{}15\KU{}def\KU{}XIX (結論)}
+\KRemark{後件 (分数)}
+\KRowEnd
+\KRow{ch15-006}{158}{2}{本文}{行内}{—}{式}
+\KFormI{b/h = a/h + a/h + \ldots \KT{ to }r\KT{ terms},}
+\KAnchor{Thus if b/h = a/h + a/h + … to r terms,}
+\KVerdict{✓ 10e/th\KU{}15\KU{}r006 (前提 H; 「… to r terms」は addTimes、結論 r . a/h)}
+\KRowEnd
+\KRow{ch15-007}{158}{2}{本文}{行内}{—}{式}
+\KFormI{ab/h = 0}
+\KAnchor{hence if ab/h = 0 and}
+\KVerdict{✓ 10e/th\KU{}15\KU{}r009 (前提 h0; Cons h 付き)}
+\KRowEnd
+\KRow{ch15-008}{158}{2}{本文}{行内}{—}{式}
+\KFormI{a/h = b/h,}
+\KAnchor{and a/h = b/h, the probability}
+\KVerdict{✓ 10e/th\KU{}15\KU{}r009 (前提 heq)}
+\KRowEnd
+\KRow{ch15-009}{158}{2}{本文}{行内}{—}{記法}
+\KFormI{(a + b)/h\KT{ is twice the probability }a/h}
+\KAnchor{the probability (a + b)/h is twice the probability a/h.}
+\KVerdict{10e/th\KU{}15\KU{}r009 (結論 (a + b)/h = 2 . a/h; 加法定理 (24) から)}
+\KRemark{関係は語 (twice)}
+\KRowEnd
+\KRow{ch15-010}{158}{2}{本文}{行内}{—}{式}
+\KFormI{(a + b)/h = 1,}
+\KAnchor{so that (a + b)/h = 1, since}
+\KVerdict{✓ 10e/th\KU{}15\KU{}r011 (前提 h1; Cons h 付き)}
+\KRowEnd
+\KRow{ch15-011}{158}{2}{本文}{行内}{—}{式}
+\KFormI{a/h = b/h = \tfrac{1}{2}.}
+\KAnchor{then a/h = b/h = ½.}
+\KVerdict{✓ 10e/th\KU{}15\KU{}r011 (連鎖を連言で)}
+\KRemark{連鎖}
+\KRowEnd
+\KRow{ch15-012}{159}{2}{本文}{行内}{(vii.)}{式}
+\KFormI{q < r,}
+\KAnchor{(vii.) If q and r are any finite integers and q < r, there exists}
+\KVerdict{✓ 10e/ax\KU{}vii\KU{}i (公理の文; q, r を自然数で、関係の存在を Cons h 付きで); 10e/th\KU{}15\KU{}vii\KU{}le (q<r 形と (iii.) から 4/ax\KU{}mae・7g/ax\KU{}vii の p ≤ n 形); 10e/th\KU{}15\KU{}vii\KU{}int\KU{}reading\KU{}fails (整数で字義どおり読むと範囲と衝突)}
+\KRemark{公理 (vii.) (Lean は p ≤ n で q = r も含める)。外延担体では 7i\KU{}model/ext\KU{}forced により値が結論の真理値 0・1 に固定され (vii.) の 0<q<r は満たせない (4/Naive.collapse); 本行は内包担体 KeynesI 上}
+\KRowEnd
+\KRow{ch15-013}{159}{2}{本文}{行内}{(vii.)}{記法}
+\KFormI{\KFrac{q}{r}}
+\KAnchor{by means of the convention of the foregoing definitions, as q/r.}
+\KVerdict{4/ax\KU{}mae (p ≤ n 版, IProp); 7g/ax\KU{}vii}
+\KRowEnd
+\KRow{ch15-014}{159}{3}{本文}{行内}{(50)}{式}
+\KFormI{a/f = 1/m}
+\KPrint{built-up fraction in print}
+\KAnchor{(50) If a/f = 1/m and}
+\KVerdict{✓ 10e/th\KU{}15\KU{}50 (前提 ha)}
+\KRemark{言明 前件 1 (分数)}
+\KRowEnd
+\KRow{ch15-015}{159}{3}{本文}{行内}{(50)}{式}
+\KFormI{b/h = 1/n,}
+\KAnchor{and b/h = 1/n,}
+\KVerdict{✓ 10e/th\KU{}15\KU{}50 (前提 hb)}
+\KRemark{前件 2}
+\KRowEnd
+\KRow{ch15-016}{159}{3}{本文}{行内}{(50)}{式}
+\KFormI{a/f + b/h = (m + n)/mn.}
+\KAnchor{a/f + b/h = (m + n)/mn.}
+\KVerdict{✓ 10e/th\KU{}15\KU{}50 (結論; 和は ℝ の和。関係としての存在は 10e/th\KU{}15\KU{}50\KU{}exists)}
+\KRemark{後件。外延担体では 7i\KU{}model/ext\KU{}forced により値が結論の真理値 0・1 に固定され (vii.) の 0<q<r は満たせない (4/Naive.collapse); 本行は内包担体 KeynesI 上}
+\KRowEnd
+\KRow{ch15-017}{159}{3}{本文}{行内}{(50)}{式}
+\KFormI{1/mn = P,}
+\KAnchor{Let the probability 1/mn = P, which exists by (vii.),}
+\KVerdict{✓ 10e/th\KU{}15\KU{}50\KU{}r017 (P を ∃ で; 1 < mn のとき (vii.) の q = 1, r = mn)}
+\KRemark{外延担体では 7i\KU{}model/ext\KU{}forced により値が結論の真理値 0・1 に固定され (vii.) の 0<q<r は満たせない (4/Naive.collapse); 本行は内包担体 KeynesI 上}
+\KRowEnd
+\KRow{ch15-018}{159}{3}{本文}{表示}{(50)}{式}
+\KFormD{n \mathbin{.} P = 1/m = a/f}
+\KAnchor{then … by (XIX.),}
+\KVerdict{✓ 10e/th\KU{}15\KU{}50\KU{}r018 (連鎖を連言で; n . P は ℝ の積)}
+\KRemark{連鎖}
+\KRowEnd
+\KRow{ch15-019}{159}{3}{本文}{表示}{(50)}{式}
+\KFormD{m \mathbin{.} P = 1/n = b/h,}
+\KAnchor{and}
+\KVerdict{✓ 10e/th\KU{}15\KU{}50\KU{}r019 (連鎖を連言で)}
+\KRemark{連鎖}
+\KRowEnd
+\KRow{ch15-020}{159}{3}{本文}{表示}{(50)}{式}
+\KFormD{\therefore  a/f + b/h = n \mathbin{.} P + m \mathbin{.} P,\KT{ if this probability exists},}
+\KAnchor{∴ a/f + b/h = n . P + m . P}
+\KVerdict{✓ 10e/th\KU{}15\KU{}50\KU{}r020 (「if this probability exists」は 10e/th\KU{}15\KU{}50\KU{}exists)}
+\KRowEnd
+\KRow{ch15-021}{159}{3}{本文}{表示}{(50)}{式}
+\KFormD{= P + P \ldots \KT{ to }n\KT{ terms }+ P + P \ldots \KT{ to }m\KT{ terms},}
+\KAnchor{= P + P … to n terms}
+\KVerdict{✓ 10e/th\KU{}15\KU{}50\KU{}r021 (… to n terms は addTimes; 直前の項との等式と先頭 a/f + b/h との等式を連言で)}
+\KRemark{連鎖の 2 行目}
+\KRowEnd
+\KRow{ch15-022}{159}{3}{本文}{表示}{(50)}{式}
+\KFormD{= P + P \ldots \KT{ to }m + n\KT{ terms},}
+\KAnchor{= P + P … to m + n terms,}
+\KVerdict{✓ 10e/th\KU{}15\KU{}50\KU{}r022 (同)}
+\KRemark{3 行目}
+\KRowEnd
+\KRow{ch15-023}{159}{3}{本文}{表示}{(50)}{式}
+\KFormD{= (m + n)P = (m + n)/mn}
+\KAnchor{by (XIX.).}
+\KVerdict{✓ 10e/th\KU{}15\KU{}50\KU{}r023 (連鎖の 2 つの等号と先頭との等式を連言で)}
+\KRemark{4 行目 (連鎖)。「This probability exists in virtue of (vii.)」}
+\KRowEnd
+\KRow{ch15-024}{159}{4}{本文}{行内}{—}{記法}
+\KRestate{ch15-013}
+\KFormI{\KFrac{q}{r}}
+\KAnchor{numerically measurable and equal to q/r are easily seen.}
+\KVerdict{10e/th\KU{}15\KU{}r027 (結論 a/h = q/r); 10e/ax\KU{}vii\KU{}i}
+\KRemark{「equal to」は語}
+\KRowEnd
+\KRow{ch15-025}{160}{4}{本文}{行内}{—}{記法}
+\KFormI{a_1/h_1, a_2/h_2 \ldots , a_{q}/h_{q} \ldots  a_{r}/h_{r}}
+\KAnchor{there should exist probabilities a₁/h₁, a₂/h₂ …, a\KU{}q/h\KU{}q … a\KU{}r/h\KU{}r, such that}
+\KVerdict{10e/th\KU{}15\KU{}r027・th\KU{}15\KU{}r027\KU{}nec (A s / H s、添字 0 から)}
+\KRowEnd
+\KRow{ch15-026}{160}{4}{本文}{表示}{—}{式}
+\KFormD{a_1/h_1 = a_2/h_2 = \ldots  = a_{q}/h_{q} = \ldots  = a_{r}/h_{r},}
+\KAnchor{such that}
+\KVerdict{✓ 10e/th\KU{}15\KU{}r027 (前提 h026; 連鎖を ∀ s < r で、添字 0 から); 10e/th\KU{}15\KU{}r027\KU{}nec (結論; (vii.) の 1/r を r 個)}
+\KRemark{連鎖。外延担体では 7i\KU{}model/ext\KU{}forced により値が結論の真理値 0・1 に固定され (vii.) の 0<q<r は満たせない (4/Naive.collapse); 本行は内包担体 KeynesI 上}
+\KRowEnd
+\KRow{ch15-027}{160}{4}{本文}{表示}{—}{式}
+\KFormD{a/h = \sum _1^{q} a_{s}/h_{s},\KT{ and }\sum _1^{r} a_{s}/h_{s} = 1.}
+\KPrint{$q$ above and $1$ below the first $\Sigma$, $r$ above and $1$ below the second, in print}
+\KAnchor{a/h = Σ a\KU{}s/h\KU{}s, and}
+\KVerdict{✓ 10e/th\KU{}15\KU{}r027 (前提 h027a・h027b; Σ は Finset.range、添字 0 から); 10e/th\KU{}15\KU{}r027\KU{}nec (結論)}
+\KRemark{関係 2 (Σ の上下に q, 1 と r, 1)。外延担体では 7i\KU{}model/ext\KU{}forced により値が結論の真理値 0・1 に固定され (vii.) の 0<q<r は満たせない (4/Naive.collapse); 本行は内包担体 KeynesI 上}
+\KRowEnd
+\KRow{ch15-028}{160}{4}{本文}{行内}{—}{式}
+\KFormI{a/h = q_1/r_1}
+\KAnchor{If a/h = q₁/r₁ and}
+\KVerdict{✓ 10e/th\KU{}15\KU{}r030・th\KU{}15\KU{}r030\KU{}only\KU{}if (前提 ha)}
+\KRowEnd
+\KRow{ch15-029}{160}{4}{本文}{行内}{—}{式}
+\KFormI{b/h = q_2/r_2,}
+\KAnchor{and b/h = q₂/r₂, it follows from (32) that}
+\KVerdict{✓ 10e/th\KU{}15\KU{}r030・th\KU{}15\KU{}r030\KU{}only\KU{}if (前提 hb)}
+\KRowEnd
+\KRow{ch15-030}{160}{4}{本文}{行内}{—}{式}
+\KFormI{ab/h = q_1q_2/r_1r_2}
+\KPrint{cited in print as ``from (32)''}
+\KAnchor{it follows from (32) that ab/h = q₁q₂/r₁r₂ only if a/h and b/h are independent arguments.}
+\KVerdict{✓ 10e/th\KU{}15\KU{}r030 (独立 a/bh = a/h ならばこの値) と 10e/th\KU{}15\KU{}r030\KU{}only\KU{}if (この値ならば Def. XIII の 2 式; a/h ≠ 0・b/h ≠ 0 付き)}
+\KRemark{引用「from (32)」は (36) (独立な場合の乗法定理) であるべき — 所見候補 (引用番号)}
+\KRowEnd
+\KRow{ch15-031}{162}{6}{本文}{行内}{(51)}{式}
+\KFormI{xy/h\KT{ always lies between }x/h\KT{ and }x/h + y/h - 1}
+\KAnchor{(51) xy/h always lies between¹ x/h and x/h + y/h − 1 and}
+\KVerdict{≈ 10l/th\KU{}15\KU{}r031 (語の between を ≤ 2 本で); 10l/th\KU{}15\KU{}51\KU{}i ((51) の言明全体); 旧: 4/th\KU{}15\KU{}51}
+\KRemark{言明 (脚注 1: 「between」は端を含む)。第 5 回 (B65): 修復版の枠へ付け替え (判定は変えない)}
+\KRowEnd
+\KRow{ch15-032}{162}{6}{本文}{行内}{(51)}{式}
+\KFormI{\KT{between }y/h\KT{ and }x/h + y/h - 1.}
+\KAnchor{and between y/h and x/h + y/h − 1.}
+\KVerdict{≈ 10l/th\KU{}15\KU{}r032 (語の between を ≤ 2 本で); 10l/th\KU{}15\KU{}51\KU{}i ((51) の言明全体); 旧: 4/th\KU{}15\KU{}51}
+\KRemark{第 5 回 (B65): 修復版の枠へ付け替え (判定は変えない)}
+\KRowEnd
+\KRow{ch15-033}{162}{6}{本文}{表示}{(51)}{式}
+\KFormD{xy/h = x/h - x\bar{y}/h}
+\KAnchor{For … by (24.2),}
+\KVerdict{✓ 10e/th\KU{}15\KU{}51\KU{}r033}
+\KRowEnd
+\KRow{ch15-034}{162}{6}{本文}{表示}{(51)}{式}
+\KFormD{= x/h - \bar{y}/h \mathbin{.} x/\bar{y}h}
+\KAnchor{by X.}
+\KVerdict{✓ 10e/th\KU{}15\KU{}51\KU{}r034 (直前の項との等式と先頭 xy/h との等式を連言で)}
+\KRemark{連鎖の 2 行目。COLLATION 注記: Gutenberg「x/ȳh」の崩れ; 画像は x/ȳh}
+\KRowEnd
+\KRow{ch15-035}{162}{6}{本文}{表示}{(51)}{式}
+\KFormD{x/\bar{y}h\KT{ lies between }0\KT{ and }1}
+\KAnchor{Now … by (2) and (3),}
+\KVerdict{≈ 10e/th\KU{}15\KU{}51\KU{}r035 (語の between を ≤ 2 本で)}
+\KRowEnd
+\KRow{ch15-036}{162}{6}{本文}{表示}{(51)}{式}
+\KFormD{\therefore  xy/h\KT{ lies between }x/h\KT{ and }x/h - \bar{y}/h,}
+\KAnchor{∴ xy/h lies between}
+\KVerdict{≈ 10e/th\KU{}15\KU{}51\KU{}r036 (語の between を ≤ 2 本で)}
+\KRowEnd
+\KRow{ch15-037}{162}{6}{本文}{表示}{(51)}{式}
+\KRestate{ch15-031}
+\KFormD{\KT{i.e. between }x/h\KT{ and }x/h + y/h - 1.}
+\KAnchor{i.e. between x/h and}
+\KVerdict{≈ 10e/th\KU{}15\KU{}51\KU{}r037 (語の between を ≤ 2 本で; Cons h 付き)}
+\KRowEnd
+\KRow{ch15-038}{162}{6}{本文}{行内}{—}{式}
+\KFormI{xy/h \nless  0,}
+\KPrint{type: $<$ with a stroke}
+\KAnchor{As xy/h ≮ 0, the above limits may be replaced by x/h and 0, if}
+\KVerdict{✓ 10e/th\KU{}15\KU{}r038 (≮ を ¬ <)}
+\KRemark{活字は < に斜線}
+\KRowEnd
+\KRow{ch15-039}{162}{6}{本文}{行内}{—}{式}
+\KFormI{x/h + y/h - 1 < 0.}
+\KAnchor{if x/h + y/h − 1 < 0.}
+\KVerdict{✓ 10e/th\KU{}15\KU{}r039 (前提 hlt; 結論は下限を 0 に置き換えた限界)}
+\KRowEnd
+\KRow{ch15-040}{162}{6}{本文}{行内}{—}{式}
+\KFormI{xy/h = x/h\KT{ nearly},}
+\KAnchor{if y/h is nearly certain, xy/h = x/h nearly, quite independently}
+\KVerdict{≈ 10e/th\KU{}15\KU{}r040 (語の nearly を ε で: y/h ≥ 1 − ε ならば xy/h と x/h の差の絶対値 ≤ ε; Cons h 付き)}
+\KRowEnd
+\KRow{ch15-041}{162}{6}{本文}{行内}{(52)}{式}
+\KFormI{x_1x_2 \ldots  x_{n+1}/h\KT{ is always greater than }\sum _1^{n+1} x_r/h - n.}
+\KPrint{$n+1$ above and $1$ below $\Sigma$ in print}
+\KAnchor{(52) x₁x₂ … x\KU{}\{n+1\}/h is always greater than}
+\KVerdict{✎ 10l/th\KU{}15\KU{}r041 (修正形 ≥; x₁ … x\KU{}\{n+1\} は xc); 反駁 10l/th\KU{}15\KU{}r041\KU{}strict\KU{}fails (x = h = ⊤ で等号)、10l/not\KU{}52\KU{}strict (修復版の公理群を満たす 4 世界の有限モデルで等号); 旧: 4/th\KU{}15\KU{}52, 7i/th\KU{}15\KU{}52\KU{}strict\KU{}fails}
+\KRemark{言明 (Σ の上下に n+1, 1)。第 5 回 (B65): 修復版の枠へ付け替え (判定は変えない; 反駁は公理からの導出と有限モデルの両方)}
+\KColl{15}{(52)}{162}{P4}{S}{printed strict >; inclusive ≥ verified (P4); strictness fails when both propositions certain (7i)}
+\KRowEnd
+\KRow{ch15-042}{162}{6}{本文}{表示}{(52)}{式}
+\KFormD{x_1x_2 \ldots  x_{n+1}/h > x_1x_2 \ldots  x_n/h + x_{n+1}/h - 1}
+\KAnchor{For by (51)}
+\KVerdict{✎ 10e/th\KU{}15\KU{}52\KU{}r042 (修正形 ≥; Cons h 付き; 添字 0 から); 反駁 10e/th\KU{}15\KU{}52\KU{}r042\KU{}strict\KU{}fails}
+\KRemark{COLLATION 分類 S ((52))}
+\KColl{15}{(52)}{162}{P4}{S}{printed strict >; inclusive ≥ verified (P4); strictness fails when both propositions certain (7i)}
+\KRowEnd
+\KRow{ch15-043}{162}{6}{本文}{表示}{(52)}{式}
+\KFormD{> x_1x_2 \ldots  x_{n-1}/h + x_n/h + x_{n+1}/h - 2,}
+\KAnchor{> x₁x₂ … x\KU{}\{n−1\}/h}
+\KVerdict{✎ 10e/th\KU{}15\KU{}52\KU{}r043 (修正形 ≥; 直前の項と先頭との不等式を連言で); 反駁 10e/th\KU{}15\KU{}52\KU{}r043\KU{}strict\KU{}fails}
+\KRemark{「and so on.」。COLLATION 分類 S ((52))}
+\KColl{15}{(52)}{162}{P4}{S}{printed strict >; inclusive ≥ verified (P4); strictness fails when both propositions certain (7i)}
+\KRowEnd
+\KRow{ch15-044}{162}{6}{本文}{行内}{(53)}{式}
+\KFormI{xy/h + \bar{x}\bar{y}/h\KT{ is always less than }x/h - y/h + 1,}
+\KAnchor{(53) xy/h + \KTbar{x}ȳ/h is always less than}
+\KVerdict{✎ 10l/th\KU{}15\KU{}r044 (修正形 ≤); 反駁 10l/th\KU{}15\KU{}r044\KU{}strict\KU{}fails (x = y = h = ⊤ で等号)、10l/not\KU{}53\KU{}strict (有限モデルで等号); 旧: 4/th\KU{}15\KU{}53, 7i/th\KU{}15\KU{}53\KU{}strict\KU{}fails}
+\KRemark{言明。第 5 回 (B65): 修復版の枠へ付け替え (判定は変えない)}
+\KColl{15}{(53)}{162}{P4}{S}{printed strict <; inclusive ≤ verified (P4); strictness fails at y=x (7i)}
+\KRowEnd
+\KRow{ch15-045}{162}{6}{本文}{行内}{(53)}{式}
+\KFormI{\KT{and less than }y/h - x/h + 1.}
+\KAnchor{and less than y/h − x/h + 1.}
+\KVerdict{✎ 10l/th\KU{}15\KU{}r045 (修正形 ≤); 反駁 10l/th\KU{}15\KU{}r045\KU{}strict\KU{}fails (x = y = h = ⊤ で等号)、10l/not\KU{}53\KU{}strict\KU{}second (有限モデルで等号); 旧: 4/th\KU{}15\KU{}53, 7i/th\KU{}15\KU{}53\KU{}strict\KU{}fails}
+\KRemark{第 5 回 (B65): 修復版の枠へ付け替え (判定は変えない)}
+\KColl{15}{(53)}{162}{P4}{S}{printed strict <; inclusive ≤ verified (P4); strictness fails at y=x (7i)}
+\KRowEnd
+\KRow{ch15-046}{162}{6}{本文}{表示}{(53)}{式}
+\KRestate{ch15-033}
+\KFormD{xy/h = x/h - x\bar{y}/h}
+\KAnchor{For as in (51)}
+\KVerdict{✓ 10e/th\KU{}15\KU{}53\KU{}r046}
+\KRowEnd
+\KRow{ch15-047}{162}{6}{本文}{表示}{(53)}{式}
+\KFormD{\bar{x}\bar{y}/h = \bar{y}/h - x\bar{y}/h,}
+\KAnchor{and}
+\KVerdict{✓ 10e/th\KU{}15\KU{}53\KU{}r047 (Cons h 付き)}
+\KRowEnd
+\KRow{ch15-048}{162}{6}{本文}{表示}{(53)}{式}
+\KFormD{\therefore  xy/h + \bar{x}\bar{y}/h = x/h - y/h + 1 - 2x\bar{y}/h,}
+\KAnchor{∴ xy/h + \KTbar{x}ȳ/h =}
+\KVerdict{✓ 10e/th\KU{}15\KU{}53\KU{}r048 (Cons h 付き)}
+\KRemark{「whence the required result」}
+\KRowEnd
+\KRow{ch15-049}{162}{6}{本文}{行内}{(54)}{式}
+\KFormI{xy/h - \bar{x}\bar{y}/h = x/h + y/h - 1.}
+\KAnchor{(54)}
+\KVerdict{✓ 10l/th\KU{}15\KU{}r049; 旧: 4/th\KU{}15\KU{}54}
+\KRemark{言明。第 5 回 (B65): 修復版の枠へ付け替え (判定は変えない)}
+\KRowEnd
+\KRow{ch15-050}{163}{7}{本文}{表示}{(55) (i.)}{式}
+\KFormD{\lambda  + \nu  = a}
+\KAnchor{Suppose we have}
+\KVerdict{✓ 7g/th\KU{}15\KU{}55\KU{}worked (前提 h1)}
+\KRowEnd
+\KRow{ch15-051}{163}{7}{本文}{表示}{(55) (ii.)}{式}
+\KFormD{\lambda  + \sigma  = b}
+\KAnchor{(ii.)}
+\KVerdict{✓ 7g/th\KU{}15\KU{}55\KU{}worked (前提 h2)}
+\KRowEnd
+\KRow{ch15-052}{163}{7}{本文}{表示}{(55) (iii.)}{式}
+\KFormD{\lambda  + \nu  + \sigma  = c}
+\KAnchor{(iii.)}
+\KVerdict{✓ 7g/th\KU{}15\KU{}55\KU{}worked (前提 h3)}
+\KRowEnd
+\KRow{ch15-053}{163}{7}{本文}{表示}{(55) (iv.)}{式}
+\KFormD{\lambda  + \mu  + \nu  + \rho  = d}
+\KAnchor{(iv.)}
+\KVerdict{✓ 7g/th\KU{}15\KU{}55\KU{}worked (前提 h4)}
+\KRowEnd
+\KRow{ch15-054}{163}{7}{本文}{表示}{(55) (v.)}{式}
+\KFormD{\lambda  + \mu  + \sigma  + \tau  = e}
+\KAnchor{(v.)}
+\KVerdict{✓ 7g/th\KU{}15\KU{}55\KU{}worked (前提 h5)}
+\KRowEnd
+\KRow{ch15-055}{163}{7}{本文}{表示}{(55) (vi.)}{式}
+\KFormD{\lambda  + \mu  + \nu  + \rho  + \sigma  + \tau  + \upsilon  = 1}
+\KAnchor{(vi.)}
+\KVerdict{✓ 7g/th\KU{}15\KU{}55\KU{}worked (前提 h6)}
+\KRowEnd
+\KRow{ch15-056}{163}{7}{本文}{行内}{(55)}{式}
+\KFormI{\lambda , \mu ,\KT{ etc.},\KT{ must all lie between }0\KT{ and }1.}
+\KAnchor{λ, μ, etc., must all lie between 0 and 1.}
+\KVerdict{≈ 10e/th\KU{}15\KU{}55\KU{}r056 (語の between を ≤ 2 本で; λ … υ = PrI の前提で)}
+\KRemark{範囲 (語)}
+\KRowEnd
+\KRow{ch15-057}{163}{7}{本文}{行内}{(55)}{式}
+\KFormI{\sigma  = c - a ;}
+\KAnchor{From (i.) and (iii.) σ = c − a ;}
+\KVerdict{✓ 10e/th\KU{}15\KU{}55\KU{}r057 (ℝ の変数で、7g/th\KU{}15\KU{}55\KU{}worked と同じ)}
+\KRowEnd
+\KRow{ch15-058}{163}{7}{本文}{行内}{(55)}{式}
+\KFormI{\nu  = c - b.}
+\KAnchor{from (ii.) and (iii.) ν = c − b.}
+\KVerdict{✓ 10e/th\KU{}15\KU{}55\KU{}r058}
+\KRowEnd
+\KRow{ch15-059}{163}{7}{本文}{行内}{(55)}{式}
+\KFormI{\lambda  = a + b - c.}
+\KAnchor{From (i.), (ii.), and (iii.) λ = a + b − c.}
+\KVerdict{✓ 10e/th\KU{}15\KU{}55\KU{}r059}
+\KRowEnd
+\KRow{ch15-060}{163}{7}{本文}{表示}{(55)}{式}
+\KFormD{c - a \geq  0, c - b \geq  0, a + b - c \geq  0,}
+\KPrint{type: $=$ below $>$}
+\KAnchor{whence}
+\KVerdict{✓ 10e/th\KU{}15\KU{}55\KU{}r060 (前提 ch15-057–059 と下限)}
+\KRemark{関係 3 (活字は > の下に =)}
+\KRowEnd
+\KRow{ch15-061}{163}{7}{本文}{表示}{(55)}{式}
+\KFormD{\mu  + \rho  = d - a, \mu  + \tau  = e - b, \mu  + \rho  + \tau  + \upsilon  = 1 - c,}
+\KAnchor{substituting for σ, ν, λ in (iv.), (v.), and (vi.)}
+\KVerdict{✓ 10e/th\KU{}15\KU{}55\KU{}r061}
+\KRemark{関係 3}
+\KRowEnd
+\KRow{ch15-062}{163}{7}{本文}{表示}{(55)}{式}
+\KFormD{\rho  = d - a - \mu , \tau  = e - b - \mu , \upsilon  = 1 - c - d + a - e + b + \mu ,}
+\KAnchor{whence}
+\KVerdict{✓ 10e/th\KU{}15\KU{}55\KU{}r062}
+\KRemark{関係 3}
+\KRowEnd
+\KRow{ch15-063}{163}{7}{本文}{表示}{(55)}{式}
+\KFormD{\therefore  d - a - \mu  \geq  0, e - b - \mu  \geq  0, 1 - c - d + a - e + b + \mu  \geq  0.}
+\KAnchor{∴}
+\KVerdict{✓ 10e/th\KU{}15\KU{}55\KU{}r063 (前提 ch15-062 と下限)}
+\KRemark{関係 3}
+\KRowEnd
+\KRow{ch15-064}{163}{7}{本文}{行内}{(55)}{式}
+\KFormI{\mu  \leq  d - a, \mu  \leq  e - b,}
+\KPrint{type: $=$ below $<$}
+\KAnchor{We have still to eliminate μ. μ ≤ d − a, μ ≤ e − b,}
+\KVerdict{✓ 10e/th\KU{}15\KU{}55\KU{}r064}
+\KRemark{関係 2 (活字は < の下に =)}
+\KRowEnd
+\KRow{ch15-065}{163}{7}{本文}{表示}{(55)}{式}
+\KFormD{\mu  \geq  c + d + e - a - b - 1,}
+\KAnchor{μ ≥ c + d + e − a − b − 1,}
+\KVerdict{✓ 10e/th\KU{}15\KU{}55\KU{}r065}
+\KRowEnd
+\KRow{ch15-066}{163}{7}{本文}{表示}{(55)}{式}
+\KFormD{\therefore  d - a \geq  c + d + e - a - b - 1\KT{ and }e - b \geq  c + d + e - a - b - 1.}
+\KAnchor{∴ d − a ≥}
+\KVerdict{✓ 10e/th\KU{}15\KU{}55\KU{}r066}
+\KRemark{関係 2}
+\KRowEnd
+\KRow{ch15-067}{163}{7}{本文}{行内}{(55)}{記法}
+\KFormI{\KT{Upper limits of }c :\KT{—}b + 1 - e, a + 1 - d, a + b (\KT{whichever is least}) ;}
+\KAnchor{Hence we have : Upper limits of c :—}
+\KVerdict{7g/th\KU{}15\KU{}55\KU{}worked (c ≤ min\{a+b, a+1−d, b+1−e\})}
+\KRemark{関係記号なし}
+\KRowEnd
+\KRow{ch15-068}{163}{7}{本文}{行内}{(55)}{記法}
+\KFormI{\KT{Lower limits of }c :\KT{—}a, b (\KT{whichever is greatest}).}
+\KAnchor{Lower limits of c :—}
+\KVerdict{7g/th\KU{}15\KU{}55\KU{}worked (max\{a, b\} ≤ c)}
+\KRemark{関係記号なし}
+\KRowEnd
+\KRowsEnd

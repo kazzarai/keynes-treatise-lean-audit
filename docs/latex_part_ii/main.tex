@@ -1,0 +1,245 @@
+% 道具 tools/latex_part_ii.py が作る。手で直さない。
+% 組版: xelatex main.tex または lualatex main.tex (目次のため 2 回)。
+\documentclass[autodetect-engine,dvipdfmx-if-dvi,ja=standard,a4paper,10pt]{bxjsarticle}
+\usepackage{amsmath,amssymb}
+\usepackage{pifont}
+\usepackage{newunicodechar}
+\setcounter{secnumdepth}{0}
+\setlength{\emergencystretch}{3em}
+% --- 本文の中の、ASCII でも和文でもない字 ---
+\newcommand{\KTbar}[1]{\ensuremath{\bar{\mathrm{#1}}}}
+\newcommand{\KU}{\_\allowbreak}
+\newunicodechar{§}{\S{}}
+\newunicodechar{¬}{\ensuremath{\neg}}
+\newunicodechar{±}{\ensuremath{\pm}}
+\newunicodechar{²}{\ensuremath{{}^{2}}}
+\newunicodechar{³}{\ensuremath{{}^{3}}}
+\newunicodechar{·}{\ensuremath{\cdot}}
+\newunicodechar{¹}{\ensuremath{{}^{1}}}
+\newunicodechar{¼}{\ensuremath{\tfrac{1}{4}}}
+\newunicodechar{½}{\ensuremath{\tfrac{1}{2}}}
+\newunicodechar{à}{\`a}
+\newunicodechar{÷}{\ensuremath{\div}}
+\newunicodechar{ā}{\KTbar{a}}
+\newunicodechar{ȳ}{\KTbar{y}}
+\newunicodechar{ʰ}{\ensuremath{{}^{\mathrm{h}}}}
+\newunicodechar{ʳ}{\ensuremath{{}^{\mathrm{r}}}}
+\newunicodechar{ʸ}{\ensuremath{{}^{\mathrm{y}}}}
+\newunicodechar{ˡ}{\ensuremath{{}^{\mathrm{l}}}}
+\newunicodechar{Π}{\ensuremath{\Pi}}
+\newunicodechar{Σ}{\ensuremath{\Sigma}}
+\newunicodechar{Φ}{\ensuremath{\Phi}}
+\newunicodechar{α}{\ensuremath{\alpha}}
+\newunicodechar{β}{\ensuremath{\beta}}
+\newunicodechar{γ}{\ensuremath{\gamma}}
+\newunicodechar{δ}{\ensuremath{\delta}}
+\newunicodechar{ε}{\ensuremath{\epsilon}}
+\newunicodechar{η}{\ensuremath{\eta}}
+\newunicodechar{θ}{\ensuremath{\theta}}
+\newunicodechar{λ}{\ensuremath{\lambda}}
+\newunicodechar{μ}{\ensuremath{\mu}}
+\newunicodechar{ν}{\ensuremath{\nu}}
+\newunicodechar{σ}{\ensuremath{\sigma}}
+\newunicodechar{υ}{\ensuremath{\upsilon}}
+\newunicodechar{φ}{\ensuremath{\phi}}
+\newunicodechar{ψ}{\ensuremath{\psi}}
+\newunicodechar{ω}{\ensuremath{\omega}}
+\newunicodechar{ᵐ}{\ensuremath{{}^{\mathrm{m}}}}
+\newunicodechar{ᵢ}{\ensuremath{{}_{\mathrm{i}}}}
+\newunicodechar{ᵣ}{\ensuremath{{}_{\mathrm{r}}}}
+\newunicodechar{–}{\textendash{}}
+\newunicodechar{—}{\textemdash{}}
+\newunicodechar{‘}{\textquoteleft{}}
+\newunicodechar{’}{\textquoteright{}}
+\newunicodechar{“}{\textquotedblleft{}}
+\newunicodechar{”}{\textquotedblright{}}
+\newunicodechar{†}{\dag{}}
+\newunicodechar{…}{\ensuremath{\ldots}}
+\newunicodechar{′}{\ensuremath{{}'}}
+\newunicodechar{″}{\ensuremath{{}''}}
+\newunicodechar{‴}{\ensuremath{{}'''}}
+\newunicodechar{‾}{\textasciimacron{}}
+\newunicodechar{⁴}{\ensuremath{{}^{4}}}
+\newunicodechar{⁶}{\ensuremath{{}^{6}}}
+\newunicodechar{⁸}{\ensuremath{{}^{8}}}
+\newunicodechar{ⁿ}{\ensuremath{{}^{\mathrm{n}}}}
+\newunicodechar{₀}{\ensuremath{{}_{0}}}
+\newunicodechar{₁}{\ensuremath{{}_{1}}}
+\newunicodechar{₂}{\ensuremath{{}_{2}}}
+\newunicodechar{₃}{\ensuremath{{}_{3}}}
+\newunicodechar{ₖ}{\ensuremath{{}_{\mathrm{k}}}}
+\newunicodechar{ₙ}{\ensuremath{{}_{\mathrm{n}}}}
+\newunicodechar{ₛ}{\ensuremath{{}_{\mathrm{s}}}}
+\newunicodechar{ℚ}{\ensuremath{\mathbb{Q}}}
+\newunicodechar{ℝ}{\ensuremath{\mathbb{R}}}
+\newunicodechar{⅖}{\ensuremath{\tfrac{2}{5}}}
+\newunicodechar{⅗}{\ensuremath{\tfrac{3}{5}}}
+\newunicodechar{→}{\ensuremath{\rightarrow}}
+\newunicodechar{↔}{\ensuremath{\leftrightarrow}}
+\newunicodechar{⇐}{\ensuremath{\Leftarrow}}
+\newunicodechar{⇒}{\ensuremath{\Rightarrow}}
+\newunicodechar{⇔}{\ensuremath{\Leftrightarrow}}
+\newunicodechar{∀}{\ensuremath{\forall}}
+\newunicodechar{∃}{\ensuremath{\exists}}
+\newunicodechar{∏}{\ensuremath{\prod}}
+\newunicodechar{−}{\ensuremath{-}}
+\newunicodechar{∓}{\ensuremath{\mp}}
+\newunicodechar{√}{\ensuremath{\surd}}
+\newunicodechar{∝}{\ensuremath{\propto}}
+\newunicodechar{∣}{\ensuremath{\vert}}
+\newunicodechar{∧}{\ensuremath{\wedge}}
+\newunicodechar{∨}{\ensuremath{\vee}}
+\newunicodechar{∫}{\ensuremath{\int}}
+\newunicodechar{∴}{\ensuremath{\therefore}}
+\newunicodechar{≈}{\ensuremath{\approx}}
+\newunicodechar{≠}{\ensuremath{\neq}}
+\newunicodechar{≡}{\ensuremath{\equiv}}
+\newunicodechar{≤}{\ensuremath{\leq}}
+\newunicodechar{≥}{\ensuremath{\geq}}
+\newunicodechar{≮}{\ensuremath{\nless}}
+\newunicodechar{⊃}{\ensuremath{\supset}}
+\newunicodechar{⊤}{\ensuremath{\top}}
+\newunicodechar{⋛}{\ensuremath{\gtreqless}}
+\newunicodechar{★}{\ensuremath{\bigstar}}
+\newunicodechar{✎}{\ding{46}}
+\newunicodechar{✓}{\ding{51}}
+\newunicodechar{⩽}{\ensuremath{\leqslant}}
+\newunicodechar{⩾}{\ensuremath{\geqslant}}
+% --- 式の中の語 (前後で行を折れる) と、注記つきの形 ---
+\newcommand{\KT}[1]{\allowbreak\text{#1}\allowbreak}
+\newcommand{\KBarOver}[1]{\overline{#1}}
+\newcommand{\KFrac}[2]{\frac{#1}{#2}}
+\newcommand{\KFracUL}[2]{\frac{#1}{#2}}
+\newcommand{\KFracPre}[3]{#1\frac{#2}{#3}}
+% --- 章の頭 ---
+\newcommand{\KChapter}[4]{\clearpage\section{#2\quad (folio #3--#4)}}
+\newcommand{\KSumLabel}[2]{\expandafter\newcommand\csname KSL:#1\endcsname{#2}}
+\KSumLabel{rows}{台帳の行}
+\KSumLabel{f}{式}
+\KSumLabel{n}{記法}
+\KSumLabel{b}{裸記号 (数えない行)}
+\KSumLabel{r}{参考 (数えない行)}
+\KSumLabel{conv}{規則で組んだ行}
+\KSumLabel{over}{上書きした行 (頁の画像のとおり)}
+\KSumLabel{unconv}{未変換の行}
+\KSumLabel{ok}{\ding{51} 印刷形 (式)}
+\KSumLabel{eq}{$\approx$ 同値形 (式)}
+\KSumLabel{err}{\ding{46} 修正形 (式)}
+\KSumLabel{def}{定 定義対応 (式)}
+\KSumLabel{mi}{未 (式)}
+\KSumLabel{ext}{外 (式)}
+\newcommand{\KSumBegin}{\subsection{集計}\noindent\begin{tabular}{@{}lr@{}}}
+\newcommand{\KSum}[2]{\csname KSL:#1\endcsname & #2 \\}
+\newcommand{\KSumEnd}{\end{tabular}\par}
+\newcommand{\KErrBegin}[1]{\subsection{\protect\ding{46} の行 (#1)}\ifnum#1=0 \ding{46} の行は無い。\par\fi\begingroup\small\raggedright\noindent}
+\newcommand{\KErr}[3]{\mbox{#1 (f.\,#2, #3)}\quad\allowbreak}
+\newcommand{\KErrEnd}{\par\endgroup}
+\newcommand{\KDiscBegin}{\subsection{考察 (COLLATION と台帳の章頭の記録から)}\begingroup\small}
+\newcommand{\KDiscEnd}{\endgroup}
+\newcommand{\KSrcTag}[1]{\par\nobreak\noindent\hfill{\footnotesize [出どころ: #1]}\par\addvspace{0.8ex}}
+\newcommand{\KCollKey}[2]{\expandafter\newcommand\csname KCK:#1\endcsname{#2}}
+\KCollKey{main}{行別の表}
+\KCollKey{sixc}{6c の表 (T: 前提の補充)}
+\KCollKey{dagger}{行別の表の下の注}
+\KCollKey{retract}{撤回}
+\KCollKey{none}{行別の表に、この章の行は無い。}
+\newcommand{\KSrcColl}[7]{\par\noindent #3 --- 章 #2, folio #4, Phase (Lean): #5, 分類: #6\ifx\relax#7\relax\else, 注記: #7\fi
+  \KSrcTag{docs/COLLATION\_INDEX\_1921.md \csname KCK:#1\endcsname}}
+\newcommand{\KSrcCollText}[2]{\par\noindent #2\KSrcTag{docs/COLLATION\_INDEX\_1921.md \csname KCK:#1\endcsname}}
+\newcommand{\KNoColl}{\par\noindent docs/COLLATION\_INDEX\_1921.md: \csname KCK:none\endcsname\par\addvspace{0.8ex}}
+\newcommand{\KSrcLedger}[3]{\par\noindent #3\KSrcTag{台帳 #1 章頭の記録「#2」}}
+% --- 行 ---
+\newcommand{\KRowsBegin}{\subsection{行ごとの式と検証結果}}
+\newcommand{\KRowsEnd}{}
+\newcommand{\KRow}[7]{\par\addvspace{2.2ex plus 0.6ex}\noindent
+  \textbf{#1}\quad folio #2\quad \S\,#3\quad #4 / #5\quad 番号 #6\quad [#7]\par\nobreak}
+\newcommand{\KLine}[2]{\par\nobreak{\small\noindent\hangindent=2em\hangafter=1\relax\textbf{#1}\hspace{0.6em}#2\par}}
+\newcommand{\KRestate}[1]{\KLine{再掲}{#1}}
+\newcommand{\KCite}[1]{\KLine{引用元}{#1}}
+\newcommand{\KFormBox}[1]{\par\nobreak\vspace{0.6ex}\noindent\hspace{2em}%
+  \parbox[t]{\dimexpr\linewidth-2em\relax}{\raggedright\relpenalty=200 \binoppenalty=300 #1}\par\nobreak\vspace{0.6ex}}
+\newcommand{\KFormI}[1]{\KFormBox{$#1$}}
+\newcommand{\KFormD}[1]{\KFormBox{$\displaystyle #1$}}
+\newcommand{\KWhy}[2]{\expandafter\newcommand\csname KWH:#1\endcsname{#2}}
+\KWhy{ref}{参考の行 (台帳の種別; 式として組まない)}
+\KWhy{barscope}{「(上にバー)」の掛かる範囲が転記に書かれていない}
+\KWhy{annot}{規則に無い注記がある}
+\KWhy{char}{規則に無い字がある}
+\KWhy{word}{英字の並びが語か並置か決められない}
+\KWhy{collision}{往復で区別できない書き方がある}
+\newcommand{\KUnconv}[2]{\KLine{未変換}{\csname KWH:#1\endcsname}\KLine{転記の欄}{#2}}
+\newcommand{\KOvKind}[2]{\expandafter\newcommand\csname KOV:#1\endcsname{#2}}
+\KOvKind{differs}{台帳の転記が頁と違う}
+\KOvKind{scope}{台帳の転記にバーの掛かる範囲が無い}
+\newcommand{\KOverride}[5]{\KLine{上書き}{#1 (\csname KOV:#5\endcsname): 頁の画像のとおりに組んだ。 根拠の画像 #3 (folio #2), 枠 #4}}
+\newcommand{\KLedgerT}[1]{\KLine{台帳の転記}{#1}}
+\newcommand{\KPrint}[1]{\par\nobreak\noindent\hspace{2em}{\small [#1]\par}}
+\newcommand{\KAnchor}[1]{\KLine{照合語}{#1}}
+\newcommand{\KVerdict}[1]{\KLine{判定・定理名}{#1}}
+\newcommand{\KRemark}[1]{\KLine{備考}{#1}}
+\newcommand{\KColl}[6]{\KLine{COLLATION 行別}{章 #1, #2, folio #3, Phase (Lean): #4, 分類: #5\ifx\relax#6\relax\else, 注記: #6\fi}}
+\newcommand{\KRowEnd}{\par}
+% --- 未変換の一覧 ---
+\newcommand{\KUnconvItem}[3]{\par\noindent #1 (folio #2)\quad \csname KWH:#3\endcsname\par}
+% --- 上書きした行の一覧 ---
+\newcommand{\KOverrideItem}[3]{\par\noindent #1 (folio #2)\quad \csname KOV:#3\endcsname\par}
+\title{Keynes『確率論』(1921) 第 II 部の式の一覧と行ごとの検証結果}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+\section{凡例}
+\begin{enumerate}
+\item 基準にした版: J. M. Keynes, \textit{A Treatise on Probability}, Macmillan, 1921 (初版)。この一覧の式は、全数台帳 (docs/全数台帳/ch10.md〜ch17.md) の「転記 (印刷どおり)」の欄を、道具 tools/latex\_part\_ii.py の規則で LaTeX に直したものである。台帳の転記が頁の印刷と違うと分かった行は、頁の画像のとおりに組んだ (下の「上書きした行」)。訳書の文・図・頁は入れていない。
+\item 頁は 1921 年版に印刷された頁番号 (folio) で示す。
+\item 行 ID の読み方: chNN-KKK は、第 NN 章の台帳の KKK 番目の行。
+\item 式は印刷どおりに組む。台帳が印刷の誤りとして \ding{46} を付けた行も、式は印刷のままである。直した形は、その行の判定・備考と、その行の下に引いた COLLATION の行に書かれている。
+\item 台帳の転記は式を 1 行に書く。積み上げた分数は「$\div$」または「/」と丸括弧で 1 行に書かれており、この一覧もそのとおりに組む (転記に「(分数)」の注記がある箇所だけ分数の形に組む)。字体 (立体・斜体) の別は転記に無いので、英字 1 字はすべて数式の斜体で組む。
+\item 上書きした行: 台帳の転記が頁の印刷と違う行と、転記が「(上にバー)」とだけ書いて掛かる範囲を書いていない行は、1921 年版の頁の画像で確かめて、頁のとおりに組んだ (式は頁の印刷を優先する)。その行には、式の下に、根拠にした画像 (原寸の頁画像の名前と切り抜きの枠)、台帳の転記のどこが違うかの英語の注、台帳の転記の欄を載せる。台帳そのものは直していない。上書きした行のうち ch14-227 は、頁のとおり積み上げた分数の形に組んだ。
+\item 往復の検査は台帳の転記との一致しか見ない。転記そのものの欠けは、頁との見比べでしか見つからない。全行を頁の画像と見比べた頁は folio 135・142・143・144・156・190 である (行ごとの結果と、長い横線の始まり・終わりの位置は README.md)。長い横線は、頁で横線の下にある字だけを横線の下に組んだ。
+\item 角括弧の英語の注 [\,\ldots\ in print] は、台帳の備考・判定の欄にある印刷の形・判読・欠け・印刷の引用番号についての注を、道具の表で短い英語にしたものである。もとの日本語の注は備考の欄にそのまま載っている。
+\item 判定の記号 (台帳の式の行): \ding{51} 印刷形、$\approx$ 同値形、\ding{46} 修正形、定 定義対応、未。記法・裸記号・参考の行には判定の記号が無い。判定・定理名と備考は、台帳の欄を 1 字も変えずに載せる。
+\item 載せる行: 台帳の「式/記法」の欄が 式・記法・裸記号 の行を組む。裸記号の行は台帳の集計で数えない行だが、印刷にある記号の転記なので載せる。参考 の行は式として組まず、転記の欄をそのまま載せて未変換に数える。
+\item 未変換の行: 変換の規則に当てはまらない行は推定で組まず、転記の欄をそのまま載せる。全 985 行のうち、規則で組んだ行 960、上書きした行 19、未変換 6 (下の一覧)。
+\item この一覧は、台帳の版 (タグ) v1.43 から作った。
+\item 章ごとの考察は、docs/COLLATION\_INDEX\_1921.md の行と、台帳の章頭の記録からの抜き書きである (1 字も変えない。文の途中から抜いたものがある)。文ごとに出どころを付ける。抜き書きの中の本数は、その記録の回の時点の数である (回は出どころに示す)。今の本数は各章の「集計」の表にある。
+\item COLLATION の行別の表のうち、分類が E で注記が空の行 (印刷と Lean が同じ形で、注記に書くことが無い行) は、章ごとの考察に引かない。分類が E でも注記のある行と、E 以外の分類の行は考察に引く。\ding{46} の行の下には、その番号の行別の表の行を、分類によらず全部引く。
+\item 組版は XeLaTeX または LuaLaTeX。PDF は別の環境で組む (この道具がするのは .tex の静的な検査まで)。この .tex は道具が作る。手で直さない。
+\end{enumerate}
+\subsection{上書きした行の一覧}
+\KOverrideItem{ch12-018}{135}{differs}
+\KOverrideItem{ch12-047}{136}{differs}
+\KOverrideItem{ch12-048}{136}{differs}
+\KOverrideItem{ch12-050}{136}{differs}
+\KOverrideItem{ch12-051}{136}{differs}
+\KOverrideItem{ch13-117}{142}{differs}
+\KOverrideItem{ch14-227}{156}{differs}
+\KOverrideItem{ch17-044}{190}{scope}
+\KOverrideItem{ch17-045}{190}{scope}
+\KOverrideItem{ch17-046}{190}{scope}
+\KOverrideItem{ch17-049}{190}{scope}
+\KOverrideItem{ch17-050}{190}{scope}
+\KOverrideItem{ch17-051}{190}{scope}
+\KOverrideItem{ch17-053}{190}{scope}
+\KOverrideItem{ch17-054}{190}{scope}
+\KOverrideItem{ch17-057}{190}{scope}
+\KOverrideItem{ch17-058}{190}{differs}
+\KOverrideItem{ch17-059}{190}{differs}
+\KOverrideItem{ch17-060}{190}{differs}
+\subsection{未変換の行の一覧}
+\KUnconvItem{ch14-087}{147}{ref}
+\KUnconvItem{ch14-089}{147}{ref}
+\KUnconvItem{ch14-090}{147}{ref}
+\KUnconvItem{ch14-092}{148}{ref}
+\KUnconvItem{ch14-135}{150}{ref}
+\KUnconvItem{ch14-191}{154}{ref}
+\tableofcontents
+\input{ch10}
+\input{ch11}
+\input{ch12}
+\input{ch13}
+\input{ch14}
+\input{ch15}
+\input{ch16}
+\input{ch17}
+\end{document}
