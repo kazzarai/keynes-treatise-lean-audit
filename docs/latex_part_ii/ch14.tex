@@ -1,0 +1,1455 @@
+% 道具 tools/latex_part_ii.py が作る。手で直さない。
+\KChapter{14}{第 XIV 章 The Fundamental Theorems of Probable Inference}{144}{157}
+\KSumBegin
+\KSum{rows}{231}
+\KSum{f}{188}
+\KSum{n}{37}
+\KSum{b}{0}
+\KSum{r}{6}
+\KSum{conv}{224}
+\KSum{over}{1}
+\KSum{unconv}{6}
+\KSum{ok}{125}
+\KSum{eq}{50}
+\KSum{err}{6}
+\KSum{def}{6}
+\KSum{mi}{1}
+\KSumEnd
+\KErrBegin{6}
+\KErr{ch14-091}{148}{(34)}
+\KErr{ch14-162}{151}{(46)}
+\KErr{ch14-177}{152}{(46.1)}
+\KErr{ch14-178}{153}{(46.2)}
+\KErr{ch14-179}{153}{(46.2)}
+\KErr{ch14-199}{154}{(49)}
+\KErrEnd
+\KDiscBegin
+\KSrcColl{main}{14}{(24.5)}{145}{6b→7g}{E}{Gutenberg tex garbled here; Lean follows the 1921 image}
+\KSrcColl{main}{14}{(27)}{146}{6b}{E}{Gutenberg tex garbled here; Lean follows the 1921 image}
+\KSrcColl{main}{14}{(29)}{146}{6b}{E}{Gutenberg tex garbled here; Lean follows the 1921 image}
+\KSrcColl{main}{14}{(33)}{147}{7b}{E}{Gutenberg tex garbled here; Lean follows the 1921 image}
+\KSrcColl{main}{14}{(34)}{147}{7d★}{F}{printed bridge refuted (7d countermodel); repaired form verified}
+\KSrcColl{main}{14}{(35)}{148}{7b}{F}{non-strict "not more favourable" refuted (7i Erratum35); strict repair verified (7b th\KU{}14\KU{}35)}
+\KSrcColl{main}{14}{(37)}{148}{6b → 7i th\KU{}14\KU{}37\KU{}src}{E}{7f Lean deviated from print; re-stated in printed form (7i)}
+\KSrcColl{main}{14}{(38.1)}{148}{3d → 7i th\KU{}14\KU{}38\KU{}1\KU{}src}{E}{7f Lean deviated from print; re-stated in printed form (7i); relation to the problem (56): note † below this table (B77: others/tp14x17/inverse\KU{}probability.lean)}
+\KSrcColl{main}{14}{(42.1)}{151}{3c}{E}{Gutenberg tex garbled here; Lean follows the 1921 image}
+\KSrcColl{main}{14}{(43)}{151}{3c → 7i th\KU{}14\KU{}43\KU{}src(+\KU{}2)}{E}{7f Lean deviated from print; re-stated in printed form (7i)}
+\KSrcColl{main}{14}{(44)}{151}{3b}{C}{notational convention; 7f terminal state}
+\KSrcColl{main}{14}{(46)}{151}{3d}{C}{core verified (7h); full cumulative chain not assembled}
+\KSrcColl{main}{14}{(46.1)}{152}{6a→7h}{F}{factor (x/h)\textasciicircum{}n omitted; proportionality refuted (7i Erratum46\KU{}1); (46) with factor verified}
+\KSrcColl{main}{14}{(46.2)}{153}{6a→7h}{T}{index inconsistency Π\textasciicircum{}\{n−1\} vs (x/h)\textasciicircum{}\{−n\}; consistent 2-letter form verified (7i th\KU{}14\KU{}46\KU{}2\KU{}src2)}
+\KSrcColl{main}{14}{(49)}{154}{P5→7h}{C}{core verified (7h); full monotone sequence not assembled}
+\KSrcColl{main}{14}{(49.1)}{155}{6a→7h → 7i}{C}{2-letter identity + monotonicity corollary verified (7i); general n-letter form not assembled}
+\KSrcColl{sixc}{14}{(24)}{144}{6c th\KU{}24\KU{}i}{T}{Printed (a+b)/h = a/h + b/h − ab/h has no proviso; Lean adds Cons h, inherited from the substitution principle (12) used in the proof.}
+\KSrcCollText{dagger}{† (38.1) と挑戦問題 (56) の関係 (B77 の所見 F-B77.1〜4、B78 で注記; 分類と本数は動かない)。根拠は \textasciigrave{}others/tp14x17/inverse\KU{}probability.lean\textasciigrave{} (名前空間 \textasciigrave{}TP14x17\textasciigrave{}) の定理で、Keynes の式ではなく報告者が足したものである (Keynes は (56) で (38)・(38.1) を引いていない)。記号は folio 188 のとおり: a₁/h = c₁、a₂/h = c₂、e/a₁h = p₁、e/a₂h = p₂、e/ā₁ā₂h = 0、u = e/h、z = a₁a₂/eh、y = ea₁a₂/h。「(38.1) の値」は c₁p₁/(c₁p₁ + c₂p₂) を指す: (38.1) (いわゆる Bayes の定理の形) の右辺に p\KU{}r := c\KU{}r、q\KU{}r := p\KU{}r を入れたもので、(38.1) の前件 a₁/bh + a₂/bh = 1 が成り立つときの値である。L・U は (56.1) の下限・上限。}
+\KSrcCollText{dagger}{**F-B77.1** (38.1) の前件 a₁/bh + a₂/bh = 1 は、挑戦問題 (b := e) では z = 0 にあたる: Cons h、e/h ≠ 0、e/ā₁ā₂h = 0 のとき、a₁/eh + a₂/eh = 1 ⇔ a₁a₂/eh = 0 (\textasciigrave{}sum\KU{}one\KU{}iff\KU{}z\KU{}zero\textasciigrave{})。u ≠ 0 のとき逆確率 a\KU{}r/eh は (38.1) の値の (1 + z) 倍で (\textasciigrave{}inverse\KU{}with\KU{}z\textasciigrave{})、z = 0 ならば (38.1) の値になる (\textasciigrave{}inverse\KU{}of\KU{}z\KU{}zero\textasciigrave{}; 定理はこの向きだけ)。u の側では、u ≠ 0 のとき z = 0 ⇔ u = c₁p₁ + c₂p₂ (\textasciigrave{}z\KU{}zero\KU{}iff\KU{}u\KU{}eq\KU{}sum\textasciigrave{}); このうち「y = 0 ならば u = c₁p₁ + c₂p₂」は既記録 (\textasciigrave{}others/gt12/interval\KU{}decision.lean\textasciigrave{} の \textasciigrave{}conv\KU{}excl\KU{}value\textasciigrave{}; y = uz (台帳 ch17-021) なので、u ≠ 0 では y = 0 と z = 0 は同じ条件) で、B77 が足したのは逆確率 a\KU{}r/eh の側と、(38.1) の前件との対応である。}
+\KSrcCollText{dagger}{**F-B77.2** (38.1) の値は、逆確率の限界 c₁p₁/U ⩽ a₁/eh ⩽ c₁p₁/L (\textasciigrave{}inverse\KU{}limits\KU{}i\textasciigrave{}; u ≠ 0。0 < c₁、0 < c₂、0 < p₁ のとき、公理 13 本と与件を満たし a₁/eh = v となる構造がある ⇔ p₁ ⩽ 1、p₂ ⩽ 1、L ⩽ U で v がこの限界のなかにある: \textasciigrave{}inverse\KU{}realized\KU{}iff\textasciigrave{}) の内側に来ない: 0 < c₁p₁、0 < U のとき (38.1) の値 ⩽ c₁p₁/U で、等しい ⇔ U = c₁p₁ + c₂p₂ (\textasciigrave{}textbook\KU{}le\KU{}lower\KU{}limit\textasciigrave{})。U = c₁p₁ + c₂p₂ のとき下の端、それ以外は限界の外 (下) にある (数値例 c₁ = c₂ = 4/5、p₁ = p₂ = 9/10: 限界は 18/23 ⩽ a₁/eh ⩽ 1 で、(38.1) の値は 1/2; \textasciigrave{}nine\KU{}limits\textasciigrave{}・\textasciigrave{}nine\KU{}textbook\KU{}outside\textasciigrave{})。0 < c₁p₁ を落とすと同値は偽 (\textasciigrave{}textbook\KU{}iff\KU{}needs\KU{}pos\textasciigrave{})。}
+\KSrcCollText{dagger}{**F-B77.3** 0 < c₁、0 < c₂ のとき、公理 13 本と (56) の与件を満たし a₁a₂/h = 0 となる構造がある ⇔ 与件が範囲内 (0 ⩽ c\KU{}r ⩽ 1、0 ⩽ p\KU{}r ⩽ 1) で c₁ + c₂ ⩽ 1 (\textasciigrave{}excl\KU{}possible\KU{}iff\textasciigrave{})。その与件では U = c₁p₁ + c₂p₂ (\textasciigrave{}U\KU{}eq\KU{}sum\KU{}of\KU{}add\KU{}le\KU{}one\textasciigrave{}) で、F-B77.2 の「下の端」の場合にあたる。同じ不等式 c₁ + c₂ ⩽ 1 は、(56.4) の連鎖の二行目「⩽ c₁p₁ + 1 − c₁」を一行目の c₁p₁ + c₂ との不等式として文字どおりに読むときに要る条件でもある (既記録は数値例 \textasciigrave{}others/tp15x17/variants\KU{}56\KU{}arith.lean\textasciigrave{} の \textasciigrave{}chain\KU{}56\KU{}4\KU{}numeric\textasciigrave{}: c₁ = c₂ = 4/5、p₁ = 9/10 でこの不等式は偽; phase16a の \textasciigrave{}th\KU{}17\KU{}56\KU{}4\KU{}i\textasciigrave{} と \textasciigrave{}others/tp15x17/variants\KU{}56\KU{}2\KU{}to\KU{}56\KU{}5.lean\textasciigrave{} の \textasciigrave{}lim\KU{}56\KU{}4\KU{}from\KU{}55\textasciigrave{} は二行目を u の上界と読んでいる)。}
+\KSrcCollText{dagger}{**F-B77.4** z = 0 であっても a₁a₂/h = 0 とはかぎらない: c₁ = c₂ = 1/4、p₁ = p₂ = 1/2 の与件を満たし、z = a₁a₂/eh = 0、a₁/eh = 1/2 で、a₁a₂/h = 1/8 となる構造がある (\textasciigrave{}quarter\KU{}z\KU{}zero\KU{}not\KU{}excl\textasciigrave{})。逆に a₁a₂/h = 0 かつ e/h ≠ 0 ならば z = 0 (\textasciigrave{}z\KU{}zero\KU{}of\KU{}excl\textasciigrave{})。これは \textasciigrave{}others/gt12/interval\KU{}decision.lean\textasciigrave{} の \textasciigrave{}excl\KU{}of\KU{}disjoint\textasciigrave{} (a₁a₂/h = 0 ならば y = ea₁a₂/h = 0) の逆向きが成り立たないことにあたる (上の構造では z = 0 なので y = uz = 0 だが、a₁a₂/h = 1/8)。}
+\KSrcCollText{retract}{(33): Phase 7d ヘッダの「原典散文が証明と逆向き」は Gutenberg 転記誤り ("not more")。1921年版は "not less favourable" で命題文と証明が整合。正誤表から外す。}
+\KSrcLedger{ch14.md}{第 4 回}{✎ は ch14-091 ((34) の証明、既知の F: phase7d と同じ修正)、ch14-178・179 ((46.2) の Π\textasciicircum{}\{n−1\}、既知の T)、ch14-199 ((49) の証明 4 行目の x/bx、所見候補 3 を反例で確認)。}
+\KSrcLedger{ch14.md}{第 4 回の直し}{ch14-162 は連鎖の頭 ch14-161 の印刷 (x′/a, x′b/, x′/c … で h なし) をそのまま定理文の形 (Printed46Line2) にし、印刷形は偽 (反例 Ch14Models.printed\KU{}46\KU{}line2\KU{}false) なので修正形 th\KU{}14\KU{}r162\KU{}cor で ✎ (所見候補 7)。}
+\KSrcLedger{ch14.md}{B51}{ch14-175 は 未 (Keynes が却下: 誤った簡略形; 前提付きの成立 10c/th\KU{}14\KU{}r175、一般には偽 10c/Ch14Models.simplified\KU{}46\KU{}fails)。}
+\KSrcLedger{ch14.md}{第 5 回}{\KTbar{h}/h = 0 (したがって (26) の印刷どおりの前提 h) は但し書きの公理から導けた (10k/not\KU{}self\KU{}zero; 所見候補 8)。結果: ✓ 125・≈ 50・✎ 6・定 6・未 1。式行数 188 は不変。}
+\KDiscEnd
+\KRowsBegin
+\KRow{ch14-001}{144}{2}{本文}{行内}{(24)}{式}
+\KRestate{ch10-023}
+\KFormI{(a + b)/h = a/h + b/h - ab/h.}
+\KAnchor{(24)}
+\KVerdict{✓ pilot,P2/th\KU{}24 (3a/6a/6b/7g/7i にも); 6c/th\KU{}24\KU{}i}
+\KRemark{言明}
+\KRowEnd
+\KRow{ch14-002}{144}{2}{本文}{表示}{(24)}{式}
+\KFormD{(a + b)\bar{a}b/h + (a + b)\KBarOver{\bar{a}b}/h = (a + b)/h,}
+\KAnchor{Then}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r002}
+\KRowEnd
+\KRow{ch14-003}{144}{2}{本文}{表示}{(24)}{式}
+\KFormD{\bar{a}b/h + (a + b)(a + \bar{b})/h = (a + b)/h}
+\KAnchor{whence … by (iii.),}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r003}
+\KRowEnd
+\KRow{ch14-004}{144}{2}{本文}{表示}{(24)}{式}
+\KFormD{\bar{a}/bh \mathbin{.} b/h + a/h = (a + b)/h}
+\KAnchor{by (iii.) and IX.}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r004}
+\KRowEnd
+\KRow{ch14-005}{144}{2}{本文}{表示}{(24)}{式}
+\KFormD{(a + b)/h = a/h + (1 - a/bh) \mathbin{.} b/h,}
+\KAnchor{That is to say,}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r005}
+\KRowEnd
+\KRow{ch14-006}{144}{2}{本文}{表示}{(24)}{式}
+\KRestate{ch14-001}
+\KFormD{= a/h + b/h - ab/h.}
+\KAnchor{= a/h + b/h − ab/h.}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r006 (連鎖の頭 (a + b)/h との等式)}
+\KRemark{連鎖の 2 行目}
+\KRowEnd
+\KRow{ch14-007}{144}{2}{本文}{行内}{(24)}{記法}
+\KFormI{a/h + (b/h - ab/h) ; b/h + (a/h - ab/h)}
+\KAnchor{should be written, strictly, in the form}
+\KVerdict{未}
+\KRemark{第 XII 章 §6 の括弧の注意}
+\KRowEnd
+\KRow{ch14-008}{144}{2}{本文}{行内}{(24)}{記法}
+\KFormI{(b/h - ab/h) ; \bar{a}b/h}
+\KAnchor{the probability (b/h − ab/h) is equal to āb/h}
+\KVerdict{未}
+\KRemark{「is equal to」は語 (関係記号なし) なので記法 (裁定事項)}
+\KRowEnd
+\KRow{ch14-009}{144}{2}{本文}{行内}{(24.1)}{式}
+\KFormI{ab/h = 0,}
+\KAnchor{(24.1) If ab/h = 0, i.e.}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r010 (前提 hexcl); 旧: pilot,P2,3a/th\KU{}24\KU{}1 (前提 hexcl)}
+\KRemark{言明 前件}
+\KRowEnd
+\KRow{ch14-010}{144}{2}{本文}{表示}{(24.1)}{式}
+\KRestate{ch10-024}
+\KFormD{(a + b)/h = a/h + b/h.}
+\KAnchor{relative to the hypothesis, then}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r010 (結論); 旧: pilot,P2,3a/th\KU{}24\KU{}1 (結論)}
+\KRemark{言明 後件}
+\KRowEnd
+\KRow{ch14-011}{144}{2}{本文}{行内}{(24.2)}{式}
+\KFormI{ab/h + \bar{a}b/h = b/h,}
+\KAnchor{(24.2)}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r011; 旧: 3a/th\KU{}14\KU{}24\KU{}2}
+\KRemark{言明}
+\KRowEnd
+\KRow{ch14-012}{144}{2}{本文}{表示}{(24.2)}{式}
+\KFormD{ab + \bar{a}b\equiv b}
+\KAnchor{since … by (iii.),}
+\KVerdict{≈ 10c/th\KU{}14\KU{}r012 (≡ を公理 (iii.) の形 (… ≡ …)/h = 1 で)}
+\KRowEnd
+\KRow{ch14-013}{144}{2}{本文}{表示}{(24.2)}{式}
+\KFormD{a\bar{a}b/h = 0}
+\KAnchor{and … by (19) and (8).}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r013 (aāb を a ∧ (ā ∧ b))}
+\KRowEnd
+\KRow{ch14-014}{144}{2}{本文}{行内}{(24.3)}{式}
+\KFormI{(a + b)/h = a/h + b\bar{a}/h.}
+\KAnchor{(24.3) … This follows from (24) and (24.2).}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r014 (連言 bā は印刷の順 b ∧ ā); 旧: 6b/th\KU{}14\KU{}24\KU{}3 (連言の順序: bā を ¬α ∧ b)}
+\KRemark{言明。第 5 回 (B64): 連言 bā を印刷の順 b ∧ ā で述べたので ≈ → ✓}
+\KRowEnd
+\KRow{ch14-015}{145}{2}{本文}{表示}{(24.4)}{式}
+\KFormD{(a + b + c)/h = (a + b)/h + c/h - (ac + bc)/h}
+\KAnchor{(24.4)}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r015}
+\KRemark{言明 第 1 行}
+\KRowEnd
+\KRow{ch14-016}{145}{2}{本文}{表示}{(24.4)}{式}
+\KFormD{= a/h + b/h + c/h - ab/h - bc/h - ca/h + abc/h.}
+\KAnchor{= a/h + b/h + c/h}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r016 (連言 ca は印刷の順 c ∧ a; abc は a ∧ (b ∧ c); 連鎖の頭 (a + b + c)/h との等式); 旧: 7g/th\KU{}14\KU{}24\KU{}4\KU{}src (連言の順序: ca を a ∧ c)}
+\KRemark{第 2 行。第 5 回 (B64): 連言 ca を印刷の順 c ∧ a で (abc は a ∧ (b ∧ c)、頭 a + b + c は (a + b) + c) 述べたので ≈ → ✓}
+\KRowEnd
+\KRow{ch14-017}{145}{2}{本文}{表示}{(24.5)}{式}
+\KFormD{(p_1 + p_2 + \ldots  + p_n)/h = \sum p_r/h - \sum p_{s}p_{t}/h + \sum p_{r}p_{s}p_{t}/h \ldots  + (-1)^{n-1}p_1p_2 \ldots  p_n/h.}
+\KPrint{runs over two lines in print}
+\KAnchor{(24.5) And in general}
+\KVerdict{≈ 10k/th\KU{}14\KU{}r017 (右辺を大きさ別の Σ でなく、空でない部分リストごとの符号付きの和 ieSum で; 10k/ieSum は subsNE 上の和); 旧: 7g/th\KU{}14\KU{}24\KU{}5\KU{}src (ieSum は再帰で定義した包除和); 6b/th\KU{}14\KU{}24\KU{}5 (順序型の overlapSum)}
+\KRemark{1 本の等式が 2 行にまたがる (2 行目は + (−1)\textasciicircum{}\{n−1\} … のみ)。COLLATION 注記: Gutenberg は指数が崩れ、画像は (−1)\textasciicircum{}\{n−1\}}
+\KRowEnd
+\KRow{ch14-018}{145}{2}{本文}{行内}{(24.6)}{式}
+\KFormI{p_{s}p_{t}/h = 0}
+\KAnchor{(24.6) If p\KU{}sp\KU{}t/h = 0 for all pairs}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r019 (前提 hexcl: Pairwise); 旧: 6b/th\KU{}14\KU{}24\KU{}6 (前提 hexcl: Pairwise; 7g/th\KU{}14\KU{}24\KU{}6\KU{}src の chainExclusive は別形)}
+\KRemark{言明 前件}
+\KRowEnd
+\KRow{ch14-019}{145}{2}{本文}{表示}{(24.6)}{式}
+\KRestate{ch10-025}
+\KFormD{(p_1 + p_2 + \ldots  + p_n)/h = \sum _1^n p_r/h.}
+\KPrint{$n$ above and $1$ below $\Sigma$ in print}
+\KAnchor{by repeated application of X. that}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r019 (結論; disjL・リストの和は p₁ + … + pₙ と Σ の記法); 旧: 6b/th\KU{}14\KU{}24\KU{}6 (結論; bigOr・sumPr は Σ と n 項和の記法); 7g/th\KU{}14\KU{}24\KU{}6\KU{}src}
+\KRemark{言明 後件。Σ の上下に n, 1}
+\KRowEnd
+\KRow{ch14-020}{145}{2}{本文}{行内}{(24.7)}{式}
+\KFormI{p_{s}p_{t}/h = 0,}
+\KAnchor{(24.7) If p\KU{}sp\KU{}t/h = 0, etc., and}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r022 (前提 hexcl); 旧: 6b/th\KU{}14\KU{}24\KU{}7 (前提 hexcl)}
+\KRemark{言明 前件 1}
+\KRowEnd
+\KRow{ch14-021}{145}{2}{本文}{行内}{(24.7)}{式}
+\KFormI{(p_1 + p_2 + \ldots  + p_n)/h = 1,}
+\KAnchor{and (p₁ + p₂ + … + pₙ)/h = 1, i.e.}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r022 (前提 hexh); 旧: 6b/th\KU{}14\KU{}24\KU{}7 (前提 hexh)}
+\KRemark{前件 2}
+\KRowEnd
+\KRow{ch14-022}{145}{2}{本文}{表示}{(24.7)}{式}
+\KFormD{\sum _1^n p_r/h = 1.}
+\KAnchor{exhaustive alternatives, then}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r022 (結論); 旧: 6b/th\KU{}14\KU{}24\KU{}7 (結論); 7g/th\KU{}14\KU{}24\KU{}7\KU{}src}
+\KRemark{後件}
+\KRowEnd
+\KRow{ch14-023}{145}{2}{本文}{表示}{(25)}{式}
+\KFormD{a/h = \sum _1^n p_ra/h.}
+\KAnchor{and exhaustive alternatives,}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r023 (結論; pᵣa は p ∧ a、Σ はリストの和; ah が矛盾する場合も含む); 旧: 7g/th\KU{}14\KU{}25\KU{}src (結論 Pr a h = sumPr (l.map (p ∧ a)) h)}
+\KRemark{言明}
+\KRowEnd
+\KRow{ch14-024}{145}{2}{本文}{行内}{(25)}{式}
+\KRestate{ch14-021}
+\KFormI{(p_1 + p_2 + \ldots  + p_n)/h = 1}
+\KAnchor{Since … by hypothesis,}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r023 (前提 hexh; ch14-021 と同じ式の再掲); 旧: 6b/th\KU{}14\KU{}24\KU{}7 (前提 hexh; ch14-021 と同じ式の再掲)}
+\KRemark{仮定の再掲 ((25) の仮定、ch14-021 と同じ式)}
+\KRowEnd
+\KRow{ch14-025}{145}{2}{本文}{行内}{(25)}{式}
+\KFormI{\therefore  (p_1 + p_2 + \ldots  + p_n)/ah = 1}
+\KAnchor{by (9) if ah is not inconsistent ;}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r025}
+\KRowEnd
+\KRow{ch14-026}{145}{2}{本文}{行内}{(25)}{式}
+\KRestate{ch14-020}
+\KFormI{p_{s}p_{t}/h = 0}
+\KAnchor{and since … by hypothesis,}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r023 (前提 hexcl; ch14-020 と同じ式の再掲); 旧: 6b/th\KU{}14\KU{}24\KU{}7 (前提 hexcl; ch14-020 と同じ式の再掲)}
+\KRemark{仮定の再掲 ((25) の仮定、ch14-020 と同じ式)}
+\KRowEnd
+\KRow{ch14-027}{145}{2}{本文}{行内}{(25)}{式}
+\KFormI{\therefore  p_{s}p_{t}/ah = 0}
+\KAnchor{by (9), if ah is not inconsistent.}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r027 (Lean は (8) の後半で導く)}
+\KRowEnd
+\KRow{ch14-028}{145}{2}{本文}{表示}{(25)}{式}
+\KFormD{\sum _1^n p_r/ah = (p_1 + p_2 + \ldots  + p_n)/ah}
+\KAnchor{Hence … by (24.6)}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r028}
+\KRowEnd
+\KRow{ch14-029}{145}{2}{本文}{表示}{(25)}{式}
+\KFormD{= 1.}
+\KAnchor{= 1.}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r029 (連鎖の頭 Σ pᵣ/ah との等式)}
+\KRemark{連鎖の 2 行目}
+\KRowEnd
+\KRow{ch14-030}{145}{2}{本文}{表示}{(25)}{式}
+\KFormD{p_ra/h = p_r/ah \mathbin{.} a/h.}
+\KAnchor{Also}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r030}
+\KRowEnd
+\KRow{ch14-031}{145}{2}{本文}{表示}{(25)}{式}
+\KFormD{\sum _1^n p_ra/h = a/h \mathbin{.} \sum _1^n p_r/ah,}
+\KAnchor{Summing}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r031}
+\KRowEnd
+\KRow{ch14-032}{145}{2}{本文}{表示}{(25)}{式}
+\KRestate{ch14-023}
+\KFormD{\therefore  a/h = \sum _1^n p_ra/h,\KT{ if }ah\KT{ is not inconsistent}.}
+\KAnchor{∴ a/h =}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r032}
+\KRowEnd
+\KRow{ch14-033}{145}{2}{本文}{行内}{(25)}{式}
+\KFormI{a/h = 0}
+\KAnchor{If ah is inconsistent, i.e. if a/h = 0}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r033 (ah の矛盾を ¬ Cons (a ∧ h))}
+\KRowEnd
+\KRow{ch14-034}{145}{2}{本文}{行内}{(25.1)}{式}
+\KFormI{p_ra/h = X_r,}
+\KAnchor{(25.1) If pᵣa/h = Xᵣ, the above may be written}
+\KVerdict{定 10c/th\KU{}14\KU{}r034 (前提 hX)}
+\KRemark{言明 前件。定義のみ（名付け） (10c/th\KU{}14\KU{}r034 は前提 hX に写す)}
+\KRowEnd
+\KRow{ch14-035}{145}{2}{本文}{表示}{(25.1)}{式}
+\KFormD{p_r/ah = X_r / \sum _1^n X_r.}
+\KPrint{built-up fraction in print}
+\KAnchor{the above may be written}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r035 (分数の形; Xᵣ は前提 hX の変数; ah の整合 Cons (a ∧ h) を前提に); 旧: 7g/th\KU{}14\KU{}25\KU{}1\KU{}src (分母払い形; Xᵣ を pᵣa/h で)}
+\KRemark{後件 (分数)。第 5 回 (B64): 分数の形のまま、Xᵣ を前提 hX (ch14-034 の名付け) の変数で述べたので ≈ → ✓ (ah の整合は (25) の証明の但し書き)}
+\KRowEnd
+\KRow{ch14-036}{146}{2}{本文}{行内}{(26)}{式}
+\KFormI{a/h = (a + \bar{h})/h.}
+\KAnchor{(26)}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r036 (印刷どおりの前提 h; \KTbar{h}/h = 0 は 10k/not\KU{}self\KU{}zero); 旧: 7g/th\KU{}14\KU{}26\KU{}src}
+\KRemark{言明。第 5 回 (B64): 修復版の枠でも印刷どおりの前提 h で証明できた (\KTbar{h}/h = 0 は但し書きの公理 cons\KU{}of\KU{}pos・cons\KU{}iff\KU{}taut から; 所見候補 8)}
+\KRowEnd
+\KRow{ch14-037}{146}{2}{本文}{表示}{(26)}{式}
+\KFormD{(a + \bar{h})/h = a/h + \bar{h}/h - a\bar{h}/h}
+\KAnchor{For … by (24),}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r037}
+\KRowEnd
+\KRow{ch14-038}{146}{2}{本文}{表示}{(26)}{式}
+\KFormD{= a/h}
+\KAnchor{by (13.1) and (8).}
+\KVerdict{≈ 10c/th\KU{}14\KU{}r038 (前提 h に共通前提 k を足した h ∧ k の形; 連鎖の頭 (a + \KTbar{h})/h との等式)}
+\KRemark{連鎖の 2 行目}
+\KRowEnd
+\KRow{ch14-039}{146}{2}{本文}{表示}{(26.1)}{式}
+\KFormD{a/h = (h \supset  a)/h.}
+\KAnchor{(26.1) This may be written}
+\KVerdict{≈ 10k/th\KU{}14\KU{}r039 (⊃ を第 XIII 章 (16.1) の書き換え a + \KTbar{h} で: 10k/iimp); 旧: 7g/th\KU{}14\KU{}26\KU{}1\KU{}src (⊃ を →)}
+\KRemark{言明。第 5 回 (B64): 修復版の担体に ⊃ の結合子が無く、(16.1) の書き換え a + \KTbar{h} (10k/iimp) で述べたので ✓ → ≈ (ch13-129 と同じ扱い)}
+\KRowEnd
+\KRow{ch14-040}{146}{2}{本文}{行内}{(27)}{式}
+\KFormI{(a + b)/h = 0,}
+\KAnchor{(27) If (a + b)/h = 0,}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r041 (前提 h0); 旧: 6b/th\KU{}14\KU{}27 (前提 h0)}
+\KRemark{言明 前件}
+\KRowEnd
+\KRow{ch14-041}{146}{2}{本文}{行内}{(27)}{式}
+\KFormI{a/h = 0.}
+\KAnchor{(a + b)/h = 0, a/h = 0.}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r041 (結論); 旧: 6b/th\KU{}14\KU{}27 (結論)}
+\KRemark{後件}
+\KRowEnd
+\KRow{ch14-042}{146}{2}{本文}{表示}{(27)}{式}
+\KFormD{a/h + [b/h - ab/h] = 0,}
+\KAnchor{by (24) and hypothesis}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r042}
+\KRemark{COLLATION 注記: Gutenberg「by (v.)」の位置の崩れ; 画像は次行}
+\KRowEnd
+\KRow{ch14-043}{146}{2}{本文}{表示}{(27)}{式}
+\KRestate{ch14-041}
+\KFormD{\therefore  a/h = 0}
+\KAnchor{by (v.).}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r043}
+\KRowEnd
+\KRow{ch14-044}{146}{2}{本文}{行内}{(27.1)}{式}
+\KFormI{a/h = 0}
+\KAnchor{(27.1) If a/h = 0 and}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r046 (前提 h0a); 旧: 6b/th\KU{}14\KU{}27\KU{}1 (前提 h0a)}
+\KRemark{言明}
+\KRowEnd
+\KRow{ch14-045}{146}{2}{本文}{行内}{(27.1)}{式}
+\KFormI{b/h = 0,}
+\KAnchor{and b/h = 0,}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r046 (前提 h0b); 旧: 6b/th\KU{}14\KU{}27\KU{}1 (前提 h0b)}
+\KRowEnd
+\KRow{ch14-046}{146}{2}{本文}{行内}{(27.1)}{式}
+\KFormI{(a + b)/h = 0.}
+\KAnchor{(a + b)/h = 0. This follows from (24).}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r046 (結論); 旧: 6b/th\KU{}14\KU{}27\KU{}1 (結論)}
+\KRowEnd
+\KRow{ch14-047}{146}{2}{本文}{行内}{(28)}{式}
+\KFormI{a/h = 1,}
+\KAnchor{(28) If a/h = 1,}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r048 (前提 h1); 旧: 7g/th\KU{}14\KU{}28\KU{}src (前提 h1)}
+\KRemark{言明}
+\KRowEnd
+\KRow{ch14-048}{146}{2}{本文}{行内}{(28)}{式}
+\KFormI{(a + \bar{b})/h = 1,}
+\KAnchor{(a + \KTbar{b})/h = 1,}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r048 (結論); 旧: 7g/th\KU{}14\KU{}28\KU{}src (結論; 6b/th\KU{}14\KU{}28 は (a + b) の別命題)}
+\KRowEnd
+\KRow{ch14-049}{146}{2}{本文}{表示}{(28)}{式}
+\KFormD{(a + \bar{b})/h = a/h + \bar{b}\bar{a}/h}
+\KAnchor{by (24.3),}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r049}
+\KRowEnd
+\KRow{ch14-050}{146}{2}{本文}{行内}{(28)}{式}
+\KFormI{(a + \bar{b})/h = a/h = 1}
+\KAnchor{whence … by (1.1) and (8),}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r050 (前提 a/h = 1; 連鎖を 2 つの等式の連言で)}
+\KRemark{連鎖}
+\KRowEnd
+\KRow{ch14-051}{146}{2}{本文}{行内}{(28.1)}{式}
+\KFormI{a/h = 0,}
+\KAnchor{(28.1) If a/h = 0,}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r052 (前提 h0); 旧: 6b/th\KU{}14\KU{}28\KU{}1; 7g/th\KU{}14\KU{}28\KU{}1\KU{}src (前提 h0)}
+\KRemark{言明}
+\KRowEnd
+\KRow{ch14-052}{146}{2}{本文}{行内}{(28.1)}{式}
+\KFormI{(\bar{a} + b)/h = 1}
+\KAnchor{(ā + b)/h = 1 by substituting ā for a}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r052 (結論); 旧: 6b/th\KU{}14\KU{}28\KU{}1; 7g/th\KU{}14\KU{}28\KU{}1\KU{}src (結論)}
+\KRowEnd
+\KRow{ch14-053}{146}{2}{本文}{行内}{(29)}{式}
+\KFormI{a/(h_1 + h_2) = 1,}
+\KAnchor{(29) If a/(h₁ + h₂) = 1,}
+\KVerdict{≈ 10k/th\KU{}14\KU{}r054 (前提 h1; 共通前提 h を足した a/(h₁ + h₂)h の形); 旧: 6b/th\KU{}14\KU{}29 (前提 hcert; h を足した a/(h₁ + h₂)h の形)}
+\KRemark{言明。COLLATION 注記: Gutenberg は h₂ 側を追加}
+\KRowEnd
+\KRow{ch14-054}{146}{2}{本文}{行内}{(29)}{式}
+\KFormI{a/h_1 = 1,}
+\KAnchor{a/(h₁ + h₂) = 1, a/h₁ = 1,}
+\KVerdict{≈ 10k/th\KU{}14\KU{}r054 (結論; 共通前提 h を足した a/h₁h の形); 旧: 6b/th\KU{}14\KU{}29 (結論 第 1 成分; h を足した a/h₁h の形)}
+\KRowEnd
+\KRow{ch14-055}{146}{2}{本文}{表示}{(29)}{式}
+\KFormD{\bar{a}/(h_1 + h_2) = 0,}
+\KAnchor{ā/(h₁ + h₂) = 0,}
+\KVerdict{≈ 10c/th\KU{}14\KU{}r055 (前提 h₁ + h₂ に共通前提 h を足した (h₁ + h₂) ∧ h の形)}
+\KRowEnd
+\KRow{ch14-056}{146}{2}{本文}{表示}{(29)}{式}
+\KFormD{\therefore  \bar{a}(h_1 + h_2)/h_1 = 0}
+\KAnchor{and … by (15).}
+\KVerdict{≈ 10c/th\KU{}14\KU{}r056 (共通前提 h を足した形; Lean は X と (8) で導く)}
+\KRowEnd
+\KRow{ch14-057}{146}{2}{本文}{表示}{(29)}{式}
+\KFormD{\bar{a}h_1/h_1 = 0}
+\KAnchor{Hence … by (27),}
+\KVerdict{≈ 10c/th\KU{}14\KU{}r057 (共通前提 h を足した形)}
+\KRowEnd
+\KRow{ch14-058}{146}{2}{本文}{行内}{(29.1)}{式}
+\KFormI{a/h_1 = 1}
+\KAnchor{(29.1) If a/h₁ = 1 and}
+\KVerdict{≈ 10c/th\KU{}14\KU{}r060 (前提 h1; 共通前提 h を足した形)}
+\KRemark{言明}
+\KRowEnd
+\KRow{ch14-059}{146}{2}{本文}{行内}{(29.1)}{式}
+\KFormI{a/h_2 = 1,}
+\KAnchor{and a/h₂ = 1,}
+\KVerdict{≈ 10c/th\KU{}14\KU{}r060 (前提 h2; 同上)}
+\KRowEnd
+\KRow{ch14-060}{146}{2}{本文}{行内}{(29.1)}{式}
+\KFormI{a/(h_1 + h_2) = 1.}
+\KAnchor{a/(h₁ + h₂) = 1.}
+\KVerdict{≈ 10c/th\KU{}14\KU{}r060 (結論; 同上)}
+\KRowEnd
+\KRow{ch14-061}{146}{2}{本文}{表示}{(29.1)}{式}
+\KFormD{\bar{a}h_1/(h_1 + h_2) = 0\KT{ and }\bar{a}h_2/(h_1 + h_2) = 0.}
+\KAnchor{As in (20)}
+\KVerdict{≈ 10c/th\KU{}14\KU{}r061 (共通前提 h を足した形; 関係 2 を連言で)}
+\KRemark{関係 2}
+\KRowEnd
+\KRow{ch14-062}{146}{2}{本文}{表示}{(29.1)}{式}
+\KFormD{\bar{a}(h_1 + h_2)/(h_1 + h_2) = 0}
+\KAnchor{Hence … by (27.1),}
+\KVerdict{≈ 10c/th\KU{}14\KU{}r062 (共通前提 h を足した形)}
+\KRowEnd
+\KRow{ch14-063}{146}{2}{本文}{行内}{(29.2)}{式}
+\KFormI{a/(h_1 + h_2) = 0,}
+\KAnchor{(29.2) If a/(h₁ + h₂) = 0,}
+\KVerdict{≈ 10c/th\KU{}14\KU{}r064 (前提 h0; 共通前提 h を足した形)}
+\KRemark{言明}
+\KRowEnd
+\KRow{ch14-064}{146}{2}{本文}{行内}{(29.2)}{式}
+\KFormI{a/h_1 = 0.}
+\KAnchor{a/h₁ = 0. This follows from (29).}
+\KVerdict{≈ 10c/th\KU{}14\KU{}r064 (結論; 同上)}
+\KRowEnd
+\KRow{ch14-065}{146}{2}{本文}{行内}{(29.3)}{式}
+\KFormI{a/h_1 = 0}
+\KAnchor{(29.3) If a/h₁ = 0 and}
+\KVerdict{≈ 10c/th\KU{}14\KU{}r067 (前提 h1; 共通前提 h を足した形)}
+\KRemark{言明}
+\KRowEnd
+\KRow{ch14-066}{146}{2}{本文}{行内}{(29.3)}{式}
+\KFormI{a/h_2 = 0,}
+\KAnchor{and a/h₂ = 0,}
+\KVerdict{≈ 10c/th\KU{}14\KU{}r067 (前提 h2; 同上)}
+\KRowEnd
+\KRow{ch14-067}{146}{2}{本文}{行内}{(29.3)}{式}
+\KFormI{a/(h_1 + h_2) = 0.}
+\KAnchor{a/(h₁ + h₂) = 0. This follows from (29.1).}
+\KVerdict{≈ 10c/th\KU{}14\KU{}r067 (結論; 同上)}
+\KRowEnd
+\KRow{ch14-068}{146}{3}{本文}{行内}{(30)}{式}
+\KRestate{ch10-026}
+\KFormI{a/h_1h_2 = a/h_1,}
+\KAnchor{(30) If a/h₁h₂ = a/h₁, then}
+\KVerdict{≈ 10k/th\KU{}14\KU{}r069 (前提 hirr; 連言の順序 h₂ ∧ h₁); 旧: 7b/th\KU{}14\KU{}30 (前提 hirrel; 連言の順序 h₂ ∧ k)}
+\KRemark{言明 前件}
+\KRowEnd
+\KRow{ch14-069}{146}{3}{本文}{行内}{(30)}{式}
+\KRestate{ch10-027}
+\KFormI{a/h_1\bar{h}_2 = a/h_1,}
+\KAnchor{then a/h₁\KTbar{h}₂ = a/h₁, if h₁\KTbar{h}₂ is not}
+\KVerdict{≈ 10k/th\KU{}14\KU{}r069 (結論; 連言の順序 \KTbar{h}₂ ∧ h₁; 但し書き h₁\KTbar{h}₂ の整合は前提 hcn); 旧: 7b/th\KU{}14\KU{}30 (結論; 連言の順序 ¬h₂ ∧ k)}
+\KRemark{後件}
+\KRowEnd
+\KRow{ch14-070}{146}{3}{本文}{表示}{(30)}{式}
+\KFormD{a/h_1 = ah_2/h_1 + a\bar{h}_2/h_1}
+\KAnchor{by (24.2),}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r070}
+\KRowEnd
+\KRow{ch14-071}{146}{3}{本文}{表示}{(30)}{式}
+\KFormD{= a/h_1h_2 \mathbin{.} h_2/h_1 + a/h_1\bar{h}_2 \mathbin{.} \bar{h}_2/h_1,}
+\KAnchor{= a/h₁h₂ . h₂/h₁}
+\KVerdict{≈ 10c/th\KU{}14\KU{}r071 (連言の順序: 前提 h₁h₂ を h₂ ∧ h₁; 連鎖の頭 a/h₁ との等式)}
+\KRowEnd
+\KRow{ch14-072}{146}{3}{本文}{表示}{(30)}{式}
+\KFormD{= a/h_1 \mathbin{.} h_2/h_1 + a/h_1\bar{h}_2 \mathbin{.} \bar{h}_2/h_1,}
+\KAnchor{= a/h₁ . h₂/h₁}
+\KVerdict{≈ 10c/th\KU{}14\KU{}r072 (同上; 前提 hirr)}
+\KRowEnd
+\KRow{ch14-073}{146}{3}{本文}{表示}{(30)}{式}
+\KFormD{\therefore  a/h_1 \mathbin{.} \bar{h}_2/h_1 = a/h_1\bar{h}_2 \mathbin{.} \bar{h}_2/h_1,}
+\KAnchor{∴ a/h₁ . \KTbar{h}₂/h₁}
+\KVerdict{≈ 10c/th\KU{}14\KU{}r073 (連言の順序 h₂ ∧ h₁、\KTbar{h}₂ ∧ h₁)}
+\KRowEnd
+\KRow{ch14-074}{146}{3}{本文}{行内}{(30)}{式}
+\KFormI{a/h_1 = a/h_1\bar{h}_2,}
+\KAnchor{whence a/h₁ = a/h₁\KTbar{h}₂, unless}
+\KVerdict{≈ 10c/th\KU{}14\KU{}r074 (同上; 前提 \KTbar{h}₂/h₁ ≠ 0)}
+\KRowEnd
+\KRow{ch14-075}{146}{3}{本文}{行内}{(30)}{式}
+\KFormI{\bar{h}_2/h_1 = 0,}
+\KAnchor{unless \KTbar{h}₂/h₁ = 0, i.e. if h₁\KTbar{h}₂}
+\KVerdict{≈ 10c/th\KU{}14\KU{}r075 (\KTbar{h}₂/h₁ = 0 ならば h₁\KTbar{h}₂ は矛盾; 連言の順序 \KTbar{h}₂ ∧ h₁)}
+\KRowEnd
+\KRow{ch14-076}{147}{3}{本文}{行内}{(31)}{式}
+\KRestate{ch10-028}
+\KFormI{a_2/a_1h = a_2/h}
+\KAnchor{(31) If a₂/a₁h = a₂/h and a₂h is not}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r077 (前提 hirr); 旧: 6b/th\KU{}14\KU{}31 (前提 hirrel)}
+\KRemark{言明 前件}
+\KRowEnd
+\KRow{ch14-077}{147}{3}{本文}{行内}{(31)}{式}
+\KRestate{ch10-029}
+\KFormI{a_1/a_2h = a_1/h.}
+\KAnchor{not inconsistent, a₁/a₂h = a₁/h.}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r077 (結論; 但し書き a₂h の整合は前提 hc2); 旧: 6b/th\KU{}14\KU{}31 (結論)}
+\KRemark{後件}
+\KRowEnd
+\KRow{ch14-078}{147}{3}{本文}{行内}{(31)}{式}
+\KFormI{a_2/a_1h \mathbin{.} a_1/h = a_1/a_2h \mathbin{.} a_2/h}
+\KAnchor{This follows by (iv. c), since … by X.}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r078}
+\KRowEnd
+\KRow{ch14-079}{147}{3}{本文}{行内}{(31)}{記法}
+\KRestate{ch10-032}
+\KFormI{a_1/h\KT{ and }a_2/h\KT{ are independent}}
+\KAnchor{and a₁/h and a₂/h are independent (see XIII.).}
+\KVerdict{P2/Independent}
+\KRowEnd
+\KRow{ch14-080}{147}{4}{本文}{行内}{(32)}{式}
+\KFormI{a/hh_1 > a/h,}
+\KAnchor{(32) If a/hh₁ > a/h,}
+\KVerdict{≈ 10k/th\KU{}14\KU{}r081 (前提 hfav; 連言の順序 h₁ ∧ h); 旧: 6b/th\KU{}14\KU{}32 (前提 hfav; 連言の順序 h₁ ∧ h)}
+\KRemark{言明 前件}
+\KRowEnd
+\KRow{ch14-081}{147}{4}{本文}{行内}{(32)}{式}
+\KFormI{h_1/ah > h_1/h.}
+\KAnchor{a/hh₁ > a/h, h₁/ah > h₁/h.}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r081 (結論); 旧: 6b/th\KU{}14\KU{}32 (結論; < の左右反転は > の Lean 記法)}
+\KRemark{後件}
+\KRowEnd
+\KRow{ch14-082}{147}{4}{本文}{行内}{(32)}{式}
+\KFormI{a/hh_1 = a/h = 0.}
+\KAnchor{ah is consistent since, otherwise,}
+\KVerdict{≈ 10c/th\KU{}14\KU{}r082 (連言の順序: hh₁ を h₁ ∧ h; ah の矛盾を ¬ Cons (a ∧ h))}
+\KRemark{連鎖}
+\KRowEnd
+\KRow{ch14-083}{147}{4}{本文}{表示}{(32)}{式}
+\KFormD{a/h \mathbin{.} h_1/ah = a/hh_1 \mathbin{.} h_1/h}
+\KAnchor{Therefore … by X.,}
+\KVerdict{≈ 10c/th\KU{}14\KU{}r083 (連言の順序 h₁ ∧ h)}
+\KRowEnd
+\KRow{ch14-084}{147}{4}{本文}{表示}{(32)}{式}
+\KFormD{> a/h \mathbin{.} h_1/h}
+\KAnchor{by hypothesis ;}
+\KVerdict{≈ 10c/th\KU{}14\KU{}r084 (同上; 連鎖の頭 a/h . h₁/ah との不等式)}
+\KRemark{連鎖の 2 行目}
+\KRowEnd
+\KRow{ch14-085}{147}{4}{本文}{表示}{(32)}{式}
+\KRestate{ch14-081}
+\KFormD{h_1/ah > h_1/h.}
+\KAnchor{so that}
+\KVerdict{≈ 10c/th\KU{}14\KU{}r085 (連言の順序 h₁ ∧ h)}
+\KRowEnd
+\KRow{ch14-086}{147}{4}{本文}{行内}{—}{式}
+\KFormI{a/ph \div  a/h > b/qh \div  b/h}
+\KPrint{printed as a built-up fraction; $\div$ is the ledger's one-line notation}
+\KAnchor{than q is to b/h, if … i.e. if, in the}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r086 (比の不等式と影響係数 \{aʰp\} > \{bʰq\} との同値)}
+\KRemark{「more favourable」の定義。分数で印刷 (÷ は転記の便宜)。§8 の影響係数の予告}
+\KRowEnd
+\KRow{ch14-087}{147}{4}{本文}{参考}{(33)}{参考}
+\KUnconv{ref}{(語による言明: x favourable to a/h, h₁ not less favourable to a/hx than x to a/hh₁ ⇒ h₁ favourable to a/h)}
+\KAnchor{(33) If x is favourable to a/h, and h₁ is not less}
+\KVerdict{7b/th\KU{}14\KU{}33}
+\KRemark{言明は語のみ (関係記号なし) なので記法。COLLATION の撤回: 1921 は「not less」。参考行 (補則 3): 語の言明で数式なし; 式にも記法にも数えない}
+\KRowEnd
+\KRow{ch14-088}{147}{4}{本文}{行内}{(33)}{式}
+\KFormI{a/hh_1 = a/h \mathbin{.} (a/hx \div  a/h) \mathbin{.} (a/hh_1x \div  a/hx) \mathbin{.} (a/hh_1 \div  a/hh_1x)}
+\KPrint{product of 3 built-up fractions in print}
+\KAnchor{For … ; and by hypothesis the}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r088 (分母が 0 でない前提)}
+\KRemark{分数 3 つの積 (行内)}
+\KRowEnd
+\KRow{ch14-089}{147}{4}{本文}{参考}{(33.1)}{参考}
+\KUnconv{ref}{(語による言明: a fortiori …)}
+\KAnchor{(33.1) A fortiori, if x is favourable to a/h and not}
+\KVerdict{7b/th\KU{}14\KU{}33\KU{}1 (台帳 100 項目外)}
+\KRemark{語のみ。参考行 (補則 3): 語の言明で数式なし}
+\KRowEnd
+\KRow{ch14-090}{147}{4}{本文}{参考}{(34)}{参考}
+\KUnconv{ref}{(語による言明: x favourable to a/h, h₁ not less favourable to x/ha than x to h₁/ha ⇒ h₁ favourable to a/h)}
+\KAnchor{(34) If x is favourable to a/h, and h₁ is not less}
+\KVerdict{7d/th\KU{}14\KU{}34 (修復形), th\KU{}34\KU{}printed\KU{}rhs\KU{}trivial (印刷形の反駁; F)}
+\KRemark{語のみ。参考行 (補則 3): 語の言明で数式なし}
+\KRowEnd
+\KRow{ch14-091}{148}{4}{本文}{表示}{(34)}{式}
+\KFormD{(a/hh_1x \div  a/hx) \mathbin{.} (a/hh_1 \div  a/hh_1x) = (x/hh_1a \div  x/ha) \mathbin{.} (h_1/ha \div  h_1/hax).}
+\KAnchor{application of the Multiplication Theorem}
+\KVerdict{✎ 10c/th\KU{}14\KU{}r091\KU{}cor (修正形: 右辺を (h₁/ah ÷ h₁/h) . (x/h ÷ x/ah) に); 印刷形の右辺は恒等的に 1 (10c/th\KU{}14\KU{}r091\KU{}rhs\KU{}one)、印刷形は a/hh₁ = a/hx と同値 (10c/th\KU{}14\KU{}r091\KU{}printed\KU{}iff); 反例 10c/Ch14Models.printed\KU{}34\KU{}false}
+\KRemark{folio 147 末尾「since by an application of the Multiplication Theorem」の続き}
+\KColl{14}{(34)}{147}{7d★}{F}{printed bridge refuted (7d countermodel); repaired form verified}
+\KRowEnd
+\KRow{ch14-092}{148}{4}{本文}{参考}{(35)}{参考}
+\KUnconv{ref}{(語による言明: x favourable to a/h but not more favourable than h₁x, and not less favourable than to a/hh₁ ⇒ h₁ favourable)}
+\KAnchor{(35) If x is favourable to a/h, but not more favourable}
+\KVerdict{7b/th\KU{}14\KU{}35 (狭義の修復形); 7i Erratum35 (印刷の非狭義は反駁; F)}
+\KRemark{語のみ。参考行 (補則 3): 語の言明で数式なし}
+\KRowEnd
+\KRow{ch14-093}{148}{4}{本文}{表示}{(35)}{式}
+\KFormD{a/hh_1 = a/h \mathbin{.} \{(a/h \div  a/hx) \mathbin{.} (a/hh_1x \div  a/h)\} \mathbin{.} \{(a/hx \div  a/h) \mathbin{.} (a/hh_1 \div  a/hh_1x)\}.}
+\KAnchor{For}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r093 (分母が 0 でない前提)}
+\KRemark{波括弧 2 組}
+\KRowEnd
+\KRow{ch14-094}{148}{5}{本文}{行内}{(36)}{記法}
+\KRestate{ch10-033}
+\KFormI{a_1/h\KT{ and }a_2/h\KT{ are independent}}
+\KAnchor{(36) If a₁/h and a₂/h are independent,}
+\KVerdict{P2/Independent}
+\KRemark{言明の前件 (語)}
+\KRowEnd
+\KRow{ch14-095}{148}{5}{本文}{行内}{(36)}{式}
+\KRestate{ch10-034}
+\KFormI{a_1a_2/h = a_1/h \mathbin{.} a_2/h.}
+\KAnchor{are independent, a₁a₂/h = a₁/h . a₂/h.}
+\KVerdict{✓ 3a,3b,3c/th\KU{}14\KU{}36; 6c/th\KU{}14\KU{}36\KU{}i}
+\KRemark{言明 後件}
+\KRowEnd
+\KRow{ch14-096}{148}{5}{本文}{表示}{(36)}{式}
+\KFormD{a_1a_2/h = a_1/a_2h \mathbin{.} a_2/h = a_2/a_1h \mathbin{.} a_1/h}
+\KAnchor{For … by X.,}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r096}
+\KRemark{連鎖}
+\KRowEnd
+\KRow{ch14-097}{148}{5}{本文}{表示}{(36)}{式}
+\KRestate{ch12-070}
+\KFormD{a_1/a_2h = a_1/h\KT{ and }a_2/a_1h = a_2/h}
+\KAnchor{and since a₁/h and a₂/h are independent, … by XIII.}
+\KVerdict{✓ 10k/Independent (ch12-070・071 と同じ関係の再掲; Def. XIII の両式); 定理 10k/th\KU{}14\KU{}r097 の前提 hind; 旧: 3a/Independent (ch12-070・071 と同じ関係の再掲); 定理 3a/th\KU{}14\KU{}36 の前提 hindep}
+\KRemark{関係 2。仮定の再掲 ((36) の仮定「independent」を Def. XIII で書いたもの)}
+\KRowEnd
+\KRow{ch14-098}{148}{5}{本文}{表示}{(36)}{式}
+\KRestate{ch14-095}
+\KFormD{a_1a_2/h = a_1/h \mathbin{.} a_2/h.}
+\KAnchor{Therefore}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r098}
+\KRowEnd
+\KRow{ch14-099}{148}{5}{本文}{行内}{(37)}{式}
+\KFormI{p_1/h = p_2/p_1h = p_3/p_1p_2h = \ldots ,}
+\KAnchor{(37) If p₁/h = p₂/p₁h = p₃/p₁p₂h = …,}
+\KVerdict{≈ 10k/th\KU{}14\KU{}r100 (前提 hch: 連鎖の各段 p₂/p₁h, p₃/p₁p₂h … が p₁/h に等しい形 ChainEq; 前提の連言は Def. X の積む順 pₖ ∧ (… ∧ h)); 旧: 7i/th\KU{}14\KU{}37\KU{}src (前提 ChainEq: 連鎖の各段が共通値 v に等しい形); 6b/th\KU{}14\KU{}37 は前提が強い}
+\KRemark{言明 前件 (連鎖)}
+\KRowEnd
+\KRow{ch14-100}{148}{5}{本文}{表示}{(37)}{式}
+\KFormD{p_1p_2p_3 \ldots  p_n/h = \{p_1/h\}^n.}
+\KAnchor{p₁p₂p₃ … pₙ/h =}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r100 (結論 \{p₁/h\}ⁿ; n はリストの長さ); 旧: 7i/th\KU{}14\KU{}37\KU{}src (結論 v \textasciicircum{} n; v を p₁/h で)}
+\KRemark{後件。第 5 回 (B64): 結論を \{p₁/h\}ⁿ のまま (共通値 v の代入なし) 述べたので ≈ → ✓; 前件 ch14-099 は連鎖の形 ChainEq で ≈ のまま}
+\KRowEnd
+\KRow{ch14-101}{148}{5}{本文}{行内}{(37)}{式}
+\KFormI{p_1p_2p_3 \ldots  /h = p_1/h \mathbin{.} p_2/p_1h \mathbin{.} p_3/p_1p_2h \ldots }
+\KAnchor{For … by repeated applications of X.}
+\KVerdict{≈ 10c/th\KU{}14\KU{}r101 (連鎖の積 chainProd; 前提の連言は p₂ ∧ (p₁ ∧ h) の順)}
+\KRemark{行内}
+\KRowEnd
+\KRow{ch14-102}{148}{6}{本文}{表示}{(38)}{式}
+\KRestate{ch10-035}
+\KFormD{a_1/bh \div  a_2/bh = (b/a_1h \div  b/a_2h) \mathbin{.} (a_1/h \div  a_2/h),}
+\KPrint{built-up fraction in print}
+\KAnchor{(38) … provided bh, a₁h, and a₂h are each consistent.}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r102 (分数の形; 但し書き bh, a₁h, a₂h の整合は前提 hcb・hc1・hc2); 旧: 3d/th\KU{}14\KU{}47\KU{}odds (比の並べ替え); 3c,3d,5,6a,7b/th\KU{}14\KU{}38\KU{}full は 1 仮説の Bayes 形}
+\KRemark{言明 (分数)。第 5 回 (B64): 分数の形のまま、印刷の但し書き 3 つを前提にして述べたので ≈ → ✓}
+\KRowEnd
+\KRow{ch14-103}{148}{6}{本文}{表示}{(38)}{式}
+\KFormD{a_1/bh \mathbin{.} b/h = b/a_1h \mathbin{.} a_1/h,}
+\KAnchor{For}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r103}
+\KRowEnd
+\KRow{ch14-104}{148}{6}{本文}{表示}{(38)}{式}
+\KFormD{a_2/bh \mathbin{.} b/h = b/a_2h \mathbin{.} a_2/h}
+\KAnchor{and … by X.,}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r104}
+\KRowEnd
+\KRow{ch14-105}{148}{6}{本文}{行内}{(38)}{式}
+\KFormI{b/h \neq  0,}
+\KAnchor{whence the result follows, since b/h ≠ 0, unless}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r105 (bh の整合を Cons (b ∧ h))}
+\KRowEnd
+\KRow{ch14-106}{148}{6}{本文}{行内}{(38.1)}{式}
+\KRestate{ch10-036}
+\KFormI{a_1/h = p_1,}
+\KAnchor{(38.1) If a₁/h = p₁,}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r112 (前提 hp₁); 旧: 7i/th\KU{}14\KU{}38\KU{}1\KU{}src (前提 hp₁)}
+\KRemark{言明 (記号の約束)}
+\KRowEnd
+\KRow{ch14-107}{148}{6}{本文}{行内}{(38.1)}{式}
+\KRestate{ch10-037}
+\KFormI{a_2/h = p_2,}
+\KAnchor{a₂/h = p₂,}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r112 (前提 hp₂); 旧: 7i/th\KU{}14\KU{}38\KU{}1\KU{}src (前提 hp₂)}
+\KRowEnd
+\KRow{ch14-108}{148}{6}{本文}{行内}{(38.1)}{式}
+\KRestate{ch10-038}
+\KFormI{b/a_1h = q_1,}
+\KAnchor{b/a₁h = q₁,}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r112 (前提 hq₁); 旧: 7i/th\KU{}14\KU{}38\KU{}1\KU{}src (前提 hq₁)}
+\KRowEnd
+\KRow{ch14-109}{148}{6}{本文}{行内}{(38.1)}{式}
+\KRestate{ch10-039}
+\KFormI{b/a_2h = q_2,}
+\KAnchor{b/a₂h = q₂, and}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r112 (前提 hq₂); 旧: 7i/th\KU{}14\KU{}38\KU{}1\KU{}src (前提 hq₂)}
+\KRowEnd
+\KRow{ch14-110}{148}{6}{本文}{行内}{(38.1)}{式}
+\KRestate{ch10-040}
+\KFormI{a_1/bh + a_2/bh = 1,}
+\KAnchor{and a₁/bh + a₂/bh = 1, then it easily follows that}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r112 (前提 hsum); 旧: 7i/th\KU{}14\KU{}38\KU{}1\KU{}src (前提 hsum)}
+\KRowEnd
+\KRow{ch14-111}{148}{6}{本文}{表示}{(38.1)}{式}
+\KRestate{ch10-041}
+\KFormD{a_1/bh = p_1q_1 / (p_1q_1 + p_2q_2),}
+\KPrint{built-up fraction in print}
+\KAnchor{then it easily follows that}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r112 (結論 第 1 成分; bh の整合 Cons (b ∧ h) は (38) の但し書き); 旧: 7i/th\KU{}14\KU{}38\KU{}1\KU{}src (結論 第 1 成分)}
+\KRemark{分数}
+\KRowEnd
+\KRow{ch14-112}{149}{6}{本文}{表示}{(38.1)}{式}
+\KFormD{a_2/bh = p_2q_2 / (p_1q_1 + p_2q_2).}
+\KPrint{built-up fraction in print}
+\KAnchor{and}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r112 (結論 第 2 成分); 旧: 7i/th\KU{}14\KU{}38\KU{}1\KU{}src (結論 第 2 成分)}
+\KRemark{分数}
+\KRowEnd
+\KRow{ch14-113}{149}{6}{本文}{行内}{(38.2)}{式}
+\KRestate{ch10-042}
+\KFormI{a_1/h = a_2/h}
+\KAnchor{(38.2) If a₁/h = a₂/h the above reduces to}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r114 (前提 heq)}
+\KRemark{言明 前件}
+\KRowEnd
+\KRow{ch14-114}{149}{6}{本文}{表示}{(38.2)}{式}
+\KRestate{ch10-043}
+\KFormD{a_1/bh = q_1 / (q_1 + q_2),}
+\KPrint{built-up fraction in print}
+\KAnchor{the above reduces to}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r114 (結論 第 1 成分; (38.1) の前提 hq₁・hq₂・hsum)}
+\KRemark{分数}
+\KRowEnd
+\KRow{ch14-115}{149}{6}{本文}{表示}{(38.2)}{式}
+\KFormD{a_2/bh = q_2 / (q_1 + q_2),}
+\KPrint{built-up fraction in print}
+\KAnchor{and}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r114 (結論 第 2 成分)}
+\KRemark{分数}
+\KRowEnd
+\KRow{ch14-116}{149}{6}{本文}{行内}{(38.2)}{式}
+\KFormI{a_1/h \neq  0,}
+\KAnchor{since a₁/h ≠ 0, unless a₁h is inconsistent.}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r116}
+\KRowEnd
+\KRow{ch14-117}{149}{6}{本文}{行内}{—}{記法}
+\KFormI{p_1q_1 / (p_1q_1 + p_2q_2) ; p_2q_2 / (p_1q_1 + p_2q_2)}
+\KAnchor{Then … are the probabilities of the existence}
+\KVerdict{未}
+\KRemark{語による翻訳 (関係記号なし)}
+\KRowEnd
+\KRow{ch14-118}{149}{7}{本文}{行内}{—}{記法}
+\KFormI{a/h_1 ; a/h_2 ; a_1a_2/h}
+\KAnchor{given a/h₁ and a/h₂ we considered the relation of a₁a₂/h}
+\KVerdict{未}
+\KRemark{§7 の導入}
+\KRowEnd
+\KRow{ch14-119}{150}{7}{本文}{行内}{—}{記法}
+\KFormI{a/h_1 ; a/h_2 ; a/h_1h_2}
+\KAnchor{given a/h₁ and a/h₂ we shall consider the relation of a/h₁h₂}
+\KVerdict{未}
+\KRowEnd
+\KRow{ch14-120}{150}{7}{本文}{表示}{(39)}{式}
+\KFormD{a/h_1h_2h = ah_1h_2/h \div  h_1h_2/h = ah_1h_2/h \div  (ah_1h_2/h + \bar{a}h_1h_2/h)}
+\KPrint{2 built-up fractions in print}
+\KAnchor{(39) … by X. and (24.2)}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r120 (連鎖を 2 つの等式の連言で)}
+\KRemark{連鎖 (分数 2 つ)}
+\KRowEnd
+\KRow{ch14-121}{150}{7}{本文}{表示}{(39)}{式}
+\KFormD{= u / (u + v),}
+\KAnchor{= u/(u+v), where u is the à priori}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r121 (u, v は前提 hu・hv の変数; 連鎖の頭 a/h₁h₂h との等式); 旧: 7b/th\KU{}14\KU{}39 (u, v の代入: 連鎖の頭 = u/(u + v))}
+\KRemark{連鎖の 2 行目。第 5 回 (B64): u, v を前提 hu・hv の変数のまま (代入せず) 述べたので ≈ → ✓ (ch14-122 の q と同じ扱い)}
+\KRowEnd
+\KRow{ch14-122}{150}{7}{本文}{表示}{(40)}{式}
+\KFormD{a/h_1h_2 = ah_1/h_2 \div  (ah_1/h_2 + \bar{a}h_1/h_2) = h_1/ah_2 \mathbin{.} q \div  (h_1/ah_2 \mathbin{.} q + h_1/\bar{a}h_2 \mathbin{.} (1 - q)),}
+\KPrint{2 built-up fractions in print}
+\KAnchor{(40)}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r122 (連鎖を 2 つの等式の連言で; q は前提 hq)}
+\KRemark{第 1 行 (分数 2 つの連鎖)}
+\KRowEnd
+\KRow{ch14-123}{150}{7}{本文}{表示}{(40)}{式}
+\KFormD{= h_2/ah_1 \mathbin{.} p \div  (h_2/ah_1 \mathbin{.} p + h_2/\bar{a}h_1 \mathbin{.} (1 - p)),}
+\KAnchor{= h₂/ah₁ . p}
+\KVerdict{≈ 10k/th\KU{}14\KU{}r123 (連言の順序: 前提 h₁h₂ を h₂ ∧ h₁; p は前提 hp の変数; 連鎖の頭 a/h₁h₂ との等式; 10c/th\KU{}14\KU{}r124 と同内容); 旧: 7b/th\KU{}14\KU{}40 (束縛変数 h₁, h₂ を入れ替えた形; 連言の順序 h₂ ∧ h₁、p を a/h₁ で)}
+\KRemark{第 2 行}
+\KRowEnd
+\KRow{ch14-124}{150}{7}{本文}{行内}{(40)}{式}
+\KFormI{p = a/h_1}
+\KAnchor{where p = a/h₁ and q = a/h₂.}
+\KVerdict{定 10c/th\KU{}14\KU{}r124 (前提 hp)}
+\KRemark{定義のみ（名付け） (10c/th\KU{}14\KU{}r124 は前提 hp に写す)}
+\KRowEnd
+\KRow{ch14-125}{150}{7}{本文}{行内}{(40)}{式}
+\KFormI{q = a/h_2.}
+\KAnchor{and q = a/h₂.}
+\KVerdict{定 10c/th\KU{}14\KU{}r122 (前提 hq)}
+\KRemark{定義のみ（名付け） (10c/th\KU{}14\KU{}r122 は前提 hq に写す)}
+\KRowEnd
+\KRow{ch14-126}{150}{7}{本文}{行内}{(40.1)}{式}
+\KFormI{p = \tfrac{1}{2},}
+\KAnchor{(40.1) If p = ½,}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r127 (前提 hp; p は前提 hpdef の変数); 旧: 7g/th\KU{}14\KU{}40\KU{}1\KU{}src (前提 hp; p を a/h₁ で)}
+\KRemark{言明 前件。第 5 回 (B64): p を前提 hpdef (ch14-124 の名付け) の変数のまま述べたので ≈ → ✓}
+\KRowEnd
+\KRow{ch14-127}{150}{7}{本文}{表示}{(40.1)}{式}
+\KFormD{a/h_1h_2 = h_2/ah_1 \div  (h_2/ah_1 + h_2/\bar{a}h_1),}
+\KPrint{built-up fraction in print}
+\KAnchor{a/h₁h₂ =}
+\KVerdict{≈ 10k/th\KU{}14\KU{}r127 (結論、分数の形; 連言の順序: 前提 h₁h₂ を h₂ ∧ h₁); 旧: 7g/th\KU{}14\KU{}40\KU{}1\KU{}src (分母払い形; 連言の順序 h₂ ∧ h₁)}
+\KRemark{後件 (分数)。第 5 回 (B64): 分数の形のまま; 残る違いは前提 h₁h₂ の連言の順序だけ}
+\KRowEnd
+\KRow{ch14-128}{150}{7}{本文}{表示}{(40.1)}{記法}
+\KFormD{h_2/ah_1 \div  h_2/\bar{a}h_1.}
+\KPrint{built-up fraction in print}
+\KAnchor{and increases with}
+\KVerdict{未 (比の単調性は定理文に無い)}
+\KRemark{関係記号なし (分数のみ) → 記法 (裁定事項)}
+\KRowEnd
+\KRow{ch14-129}{150}{8}{本文}{表示}{XV.}{式}
+\KFormD{a/bh = \{a^hb\}a/h}
+\KAnchor{XV. … Def.}
+\KVerdict{≈ 10k/coef2・th\KU{}14\KU{}r129 (def は \{aʰb\} = ab/h ÷ (a/h . b/h) の別形; th\KU{}14\KU{}r129 は印刷の a/bh = \{aʰb\}a/h を bh が整合なとき定理に) — 補則 8 の既知の裁定; 旧: 3b/Infl・7i/coef2 (def は \{aʰb\} = ab/h ÷ (a/h . b/h) の別形; 定理 3b/th\KU{}14\KU{}41\KU{}b で使う) — 補則 8 の既知の裁定}
+\KRemark{影響係数の定義}
+\KRowEnd
+\KRow{ch14-130}{150}{8}{本文}{行内}{—}{記法}
+\KFormI{\{a^hb\}}
+\KAnchor{We may call \{aʰb\} the coefficient of influence}
+\KVerdict{3b/Infl; 7i/coef2}
+\KRowEnd
+\KRow{ch14-131}{150}{8}{本文}{表示}{XVI.}{式}
+\KFormD{\{a^hb\} \cdot  \{ab^hc\} = \{a^hb^hc\}}
+\KAnchor{XVI. … Def.}
+\KVerdict{≈ 10c/th\KU{}14\KU{}r131 (定義でなく、比で定義した \{aʰb\}・\{abʰc\}・\{aʰbʰc\} の積の等式を定理として)}
+\KRowEnd
+\KRow{ch14-132}{150}{8}{本文}{表示}{XVI.}{式}
+\KFormD{\{a^hb\} \cdot  \{ab^hcd^he\} = \{a^hb^hcd^he\}.}
+\KAnchor{and similarly}
+\KVerdict{≈ 10k/th\KU{}14\KU{}r132 (積の順序は印刷どおり; 定義でなく、比で定義した \{aʰb\}・\{abʰcdʰe\}・\{aʰbʰcdʰe\} の積の等式を定理として: 裁定事項 (e)); 旧: 7i/th\KU{}14\KU{}43\KU{}src (積の順序が逆: \{abʰcdʰe\} . \{aʰb\})}
+\KRowEnd
+\KRow{ch14-133}{150}{8}{本文}{表示}{(41)}{式}
+\KFormD{ab/h = \{a^hb\} \mathbin{.} a/h \mathbin{.} b/h,}
+\KAnchor{(41)}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r133 (coef2 が \{aʰb\}; a/h . b/h = 0 の場合も含む); 旧: 3b/th\KU{}14\KU{}41\KU{}b (Infl が \{aʰb\})}
+\KRemark{言明}
+\KRowEnd
+\KRow{ch14-134}{150}{8}{本文}{表示}{(41)}{式}
+\KFormD{ab/h = a/bh \mathbin{.} b/h.}
+\KAnchor{since}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r134}
+\KRowEnd
+\KRow{ch14-135}{150}{8}{脚注1}{参考}{—}{参考}
+\KUnconv{ref}{(41) to (49)}
+\KAnchor{The substance of propositions (41) to (49) below}
+\KVerdict{未}
+\KRemark{数式ではない (番号の範囲)。式にも記法にも数えない — 参考行 (集計外)}
+\KRowEnd
+\KRow{ch14-136}{151}{8}{本文}{行内}{—}{記法}
+\KRestate{ch14-130}
+\KFormI{\{a^hb\}}
+\KAnchor{Thus we may also call \{aʰb\} the coefficient of dependence}
+\KVerdict{3b/Infl; 7i/coef2}
+\KRowEnd
+\KRow{ch14-137}{151}{8}{本文}{表示}{(41·1)}{式}
+\KFormD{abc/h = \{a^hb^hc\} \mathbin{.} a/h \mathbin{.} b/h \mathbin{.} c/h.}
+\KPrint{number printed with a raised dot: 41$\cdot$1}
+\KAnchor{(41·1)}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r137 (coef3 が \{aʰbʰc\}; abc は (ab)c); 旧: 3c/th\KU{}14\KU{}41\KU{}c (Infl3 が \{aʰbʰc\})}
+\KRemark{番号の区切りが中黒「41·1」(他は「.」)。言明}
+\KRowEnd
+\KRow{ch14-138}{151}{8}{本文}{表示}{(41.1)}{式}
+\KFormD{abc/h = \{ab^hc\}ab/h \mathbin{.} c/h}
+\KAnchor{For … by (41),}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r138 (abc を (ab)c)}
+\KRowEnd
+\KRow{ch14-139}{151}{8}{本文}{表示}{(41.1)}{式}
+\KFormD{= \{ab^hc\} \mathbin{.} \{a^hb\} \mathbin{.} a/h \mathbin{.} b/h \mathbin{.} c/h}
+\KAnchor{by (41).}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r139 (連鎖の頭 abc/h との等式)}
+\KRemark{連鎖の 2 行目}
+\KRowEnd
+\KRow{ch14-140}{151}{8}{本文}{表示}{(41.2)}{式}
+\KFormD{abcd \ldots  /h = \{a^hb^hc^hd^h \ldots \} \mathbin{.} a/h \mathbin{.} b/h \mathbin{.} c/h \mathbin{.} d/h \ldots }
+\KAnchor{(41.2) And in general}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r140 (coefL・prodL は \{…\} と積の記法; abcd … は conjL); 旧: 6b/th\KU{}14\KU{}41\KU{}2 (InflN・prodPr は \{…\} と積の記法)}
+\KRemark{言明}
+\KRowEnd
+\KRow{ch14-141}{151}{8}{本文}{表示}{(42)}{式}
+\KFormD{\{a^hb\} = \{b^ha\},}
+\KAnchor{(42)}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r141; 旧: 3b/th\KU{}14\KU{}42}
+\KRemark{言明}
+\KRowEnd
+\KRow{ch14-142}{151}{8}{本文}{表示}{(42)}{式}
+\KFormD{a/bh \mathbin{.} b/h = b/ah \mathbin{.} a/h.}
+\KAnchor{since}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r142}
+\KRowEnd
+\KRow{ch14-143}{151}{8}{本文}{表示}{(42.1)}{式}
+\KFormD{\{a^hb^hc\} = \{a^hc^hb\},}
+\KAnchor{(42.1)}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r143; 旧: 3c/th\KU{}14\KU{}42\KU{}c}
+\KRemark{言明。COLLATION 注記: Gutenberg の波括弧崩れ}
+\KRowEnd
+\KRow{ch14-144}{151}{8}{本文}{表示}{(42.1)}{式}
+\KFormD{a/h \mathbin{.} b/h \mathbin{.} c/h = a/h \mathbin{.} c/h \mathbin{.} b/h.}
+\KAnchor{since}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r144}
+\KRowEnd
+\KRow{ch14-145}{151}{8}{本文}{表示}{(42.2)}{式}
+\KFormD{\{a^hbc^h def^hg\} = \{bc^ha^hg^h def\}}
+\KAnchor{e.g.}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r145 (区切りで分けた項 a, bc, def, g をリストにした係数 coefL); 旧: 7e/th\KU{}14\KU{}42\KU{}2 (図式の代入: 一般の置換 l.Perm l′ の例)}
+\KRemark{言明の例 1。第 5 回 (B64): 区切りで分けた項をリストにした係数 10k/coefL で印刷の等式そのものを述べたので ≈ → ✓}
+\KRowEnd
+\KRow{ch14-146}{151}{8}{本文}{表示}{(42.2)}{式}
+\KFormD{\{a^hbc^h def^hg\} = \{a^hcb^h fed ^hg\}.}
+\KAnchor{e.g.}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r146 (同上); 旧: 7e/th\KU{}14\KU{}42\KU{}2 (図式の代入: 一般の置換 l.Perm l′ の例)}
+\KRemark{例 2。第 5 回 (B64): 区切りで分けた項をリストにした係数 10k/coefL で印刷の等式そのものを述べたので ≈ → ✓}
+\KRowEnd
+\KRow{ch14-147}{151}{8}{本文}{表示}{(43)}{式}
+\KFormD{\{ab^hcd^he\} \mathbin{.} \{a^hb\} = \{a^hb^hcd^he\},}
+\KAnchor{Thus}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r147 (coef3・coef2・coef4 が \{…\}); 旧: 7i/th\KU{}14\KU{}43\KU{}src (coef3・coef2・coef4 が \{…\}; 3c/th\KU{}14\KU{}43 は別形)}
+\KRemark{言明の例 1}
+\KRowEnd
+\KRow{ch14-148}{151}{8}{本文}{表示}{(43)}{式}
+\KFormD{abcde/h = \{ab^hcd^he\} \mathbin{.} ab/h \mathbin{.} cd/h \mathbin{.} e/h}
+\KAnchor{for}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r148 (abcde を塊の連言 ((ab)(cd))e)}
+\KRowEnd
+\KRow{ch14-149}{151}{8}{本文}{表示}{(43)}{式}
+\KFormD{= \{ab^hcd^he\} \mathbin{.} \{a^hb\} \mathbin{.} a/h \mathbin{.} b/h \mathbin{.} cd/h \mathbin{.} e/h,}
+\KAnchor{= \{abʰcdʰe\} . \{aʰb\}}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r149 (同上; 連鎖の頭との等式)}
+\KRemark{連鎖の 2 行目}
+\KRowEnd
+\KRow{ch14-150}{151}{8}{本文}{表示}{(43)}{式}
+\KFormD{abcde/h = \{a^hb^hcd^he\} \mathbin{.} a/h \mathbin{.} b/h \mathbin{.} cd/h \mathbin{.} e/h.}
+\KAnchor{and also}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r150 (同上)}
+\KRowEnd
+\KRow{ch14-151}{151}{8}{本文}{表示}{(43)}{式}
+\KFormD{\{abc^hd^hef\} \mathbin{.} \{ab^hc\} \mathbin{.} \{a^hb\} = \{a^hb^hc^hd^hef\}.}
+\KAnchor{Similarly (for example)}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r151 (右辺 \{aʰbʰcʰdʰef\} は 5 項の係数 coef5; abc は (ab)c); 旧: 7i/th\KU{}14\KU{}43\KU{}src\KU{}2 (右辺 \{aʰbʰcʰdʰef\} を定義の比で展開)}
+\KRemark{例 2。第 5 回 (B64): 右辺を 5 項の係数 10k/coef5 で、印刷の等式のまま述べたので ≈ → ✓}
+\KRowEnd
+\KRow{ch14-152}{151}{8}{本文}{表示}{(44)}{式}
+\KFormD{\{a^hb\} \mathbin{.} \{ab\} = \{a^hb\}.}
+\KAnchor{(44)}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r152 (\{ab\} を coef1 = ab/h ÷ ab/h)}
+\KRemark{言明}
+\KRowEnd
+\KRow{ch14-153}{151}{8}{本文}{表示}{(44)}{式}
+\KFormD{ab/h = \{ab\}ab/h.}
+\KAnchor{For}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r153}
+\KRowEnd
+\KRow{ch14-154}{151}{8}{本文}{行内}{(44)}{式}
+\KFormI{\{ab\} = 1.}
+\KAnchor{we may put \{ab\} = 1.}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r154 (前提 ab/h ≠ 0)}
+\KRemark{記法上の規約}
+\KRowEnd
+\KRow{ch14-155}{151}{8}{本文}{行内}{(44.1)}{式}
+\KFormI{\{a^hb\} = 1,}
+\KAnchor{(44.1) If \{aʰb\} = 1, it follows that a/h and b/h are}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r155 (前提 hinfl; 結論は Def. XIII の両式 Independent); 旧: 3b/th\KU{}14\KU{}44\KU{}1 (前提 hinfl)}
+\KRemark{言明 前件}
+\KRowEnd
+\KRow{ch14-156}{151}{8}{本文}{行内}{(44.1)}{記法}
+\KFormI{a/h\KT{ and }b/h\KT{ are independent arguments };\KT{ and conversely}}
+\KAnchor{it follows that a/h and b/h are independent}
+\KVerdict{未 (3b/th\KU{}14\KU{}44\KU{}1 の結論は積の形で、independent の語形は無い)}
+\KRemark{後件 (語)}
+\KRowEnd
+\KRow{ch14-157}{151}{8}{本文}{行内}{(45)}{式}
+\KFormI{\{aa^hb\} = \{a^hb\}.}
+\KAnchor{(45) Rule of Repetition}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r157; 旧: 3c/th\KU{}14\KU{}45\KU{}b}
+\KRemark{言明}
+\KRowEnd
+\KRow{ch14-158}{151}{8}{本文}{表示}{(45)}{式}
+\KFormD{aab/h = ab/h}
+\KPrint{cited in print as ``by (vi.)''}
+\KAnchor{For … by (vi.) and (12).}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r158 (Lean は公理 (iii.) の aa ≡ a の代入で導く)}
+\KRemark{引用「by (vi.)」は公理 (vi.) (分配律) で、内容は (iii.) (aa≡a) であるべき箇所 — 所見候補 (引用番号)}
+\KRowEnd
+\KRow{ch14-159}{151}{8}{本文}{表示}{(46)}{記法}
+\KFormD{x/ah : x'/ah : x''/ah : \ldots }
+\KAnchor{(46) The Cumulative Formula :}
+\KVerdict{未 (C: 比例式は定理文に無い)}
+\KRemark{比例式の左辺 (1 行目、関係記号なし)。次行の「=」で式になる}
+\KRowEnd
+\KRow{ch14-160}{151}{8}{本文}{表示}{(46)}{式}
+\KFormD{= x/h \mathbin{.} a/xh : x'/h \mathbin{.} a/x'h : x''/h \mathbin{.} a/x''h : \ldots }
+\KAnchor{by (38).}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r160 (比例式を Proportional で)}
+\KRemark{比例式 (2 行で 1 本; 1 本と数える)}
+\KRowEnd
+\KRow{ch14-161}{151}{8}{本文}{表示}{(46)}{記法}
+\KFormD{x/ah \mathbin{.} x/bh \mathbin{.} x/ch \ldots  : x'/a \mathbin{.} x'b/ \mathbin{.} x'/c \ldots  : x''/a \mathbin{.} x''/b \mathbin{.} x''/c \ldots  : \ldots }
+\KPrint{print has $x'/a$, $x'/c$ (no $h$); in the second term the solidus is displaced: $x'b/$ (checked on a 2x enlarged crop; read as $x'/b$)}
+\KAnchor{Take n + 1 propositions a, b, c … Then by repetition}
+\KVerdict{未}
+\KRemark{比例式の左辺。印刷は x′/a, x′/c (h なし) で、2 項目は斜線の位置がずれた「x′b/」(2 倍切り出しで確認; x′/b と読む) — 所見候補 (x′/ah, x′/bh であるべき; 2 行目の x′/ah と不整合)。印刷どおりの頭で ch14-162 を述べると偽 (ch14-162 の ✎)}
+\KRowEnd
+\KRow{ch14-162}{151}{8}{本文}{表示}{(46)}{式}
+\KFormD{= (x/h)^{n+1}a/xh \mathbin{.} b/xh \ldots  : (x'/h)^{n+1}a/x'h \mathbin{.} b/x'h \ldots }
+\KPrint{the head of this chain (ch14-161) is printed $x'/a \ldots$, without $h$}
+\KAnchor{= (x/h)\textasciicircum{}\{n+1\}a/xh}
+\KVerdict{✎ 10c/th\KU{}14\KU{}r162\KU{}cor (修正形: 連鎖の頭 ch14-161 の x′/a, x′/b … を x′/ah, x′/bh … に; n + 1 個の命題をリスト、積を prodL、比例式を Proportional で); 印刷形 10c/Printed46Line2 は「x′/a . x′/b … = x′/ah . x′/bh …」と同値 (10c/th\KU{}14\KU{}r162\KU{}printed\KU{}iff); 反例 10c/Ch14Models.printed\KU{}46\KU{}line2\KU{}false (同モデルで修正形 corrected\KU{}46\KU{}line2\KU{}holds)}
+\KRemark{第 2 行。連鎖の頭は ch14-161 (印刷は x′/a … で h なし) — 所見候補}
+\KColl{14}{(46)}{151}{3d}{C}{core verified (7h); full cumulative chain not assembled}
+\KRowEnd
+\KRow{ch14-163}{151}{8}{本文}{表示}{(46)}{記法}
+\KFormD{: (x''/h)^{n+1}a/x''h \mathbin{.} b/x''h \ldots }
+\KAnchor{: (x″/h)\textasciicircum{}\{n+1\}a/x″h}
+\KVerdict{未}
+\KRemark{第 3 行 (比の続き、関係記号なし)}
+\KRowEnd
+\KRow{ch14-164}{152}{8}{本文}{表示}{(46)}{記法}
+\KFormD{\prod ^{n+1}x/ah : \prod ^{n+1}x'/ah : \prod ^{n+1}x''/ah : \ldots }
+\KAnchor{which may be written}
+\KVerdict{未}
+\KRemark{Π の上に n+1}
+\KRowEnd
+\KRow{ch14-165}{152}{8}{本文}{表示}{(46)}{式}
+\KFormD{= (x/h)^{n+1}\prod ^{n+1}a/xh : (x'/h)^{n+1}\prod ^{n+1}a/x'h : \ldots }
+\KPrint{the head of this chain (ch14-164) is printed $x'/ah$, with $h$}
+\KAnchor{= (x/h)\textasciicircum{}\{n+1\}}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r165 (比例式を Proportional で; n + 1 個の命題をリスト、積を prodL で)}
+\KRemark{連鎖の頭 ch14-164 は x′/ah (h あり) で印刷}
+\KRowEnd
+\KRow{ch14-166}{152}{8}{本文}{表示}{(46)}{記法}
+\KFormD{x/habc \ldots  : x'/habc \ldots  : x''/habc \ldots }
+\KAnchor{Now}
+\KVerdict{未}
+\KRowEnd
+\KRow{ch14-167}{152}{8}{本文}{表示}{(46)}{式}
+\KFormD{= x/h \mathbin{.} (abc \ldots )/xh : x'/h \mathbin{.} (abc \ldots )/x'h : \ldots }
+\KAnchor{by (38),}
+\KVerdict{≈ 10c/th\KU{}14\KU{}r167 (連言の順序: 前提 habc … を abc … ∧ h; 比例式を Proportional で)}
+\KRowEnd
+\KRow{ch14-168}{152}{8}{本文}{表示}{(46)}{式}
+\KFormD{abc \ldots  /xh = \{a^{xh}b^{xh}c \ldots \}\prod ^{n+1}a/xh}
+\KAnchor{and … by (41.2),}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r168}
+\KRowEnd
+\KRow{ch14-169}{152}{8}{本文}{表示}{(46)}{記法}
+\KFormD{\therefore  (x/h)^n \mathbin{.} x/habc \ldots  : (x'/h)^n \mathbin{.} x'/habc \ldots  : (x''/h)^n \mathbin{.} x''/habc \ldots  : \ldots }
+\KAnchor{∴ (x/h)ⁿ . x/habc}
+\KVerdict{未}
+\KRemark{比例式の左辺}
+\KRowEnd
+\KRow{ch14-170}{152}{8}{本文}{表示}{(46)}{式}
+\KFormD{= \{a^{xh}b^{xh}c \ldots \}x/ah \mathbin{.} x/bh \mathbin{.} x/ch \ldots  : \{a^{x'h}b^{x'h}c \ldots \}x'/ah \mathbin{.} x'/bh \mathbin{.} x'/ch \ldots  : \ldots }
+\KPrint{runs over two lines in print}
+\KAnchor{= \{a\textasciicircum{}\{xh\}b\textasciicircum{}\{xh\}c …\}}
+\KVerdict{≈ 10c/th\KU{}14\KU{}r170 (連言の順序 abc … ∧ h; 比例式を Proportional で)}
+\KRemark{2 行にまたがる (「. x′/ch … : …」が次行)}
+\KRowEnd
+\KRow{ch14-171}{152}{8}{本文}{表示}{(46)}{式}
+\KFormD{(x/h)^n \mathbin{.} x/habc \ldots  \propto  \{a^{xh}b^{xh}c \ldots \} \mathbin{.} x/ah \mathbin{.} x/bh \mathbin{.} x/ch \ldots }
+\KAnchor{which may be written}
+\KVerdict{≈ 10c/th\KU{}14\KU{}r171 (同上; ∝ を Proportional で)}
+\KRemark{∝ (比例) を関係記号として数える (裁定事項)}
+\KRowEnd
+\KRow{ch14-172}{152}{8}{本文}{行内}{—}{記法}
+\KFormI{x/h ; \{a^{xh}b^{xh}c \ldots \}}
+\KAnchor{(1) x/h, etc., i.e. the à priori probabilities of x, etc., and (2)}
+\KVerdict{未}
+\KRowEnd
+\KRow{ch14-173}{152}{8}{本文}{行内}{—}{式}
+\KFormI{\{a^{xh}b^{xh}c \ldots \}, \{a^{x'h}b^{x'h}c \ldots \} \ldots  x' \equiv  \bar{x}}
+\KAnchor{are not in any way related, even when x′ ≡ \KTbar{x}.}
+\KVerdict{≈ 10c/Ch14Models.coefficients\KU{}unrelated (「not in any way related」を数値モデル 2 つで: \{a\textasciicircum{}\{xh\}b\textasciicircum{}\{xh\}\} = 1 が同じで \{a\textasciicircum{}\{\KTbar{x}h\}b\textasciicircum{}\{\KTbar{x}h\}\} は 1 と 2)}
+\KRemark{≡ を含むので式 (裁定事項)}
+\KRowEnd
+\KRow{ch14-174}{152}{8}{本文}{表示}{—}{式}
+\KFormD{(x/h)^nx/habc \ldots  \propto  x/ah \mathbin{.} x/bh \mathbin{.} x/ch \ldots }
+\KAnchor{are all unity : so that}
+\KVerdict{≈ 10c/th\KU{}14\KU{}r174 (前提 hunit: 係数が全て 1; 連言の順序 abc … ∧ h)}
+\KRemark{誤った簡略形 1}
+\KRowEnd
+\KRow{ch14-175}{152}{8}{本文}{表示}{—}{式}
+\KFormD{x/habc \ldots  \propto  x/ah \mathbin{.} x/bh \mathbin{.} x/ch \ldots }
+\KAnchor{has been omitted, so that}
+\KVerdict{未 (Keynes が却下: 誤った簡略形。前提付きの成立 10c/th\KU{}14\KU{}r175、一般には偽 10c/Ch14Models.simplified\KU{}46\KU{}fails)}
+\KRemark{誤った簡略形 2 (教科書の証言結合則の誤り)。脚注 1「See p 180 below」。必要な前提: 係数 \{a\textasciicircum{}\{xh\}b\textasciicircum{}\{xh\}c …\} が全て 1、かつ x/h が選択肢 x によらない（印刷に無い; 本文は「except under special conditions」とだけ言う）。前提付きの成立は 10c/th\KU{}14\KU{}r175、一般には偽 10c/Ch14Models.simplified\KU{}46\KU{}fails}
+\KRowEnd
+\KRow{ch14-176}{152}{8}{本文}{行内}{(46.1)}{式}
+\KFormI{abc \ldots  /xh = \{a^{xh}b^{xh}c \ldots \} a/xh \mathbin{.} b/xh \mathbin{.} c/xh \ldots }
+\KAnchor{(46.1). If}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r176 (前提 xh は x ∧ h; coefL・prodL は \{…\} と積の記法); 旧: 6b/th\KU{}14\KU{}41\KU{}2 (h に x ∧ h を代入した形; 連言の順序 x ∧ h)}
+\KRemark{言明 前件。第 5 回 (B64): 前提 xh (x ∧ h) について (41.2) の形をそのまま述べたので ≈ → ✓}
+\KRowEnd
+\KRow{ch14-177}{152}{8}{本文}{行内}{(46.1)}{式}
+\KFormI{x/habc \ldots  \propto  \{a^{xh}b^{xh}c \ldots \} x/ah \mathbin{.} x/bh \mathbin{.} x/ch \ldots }
+\KPrint{the factor $(x/h)^n$ is absent in print}
+\KAnchor{then}
+\KVerdict{✎ 7h/th\KU{}14\KU{}46\KU{}1\KU{}src, 7i/Erratum46\KU{}1Countermodel.corrected\KU{}46\KU{}holds (修正形: (x/h)ⁿ 付き); 反駁 7i/Erratum46\KU{}1Countermodel.printed\KU{}46\KU{}1\KU{}false}
+\KRemark{後件。印刷に (x/h)ⁿ が無い (F、7i Erratum46\KU{}1)}
+\KColl{14}{(46.1)}{152}{6a→7h}{F}{factor (x/h)\textasciicircum{}n omitted; proportionality refuted (7i Erratum46\KU{}1); (46) with factor verified}
+\KRowEnd
+\KRow{ch14-178}{153}{8}{本文}{表示}{(46.2)}{式}
+\KFormD{x/habc \ldots  = (x/h)^{-n} \mathbin{.} \{a^{xh}b^{xh}c \ldots \}\prod ^{n-1}x/ah \div  \sum [(x'/h)^{-n} \mathbin{.} \{a^{x'h}b^{x'h}c \ldots \}\prod ^{n-1}x'/ah],}
+\KPrint{built-up fraction in print}
+\KPrint{$n - 1$ above $\Pi$ in print; exponent $-n$}
+\KAnchor{(46.2) If x, x′, x″ … are exclusive and exhaustive alternatives,}
+\KVerdict{✎ 10c/th\KU{}14\KU{}r178\KU{}cor (修正形: Π\textasciicircum{}\{n−1\} を Π\textasciicircum{}\{n+1\} に); 印刷形の反例 10c/Ch14Models.printed\KU{}46\KU{}2\KU{}false (n = 1)、同モデルで修正形 corrected\KU{}46\KU{}2\KU{}holds}
+\KRemark{言明 (分数)。Π の上に n − 1、指数 −n (T: Π\textasciicircum{}\{n−1\} と (x/h)\textasciicircum{}\{−n\} の添字不整合)}
+\KColl{14}{(46.2)}{153}{6a→7h}{T}{index inconsistency Π\textasciicircum{}\{n−1\} vs (x/h)\textasciicircum{}\{−n\}; consistent 2-letter form verified (7i th\KU{}14\KU{}46\KU{}2\KU{}src2)}
+\KRowEnd
+\KRow{ch14-179}{153}{8}{本文}{表示}{(46.2)}{式}
+\KFormD{x/habc \ldots  \propto  (x/h)^{-n}\{a^{xh}b^{xh}c \ldots \}\prod ^{n-1}x/ah,}
+\KAnchor{since}
+\KVerdict{✎ 10c/th\KU{}14\KU{}r179\KU{}cor (修正形: Π\textasciicircum{}\{n+1\}); 印刷形の反例 10c/Ch14Models.printed\KU{}46\KU{}2\KU{}prop\KU{}false (n = 1)}
+\KColl{14}{(46.2)}{153}{6a→7h}{T}{index inconsistency Π\textasciicircum{}\{n−1\} vs (x/h)\textasciicircum{}\{−n\}; consistent 2-letter form verified (7i th\KU{}14\KU{}46\KU{}2\KU{}src2)}
+\KRowEnd
+\KRow{ch14-180}{153}{8}{本文}{表示}{(46.2)}{式}
+\KFormD{\sum x'/habc \ldots  = 1}
+\KAnchor{and … by (24.7).}
+\KVerdict{≈ 10c/th\KU{}14\KU{}r180 (連言の順序 abc … ∧ h)}
+\KRowEnd
+\KRow{ch14-181}{153}{8}{本文}{表示}{(47)}{式}
+\KFormD{x/habc \ldots  \div  x/h = (a/h \mathbin{.} b/h \mathbin{.} c/h \ldots  \div  abc \ldots  /h) \mathbin{.} (abc \ldots  /xh \div  (a/xh \mathbin{.} b/xh \mathbin{.} c/xh \ldots ))}
+\KPrint{3 built-up fractions in print}
+\KAnchor{(47).}
+\KVerdict{≈ 10k/th\KU{}14\KU{}r181 (連言の順序: 前提 habc … を abc … ∧ h; 第 2 行 ch14-182 の括弧を含む; 分母が 0 でない前提); 旧: 7h/th\KU{}14\KU{}47\KU{}1\KU{}src (定義の代入と分母払い; 第 2 行 ch14-182 と合わせて (47.1) と同じ恒等式)}
+\KRemark{言明 第 1 行 (分数 3 つ)}
+\KRowEnd
+\KRow{ch14-182}{153}{8}{本文}{表示}{(47)}{記法}
+\KFormD{\mathbin{.} [x/ah \div  x/h \mathbin{.} x/bh \div  x/h \ldots ].}
+\KAnchor{. [}
+\KVerdict{7h/th\KU{}14\KU{}47\KU{}1\KU{}src (分母払い形; (47) と (47.1) は同一の恒等式)}
+\KRemark{第 2 行 (積の続き、関係記号なし)}
+\KRowEnd
+\KRow{ch14-183}{153}{8}{本文}{表示}{(47)}{式}
+\KFormD{abc \ldots  x/h = x/h \mathbin{.} abc \ldots  /xh,}
+\KAnchor{For}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r183}
+\KRowEnd
+\KRow{ch14-184}{153}{8}{本文}{表示}{(47)}{式}
+\KFormD{\therefore  abc \ldots  x/h \div  (abc \ldots  /h \mathbin{.} x/h) = abc \ldots  /xh \div  abc \ldots  /h = (a/h \mathbin{.} b/h \mathbin{.} c/h \ldots  \div  abc \ldots  /h)}
+\KPrint{3 built-up fractions in print}
+\KAnchor{∴}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r184 (第 2 行 ch14-185 の続きを含む連鎖を 2 つの等式で; 分母が 0 でない前提)}
+\KRemark{連鎖 (分数 3 つ)}
+\KRowEnd
+\KRow{ch14-185}{153}{8}{本文}{表示}{(47)}{記法}
+\KFormD{\mathbin{.} (abc \ldots  /xh \div  (a/xh \mathbin{.} b/xh \mathbin{.} c/xh \ldots )) \mathbin{.} [a/xh \div  a/h \mathbin{.} b/xh \div  b/h \ldots ],}
+\KAnchor{. abc … /xh}
+\KVerdict{未}
+\KRemark{第 2 行 (積の続き)}
+\KRowEnd
+\KRow{ch14-186}{153}{8}{本文}{行内}{(47)}{式}
+\KFormI{a/xh \div  a/h = x/ah \div  x/h,\KT{ etc.}}
+\KPrint{built-up fraction in print}
+\KAnchor{whence the result, since … etc.}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r186}
+\KRemark{分数}
+\KRowEnd
+\KRow{ch14-187}{153}{8}{本文}{表示}{(47.1)}{式}
+\KFormD{\{abc \ldots  ^hx\} = 1 \div  \{a^hb^hc^h \ldots \} \cdot  \{a^{xh}b^{xh}c^{xh} \ldots \} \cdot  [\{a^hx\} \cdot  \{b^hx\} \cdot  \{c^hx\} \ldots ].}
+\KPrint{built-up fraction in print}
+\KAnchor{(47.1) The above formula may be written in the condensed form}
+\KVerdict{✓ 10k/th\KU{}14\KU{}r187 (\{…\} は比で定義した coef2・coefL; 分母が 0 でない前提); 旧: 7h/th\KU{}14\KU{}47\KU{}1\KU{}src (定義の代入と分母払い); 6a/th\KU{}14\KU{}47\KU{}1 は別命題}
+\KRemark{第 5 回 (B64): \{…\} を比で定義した係数のまま、分数の形で述べたので ≈ → ✓}
+\KRowEnd
+\KRow{ch14-188}{153}{8}{本文}{表示}{(48)}{式}
+\KFormD{\{x/h\}^nx/habc \ldots  \div  \{\bar{x}/h\}^n\bar{x}/habc \ldots  = \{a^{xh}b^{xh}c^{xh} \ldots \} \div  \{a^{\bar{x}h}b^{\bar{x}h}c^{\bar{x}h} \ldots \} \mathbin{.} (x/ah \mathbin{.} x/bh \mathbin{.} x/ch \ldots  \div  (\bar{x}/ah \mathbin{.} \bar{x}/bh \mathbin{.} \bar{x}/ch \ldots )).}
+\KPrint{3 built-up fractions in print}
+\KAnchor{(48).}
+\KVerdict{≈ 10k/th\KU{}14\KU{}r188 (連言の順序: 前提 habc … を abc … ∧ h; \{…\} は coefL、積は prodL; 但し書き xh, \KTbar{x}h, ah 等の整合は前提 hcx・hcnx・hd、Cons (abc … ∧ h) を足した); 旧: 7h/th\KU{}14\KU{}48\KU{}src (x′ を \KTbar{x} に代入、\{…\} を定義の比で、交差乗算形); 3d/th\KU{}14\KU{}48\KU{}binary は別形}
+\KRemark{分数 3 つ。「It is assumed that xh, \KTbar{x}h, and ah, etc., are not inconsistent」}
+\KRowEnd
+\KRow{ch14-189}{154}{8}{本文}{行内}{—}{記法}
+\KFormI{x/habc \ldots  ; x/ah, x/bh ; x/h, \{a^{xh}b^{xh}c^{xh} \ldots \}, \{a^{\bar{x}h}b^{\bar{x}h}c^{\bar{x}h} \ldots \}}
+\KAnchor{This formula gives x/habc … in terms of}
+\KVerdict{未}
+\KRowEnd
+\KRow{ch14-190}{154}{8}{本文}{表示}{(48.1)}{式}
+\KFormD{x/habcd \ldots  \div  \bar{x}/habcd \ldots  : x/hbcd \ldots  \div  \bar{x}/hbcd \ldots  = (\{a^{xh}bcd \ldots \} \cdot  x/ah) \div  (\{a^{\bar{x}h}bcd \ldots \} \cdot  \bar{x}/ah) : x/h \div  \bar{x}/h.}
+\KAnchor{(48.1)}
+\KVerdict{≈ 10c/th\KU{}14\KU{}r190 (bcd … を 1 つの命題 B; 前提 habcd … を (a ∧ B) ∧ h; 比 R₁ : R₂ = S₁ : S₂ を R₁/R₂ = S₁/S₂ で)}
+\KRemark{比例式 (= と : を含む)}
+\KRowEnd
+\KRow{ch14-191}{154}{8}{本文}{参考}{(49)}{参考}
+\KUnconv{ref}{(語による言明: 複数の証拠が協働するとき相互の確率を強め続ける…)}
+\KAnchor{(49) When several data co-operate as evidence}
+\KVerdict{5/th\KU{}14\KU{}49 (核心), th\KU{}14\KU{}49\KU{}infl; 7h/th\KU{}14\KU{}49\KU{}step\KU{}src (C)}
+\KRemark{語のみ。参考行 (補則 3): 語の言明で数式なし}
+\KRowEnd
+\KRow{ch14-192}{154}{8}{本文}{行内}{(49)}{記法}
+\KFormI{\{a^{xh}b^{xh}c \ldots \}\KT{ and }\{a^{\bar{x}h}b^{\bar{x}h}c \ldots \}\KT{ are not less than unity}}
+\KAnchor{I.e. if … are not less than unity,}
+\KVerdict{未}
+\KRemark{「not less than」は語 (関係記号なし)}
+\KRowEnd
+\KRow{ch14-193}{154}{8}{本文}{行内}{(49)}{式}
+\KFormI{x/kh > x/h}
+\KAnchor{and x/kh > x/h where k is any of the data}
+\KVerdict{≈ 7h/th\KU{}14\KU{}49\KU{}step\KU{}src (前提 hup; x/kh, x/h を実数変数 xk, x0 で)}
+\KRowEnd
+\KRow{ch14-194}{154}{8}{本文}{行内}{(49)}{記法}
+\KFormI{\{a^hb^hc^hd \ldots \}}
+\KAnchor{then \{aʰbʰcʰd …\} beginning with unity, continually increases}
+\KVerdict{未}
+\KRowEnd
+\KRow{ch14-195}{154}{8}{本文}{表示}{(49)}{式}
+\KFormD{abc \ldots  /h = xabc \ldots  /h + \bar{x}abc \ldots  /h}
+\KAnchor{by (24.2).}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r195}
+\KRowEnd
+\KRow{ch14-196}{154}{8}{本文}{表示}{(49)}{式}
+\KFormD{= x/h \mathbin{.} abc \ldots  /xh + \bar{x}/h \mathbin{.} abc \ldots  /\bar{x}h.}
+\KAnchor{= x/h . abc … /xh}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r196}
+\KRemark{7h/th\KU{}14\KU{}49\KU{}1\KU{}src が同内容}
+\KRowEnd
+\KRow{ch14-197}{154}{8}{本文}{表示}{(49)}{式}
+\KFormD{\geq  x/h \mathbin{.} \prod a/xh \mathbin{.} b/xh \ldots  + \bar{x}/h\prod a/\bar{x}h \mathbin{.} b/\bar{x}h \ldots }
+\KPrint{type: $>$ above $=$}
+\KAnchor{≥ x/h . Πa/xh}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r197 (前提 hK・hK′: 係数 ≮ 1; 連鎖の頭 abc …/h との不等式)}
+\KRemark{活字は ≥ (= の上に >)}
+\KRowEnd
+\KRow{ch14-198}{154}{8}{本文}{表示}{(49)}{式}
+\KFormD{\geq  x/h \mathbin{.} \prod [ax/h \div  x/h \mathbin{.} bx/h \div  x/h \ldots ] + \bar{x}/h \mathbin{.} \prod [a\bar{x}/h \div  \bar{x}/h \mathbin{.} b\bar{x}/h \div  \bar{x}/h \ldots ],}
+\KAnchor{(since … are not less than unity),}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r198 (同上)}
+\KRowEnd
+\KRow{ch14-199}{154}{8}{本文}{表示}{(49)}{式}
+\KFormD{\therefore  abc \ldots  /h \div  \prod [a/h \mathbin{.} b/h \ldots ] \geq  x/h \mathbin{.} \prod [x/ah \div  x/h \mathbin{.} x/bx \div  x/h \ldots ] + \bar{x}/h \mathbin{.}}
+\KPrint{runs over two lines in print}
+\KPrint{print reads $x/bx$ (perhaps a misprint for $x/bh$; checked on an enlarged crop)}
+\KAnchor{∴}
+\KVerdict{✎ 10c/th\KU{}14\KU{}r199\KU{}cor (修正形: x/bx を x/bh に; 第 2 行 ch14-200 を含む); 印刷形の反例 10c/Ch14Models.printed\KU{}49\KU{}line4\KU{}false ((49) の仮定は hyp\KU{}49\KU{}hold で成立)}
+\KRemark{印刷は「x/bx」(x/bh の誤植か; 切り出し画像 crop\KU{}154 で確認) — 所見候補。2 行にまたがる}
+\KColl{14}{(49)}{154}{P5→7h}{C}{core verified (7h); full monotone sequence not assembled}
+\KRowEnd
+\KRow{ch14-200}{154}{8}{本文}{表示}{(49)}{記法}
+\KFormD{\prod [\bar{x}/ah \div  \bar{x}/h \mathbin{.} \bar{x}/bh \div  \bar{x}/h \ldots ].}
+\KAnchor{Π[}
+\KVerdict{未}
+\KRemark{第 2 行 (積の続き、関係記号なし)}
+\KRowEnd
+\KRow{ch14-201}{154}{8}{本文}{行内}{(49)}{記法}
+\KFormI{x/h \mathbin{.} G + \bar{x}/h \mathbin{.} G'}
+\KAnchor{For let x/h . G + \KTbar{x}/h . G′ be its value}
+\KVerdict{未}
+\KRowEnd
+\KRow{ch14-202}{154}{8}{本文}{表示}{(49)}{記法}
+\KFormD{x/kh \mathbin{.} G + \bar{x}/kh \mathbin{.} G'}
+\KAnchor{so that … is its value when k is taken}
+\KVerdict{未}
+\KRemark{関係記号なし}
+\KRowEnd
+\KRow{ch14-203}{154}{8}{本文}{行内}{(49)}{式}
+\KFormI{G > G'}
+\KAnchor{Now G > G′ since}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r203 (G, G′ を k の手前までの証拠についての積で; 前提: 証拠が 1 つ以上)}
+\KRowEnd
+\KRow{ch14-204}{154}{8}{本文}{行内}{(49)}{式}
+\KFormI{x/ah > x/h,}
+\KAnchor{since x/ah > x/h, etc.,}
+\KVerdict{≈ 7h/th\KU{}14\KU{}49\KU{}step\KU{}src (ch14-193 の再掲 (k = a) を引き写し; 前提 hup; x/ah, x/h を実数変数 xk, x0 で)}
+\KRemark{仮定の再掲 ((49) の仮定 x/kh > x/h、ch14-193 の一例)。B51: 仮定の再掲は再掲元の判定を引き写す (全数台帳 README の規則) ので ch14-193 の ≈ を写した (第 4 回の直し 1 回目の 未 を改める)。10c/th\KU{}14\KU{}r205 の前提 hfav : PrI x (iand a h) > PrI x h にも印刷の形で現れる (所見候補)}
+\KRowEnd
+\KRow{ch14-205}{154}{8}{本文}{行内}{(49)}{式}
+\KFormI{\bar{x}/ah < \bar{x}/h,}
+\KAnchor{and \KTbar{x}/ah < \KTbar{x}/h, etc.,}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r205}
+\KRowEnd
+\KRow{ch14-206}{154}{8}{本文}{行内}{(49)}{記法}
+\KFormI{x/kh - x/h ; \bar{x}/h - \bar{x}/kh}
+\KAnchor{for the same reason x/kh − x/h, which is equal to \KTbar{x}/h − \KTbar{x}/kh, is positive}
+\KVerdict{未}
+\KRemark{「is equal to」「is positive」は語}
+\KRowEnd
+\KRow{ch14-207}{154}{8}{本文}{表示}{(49)}{式}
+\KFormD{\therefore  G (x/kh - x/h) > G'(\bar{x}/h - \bar{x}/kh),}
+\KAnchor{∴}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r207}
+\KRemark{7h/th\KU{}14\KU{}49\KU{}step\KU{}src が同内容}
+\KRowEnd
+\KRow{ch14-208}{154}{8}{本文}{表示}{(49)}{式}
+\KFormD{x/kh \mathbin{.} G + \bar{x}/kh \mathbin{.} G' > x/h \mathbin{.} G + \bar{x}/h \mathbin{.} G',}
+\KAnchor{i.e.}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r208}
+\KRemark{「whence the result」。7h/th\KU{}14\KU{}49\KU{}step\KU{}src が同内容}
+\KRowEnd
+\KRow{ch14-209}{155}{8}{本文}{表示}{(49.1)}{記法}
+\KFormD{\{a^hb^hc^h \ldots \}}
+\KAnchor{For \{aʰbʰcʰ …\}}
+\KVerdict{7i/th\KU{}14\KU{}49\KU{}1\KU{}src2 (左辺 coef2 a b h)}
+\KRemark{等式の左辺 (次行の = で式になる)}
+\KRowEnd
+\KRow{ch14-210}{155}{8}{本文}{表示}{(49.1)}{式}
+\KFormD{= x/h \mathbin{.} \{a^{xh}b^{xh}c \ldots \}\{a^hx\} \{b^hx\}\{c^hx\} \ldots }
+\KAnchor{= x/h .}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r210 (n 文字・排反網羅の選択肢をリストで; 第 2・3 行 ch14-211, 212 の和を含む)}
+\KRemark{第 1 行。COLLATION 注記: Gutenberg は −1 の位置が崩れ}
+\KRowEnd
+\KRow{ch14-211}{155}{8}{本文}{表示}{(49.1)}{記法}
+\KFormD{+ x'/h \mathbin{.} \{a^{x'h}b^{x'h}c \ldots \}\{a^hx'\} \{b^hx'\}\{c^hx'\} \ldots }
+\KAnchor{+ x′/h .}
+\KVerdict{7i/th\KU{}14\KU{}49\KU{}1\KU{}src2 (和の項)}
+\KRemark{第 2 行 (和の続き、関係記号なし)}
+\KRowEnd
+\KRow{ch14-212}{155}{8}{本文}{表示}{(49.1)}{記法}
+\KFormD{+ x''/h \mathbin{.} \{a^{x''h}b^{x''h}c \ldots \}\{a^hx''\} \{b^hx''\}\{c^hx''\} \ldots  + \ldots  ;}
+\KAnchor{+ x″/h .}
+\KVerdict{7i/th\KU{}14\KU{}49\KU{}1\KU{}src2 (和の項)}
+\KRemark{第 3 行}
+\KRowEnd
+\KRow{ch14-213}{155}{8}{本文}{行内}{(49.1)}{式}
+\KFormI{\{a^{xh}b^{xh}c \ldots \}\KT{ etc. }\nless  1,}
+\KPrint{type: $<$ with a stroke}
+\KAnchor{from which it follows that, if … etc. ≮ 1, and if}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r213 (前提 hK: ≮ 1、hsign: 同符号; 結論は 1 ≤ \{aʰbʰc …\})}
+\KRemark{活字は < に斜線 (not less than)}
+\KRowEnd
+\KRow{ch14-214}{155}{8}{本文}{行内}{(49.1)}{記法}
+\KFormI{\{a^hx\} - 1, \{b^hx - 1\}, \{c^hx - 1\},\KT{ etc.},\KT{ have the same sign}}
+\KPrint{positions of the braces uneven in print; transcribed as printed}
+\KAnchor{\{aʰx\} − 1, \{bʰx − 1\}, \{cʰx − 1\}, etc., have the same sign}
+\KVerdict{7i/th\KU{}14\KU{}49\KU{}1\KU{}cor2 (前提 hsign)}
+\KRemark{印刷の波括弧は \{aʰx\} − 1 と \{bʰx − 1\} で位置が不揃い (印刷どおり転記)}
+\KRowEnd
+\KRow{ch14-215}{155}{8}{本文}{行内}{(49.1)}{記法}
+\KFormI{\{a^hb^hc \ldots \}}
+\KAnchor{then \{aʰbʰc …\} is increasing (with the number of letters) from unity}
+\KVerdict{7i/th\KU{}14\KU{}49\KU{}1\KU{}cor2 (結論)}
+\KRowEnd
+\KRow{ch14-216}{155}{付録}{本文}{行内}{—}{記法}
+\KCite{McColl}
+\KFormI{\KFracUL{a}{\epsilon }}
+\KPrint{built-up fraction in print}
+\KAnchor{he writes a/ε ; and}
+\KVerdict{未}
+\KRemark{McColl の記法 (分数で印刷)}
+\KRowEnd
+\KRow{ch14-217}{155}{付録}{本文}{行内}{—}{記法}
+\KCite{McColl}
+\KFormI{\KFrac{a}{b}}
+\KAnchor{he writes a/b.}
+\KVerdict{未}
+\KRowEnd
+\KRow{ch14-218}{155}{付録}{本文}{行内}{—}{式}
+\KCite{McColl}
+\KFormI{a/\epsilon  = a/h}
+\KPrint{built-up fraction in print}
+\KAnchor{Thus a/ε = a/h, and}
+\KVerdict{定 10c/mcE (McColl 記法の a/ε)}
+\KRemark{定義のみ（名付け）。McColl 記法と Keynes 記法の対応 (分数 = a/h)}
+\KRowEnd
+\KRow{ch14-219}{155}{付録}{本文}{行内}{—}{式}
+\KCite{McColl}
+\KFormI{a/b = a/bh}
+\KAnchor{and a/b = a/bh.}
+\KVerdict{定 10c/mcC (McColl 記法の a/b)}
+\KRemark{定義のみ（名付け）}
+\KRowEnd
+\KRow{ch14-220}{155}{付録}{本文}{行内}{—}{記法}
+\KCite{McColl}
+\KFormI{a/b - a/\epsilon }
+\KPrint{built-up fraction in print}
+\KAnchor{The difference a/b − a/ε, i.e. the change}
+\KVerdict{未}
+\KRemark{分数の差 (関係記号なし)}
+\KRowEnd
+\KRow{ch14-221}{156}{付録}{本文}{行内}{—}{記法}
+\KCite{McColl}
+\KFormI{\KFracPre{\delta }{a}{b}}
+\KAnchor{and denotes it by δ a/b.}
+\KVerdict{未}
+\KRemark{「依存 (dependence)」の記法}
+\KRowEnd
+\KRow{ch14-222}{156}{付録}{本文}{行内}{—}{式}
+\KCite{McColl}
+\KFormI{\delta  a/b = 0}
+\KAnchor{Thus δ a/b = 0, where, in my terminology, b is irrelevant to a}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r222 (δ a/b を mcDelta で; 無関連との同値)}
+\KRowEnd
+\KRow{ch14-223}{156}{付録}{本文}{行内}{—}{式}
+\KCite{McColl}
+\KFormI{ab/\epsilon  = a/\epsilon  \mathbin{.} b/a = b/\epsilon  \mathbin{.} a/b}
+\KPrint{chain of built-up fractions in print, in the line, at the line end}
+\KAnchor{The multiplication and addition formulae he gives as follows :}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r223}
+\KRemark{分数の連鎖 (行内、行末)}
+\KRowEnd
+\KRow{ch14-224}{156}{付録}{本文}{表示}{—}{式}
+\KCite{McColl}
+\KFormD{(a + b)/\epsilon  = a/\epsilon  + b/\epsilon  - ab/\epsilon .}
+\KPrint{built-up fraction in print}
+\KAnchor{addition formulae he gives as follows :}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r224}
+\KRemark{分数}
+\KRowEnd
+\KRow{ch14-225}{156}{付録}{本文}{表示}{—}{式}
+\KCite{McColl}
+\KFormD{\delta  a/b = (A/B) \delta  b/a,}
+\KPrint{$B$ is not defined in print}
+\KAnchor{Also}
+\KVerdict{≈ 10c/th\KU{}14\KU{}r225 (前提 hB : B = b/ε を補う)}
+\KRemark{B は印刷に定義が無く b/ε と補った}
+\KRowEnd
+\KRow{ch14-226}{156}{付録}{本文}{表示}{—}{式}
+\KCite{McColl}
+\KFormD{A = a/\epsilon .}
+\KAnchor{where A = a/ε.}
+\KVerdict{定 10c/th\KU{}14\KU{}r225 (前提 hA)}
+\KRemark{定義のみ（名付け） (10c/th\KU{}14\KU{}r225 は前提 hA に写す)}
+\KRowEnd
+\KRow{ch14-227}{156}{付録}{本文}{表示}{—}{式}
+\KCite{McColl}
+\KFormD{\frac{c_r}{v} = \frac{\dfrac{c_r}{\epsilon }\;\dfrac{v}{c_r}}{\displaystyle \sum _{r=1}^{r=n} \dfrac{c_r}{\epsilon } \mathbin{.} \dfrac{v}{c_r}},}
+\KOverride{ch14-227}{156}{img\KU{}all/hires/folio\KU{}156.png}{450 760 1050 1010 x4}{differs}
+\KPrint{set as on the page, with built-up fractions: no point between the two fractions of the numerator in print (the denominator has one); the ledger's one-line transcription writes `` . '' in both}
+\KLedgerT{cᵣ/v = (cᵣ/ε . v/cᵣ) ÷ Σ\KU{}\{r=1\}\textasciicircum{}\{r=n\} cᵣ/ε . v/cᵣ,}
+\KAnchor{He arrives, however, at the inverse formula in the shape—}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r227 (原因 c₁ … cₙ は前提 vh に対して排反・網羅)}
+\KRemark{分数 (McColl の逆確率公式)}
+\KRowEnd
+\KRow{ch14-228}{156}{付録}{本文}{表示}{—}{式}
+\KCite{McColl}
+\KFormD{a/b = (a/\epsilon  \mathbin{.} b/a) \div  (a/\epsilon  \mathbin{.} b/a + \bar{a}/\epsilon  \mathbin{.} b/\bar{a}).}
+\KPrint{built-up fraction in print}
+\KAnchor{reaching it as a generalisation of the proposition}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r228}
+\KRemark{分数}
+\KRowEnd
+\KRow{ch14-229}{157}{付録}{本文}{行内}{—}{記法}
+\KCite{Czuber}
+\KFormI{W(E) ; W_{F}(E)}
+\KAnchor{He denotes the probability of an event E by W(E), and … by W\KU{}F(E).}
+\KVerdict{未}
+\KRemark{直前行は folio 156 末尾}
+\KRowEnd
+\KRow{ch14-230}{157}{付録}{本文}{行内}{—}{式}
+\KCite{Czuber}
+\KFormI{W_{F}(E) = W_{\bar{F}}(E)}
+\KAnchor{He uses this symbol to give}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r230 (W(E)・W\KU{}F(E) を czW・czWF で; 独立の判定 W\KU{}F(E) = W(E) との同値)}
+\KRemark{独立の判定条件}
+\KRowEnd
+\KRow{ch14-231}{157}{付録}{本文}{行内}{—}{式}
+\KCite{Czuber}
+\KFormI{W_{F}(E) = 1,}
+\KAnchor{the non-occurrence of F) ; W\KU{}F(E) = 1, as the expression}
+\KVerdict{✓ 10c/th\KU{}14\KU{}r231 (F ⊃ E を (\KTbar{F} + E)/h = 1 との同値で)}
+\KRowEnd
+\KRowsEnd

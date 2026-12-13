@@ -1,0 +1,475 @@
+% 道具 tools/latex_part_ii.py が作る。手で直さない。
+\KChapter{12}{第 XII 章 The Definitions and Axioms of Inference and Probability}{133}{138}
+\KSumBegin
+\KSum{rows}{74}
+\KSum{f}{56}
+\KSum{n}{16}
+\KSum{b}{2}
+\KSum{r}{0}
+\KSum{conv}{69}
+\KSum{over}{5}
+\KSum{unconv}{0}
+\KSum{ok}{40}
+\KSum{eq}{9}
+\KSum{err}{0}
+\KSum{def}{5}
+\KSum{mi}{2}
+\KSumEnd
+\KErrBegin{0}
+\KErrEnd
+\KDiscBegin
+\KNoColl
+\KSrcLedger{ch12.md}{第 4 回}{(iv. b)(iv. c) の「unless …」は前提 (… でない) として書き、選言形も置いた。⋛ は < = > の 3 本の定理に分けた。(v.)(vi.) の ± は文字ごとの符号 (Bool の sgn) で書いた。}
+\KSrcLedger{ch12.md}{第 5 回}{定義 I–XIV の内訳は ✓ 10 / ≈ 4 / 定 5。}
+\KSrcLedger{ch12.md}{B51}{未 2 (ch12-055, 058) は判定を変えず、Lean 欄の分類の語を「未 (Keynes が却下: …)」に揃えた (Keynes 自身が「it does not follow」「we cannot infer from the foregoing axioms」と述べる式; 形式化の境界の記録)。}
+\KSrcLedger{ch12.md}{第 6 回}{判定の変更は ch12-016 の ≈ → ✓ の 1 行 (✓ +1、≈ −1): 10i/th\KU{}12\KU{}r017 は Ax. (ii.) の前件 (a≡b)/h = 1 を印刷どおり前提にし (旧 ax\KU{}ii の前件は KEq、Def. VIII の代入)、修復版の枠では公理 (ii) を Def. X と (12) から導く定理として、公理 (i) の但し書き Cons h・Cons (iand a h) を足す。}
+\KDiscEnd
+\KRowsBegin
+\KRow{ch12-001}{134}{3}{本文}{行内}{—}{記法}
+\KFormI{a + b + c}
+\KAnchor{‘ a or b or c ’ is written}
+\KVerdict{全 phase/∨ (選言)}
+\KRemark{選言の記法}
+\KRowEnd
+\KRow{ch12-002}{134}{3}{本文}{行内}{—}{記法}
+\KFormI{abc}
+\KAnchor{‘ a and b and c ’ is written}
+\KVerdict{全 phase/∧ (連言)}
+\KRemark{連言の記法}
+\KRowEnd
+\KRow{ch12-003}{134}{3}{本文}{行内}{—}{記法}
+\KFormI{a + b}
+\KAnchor{‘ a + b ’ is not so interpreted}
+\KVerdict{全 phase/∨ (包含的選言)}
+\KRowEnd
+\KRow{ch12-004}{134}{3}{本文}{行内}{—}{裸記号}
+\KFormI{\bar{a}}
+\KAnchor{The contradictory of a is written ā}
+\KVerdict{全 phase/¬ (inot)}
+\KRemark{裸記号 (補則 1、数えない)}
+\KRowEnd
+\KRow{ch12-005}{134}{4}{本文}{表示}{I.}{式}
+\KFormD{a/h = P}
+\KAnchor{between the proposition a and the premiss h}
+\KVerdict{定 6c/PrI (Def. I: a/h = P は PrI a h の値)}
+\KRemark{Def. I。定義のみ (名付け)}
+\KRowEnd
+\KRow{ch12-006}{134}{4}{本文}{表示}{II.}{式}
+\KFormD{P = 1}
+\KAnchor{If P is the relation of certainty}
+\KVerdict{定 10g/Certain (Def. II: P = 1 は PrI a h = 1)}
+\KRemark{Def. II。脚注 1 (Leibnitz)。定義のみ (名付け)}
+\KRowEnd
+\KRow{ch12-007}{134}{4}{本文}{表示}{III.}{式}
+\KFormD{P = 0}
+\KAnchor{If P is the relation of impossibility}
+\KVerdict{定 10g/Impossible (Def. III: P = 0 は PrI a h = 0)}
+\KRemark{Def. III。定義のみ (名付け)}
+\KRowEnd
+\KRow{ch12-008}{134}{4}{本文}{表示}{IV.}{式}
+\KFormD{P < 1.}
+\KAnchor{but not the relation of certainty}
+\KVerdict{≈ 10i/NonCertain (def: PrI a h < 1; P を a/h で); 定理 10i/th\KU{}12\KU{}r008 の前提 hnc; 旧: P2/NonCertain (def: Pr α h < 1; P を a/h で); 定理 P2/th\KU{}13\KU{}2 の前提}
+\KRemark{Def. IV}
+\KRowEnd
+\KRow{ch12-009}{134}{4}{本文}{表示}{V.}{式}
+\KFormD{P > 0.}
+\KAnchor{but not the relation of impossibility}
+\KVerdict{≈ 10i/NonImpossible (def: 0 < PrI a h; P を a/h で); 定理 10i/th\KU{}12\KU{}r009 の前提 hni; 旧: P2/NonImpossible (def: 0 < Pr α h; P を a/h で); 定理 P2/th\KU{}13\KU{}3 の前提}
+\KRemark{Def. V}
+\KRowEnd
+\KRow{ch12-010}{134}{4}{本文}{行内}{VI.}{式}
+\KFormI{a/h = 0}
+\KAnchor{If a/h = 0, the conjunction ah is inconsistent}
+\KVerdict{≈ 6c/cons\KU{}of\KU{}pos\KU{}src (対偶: Cons(ah) → a/h ≠ 0)}
+\KRemark{Def. VI}
+\KRowEnd
+\KRow{ch12-011}{134}{4}{本文}{行内}{VII.}{式}
+\KFormI{a/h = 1}
+\KAnchor{propositions a such that a/h = 1 is the group}
+\KVerdict{定 10g/groupOf (Def. VII: a/h = 1 の a の集まり)}
+\KRemark{Def. VII。定義のみ (名付け)}
+\KRowEnd
+\KRow{ch12-012}{134}{4}{本文}{行内}{VIII.}{式}
+\KFormI{b/ah = 1}
+\KAnchor{VIII. If b/ah = 1 and}
+\KVerdict{✓ 6c/def\KU{}VIII\KU{}i\KU{}src (前件 1; 双条件 + Cons の def\KU{}VIII\KU{}i もある)}
+\KRemark{Def. VIII 前件 1}
+\KRowEnd
+\KRow{ch12-013}{134}{4}{本文}{行内}{VIII.}{式}
+\KFormI{a/bh = 1}
+\KAnchor{and a/bh = 1,}
+\KVerdict{✓ 6c/def\KU{}VIII\KU{}i\KU{}src (前件 2)}
+\KRemark{前件 2}
+\KRowEnd
+\KRow{ch12-014}{134}{4}{本文}{行内}{VIII.}{式}
+\KFormI{(a\equiv b)/h = 1.}
+\KAnchor{a/bh = 1, (a≡b)/h = 1. Def.}
+\KVerdict{✓ 6c/def\KU{}VIII\KU{}i\KU{}src (後件)}
+\KRemark{後件}
+\KRowEnd
+\KRow{ch12-015}{135}{5}{本文}{行内}{(i.)}{裸記号}
+\KFormI{P}
+\KAnchor{one and only one relation of probability P}
+\KVerdict{6c/Cons (h が不整合な連言でないときに関係が存在)}
+\KRemark{公理 (i.) は語で書かれ関係記号なし; 「一意」は Lean では関数 PrI であることで表す。裸記号 (補則 1、数えない)}
+\KRowEnd
+\KRow{ch12-016}{135}{5}{本文}{行内}{(ii.)}{式}
+\KFormI{(a\equiv b)/h = 1}
+\KAnchor{(ii.) If (a≡b)/h = 1, and x is}
+\KVerdict{✓ 10i/th\KU{}12\KU{}r017 (前件 (a≡b)/h = 1 を印刷どおり前提 hcert に; 公理 (i) の但し書き Cons h・Cons (iand a h) 付き); 旧 (≈): P2,3a,3b,3c/ax\KU{}ii (前件 KEq = b/ah = 1 ∧ a/bh = 1、Def. VIII の代入)}
+\KRemark{等値の公理 前件。B62: ≈ → ✓ (10i/th\KU{}12\KU{}r017 の前提が印刷の (a≡b)/h = 1 そのもの; 旧 ax\KU{}ii の前件は Def. VIII を代入した KEq)}
+\KRowEnd
+\KRow{ch12-017}{135}{5}{本文}{行内}{(ii.)}{式}
+\KFormI{x/ah = x/bh}
+\KAnchor{x is a proposition, x/ah = x/bh}
+\KVerdict{✓ 10i/th\KU{}12\KU{}r017 (後件; 修復版の枠では Def. X と (12) から導く定理、公理ではない); 旧: P2,3a,3b,3c/ax\KU{}ii (後件)}
+\KRemark{後件}
+\KRowEnd
+\KRow{ch12-018}{135}{5}{本文}{表示}{(iii.)}{式}
+\KFormD{(a\,\overline{+\,b} \equiv \bar{a}\bar{b})/h = 1}
+\KOverride{ch12-018}{135}{img\KU{}all/hires/folio\KU{}135.png}{300 560 1200 900 x3}{differs}
+\KPrint{the bar in print covers ``$+\,b$'' only; the ledger reads it as the negation of $a + b$}
+\KLedgerT{(a + b ≡ ā\KTbar{b})/h = 1}
+\KAnchor{(iii.)}
+\KVerdict{≈ 6c/ax\KU{}iii\KU{}taut (図式の代入: Taut f の f に印刷の式を入れる; Cons h 付き)}
+\KRemark{第 1 行。印刷は a + b の上に 1 本のバー (De Morgan)}
+\KRowEnd
+\KRow{ch12-019}{135}{5}{本文}{表示}{(iii.)}{式}
+\KFormD{(aa\equiv a)/h = 1}
+\KAnchor{(iii.)}
+\KVerdict{≈ 6c/ax\KU{}iii\KU{}taut (図式の代入; Cons h 付き)}
+\KRemark{第 2 行}
+\KRowEnd
+\KRow{ch12-020}{135}{5}{本文}{表示}{(iii.)}{式}
+\KFormD{(\bar{\bar{a}}\equiv a)/h = 1}
+\KPrint{double bar over $a$ in print}
+\KAnchor{(iii.)}
+\KVerdict{≈ 6c/ax\KU{}iii\KU{}taut (図式の代入; Cons h 付き)}
+\KRemark{第 3 行。a の上に二重バー}
+\KRowEnd
+\KRow{ch12-021}{135}{5}{本文}{表示}{(iii.)}{式}
+\KFormD{(ab + \bar{a}b\equiv b)/h = 1.}
+\KAnchor{(iii.)}
+\KVerdict{≈ 6c/ax\KU{}iii\KU{}taut (図式の代入; Cons h 付き)}
+\KRemark{第 4 行}
+\KRowEnd
+\KRow{ch12-022}{135}{5}{本文}{行内}{(iii.)}{式}
+\KFormI{a/h = 1}
+\KAnchor{If a/h = 1, ah≡h.}
+\KVerdict{✓ 10a/th\KU{}12\KU{}iii\KU{}last (前提 a/h = 1; 公理 (i) の但し書き Cons h 付き)}
+\KRemark{前件}
+\KRowEnd
+\KRow{ch12-023}{135}{5}{本文}{行内}{(iii.)}{式}
+\KFormI{ah\equiv h}
+\KAnchor{If a/h = 1, ah≡h. That is to say}
+\KVerdict{≈ 10a/th\KU{}12\KU{}iii\KU{}last (後件 ah≡h を前提 h の下の等値 (ah≡h)/h = 1 として書く; Def. VIII 後の「equivalence is relative to a premiss h」)}
+\KRemark{後件。≡ は関係記号として数える}
+\KRowEnd
+\KRow{ch12-024}{135}{6}{本文}{行内}{—}{記法}
+\KFormI{ab/h ; a\bar{b}/h ; a/h}
+\KAnchor{the sum of the probable relations ab/h and}
+\KVerdict{全 phase/Pr (ab/h 等の項)}
+\KRemark{和の定義の語による言明}
+\KRowEnd
+\KRow{ch12-025}{135}{6}{本文}{行内}{—}{記法}
+\KFormI{a/bh ; b/h ; ab/h}
+\KAnchor{the product of the probable relations a/bh and b/h}
+\KVerdict{全 phase/Pr (a/bh 等の項)}
+\KRemark{積の定義の語による言明}
+\KRowEnd
+\KRow{ch12-026}{135}{6}{本文}{表示}{IX.}{式}
+\KRestate{ch10-015}
+\KFormD{ab/h + a\bar{b}/h = a/h.}
+\KAnchor{IX. … Def.}
+\KVerdict{≈ P2,pilot,3a,3b,3c,5,6a,6b,7a,7b,7c,7d,7g,7h,7i/def\KU{}IX; 6c/def\KU{}IX\KU{}i (和の項の順序が逆: a\KTbar{b}/h + ab/h)}
+\KRemark{Def. IX}
+\KRowEnd
+\KRow{ch12-027}{135}{6}{本文}{表示}{X.}{式}
+\KRestate{ch10-017}
+\KFormD{ab/h = a/bh \mathbin{.} b/h = b/ah \mathbin{.} a/h.}
+\KAnchor{X. … Def.}
+\KVerdict{✓ P2,pilot,3a,3b,3c,5,6a,6b,7a,7b,7c,7d,7g,7h,7i/def\KU{}X\KU{}left, def\KU{}X\KU{}right; 6c/def\KU{}X\KU{}left\KU{}i, def\KU{}X\KU{}right\KU{}i}
+\KRemark{Def. X (1 行の連鎖等式)}
+\KRowEnd
+\KRow{ch12-028}{136}{6}{本文}{行内}{XI.}{式}
+\KFormI{PQ = R}
+\KAnchor{XI. If PQ = R,}
+\KVerdict{✓ P2,pilot,3a,3b,3c,3d,5,6a,6b,7b/def\KU{}XI (前件); 6c/def\KU{}XI\KU{}i}
+\KRemark{Def. XI 前件}
+\KRowEnd
+\KRow{ch12-029}{136}{6}{本文}{行内}{XI.}{式}
+\KFormI{P = R/Q.}
+\KPrint{built-up fraction in print}
+\KAnchor{PQ = R, P = R/Q. Def.}
+\KVerdict{✓ P2,pilot,3a,3b,3c,3d,5,6a,6b,7b/def\KU{}XI (後件; Q ≠ 0 を Lean が補う); 6c/def\KU{}XI\KU{}i}
+\KRemark{分数で印刷}
+\KRowEnd
+\KRow{ch12-030}{136}{6}{本文}{行内}{XII.}{式}
+\KFormI{P + Q = R}
+\KAnchor{XII. If P + Q = R,}
+\KVerdict{✓ 10i/th\KU{}12\KU{}r031 (前提 hPQ); 旧: P2,pilot,3a,3b,3c/def\KU{}XII (前件)}
+\KRemark{Def. XII 前件}
+\KRowEnd
+\KRow{ch12-031}{136}{6}{本文}{行内}{XII.}{式}
+\KFormI{P = R - Q.}
+\KAnchor{P + Q = R, P = R − Q. Def.}
+\KVerdict{✓ 10i/th\KU{}12\KU{}r031 (結論; ℝ の加法群の性質で導く定理、公理ではない); 旧: P2,pilot,3a,3b,3c/def\KU{}XII (後件)}
+\KRowEnd
+\KRow{ch12-032}{136}{6}{本文}{行内}{(iv.)}{記法}
+\KFormI{PQ, PR ; P + Q, P + R}
+\KAnchor{the products PQ, PR and the sums P + Q, P + R exist}
+\KVerdict{未 (存在条件は Lean では全域関数で消える)}
+\KRemark{公理 (iv.) の前置き}
+\KRowEnd
+\KRow{ch12-033}{136}{6}{本文}{行内}{(iv. a)}{記法}
+\KFormI{PQ ; QP}
+\KAnchor{If PQ exists, QP exists, and}
+\KVerdict{未}
+\KRemark{存在の言明}
+\KRowEnd
+\KRow{ch12-034}{136}{6}{本文}{行内}{(iv. a)}{式}
+\KFormI{PQ = QP.}
+\KAnchor{QP exists, and PQ = QP.}
+\KVerdict{✓ 10i/th\KU{}12\KU{}r034 (ℝ の積の交換律で導く定理、公理ではない); 旧: P2,3a,3b,3c/ax\KU{}iva\KU{}mul}
+\KRemark{交換律 (積)}
+\KRowEnd
+\KRow{ch12-035}{136}{6}{本文}{行内}{(iv. a)}{記法}
+\KFormI{P + Q ; Q + P}
+\KAnchor{If P + Q exists, Q + P exists and}
+\KVerdict{未}
+\KRemark{存在の言明}
+\KRowEnd
+\KRow{ch12-036}{136}{6}{本文}{行内}{(iv. a)}{式}
+\KFormI{P + Q = Q + P.}
+\KAnchor{Q + P exists and P + Q = Q + P.}
+\KVerdict{✓ 10i/th\KU{}12\KU{}r036 (ℝ の和の交換律で導く定理、公理ではない); 旧: P2,3a,3b,3c/ax\KU{}iva\KU{}add}
+\KRemark{交換律 (和)}
+\KRowEnd
+\KRow{ch12-037}{136}{6}{本文}{行内}{(iv. b)}{式}
+\KFormI{PQ < P}
+\KAnchor{(iv. b) PQ < P unless}
+\KVerdict{✓ 10a/th\KU{}12\KU{}ivb\KU{}mul\KU{}lt (結論), th\KU{}12\KU{}ivb\KU{}mul\KU{}lt\KU{}unless (選言形)}
+\KRowEnd
+\KRow{ch12-038}{136}{6}{本文}{行内}{(iv. b)}{式}
+\KFormI{Q = 1}
+\KAnchor{PQ < P unless Q = 1 or}
+\KVerdict{✓ 10a/th\KU{}12\KU{}ivb\KU{}mul\KU{}lt (但し書きを前提 Q ≠ 1 に), th\KU{}12\KU{}ivb\KU{}mul\KU{}lt\KU{}unless (選言の成分 Q = 1)}
+\KRowEnd
+\KRow{ch12-039}{136}{6}{本文}{行内}{(iv. b)}{式}
+\KFormI{P = 0}
+\KAnchor{Q = 1 or P = 0 ;}
+\KVerdict{✓ 10a/th\KU{}12\KU{}ivb\KU{}mul\KU{}lt (但し書きを前提 P ≠ 0 に), th\KU{}12\KU{}ivb\KU{}mul\KU{}lt\KU{}unless (選言の成分 P = 0)}
+\KRowEnd
+\KRow{ch12-040}{136}{6}{本文}{行内}{(iv. b)}{式}
+\KFormI{P + Q > P}
+\KAnchor{P + Q > P unless Q = 0.}
+\KVerdict{✓ P2,3a,3b,3c/ax\KU{}ivb (結論 P < P + Q は P + Q > P の Lean 記法); 10a/th\KU{}12\KU{}ivb\KU{}add\KU{}gt (印刷どおり P + Q > P)}
+\KRowEnd
+\KRow{ch12-041}{136}{6}{本文}{行内}{(iv. b)}{式}
+\KFormI{Q = 0.}
+\KAnchor{P + Q > P unless Q = 0.}
+\KVerdict{✓ 10a/th\KU{}12\KU{}ivb\KU{}add\KU{}gt (但し書きを前提 Q ≠ 0 として印刷どおり; 値域の公理 0 ≤ Q で 0 < Q), th\KU{}12\KU{}ivb\KU{}add\KU{}gt\KU{}unless (選言の成分 Q = 0)}
+\KRemark{B28a: 第 3 回の裁定事項 (f) は、値域の公理 ax\KU{}range\KU{}lo\KU{}i の下で Q ≠ 0 と 0 < Q が同値になるので解消}
+\KRowEnd
+\KRow{ch12-042}{136}{6}{本文}{行内}{(iv. b)}{式}
+\KFormI{PQ = P}
+\KAnchor{PQ = P if Q = 1 or}
+\KVerdict{✓ 10a/th\KU{}12\KU{}ivb\KU{}mul\KU{}eq (結論)}
+\KRemark{第 2 行}
+\KRowEnd
+\KRow{ch12-043}{136}{6}{本文}{行内}{(iv. b)}{式}
+\KFormI{Q = 1}
+\KAnchor{PQ = P if Q = 1}
+\KVerdict{✓ 10a/th\KU{}12\KU{}ivb\KU{}mul\KU{}eq (前提の選言の成分 Q = 1)}
+\KRowEnd
+\KRow{ch12-044}{136}{6}{本文}{行内}{(iv. b)}{式}
+\KFormI{P = 0}
+\KAnchor{Q = 1 or P = 0 ; P + Q = P}
+\KVerdict{✓ 10a/th\KU{}12\KU{}ivb\KU{}mul\KU{}eq (前提の選言の成分 P = 0)}
+\KRowEnd
+\KRow{ch12-045}{136}{6}{本文}{行内}{(iv. b)}{式}
+\KFormI{P + Q = P}
+\KAnchor{P + Q = P if Q = 0.}
+\KVerdict{✓ 10a/th\KU{}12\KU{}ivb\KU{}add\KU{}eq (結論)}
+\KRowEnd
+\KRow{ch12-046}{136}{6}{本文}{行内}{(iv. b)}{式}
+\KFormI{Q = 0.}
+\KAnchor{P + Q = P if Q = 0.}
+\KVerdict{✓ 10a/th\KU{}12\KU{}ivb\KU{}add\KU{}eq (前提 Q = 0)}
+\KRowEnd
+\KRow{ch12-047}{136}{6}{本文}{行内}{(iv. c)}{式}
+\KFormI{PQ \lesseqgtr  PR}
+\KOverride{ch12-047}{136}{img\KU{}all/hires/folio\KU{}136.png}{100 1780 1445 2330 x2}{differs}
+\KPrint{type in print: $<$ above, $=$ in the middle, $>$ below ($\lesseqgtr$); the ledger transcribes it with the sign that has $>$ above ($\gtreqless$)}
+\KLedgerT{PQ ⋛ PR}
+\KPrint{type: $<$ and $>$ stacked above and below $=$}
+\KAnchor{(iv. c) If PQ ⋛ PR, then}
+\KVerdict{✓ 10a/th\KU{}12\KU{}ivc\KU{}mul\KU{}lt, th\KU{}12\KU{}ivc\KU{}mul\KU{}eq, th\KU{}12\KU{}ivc\KU{}mul\KU{}gt (⋛ を < = > の 3 本に; 前提)}
+\KRemark{⋛ は = の上下に < > を重ねた活字}
+\KRowEnd
+\KRow{ch12-048}{136}{6}{本文}{行内}{(iv. c)}{式}
+\KFormI{Q \lesseqgtr  R}
+\KOverride{ch12-048}{136}{img\KU{}all/hires/folio\KU{}136.png}{100 1780 1445 2330 x2}{differs}
+\KPrint{type in print: $<$ above, $=$ in the middle, $>$ below ($\lesseqgtr$); the ledger transcribes it with the sign that has $>$ above ($\gtreqless$)}
+\KLedgerT{Q ⋛ R}
+\KAnchor{then Q ⋛ R unless P = 0.}
+\KVerdict{✓ 10a/th\KU{}12\KU{}ivc\KU{}mul\KU{}lt, th\KU{}12\KU{}ivc\KU{}mul\KU{}eq, th\KU{}12\KU{}ivc\KU{}mul\KU{}gt (結論)}
+\KRowEnd
+\KRow{ch12-049}{136}{6}{本文}{行内}{(iv. c)}{式}
+\KFormI{P = 0.}
+\KAnchor{Q ⋛ R unless P = 0.}
+\KVerdict{✓ 10a/th\KU{}12\KU{}ivc\KU{}mul\KU{}lt, th\KU{}12\KU{}ivc\KU{}mul\KU{}eq, th\KU{}12\KU{}ivc\KU{}mul\KU{}gt (但し書きを前提 P ≠ 0 に)}
+\KRowEnd
+\KRow{ch12-050}{136}{6}{本文}{行内}{(iv. c)}{式}
+\KFormI{P + Q \lesseqgtr  P + R}
+\KOverride{ch12-050}{136}{img\KU{}all/hires/folio\KU{}136.png}{100 1780 1445 2330 x2}{differs}
+\KPrint{type in print: $<$ above, $=$ in the middle, $>$ below ($\lesseqgtr$); the ledger transcribes it with the sign that has $>$ above ($\gtreqless$)}
+\KLedgerT{P + Q ⋛ P + R}
+\KAnchor{If P + Q ⋛ P + R,}
+\KVerdict{✓ 10a/th\KU{}12\KU{}ivc\KU{}add\KU{}lt, th\KU{}12\KU{}ivc\KU{}add\KU{}eq, th\KU{}12\KU{}ivc\KU{}add\KU{}gt (⋛ を 3 本に; conversely を ↔ に)}
+\KRowEnd
+\KRow{ch12-051}{136}{6}{本文}{行内}{(iv. c)}{式}
+\KFormI{Q \lesseqgtr  R}
+\KOverride{ch12-051}{136}{img\KU{}all/hires/folio\KU{}136.png}{100 1780 1445 2330 x2}{differs}
+\KPrint{type in print: $<$ above, $=$ in the middle, $>$ below ($\lesseqgtr$); the ledger transcribes it with the sign that has $>$ above ($\gtreqless$)}
+\KLedgerT{Q ⋛ R}
+\KAnchor{then Q ⋛ R and conversely.}
+\KVerdict{✓ 10a/th\KU{}12\KU{}ivc\KU{}add\KU{}lt, th\KU{}12\KU{}ivc\KU{}add\KU{}eq, th\KU{}12\KU{}ivc\KU{}add\KU{}gt (↔ の右辺)}
+\KRowEnd
+\KRow{ch12-052}{137}{6}{本文}{行内}{—}{記法}
+\KFormI{P + Q ; PQ}
+\KAnchor{the definitions we have given, P + Q and PQ have not}
+\KVerdict{未}
+\KRowEnd
+\KRow{ch12-053}{137}{6}{本文}{行内}{—}{式}
+\KFormI{P + Q = R}
+\KAnchor{Furthermore, if P + Q = R and}
+\KVerdict{✓ 10a/th\KU{}12\KU{}6\KU{}bracketed (前提; th\KU{}12\KU{}6\KU{}sum\KU{}exists も同じ前提)}
+\KRowEnd
+\KRow{ch12-054}{137}{6}{本文}{行内}{—}{式}
+\KFormI{Q = S + T}
+\KAnchor{and Q = S + T, it does not follow}
+\KVerdict{✓ 10a/th\KU{}12\KU{}6\KU{}bracketed (前提; 同上)}
+\KRowEnd
+\KRow{ch12-055}{137}{6}{本文}{行内}{—}{式}
+\KFormI{P + S + T = R}
+\KAnchor{it does not follow that P + S + T = R,}
+\KVerdict{未 (Keynes が却下: 「it does not follow that P + S + T = R」。Keynes の代数 (結合律を仮定しない) では従わないと Keynes 自身が述べる; 形式化の境界の記録)}
+\KRemark{「従わない」と言われる式も数える。Keynes の代数では従わない (結合律を仮定しない)。ℝ 担体では従う —— 担体の強さの差 (F12.1)}
+\KRowEnd
+\KRow{ch12-056}{137}{6}{本文}{行内}{—}{記法}
+\KFormI{P + S + T}
+\KAnchor{such an expression as P + S + T.}
+\KVerdict{未}
+\KRowEnd
+\KRow{ch12-057}{137}{6}{本文}{行内}{—}{式}
+\KFormI{P + (S + T) = R}
+\KPrint{line break before $= R$ in print}
+\KAnchor{The equation must be written}
+\KVerdict{✓ 10a/th\KU{}12\KU{}6\KU{}bracketed (結論)}
+\KRemark{行末で = R が次行へ}
+\KRowEnd
+\KRow{ch12-058}{137}{6}{本文}{行内}{—}{式}
+\KFormI{(P + S) + T = R}
+\KAnchor{from the foregoing axioms that}
+\KVerdict{未 (Keynes が却下: 「we cannot infer from the foregoing axioms that (P + S) + T = R」。Keynes の代数 (結合律を仮定しない) では従わないと Keynes 自身が述べる; 形式化の境界の記録)}
+\KRemark{Keynes の代数では従わない (結合律を仮定しない)。ℝ 担体では従う —— 担体の強さの差 (F12.1)}
+\KRowEnd
+\KRow{ch12-059}{137}{6}{本文}{行内}{—}{記法}
+\KFormI{P + S}
+\KAnchor{in which the sum P + S exists,}
+\KVerdict{未}
+\KRowEnd
+\KRow{ch12-060}{137}{6}{本文}{行内}{—}{式}
+\KFormI{P + S = A}
+\KAnchor{i.e. when P + S = A and A is}
+\KVerdict{✓ 10a/th\KU{}12\KU{}6\KU{}sum\KU{}exists (前提 P + S = A; A は確率関係 a/g)}
+\KRowEnd
+\KRow{ch12-061}{137}{6}{本文}{表示}{(v.)}{式}
+\KFormD{[\pm P\pm Q] + [\pm R\pm S] = [\pm P\pm R] - [\mp Q\mp S] = [\pm P\pm R] +}
+\KPrint{continues on the next line after the $+$ at the line end}
+\KAnchor{(v.)}
+\KVerdict{✓ 10a/th\KU{}12\KU{}v\KU{}1, th\KU{}12\KU{}v\KU{}2, th\KU{}12\KU{}v (± を文字ごとの符号 sgn、∓ を −sgn で)}
+\KRemark{第 1 行 (行末の + で次行へ続く)。形式化の境界: 和・積の存在条件 (散文) は PrI の値が実数なので前提にならない}
+\KRowEnd
+\KRow{ch12-062}{137}{6}{本文}{表示}{(v.)}{式}
+\KFormD{[\pm Q\pm S] = [\pm P\pm Q] - [\mp R\mp S]}
+\KAnchor{(v.)}
+\KVerdict{✓ 10a/th\KU{}12\KU{}v\KU{}2, th\KU{}12\KU{}v\KU{}3, th\KU{}12\KU{}v (同上)}
+\KRemark{第 2 行。形式化の境界: 和・積の存在条件 (散文) は PrI の値が実数なので前提にならない}
+\KRowEnd
+\KRow{ch12-063}{137}{6}{本文}{行内}{(v.)}{記法}
+\KFormI{[\pm P\pm Q], [\pm R\pm S], [\pm P\pm R]}
+\KAnchor{in which the probabilities [±P±Q], [±R±S],}
+\KVerdict{未}
+\KRemark{存在条件}
+\KRowEnd
+\KRow{ch12-064}{137}{6}{本文}{行内}{(vi.)}{式}
+\KFormI{P(R\pm S) = PR\pm PS}
+\KAnchor{(vi.) P(R±S) = PR±PS, if the sum}
+\KVerdict{✓ 10a/th\KU{}12\KU{}vi (± を符号 sgn で); + の場合は P2,3a,3b,3c/ax\KU{}vi も}
+\KRemark{分配律。形式化の境界: 和・積の存在条件 (散文) は PrI の値が実数なので前提にならない}
+\KRowEnd
+\KRow{ch12-065}{137}{6}{本文}{行内}{(vi.)}{記法}
+\KFormI{R\pm S ; PR ; PS}
+\KAnchor{if the sum R±S and the products PR and PS exist}
+\KVerdict{未}
+\KRowEnd
+\KRow{ch12-066}{137}{7}{本文}{行内}{—}{式}
+\KFormI{P + Q = R + S}
+\KAnchor{that if P + Q = R + S then}
+\KVerdict{✓ 10a/th\KU{}12\KU{}7\KU{}sub (前提)}
+\KRemark{派生命題の例}
+\KRowEnd
+\KRow{ch12-067}{137}{7}{本文}{行内}{—}{式}
+\KFormI{P - R = S - Q}
+\KAnchor{then P − R = S − Q, provided}
+\KVerdict{✓ 10a/th\KU{}12\KU{}7\KU{}sub (結論)}
+\KRemark{形式化の境界: 「provided that the differences P − R and S − Q exist」は実数では前提にならない}
+\KRowEnd
+\KRow{ch12-068}{137}{7}{本文}{行内}{—}{記法}
+\KFormI{P - R ; S - Q}
+\KAnchor{provided that the differences P − R and S − Q exist}
+\KVerdict{未}
+\KRowEnd
+\KRow{ch12-069}{137}{7}{本文}{行内}{—}{式}
+\KFormI{(P + Q)(R + S) = (P + Q)R + (P + Q)S = [PR + QR] + [PS + QS] = [PR + QS] + [QR + PS]}
+\KPrint{runs over two lines in print}
+\KAnchor{and that (P + Q) (R + S) =}
+\KVerdict{✓ 10a/th\KU{}12\KU{}7\KU{}distrib (3 つの等号を連言の 3 成分に)}
+\KRemark{行内の連鎖等式 (= 3 つ、印刷 2 行にまたがる) を 1 本と数える (裁定事項)}
+\KRowEnd
+\KRow{ch12-070}{138}{8}{本文}{行内}{XIII.}{式}
+\KRestate{ch10-018}
+\KFormI{a_1/a_2h = a_1/h}
+\KAnchor{XIII. If a₁/a₂h = a₁/h and}
+\KVerdict{✓ 10i/th\KU{}12\KU{}r070 (def 10i/Independent の第 1 成分の取り出し; 乗法定理 10i/th\KU{}14\KU{}36\KU{}i の前提 hind); 旧: 3a/Independent (def の第 1 成分); 定理 3a/th\KU{}14\KU{}36 の前提 hindep}
+\KRemark{Def. XIII}
+\KRowEnd
+\KRow{ch12-071}{138}{8}{本文}{行内}{XIII.}{式}
+\KRestate{ch10-019}
+\KFormI{a_2/a_1h = a_2/h}
+\KAnchor{and a₂/a₁h = a₂/h, the probabilities}
+\KVerdict{✓ 10i/th\KU{}12\KU{}r071 (def 10i/Independent の第 2 成分の取り出し; 乗法定理 10i/th\KU{}14\KU{}36\KU{}i の前提 hind); 旧: 3a/Independent (def の第 2 成分); 定理 3a/th\KU{}14\KU{}36 の前提 hindep}
+\KRowEnd
+\KRow{ch12-072}{138}{8}{本文}{行内}{XIII.}{記法}
+\KRestate{ch10-020}
+\KFormI{a_1/h\KT{ and }a_2/h\KT{ are independent}}
+\KAnchor{a₁/h and a₂/h are independent. Def.}
+\KVerdict{P2/Independent}
+\KRowEnd
+\KRow{ch12-073}{138}{8}{本文}{行内}{XIV.}{式}
+\KRestate{ch10-021}
+\KFormI{a_1/a_2h = a_1/h}
+\KAnchor{XIV. If a₁/a₂h = a₁/h, a₂ is}
+\KVerdict{定 10a/Irrelevant (Def. XIV: a₁/a₂h = a₁/h は PrI a₁ (iand a₂ h) = PrI a₁ h)}
+\KRemark{Def. XIV。脚注 1 (第 IV 章 §14 からの再掲)。定義のみ (名付け)。定義から出る定理: 10a/th\KU{}12\KU{}XIV\KU{}symm (前提 a₁/a₂h = a₁/h; 対称形: a₁/h ≠ 0 なら a₂/a₁h = a₂/h), 10a/th\KU{}12\KU{}XIV\KU{}indep (Def. XIII の独立へ)}
+\KRowEnd
+\KRow{ch12-074}{138}{8}{本文}{行内}{XIV.}{記法}
+\KRestate{ch10-022}
+\KFormI{a_2\KT{ is irrelevant }\ldots \KT{ to }a_1/h}
+\KAnchor{irrelevant on the whole, or, for short, irrelevant to a₁/h}
+\KVerdict{P2/Irrelevant}
+\KRowEnd
+\KRowsEnd

@@ -1,0 +1,222 @@
+% 道具 tools/latex_part_ii.py が作る。手で直さない。
+\KChapter{11}{第 XI 章 The Theory of Groups, with special reference to Logical Consistence, Inference, and Logical Priority}{123}{132}
+\KSumBegin
+\KSum{rows}{35}
+\KSum{f}{30}
+\KSum{n}{2}
+\KSum{b}{3}
+\KSum{r}{0}
+\KSum{conv}{35}
+\KSum{over}{0}
+\KSum{unconv}{0}
+\KSum{ok}{25}
+\KSum{eq}{4}
+\KSum{err}{0}
+\KSum{def}{1}
+\KSum{mi}{0}
+\KSumEnd
+\KErrBegin{0}
+\KErrEnd
+\KDiscBegin
+\KNoColl
+\KSrcLedger{ch11.md}{第 4 回}{担体は phase6c の KeynesI (IProp・PrI・Cons) の部分集合。群 = \{a ∣ a/h = 1\} (h 整合)、実在群の基準は述語 R をパラメータに置き公理化しない。≈ の 3 本 (003・006・007) は γ・ω・a を確率関係の項で置いた略記の代入 (ch10.md 細則 2)。}
+\KSrcLedger{ch11.md}{第 4 回}{直し 3 回目: ch11-033 (h″/h = 1) は印刷に無い前提 h/h = 1 を足した th\KU{}11\KU{}033 だけで ✓ にしていたので ≈ に落とし (補った前提を備考に)、前提を外すと偽になる反例モデル nec\KU{}11\KU{}033\KU{}hh を置いた}
+\KDiscEnd
+\KRowsBegin
+\KRow{ch11-001}{128}{9}{本文}{行内}{—}{式}
+\KFormI{a/h = 1}
+\KAnchor{this is denoted by a/h = 1}
+\KVerdict{✓ 10f/groupOf (def の本体 a/h = 1)、th\KU{}11\KU{}001}
+\KRemark{確実性の記号。「a が h から帰結する」は h = g h₀ で ¬(ā g) が形式的に真、と読む (th\KU{}11\KU{}001)}
+\KRowEnd
+\KRow{ch11-002}{128}{9}{本文}{行内}{—}{裸記号}
+\KFormI{\gamma  ; a}
+\KAnchor{the relation of certainty by γ and}
+\KVerdict{未}
+\KRemark{γ = 確実性、a = 任意の確率。裸記号 (補則 1、数えない)}
+\KRowEnd
+\KRow{ch11-003}{128}{9}{本文}{行内}{—}{式}
+\KFormI{a \mathbin{.} \gamma  = a}
+\KAnchor{by a, the product a . γ = a}
+\KVerdict{≈ 10f/th\KU{}11\KU{}003 (略記 a := a/h、γ := c/ah の代入; 積は Def. X)}
+\KRowEnd
+\KRow{ch11-004}{128}{9}{本文}{行内}{—}{式}
+\KFormI{a/h = 0}
+\KAnchor{this is denoted by a/h = 0}
+\KVerdict{✓ 10f/th\KU{}11\KU{}004}
+\KRemark{不可能性の記号}
+\KRowEnd
+\KRow{ch11-005}{128}{9}{本文}{行内}{—}{裸記号}
+\KFormI{\omega }
+\KAnchor{if ω denotes impossibility}
+\KVerdict{未}
+\KRemark{裸記号 (補則 1、数えない)}
+\KRowEnd
+\KRow{ch11-006}{128}{9}{本文}{行内}{—}{式}
+\KFormI{a \mathbin{.} \omega  = \omega }
+\KAnchor{the product a . ω = ω,}
+\KVerdict{≈ 10f/th\KU{}11\KU{}006 (略記 a := a/h、ω := c/ah の代入; 積は Def. X)}
+\KRowEnd
+\KRow{ch11-007}{128}{9}{本文}{行内}{—}{式}
+\KFormI{a + \omega  = a}
+\KAnchor{and the sum a + ω = a}
+\KVerdict{≈ 10f/th\KU{}11\KU{}007 (略記 a := p\KTbar{q}/h、ω := pq/h の代入; 和は Def. IX)}
+\KRowEnd
+\KRow{ch11-008}{128}{9}{本文}{行内}{—}{式}
+\KFormI{a/h \neq  1}
+\KPrint{type: $=$ with a stroke}
+\KAnchor{this is written a/h ≠ 1 or}
+\KVerdict{✓ 10f/th\KU{}11\KU{}008、th\KU{}11\KU{}009}
+\KRemark{不等号の活字は「=」に斜線 (≠)}
+\KRowEnd
+\KRow{ch11-009}{128}{9}{本文}{行内}{—}{式}
+\KFormI{a/h < 1}
+\KAnchor{or a/h < 1 ;}
+\KVerdict{✓ 10f/th\KU{}11\KU{}009}
+\KRowEnd
+\KRow{ch11-010}{128}{9}{本文}{行内}{—}{式}
+\KFormI{a/h \neq  0}
+\KAnchor{this is written a/h ≠ 0 or}
+\KVerdict{✓ 10f/th\KU{}11\KU{}010、th\KU{}11\KU{}011}
+\KRowEnd
+\KRow{ch11-011}{128}{9}{本文}{行内}{—}{式}
+\KFormI{a/h > 0}
+\KAnchor{or a/h > 0.}
+\KVerdict{✓ 10f/th\KU{}11\KU{}011}
+\KRowEnd
+\KRow{ch11-012}{129}{11}{本文}{行内}{—}{式}
+\KFormI{p/h = 1}
+\KAnchor{real group h such that p/h = 1,}
+\KVerdict{✓ 10f/NotRequires (def)、th\KU{}11\KU{}012}
+\KRemark{「p は q を要求しない」の定義。実在群の基準は述語 R として定義のパラメータに置く (folio 129「whatever criterion is taken」); 公理化しない}
+\KRowEnd
+\KRow{ch11-013}{129}{11}{本文}{行内}{—}{式}
+\KFormI{q/h \neq  1}
+\KAnchor{p/h = 1, q/h ≠ 1 ; hence}
+\KVerdict{✓ 10f/NotRequires (def)、th\KU{}11\KU{}013}
+\KRowEnd
+\KRow{ch11-014}{129}{11}{本文}{行内}{—}{式}
+\KFormI{h'/h = 1}
+\KAnchor{a group h′ such that h′/h = 1,}
+\KVerdict{✓ 10f/NotRequiresWithin (def)、th\KU{}11\KU{}015、th\KU{}11\KU{}014}
+\KRemark{「群 h の中で p は q を要求しない」の定義。「h が参照の宇宙」は仮定 hU (整合な k について R k ⇔ k/U = 1) として置く (th\KU{}11\KU{}014)}
+\KRowEnd
+\KRow{ch11-015}{129}{11}{本文}{行内}{—}{式}
+\KFormI{p/h' = 1}
+\KAnchor{h′/h = 1, p/h′ = 1,}
+\KVerdict{✓ 10f/NotRequiresWithin (def)、th\KU{}11\KU{}015}
+\KRowEnd
+\KRow{ch11-016}{129}{11}{本文}{行内}{—}{式}
+\KFormI{q/h' \neq  1}
+\KAnchor{p/h′ = 1, q/h′ ≠ 1. This reduces}
+\KVerdict{✓ 10f/th\KU{}11\KU{}016、th\KU{}11\KU{}015}
+\KRowEnd
+\KRow{ch11-017}{130}{12}{本文}{行内}{—}{裸記号}
+\KFormI{\KT{If }p, q}
+\KAnchor{Hypothetical Inference.—‘ If p, q,’}
+\KVerdict{未}
+\KRemark{仮言的推論の記法 (確率関係ではない; 裁定事項)。裸記号の並び (補則 1、数えない; p ∴ q は記号 ∴ を含むので記法に残す — 裁定事項)}
+\KRowEnd
+\KRow{ch11-018}{130}{12}{本文}{行内}{—}{式}
+\KFormI{q/ph = 1}
+\KAnchor{real group h such that q/ph = 1,}
+\KVerdict{✓ 10f/HypInf (def)、th\KU{}11\KU{}018}
+\KRemark{「ph must specify a group」は def HypInf に Cons (ph) として入れ、th\KU{}11\KU{}020 で p/h ≠ 0 に置き換える}
+\KRowEnd
+\KRow{ch11-019}{130}{12}{本文}{行内}{—}{式}
+\KFormI{q/h \neq  1}
+\KAnchor{q/ph = 1, and q/h ≠ 1.}
+\KVerdict{✓ 10f/HypInf (def)、th\KU{}11\KU{}019}
+\KRowEnd
+\KRow{ch11-020}{130}{12}{本文}{行内}{—}{式}
+\KFormI{p/h \neq  0}
+\KAnchor{specify a group ; i.e. p/h ≠ 0,}
+\KVerdict{✓ 10f/th\KU{}11\KU{}020}
+\KRowEnd
+\KRow{ch11-021}{130}{12}{本文}{行内}{—}{記法}
+\KFormI{p \therefore  q}
+\KAnchor{Assertoric Inference.—‘ p ∴ q,’}
+\KVerdict{10f/AssInf (記法 p ∴ q の def)}
+\KRemark{断定的推論の記法 (裁定事項)}
+\KRowEnd
+\KRow{ch11-022}{130}{12}{本文}{行内}{—}{式}
+\KFormI{p/h = 1}
+\KAnchor{h and h′ such that p/h = 1,}
+\KVerdict{✓ 10f/AssInf (def)、th\KU{}11\KU{}022、th\KU{}11\KU{}025}
+\KRowEnd
+\KRow{ch11-023}{130}{12}{本文}{行内}{—}{式}
+\KFormI{q/ph' = 1}
+\KAnchor{p/h = 1, q/ph′ = 1,}
+\KVerdict{✓ 10f/th\KU{}11\KU{}023、th\KU{}11\KU{}025}
+\KRemark{th\KU{}11\KU{}023: 二つの群 h, h′ は異なる (p/h = 1, p/h′ ≠ 1)}
+\KRowEnd
+\KRow{ch11-024}{130}{12}{本文}{行内}{—}{式}
+\KFormI{q/h' \neq  1}
+\KAnchor{q/ph′ = 1, q/h′ ≠ 1,}
+\KVerdict{✓ 10f/th\KU{}11\KU{}024、th\KU{}11\KU{}025}
+\KRowEnd
+\KRow{ch11-025}{130}{12}{本文}{行内}{—}{式}
+\KFormI{p/h' \neq  0}
+\KAnchor{and p/h′ ≠ 0.}
+\KVerdict{✓ 10f/th\KU{}11\KU{}025}
+\KRowEnd
+\KRow{ch11-026}{130}{13}{本文}{行内}{—}{式}
+\KFormI{p/h = a}
+\KAnchor{p/h = a means that the proposition}
+\KVerdict{定 6c/PrI (p/h は PrI p h の記法)}
+\KRemark{定義のみ（名付け）。記号の意味の再掲 (第 X 章 ch10-001 の記法の定義)}
+\KRowEnd
+\KRow{ch11-027}{130}{13}{本文}{行内}{—}{式}
+\KFormI{p/h = 1}
+\KAnchor{p/h = 1 means that p follows}
+\KVerdict{✓ 10f/th\KU{}11\KU{}027}
+\KRemark{\{p ∣ p/h = 1\} が群の条件 (ii.)(iii.) (folio 125) を満たし連言で閉じる}
+\KRowEnd
+\KRow{ch11-028}{130}{13}{本文}{行内}{—}{式}
+\KFormI{p/h = 0}
+\KAnchor{p/h = 0 means that p is excluded}
+\KVerdict{✓ 10f/th\KU{}11\KU{}028}
+\KRowEnd
+\KRow{ch11-029}{130}{13}{本文}{行内}{—}{記法}
+\KFormI{p/h}
+\KAnchor{p/h is called the absolute probability}
+\KVerdict{全 phase/Pr (記法: Pr p h)}
+\KRemark{絶対確率}
+\KRowEnd
+\KRow{ch11-030}{130}{13}{本文}{行内}{—}{式}
+\KFormI{p/h = 1}
+\KAnchor{and if p/h = 1 and h specifies}
+\KVerdict{✓ 10f/AbsCertain (def)、th\KU{}11\KU{}030}
+\KRemark{絶対的に確実}
+\KRowEnd
+\KRow{ch11-031}{131}{13}{本文}{行内}{—}{式}
+\KFormI{p/h = 0}
+\KAnchor{Similarly if p/h = 0 under the same}
+\KVerdict{✓ 10f/AbsImpossible (def)、th\KU{}11\KU{}031}
+\KRemark{絶対的に不可能}
+\KRowEnd
+\KRow{ch11-032}{131}{13}{本文}{行内}{—}{式}
+\KFormI{h'/h'' = 1}
+\KAnchor{included in h (i.e. h′/h″ = 1,}
+\KVerdict{✓ 10f/GenNotRequiresWithin (def)、th\KU{}11\KU{}034}
+\KRemark{一般化された要求 (= 関連性) の定義。th\KU{}11\KU{}034 は前提 h/h = 1 を追加}
+\KRowEnd
+\KRow{ch11-033}{131}{13}{本文}{行内}{—}{式}
+\KFormI{h''/h = 1}
+\KAnchor{h′/h″ = 1, h″/h = 1),}
+\KVerdict{≈ 10f/th\KU{}11\KU{}033}
+\KRemark{補った前提: h/h = 1 (印刷に無い; KeynesI で未導出)。外すと偽になる反例モデル nec\KU{}11\KU{}033\KU{}hh あり}
+\KRowEnd
+\KRow{ch11-034}{131}{13}{本文}{行内}{—}{式}
+\KFormI{p/h'' = p/h'}
+\KAnchor{h″/h = 1), p/h″ = p/h′,}
+\KVerdict{✓ 10f/GenNotRequiresWithin (def)、th\KU{}11\KU{}033}
+\KRemark{th\KU{}11\KU{}033 は前提 h/h = 1 を追加}
+\KRowEnd
+\KRow{ch11-035}{131}{13}{本文}{行内}{—}{式}
+\KFormI{q/h' \neq  q/h}
+\KAnchor{and q/h′ ≠ q/h.}
+\KVerdict{✓ 10f/GenNotRequiresWithin (def)、th\KU{}11\KU{}034、th\KU{}11\KU{}035}
+\KRemark{✓ は式 q/h′ ≠ q/h (def の本体と同形、th\KU{}11\KU{}034・th\KU{}11\KU{}035 が使う) について。続く文「this definition reduces to the definition of requirement given in § 11」は th\KU{}11\KU{}035 で一般化 ⇒ §11 の向きを p/h = 1 (印刷の条件) のもとで示す; 前提 h/h = 1 を追加。逆向きは前提側の置換が要り KeynesI に無いので示さない}
+\KRowEnd
+\KRowsEnd
