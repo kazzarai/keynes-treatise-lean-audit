@@ -1,0 +1,6628 @@
+{
+ "source": "J. M. Keynes, A Treatise on Probability (London: Macmillan, 1921), Part II",
+ "generated_by": "docs/part_ii_statements/tools/build.py",
+ "counts": {
+  "items": 139,
+  "definition": 19,
+  "axiom": 9,
+  "formula": 111,
+  "unconfirmed": 0,
+  "with_a_place_not_read_with_certainty": 1,
+  "places_examined_under_enlargement": 1,
+  "citations": 158,
+  "distinct_item_cited_pairs": 146,
+  "mentions": 14
+ },
+ "ledger_items_not_set": [
+  {
+   "chapter": 17,
+   "item_id": "(1)",
+   "folios": [
+    204
+   ],
+   "ledger_rows": [
+    "ch17-195",
+    "ch17-196"
+   ]
+  },
+  {
+   "chapter": 17,
+   "item_id": "(2)",
+   "folios": [
+    204
+   ],
+   "ledger_rows": [
+    "ch17-197",
+    "ch17-198",
+    "ch17-199"
+   ]
+  },
+  {
+   "chapter": 17,
+   "item_id": "(3)",
+   "folios": [
+    204
+   ],
+   "ledger_rows": [
+    "ch17-200",
+    "ch17-201"
+   ]
+  },
+  {
+   "chapter": 17,
+   "item_id": "(4)",
+   "folios": [
+    204
+   ],
+   "ledger_rows": [
+    "ch17-202"
+   ]
+  },
+  {
+   "chapter": 17,
+   "item_id": "(5)",
+   "folios": [
+    204
+   ],
+   "ledger_rows": [
+    "ch17-203"
+   ]
+  },
+  {
+   "chapter": 17,
+   "item_id": "(6)",
+   "folios": [
+    204
+   ],
+   "ledger_rows": [
+    "ch17-204"
+   ]
+  },
+  {
+   "chapter": 17,
+   "item_id": "(7)",
+   "folios": [
+    204
+   ],
+   "ledger_rows": [
+    "ch17-205"
+   ]
+  },
+  {
+   "chapter": 17,
+   "item_id": "(8)",
+   "folios": [
+    205
+   ],
+   "ledger_rows": [
+    "ch17-206"
+   ]
+  },
+  {
+   "chapter": 17,
+   "item_id": "(9)",
+   "folios": [
+    205
+   ],
+   "ledger_rows": [
+    "ch17-207"
+   ]
+  },
+  {
+   "chapter": 17,
+   "item_id": "(10)",
+   "folios": [
+    205
+   ],
+   "ledger_rows": [
+    "ch17-208"
+   ]
+  },
+  {
+   "chapter": 17,
+   "item_id": "(11)",
+   "folios": [
+    205
+   ],
+   "ledger_rows": [
+    "ch17-209"
+   ]
+  },
+  {
+   "chapter": 17,
+   "item_id": "(12)",
+   "folios": [
+    205
+   ],
+   "ledger_rows": [
+    "ch17-210"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "def-I",
+   "name": "Def. I",
+   "kind": "definition",
+   "item_id": "Def. I",
+   "printed_label": "I.",
+   "chapter": 12,
+   "folios": [
+    134
+   ],
+   "section": "4",
+   "ledger_rows": [
+    "ch12-005"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If there exists a relation of probability $\\mathrm{P}$ between the proposition $a$ and the premiss $h$\n\\[ a/h=\\mathrm{P} \\tag*{Def.} \\]",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_134.png",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "def-II",
+   "name": "Def. II",
+   "kind": "definition",
+   "item_id": "Def. II",
+   "printed_label": "II.",
+   "chapter": 12,
+   "folios": [
+    134
+   ],
+   "section": "4",
+   "ledger_rows": [
+    "ch12-006"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $\\mathrm{P}$ is the relation of certainty\\textsuperscript{1}\n\\[ \\mathrm{P}=1 \\tag*{Def.} \\]",
+   "footnotes": [
+    {
+     "mark": "1",
+     "text": "These symbols were first employed by Leibnitz. See p.~155 below."
+    }
+   ],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_134.png",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "def-III",
+   "name": "Def. III",
+   "kind": "definition",
+   "item_id": "Def. III",
+   "printed_label": "III.",
+   "chapter": 12,
+   "folios": [
+    134
+   ],
+   "section": "4",
+   "ledger_rows": [
+    "ch12-007"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $\\mathrm{P}$ is the relation of impossibility\\textsuperscript{1}\n\\[ \\mathrm{P}=0 \\tag*{Def.} \\]",
+   "footnotes": [
+    {
+     "mark": "1",
+     "text": "These symbols were first employed by Leibnitz. See p.~155 below."
+    }
+   ],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_134.png",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "def-IV",
+   "name": "Def. IV",
+   "kind": "definition",
+   "item_id": "Def. IV",
+   "printed_label": "IV.",
+   "chapter": 12,
+   "folios": [
+    134
+   ],
+   "section": "4",
+   "ledger_rows": [
+    "ch12-008"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $\\mathrm{P}$ is a relation of probability, but not the relation of certainty\n\\[ \\mathrm{P}<1. \\tag*{Def.} \\]",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_134.png",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "def-V",
+   "name": "Def. V",
+   "kind": "definition",
+   "item_id": "Def. V",
+   "printed_label": "V.",
+   "chapter": 12,
+   "folios": [
+    134
+   ],
+   "section": "4",
+   "ledger_rows": [
+    "ch12-009"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $\\mathrm{P}$ is a relation of probability, but not the relation of impossibility\n\\[ \\mathrm{P}>0. \\tag*{Def.} \\]",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_134.png",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "def-VI",
+   "name": "Def. VI",
+   "kind": "definition",
+   "item_id": "Def. VI",
+   "printed_label": "VI.",
+   "chapter": 12,
+   "folios": [
+    134
+   ],
+   "section": "4",
+   "ledger_rows": [
+    "ch12-010"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $a/h=0$, the conjunction $ah$ is \\textit{inconsistent}. \\hfill Def.",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_134.png",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "def-VII",
+   "name": "Def. VII",
+   "kind": "definition",
+   "item_id": "Def. VII",
+   "printed_label": "VII.",
+   "chapter": 12,
+   "folios": [
+    134
+   ],
+   "section": "4",
+   "ledger_rows": [
+    "ch12-011"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "The class of propositions $a$ such that $a/h=1$ is \\textit{the group specified by $h$} or (for short) \\textit{the group $h$}. \\hfill Def.",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_134.png",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "def-VIII",
+   "name": "Def. VIII",
+   "kind": "definition",
+   "item_id": "Def. VIII",
+   "printed_label": "VIII.",
+   "chapter": 12,
+   "folios": [
+    134
+   ],
+   "section": "4",
+   "ledger_rows": [
+    "ch12-012",
+    "ch12-013",
+    "ch12-014"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $b/ah=1$ and $a/bh=1$, $(a\\equiv b)/h=1$. \\hfill Def.",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_134.png",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "ax-i",
+   "name": "Ax. (i.)",
+   "kind": "axiom",
+   "item_id": "Ax. (i.)",
+   "printed_label": "(i.)",
+   "chapter": 12,
+   "folios": [
+    135
+   ],
+   "section": "5",
+   "ledger_rows": [
+    "ch12-015"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "Provided that $a$ and $h$ are propositions or conjunctions of propositions or disjunctions of propositions, and that $h$ is not an inconsistent conjunction, there exists one and only one relation of probability $\\mathrm{P}$ between $a$ as conclusion and $h$ as premiss. Thus any conclusion $a$ bears to any consistent premiss $h$ one and only one relation of probability.",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_135.png; hires/folio_135.png crop (150,560)-(1320,1000)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "ax-ii",
+   "name": "Ax. (ii.)",
+   "kind": "axiom",
+   "item_id": "Ax. (ii.)",
+   "printed_label": "(ii.)",
+   "chapter": 12,
+   "folios": [
+    135
+   ],
+   "section": "5",
+   "ledger_rows": [
+    "ch12-016",
+    "ch12-017"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $(a\\equiv b)/h=1$, and $x$ is a proposition, $x/ah=x/bh$. This is the Axiom of Equivalence.",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_135.png; hires/folio_135.png crop (150,560)-(1320,1000)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "ax-iii",
+   "name": "Ax. (iii.)",
+   "kind": "axiom",
+   "item_id": "Ax. (iii.)",
+   "printed_label": "(iii.)",
+   "chapter": 12,
+   "folios": [
+    135
+   ],
+   "section": "5",
+   "ledger_rows": [
+    "ch12-018",
+    "ch12-019",
+    "ch12-020",
+    "ch12-021",
+    "ch12-022",
+    "ch12-023"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "\\begin{gather*}\n(a\\,\\overline{+\\,b}\\equiv\\bar{a}\\bar{b})/h=1\\\\\n(aa\\equiv a)/h=1\\\\\n(\\bar{\\bar{a}}\\equiv a)/h=1\\\\\n(ab+\\bar{a}b\\equiv b)/h=1.\n\\end{gather*}\nIf $a/h=1$, $ah\\equiv h$. That is to say, if $a$ is included in the group specified by $h$, $h$ and $ah$ are equivalent.",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [
+    {
+     "rows": [
+      "ch12-018"
+     ],
+     "text": "In the first line the bar is printed over `$+\\,b$' only (it does not reach the $a$). The ledger transcribes the line as $(a+b\\equiv\\bar{a}\\bar{b})/h=1$ and reads the bar as one bar over $a+b$."
+    }
+   ],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_135.png; hires/folio_135.png crop (560,810)-(960,960) zoom 3",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "def-IX",
+   "name": "Def. IX",
+   "kind": "definition",
+   "item_id": "Def. IX",
+   "printed_label": "IX.",
+   "chapter": 12,
+   "folios": [
+    135
+   ],
+   "section": "6",
+   "ledger_rows": [
+    "ch12-026"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "\\[ ab/h+a\\bar{b}/h=a/h. \\tag*{Def.} \\]",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_135.png",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "def-X",
+   "name": "Def. X",
+   "kind": "definition",
+   "item_id": "Def. X",
+   "printed_label": "X.",
+   "chapter": 12,
+   "folios": [
+    135
+   ],
+   "section": "6",
+   "ledger_rows": [
+    "ch12-027"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "\\[ ab/h=a/bh\\mathbin{.}b/h=b/ah\\mathbin{.}a/h. \\tag*{Def.} \\]",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [
+    {
+     "phrase": "IX. may be read :",
+     "printed": "IX.",
+     "target": "def-IX",
+     "target_name": "Def. IX",
+     "folio": 135
+    },
+    {
+     "phrase": "X. may be read :",
+     "printed": "X.",
+     "target": "def-X",
+     "target_name": "Def. X",
+     "folio": 136
+    }
+   ],
+   "ledger_notes": [],
+   "notes": [
+    "After the definition the page restates IX. and X. in words (`IX. may be read :', folio 135 ; `X. may be read :', folio 136). The two readings are not transcribed."
+   ],
+   "page_check": {
+    "images": "img_all/folio_135.png; hires/folio_135.png crop (130,1960)-(1330,2300); img_all/folio_136.png; hires/folio_136.png crop (130,130)-(1330,330)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "def-XI",
+   "name": "Def. XI",
+   "kind": "definition",
+   "item_id": "Def. XI",
+   "printed_label": "XI.",
+   "chapter": 12,
+   "folios": [
+    136
+   ],
+   "section": "6",
+   "ledger_rows": [
+    "ch12-028",
+    "ch12-029"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $\\mathrm{PQ}=\\mathrm{R}$, $\\mathrm{P}=\\dfrac{\\mathrm{R}}{\\mathrm{Q}}$. \\hfill Def.",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_136.png",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "def-XII",
+   "name": "Def. XII",
+   "kind": "definition",
+   "item_id": "Def. XII",
+   "printed_label": "XII.",
+   "chapter": 12,
+   "folios": [
+    136
+   ],
+   "section": "6",
+   "ledger_rows": [
+    "ch12-030",
+    "ch12-031"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $\\mathrm{P}+\\mathrm{Q}=\\mathrm{R}$, $\\mathrm{P}=\\mathrm{R}-\\mathrm{Q}$. \\hfill Def.",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_136.png",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "ax-iv-a",
+   "name": "Ax. (iv. a)",
+   "kind": "axiom",
+   "item_id": "Ax. (iv. a)",
+   "printed_label": "(iv. $a$)",
+   "chapter": 12,
+   "folios": [
+    136
+   ],
+   "section": "6",
+   "ledger_rows": [
+    "ch12-033",
+    "ch12-034",
+    "ch12-035",
+    "ch12-036"
+   ],
+   "lead": "(iv.) If $\\mathrm{P}$, $\\mathrm{Q}$, $\\mathrm{R}$ are relations of probability such that the products $\\mathrm{PQ}$, $\\mathrm{PR}$ and the sums $\\mathrm{P}+\\mathrm{Q}$, $\\mathrm{P}+\\mathrm{R}$ exist, then :",
+   "lead_ledger_rows": [
+    "ch12-032"
+   ],
+   "statement": "If $\\mathrm{PQ}$ exists, $\\mathrm{QP}$ exists, and $\\mathrm{PQ}=\\mathrm{QP}$. If $\\mathrm{P}+\\mathrm{Q}$ exists, $\\mathrm{Q}+\\mathrm{P}$ exists and $\\mathrm{P}+\\mathrm{Q}=\\mathrm{Q}+\\mathrm{P}$.",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_136.png; hires/folio_136.png crop (150,1960)-(1320,2200)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "ax-iv-b",
+   "name": "Ax. (iv. b)",
+   "kind": "axiom",
+   "item_id": "Ax. (iv. b)",
+   "printed_label": "(iv. $b$)",
+   "chapter": 12,
+   "folios": [
+    136
+   ],
+   "section": "6",
+   "ledger_rows": [
+    "ch12-037",
+    "ch12-038",
+    "ch12-039",
+    "ch12-040",
+    "ch12-041",
+    "ch12-042",
+    "ch12-043",
+    "ch12-044",
+    "ch12-045",
+    "ch12-046"
+   ],
+   "lead": "(iv.) If $\\mathrm{P}$, $\\mathrm{Q}$, $\\mathrm{R}$ are relations of probability such that the products $\\mathrm{PQ}$, $\\mathrm{PR}$ and the sums $\\mathrm{P}+\\mathrm{Q}$, $\\mathrm{P}+\\mathrm{R}$ exist, then :",
+   "lead_ledger_rows": [
+    "ch12-032"
+   ],
+   "statement": "$\\mathrm{PQ}<\\mathrm{P}$ unless $\\mathrm{Q}=1$ or $\\mathrm{P}=0$ ; $\\mathrm{P}+\\mathrm{Q}>\\mathrm{P}$ unless $\\mathrm{Q}=0$.\\\\\n$\\mathrm{PQ}=\\mathrm{P}$ if $\\mathrm{Q}=1$ or $\\mathrm{P}=0$ ; $\\mathrm{P}+\\mathrm{Q}=\\mathrm{P}$ if $\\mathrm{Q}=0$.",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_136.png; hires/folio_136.png crop (150,1960)-(1320,2200)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "ax-iv-c",
+   "name": "Ax. (iv. c)",
+   "kind": "axiom",
+   "item_id": "Ax. (iv. c)",
+   "printed_label": "(iv. $c$)",
+   "chapter": 12,
+   "folios": [
+    136
+   ],
+   "section": "6",
+   "ledger_rows": [
+    "ch12-047",
+    "ch12-048",
+    "ch12-049",
+    "ch12-050",
+    "ch12-051"
+   ],
+   "lead": "(iv.) If $\\mathrm{P}$, $\\mathrm{Q}$, $\\mathrm{R}$ are relations of probability such that the products $\\mathrm{PQ}$, $\\mathrm{PR}$ and the sums $\\mathrm{P}+\\mathrm{Q}$, $\\mathrm{P}+\\mathrm{R}$ exist, then :",
+   "lead_ledger_rows": [
+    "ch12-032"
+   ],
+   "statement": "If $\\mathrm{PQ}\\lesseqgtr\\mathrm{PR}$, then $\\mathrm{Q}\\lesseqgtr\\mathrm{R}$ unless $\\mathrm{P}=0$. If $\\mathrm{P}+\\mathrm{Q}\\lesseqgtr\\mathrm{P}+\\mathrm{R}$, then $\\mathrm{Q}\\lesseqgtr\\mathrm{R}$ and conversely.",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [
+    {
+     "rows": [
+      "ch12-047",
+      "ch12-048",
+      "ch12-050",
+      "ch12-051"
+     ],
+     "text": "The stacked sign is printed with $<$ above, $=$ in the middle and $>$ below. The ledger writes it with the glyph that has $>$ above."
+    }
+   ],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_136.png; hires/folio_136.png crop (330,2050)-(800,2190) zoom 3",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "ax-v",
+   "name": "Ax. (v.)",
+   "kind": "axiom",
+   "item_id": "Ax. (v.)",
+   "printed_label": "(v.)",
+   "chapter": 12,
+   "folios": [
+    137
+   ],
+   "section": "6",
+   "ledger_rows": [
+    "ch12-061",
+    "ch12-062",
+    "ch12-063"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "\\begin{multline*}\n[\\pm\\mathrm{P}\\pm\\mathrm{Q}]+[\\pm\\mathrm{R}\\pm\\mathrm{S}]=[\\pm\\mathrm{P}\\pm\\mathrm{R}]-[\\mp\\mathrm{Q}\\mp\\mathrm{S}]=[\\pm\\mathrm{P}\\pm\\mathrm{R}]+{}\\\\\n{}[\\pm\\mathrm{Q}\\pm\\mathrm{S}]=[\\pm\\mathrm{P}\\pm\\mathrm{Q}]-[\\mp\\mathrm{R}\\mp\\mathrm{S}]\n\\end{multline*}\nin every case in which the probabilities $[\\pm\\mathrm{P}\\pm\\mathrm{Q}]$, $[\\pm\\mathrm{R}\\pm\\mathrm{S}]$, $[\\pm\\mathrm{P}\\pm\\mathrm{R}]$, etc., exist, \\textit{i.e.}, in which these sums satisfy the conditions necessary in order that a meaning may be given to them in the terms of our definition.",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_137.png; hires/folio_137.png crops (150,780)-(1320,900), (150,850)-(1320,1220)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "ax-vi",
+   "name": "Ax. (vi.)",
+   "kind": "axiom",
+   "item_id": "Ax. (vi.)",
+   "printed_label": "(vi.)",
+   "chapter": 12,
+   "folios": [
+    137
+   ],
+   "section": "6",
+   "ledger_rows": [
+    "ch12-064",
+    "ch12-065"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "$\\mathrm{P}(\\mathrm{R}\\pm\\mathrm{S})=\\mathrm{PR}\\pm\\mathrm{PS}$, if the sum $\\mathrm{R}\\pm\\mathrm{S}$ and the products $\\mathrm{PR}$ and $\\mathrm{PS}$ exist as probabilities.",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_137.png; hires/folio_137.png crop (150,850)-(1320,1220)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "def-XIII",
+   "name": "Def. XIII",
+   "kind": "definition",
+   "item_id": "Def. XIII",
+   "printed_label": "XIII.",
+   "chapter": 12,
+   "folios": [
+    138
+   ],
+   "section": "8",
+   "ledger_rows": [
+    "ch12-070",
+    "ch12-071",
+    "ch12-072"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $a_1/a_2h=a_1/h$ and $a_2/a_1h=a_2/h$, the probabilities $a_1/h$ and $a_2/h$ are \\textit{independent}. \\hfill Def.",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_138.png",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "def-XIV",
+   "name": "Def. XIV",
+   "kind": "definition",
+   "item_id": "Def. XIV",
+   "printed_label": "XIV.",
+   "chapter": 12,
+   "folios": [
+    138
+   ],
+   "section": "8",
+   "ledger_rows": [
+    "ch12-073",
+    "ch12-074"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $a_1/a_2h=a_1/h$, $a_2$ is \\textit{irrelevant on the whole}, or, for short, \\textit{irrelevant} to $a_1/h$. \\hfill Def.",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [
+    "The heading printed above the definition is `\\textit{Irrelevance} :\\textsuperscript{1}', with the footnote `This is repeated for convenience of reference from Chapter IV. \\S\\,14. It is only necessary here to take account of \\textit{irrelevance on the whole}, not of the more precise sense.'"
+   ],
+   "page_check": {
+    "images": "img_all/folio_138.png",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-1",
+   "name": "(1)",
+   "kind": "formula",
+   "item_id": "(1)",
+   "printed_label": "(1)",
+   "chapter": 13,
+   "folios": [
+    139
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch13-001"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "$a/h+\\bar{a}/h=1$.",
+   "footnotes": [],
+   "cited": [
+    "Def. IX",
+    "Def. X",
+    "Ax. (iv. b)",
+    "Ax. (iii.)",
+    "Ax. (ii.)"
+   ],
+   "cited_ids": [
+    "def-IX",
+    "def-X",
+    "ax-iv-b",
+    "ax-iii",
+    "ax-ii"
+   ],
+   "citations": [
+    {
+     "phrase": "by IX.,",
+     "printed": "IX.",
+     "target": "def-IX",
+     "target_name": "Def. IX",
+     "folio": 139
+    },
+    {
+     "phrase": "by X.",
+     "printed": "X.",
+     "target": "def-X",
+     "target_name": "Def. X",
+     "folio": 139
+    },
+    {
+     "phrase": "by (iv. b),",
+     "printed": "(iv. b)",
+     "target": "ax-iv-b",
+     "target_name": "Ax. (iv. b)",
+     "folio": 139
+    },
+    {
+     "phrase": "by (iii.).",
+     "printed": "(iii.)",
+     "target": "ax-iii",
+     "target_name": "Ax. (iii.)",
+     "folio": 139
+    },
+    {
+     "phrase": "by (ii.).",
+     "printed": "(ii.)",
+     "target": "ax-ii",
+     "target_name": "Ax. (ii.)",
+     "folio": 139
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_139.png",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-1.1",
+   "name": "(1.1)",
+   "kind": "formula",
+   "item_id": "(1.1)",
+   "printed_label": "(1.1)",
+   "chapter": 13,
+   "folios": [
+    139
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch13-007",
+    "ch13-008"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $a/h=1$, $\\bar{a}/h=0$,",
+   "footnotes": [],
+   "cited": [
+    "(1)",
+    "Ax. (iv. b)",
+    "Ax. (iv. c)"
+   ],
+   "cited_ids": [
+    "f-1",
+    "ax-iv-b",
+    "ax-iv-c"
+   ],
+   "citations": [
+    {
+     "phrase": "by (1),",
+     "printed": "(1)",
+     "target": "f-1",
+     "target_name": "(1)",
+     "folio": 139
+    },
+    {
+     "phrase": "by (iv. b),",
+     "printed": "(iv. b)",
+     "target": "ax-iv-b",
+     "target_name": "Ax. (iv. b)",
+     "folio": 139
+    },
+    {
+     "phrase": "by (iv. c).",
+     "printed": "(iv. c)",
+     "target": "ax-iv-c",
+     "target_name": "Ax. (iv. c)",
+     "folio": 139
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_139.png",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-1.2",
+   "name": "(1.2)",
+   "kind": "formula",
+   "item_id": "(1.2)",
+   "printed_label": "(1.2)",
+   "chapter": 13,
+   "folios": [
+    139
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch13-012",
+    "ch13-013"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "Similarly, if $\\bar{a}/h=1$, $a/h=0$.",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_139.png",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-1.3",
+   "name": "(1.3)",
+   "kind": "formula",
+   "item_id": "(1.3)",
+   "printed_label": "(1.3)",
+   "chapter": 13,
+   "folios": [
+    139
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch13-014",
+    "ch13-015"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $a/h=0$, $\\bar{a}/h=1$,",
+   "footnotes": [],
+   "cited": [
+    "(1)",
+    "Ax. (iv. b)",
+    "Ax. (iv. c)"
+   ],
+   "cited_ids": [
+    "f-1",
+    "ax-iv-b",
+    "ax-iv-c"
+   ],
+   "citations": [
+    {
+     "phrase": "by (1),",
+     "printed": "(1)",
+     "target": "f-1",
+     "target_name": "(1)",
+     "folio": 139
+    },
+    {
+     "phrase": "by (iv. b),",
+     "printed": "(iv. b)",
+     "target": "ax-iv-b",
+     "target_name": "Ax. (iv. b)",
+     "folio": 139
+    },
+    {
+     "phrase": "by (iv. c).",
+     "printed": "(iv. c)",
+     "target": "ax-iv-c",
+     "target_name": "Ax. (iv. c)",
+     "folio": 139
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_139.png",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-1.4",
+   "name": "(1.4)",
+   "kind": "formula",
+   "item_id": "(1.4)",
+   "printed_label": "(1.4)",
+   "chapter": 13,
+   "folios": [
+    139
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch13-019",
+    "ch13-020"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "Similarly, if $\\bar{a}/h=0$, $a/h=1$.",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_139.png",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-2",
+   "name": "(2)",
+   "kind": "formula",
+   "item_id": "(2)",
+   "printed_label": "(2)",
+   "chapter": 13,
+   "folios": [
+    139
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch13-021"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "\\[ a/h<1 \\text{ or } a/h=1 \\]",
+   "footnotes": [],
+   "cited": [
+    "Def. IV"
+   ],
+   "cited_ids": [
+    "def-IV"
+   ],
+   "citations": [
+    {
+     "phrase": "by IV.",
+     "printed": "IV.",
+     "target": "def-IV",
+     "target_name": "Def. IV",
+     "folio": 139
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_139.png",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-3",
+   "name": "(3)",
+   "kind": "formula",
+   "item_id": "(3)",
+   "printed_label": "(3)",
+   "chapter": 13,
+   "folios": [
+    139
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch13-022"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "\\[ a/h>0 \\text{ or } a/h=0 \\]",
+   "footnotes": [],
+   "cited": [
+    "Def. V"
+   ],
+   "cited_ids": [
+    "def-V"
+   ],
+   "citations": [
+    {
+     "phrase": "by V.,",
+     "printed": "V.",
+     "target": "def-V",
+     "target_name": "Def. V",
+     "folio": 139
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [
+    "After the citation the sentence continues: `\\textit{i.e.} there are no negative probabilities.'"
+   ],
+   "page_check": {
+    "images": "img_all/folio_139.png",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-4",
+   "name": "(4)",
+   "kind": "formula",
+   "item_id": "(4)",
+   "printed_label": "(4)",
+   "chapter": 13,
+   "folios": [
+    140
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch13-023"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "\\[ ab/h<b/h \\text{ or } ab/h=b/h \\]",
+   "footnotes": [],
+   "cited": [
+    "Def. X",
+    "Ax. (iv. b)"
+   ],
+   "cited_ids": [
+    "def-X",
+    "ax-iv-b"
+   ],
+   "citations": [
+    {
+     "phrase": "by X. and (iv. b).",
+     "printed": "X.",
+     "target": "def-X",
+     "target_name": "Def. X",
+     "folio": 140
+    },
+    {
+     "phrase": "by X. and (iv. b).",
+     "printed": "(iv. b)",
+     "target": "ax-iv-b",
+     "target_name": "Ax. (iv. b)",
+     "folio": 140
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_140.png",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-5",
+   "name": "(5)",
+   "kind": "formula",
+   "item_id": "(5)",
+   "printed_label": "(5)",
+   "chapter": 13,
+   "folios": [
+    140
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch13-024",
+    "ch13-025",
+    "ch13-026"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $\\mathrm{P}$ and $\\mathrm{Q}$ are relations of probability and $\\mathrm{P}+\\mathrm{Q}=0$, then $\\mathrm{P}=0$ and $\\mathrm{Q}=0$.",
+   "footnotes": [],
+   "cited": [
+    "Ax. (iv. b)",
+    "Def. V"
+   ],
+   "cited_ids": [
+    "ax-iv-b",
+    "def-V"
+   ],
+   "citations": [
+    {
+     "phrase": "by (iv. b),",
+     "printed": "(iv. b)",
+     "target": "ax-iv-b",
+     "target_name": "Ax. (iv. b)",
+     "folio": 140
+    },
+    {
+     "phrase": "by V.",
+     "printed": "V.",
+     "target": "def-V",
+     "target_name": "Def. V",
+     "folio": 140
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_140.png",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-6",
+   "name": "(6)",
+   "kind": "formula",
+   "item_id": "(6)",
+   "printed_label": "(6)",
+   "chapter": 13,
+   "folios": [
+    140
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch13-033",
+    "ch13-034",
+    "ch13-035"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $\\mathrm{PQ}=0$, $\\mathrm{P}=0$ or $\\mathrm{Q}=0$,",
+   "footnotes": [],
+   "cited": [
+    "Def. V",
+    "Ax. (iv. c)",
+    "Ax. (iv. b)"
+   ],
+   "cited_ids": [
+    "def-V",
+    "ax-iv-c",
+    "ax-iv-b"
+   ],
+   "citations": [
+    {
+     "phrase": "by V.",
+     "printed": "V.",
+     "target": "def-V",
+     "target_name": "Def. V",
+     "folio": 140
+    },
+    {
+     "phrase": "by (iv. c),",
+     "printed": "(iv. c)",
+     "target": "ax-iv-c",
+     "target_name": "Ax. (iv. c)",
+     "folio": 140
+    },
+    {
+     "phrase": "by (iv. b).",
+     "printed": "(iv. b)",
+     "target": "ax-iv-b",
+     "target_name": "Ax. (iv. b)",
+     "folio": 140
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_140.png",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-7",
+   "name": "(7)",
+   "kind": "formula",
+   "item_id": "(7)",
+   "printed_label": "(7)",
+   "chapter": 13,
+   "folios": [
+    140
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch13-040",
+    "ch13-041",
+    "ch13-042"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $\\mathrm{PQ}=1$, $\\mathrm{P}=1$ and $\\mathrm{Q}=1$,",
+   "footnotes": [],
+   "cited": [
+    "Ax. (iv. b)",
+    "Def. IV"
+   ],
+   "cited_ids": [
+    "ax-iv-b",
+    "def-IV"
+   ],
+   "citations": [
+    {
+     "phrase": "by (iv. b),",
+     "printed": "(iv. b)",
+     "target": "ax-iv-b",
+     "target_name": "Ax. (iv. b)",
+     "folio": 140
+    },
+    {
+     "phrase": "by (iv. b),",
+     "printed": "(iv. b)",
+     "target": "ax-iv-b",
+     "target_name": "Ax. (iv. b)",
+     "folio": 140
+    },
+    {
+     "phrase": "by IV.,",
+     "printed": "IV.",
+     "target": "def-IV",
+     "target_name": "Def. IV",
+     "folio": 140
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_140.png",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-8",
+   "name": "(8)",
+   "kind": "formula",
+   "item_id": "(8)",
+   "printed_label": "(8)",
+   "chapter": 13,
+   "folios": [
+    140
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch13-049",
+    "ch13-050",
+    "ch13-051"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $a/h=0$, $ab/h=0$ and $a/bh=0$ if $bh$ is not inconsistent.",
+   "footnotes": [],
+   "cited": [
+    "Def. X",
+    "Ax. (iv. b)",
+    "(5)",
+    "Def. VI"
+   ],
+   "cited_ids": [
+    "def-X",
+    "ax-iv-b",
+    "f-5",
+    "def-VI"
+   ],
+   "citations": [
+    {
+     "phrase": "by X.,",
+     "printed": "X.",
+     "target": "def-X",
+     "target_name": "Def. X",
+     "folio": 140
+    },
+    {
+     "phrase": "by (iv. b),",
+     "printed": "(iv. b)",
+     "target": "ax-iv-b",
+     "target_name": "Ax. (iv. b)",
+     "folio": 140
+    },
+    {
+     "phrase": "by (5),",
+     "printed": "(5)",
+     "target": "f-5",
+     "target_name": "(5)",
+     "folio": 140
+    },
+    {
+     "phrase": "whence the result by VI.",
+     "printed": "VI.",
+     "target": "def-VI",
+     "target_name": "Def. VI",
+     "folio": 140
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [
+    "The citation `by (5),' stands against the line `$\\therefore$ unless $b/h=0$, $a/bh=0$'; it is given here as printed (ledger row ch13-055)."
+   ],
+   "page_check": {
+    "images": "img_all/folio_140.png",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-9",
+   "name": "(9)",
+   "kind": "formula",
+   "item_id": "(9)",
+   "printed_label": "(9)",
+   "chapter": 13,
+   "folios": [
+    140
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch13-056",
+    "ch13-057"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $a/h=1$, $a/bh=1$ if $bh$ is not inconsistent.",
+   "footnotes": [],
+   "cited": [
+    "(1.1)",
+    "(8)",
+    "(1.4)"
+   ],
+   "cited_ids": [
+    "f-1.1",
+    "f-8",
+    "f-1.4"
+   ],
+   "citations": [
+    {
+     "phrase": "by (1.1),",
+     "printed": "(1.1)",
+     "target": "f-1.1",
+     "target_name": "(1.1)",
+     "folio": 140
+    },
+    {
+     "phrase": "by (8)",
+     "printed": "(8)",
+     "target": "f-8",
+     "target_name": "(8)",
+     "folio": 140
+    },
+    {
+     "phrase": "by (1.4).",
+     "printed": "(1.4)",
+     "target": "f-1.4",
+     "target_name": "(1.4)",
+     "folio": 140
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_140.png",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-10",
+   "name": "(10)",
+   "kind": "formula",
+   "item_id": "(10)",
+   "printed_label": "(10)",
+   "chapter": 13,
+   "folios": [
+    140
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch13-061",
+    "ch13-062"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $a/h=1$, $ab/h=b/ah=b/h$,",
+   "footnotes": [],
+   "cited": [
+    "Def. X",
+    "(9)",
+    "Ax. (iv. b)",
+    "(8)"
+   ],
+   "cited_ids": [
+    "def-X",
+    "f-9",
+    "ax-iv-b",
+    "f-8"
+   ],
+   "citations": [
+    {
+     "phrase": "by X.",
+     "printed": "X.",
+     "target": "def-X",
+     "target_name": "Def. X",
+     "folio": 140
+    },
+    {
+     "phrase": "by (9)",
+     "printed": "(9)",
+     "target": "f-9",
+     "target_name": "(9)",
+     "folio": 140
+    },
+    {
+     "phrase": "by (iv. b),",
+     "printed": "(iv. b)",
+     "target": "ax-iv-b",
+     "target_name": "Ax. (iv. b)",
+     "folio": 140
+    },
+    {
+     "phrase": "the result follows from (8).",
+     "printed": "(8)",
+     "target": "f-8",
+     "target_name": "(8)",
+     "folio": 141
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_140.png; img_all/folio_141.png (end of the derivation)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-11",
+   "name": "(11)",
+   "kind": "formula",
+   "item_id": "(11)",
+   "printed_label": "(11)",
+   "chapter": 13,
+   "folios": [
+    141
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch13-070",
+    "ch13-071"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $ab/h=1$, $a/h=1$.",
+   "footnotes": [],
+   "cited": [
+    "Def. X",
+    "(7)"
+   ],
+   "cited_ids": [
+    "def-X",
+    "f-7"
+   ],
+   "citations": [
+    {
+     "phrase": "by X.,",
+     "printed": "X.",
+     "target": "def-X",
+     "target_name": "Def. X",
+     "folio": 141
+    },
+    {
+     "phrase": "by (7).",
+     "printed": "(7)",
+     "target": "f-7",
+     "target_name": "(7)",
+     "folio": 141
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_141.png",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-12",
+   "name": "(12)",
+   "kind": "formula",
+   "item_id": "(12)",
+   "printed_label": "(12)",
+   "chapter": 13,
+   "folios": [
+    141
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch13-074",
+    "ch13-075"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $(a\\equiv b)/h=1$, $a/h=b/h$,",
+   "footnotes": [],
+   "cited": [
+    "Def. X",
+    "Def. VIII",
+    "Ax. (iv. b)"
+   ],
+   "cited_ids": [
+    "def-X",
+    "def-VIII",
+    "ax-iv-b"
+   ],
+   "citations": [
+    {
+     "phrase": "by X.",
+     "printed": "X.",
+     "target": "def-X",
+     "target_name": "Def. X",
+     "folio": 141
+    },
+    {
+     "phrase": "by VIII.,",
+     "printed": "VIII.",
+     "target": "def-VIII",
+     "target_name": "Def. VIII",
+     "folio": 141
+    },
+    {
+     "phrase": "by (iv. b).",
+     "printed": "(iv. b)",
+     "target": "ax-iv-b",
+     "target_name": "Ax. (iv. b)",
+     "folio": 141
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_141.png",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-12.1",
+   "name": "(12.1)",
+   "kind": "formula",
+   "item_id": "(12.1)",
+   "printed_label": "(12.1)",
+   "chapter": 13,
+   "folios": [
+    141
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch13-079",
+    "ch13-080"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $(a\\equiv b)/h=1$ and $hx$ is not inconsistent,\n\\[ a/hx=b/hx. \\]",
+   "footnotes": [],
+   "cited": [
+    "Def. X",
+    "Ax. (ii.)",
+    "(12)"
+   ],
+   "cited_ids": [
+    "def-X",
+    "ax-ii",
+    "f-12"
+   ],
+   "citations": [
+    {
+     "phrase": "by X.,",
+     "printed": "X.",
+     "target": "def-X",
+     "target_name": "Def. X",
+     "folio": 141
+    },
+    {
+     "phrase": "by (ii.),",
+     "printed": "(ii.)",
+     "target": "ax-ii",
+     "target_name": "Ax. (ii.)",
+     "folio": 141
+    },
+    {
+     "phrase": "by (12),",
+     "printed": "(12)",
+     "target": "f-12",
+     "target_name": "(12)",
+     "folio": 141
+    }
+   ],
+   "mentions": [
+    {
+     "phrase": "In virtue of it and of axiom (ii.),",
+     "printed": "(ii.)",
+     "target": "ax-ii",
+     "target_name": "Ax. (ii.)",
+     "folio": 141
+    }
+   ],
+   "ledger_notes": [],
+   "notes": [
+    "After the derivation the page continues: `This is the \\textit{principle of equivalence}. In virtue of it and of axiom (ii.), if $(a\\equiv b)/h=1$, we can substitute $a$ for $b$ and \\textit{vice versa}, wherever they occur in a probability whose premisses include $h$.'"
+   ],
+   "page_check": {
+    "images": "img_all/folio_141.png; hires/folio_141.png crop (130,940)-(1330,1120)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-13",
+   "name": "(13)",
+   "kind": "formula",
+   "item_id": "(13)",
+   "printed_label": "(13)",
+   "chapter": 13,
+   "folios": [
+    141
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch13-087"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "$a/a=1$, unless $a$ is inconsistent.",
+   "footnotes": [],
+   "cited": [
+    "Ax. (iii.)",
+    "(12)",
+    "Def. X",
+    "Ax. (ii.)",
+    "Def. VI"
+   ],
+   "cited_ids": [
+    "ax-iii",
+    "f-12",
+    "def-X",
+    "ax-ii",
+    "def-VI"
+   ],
+   "citations": [
+    {
+     "phrase": "by (iii.), (12), and X.,",
+     "printed": "(iii.)",
+     "target": "ax-iii",
+     "target_name": "Ax. (iii.)",
+     "folio": 141
+    },
+    {
+     "phrase": "by (iii.), (12), and X.,",
+     "printed": "(12)",
+     "target": "f-12",
+     "target_name": "(12)",
+     "folio": 141
+    },
+    {
+     "phrase": "by (iii.), (12), and X.,",
+     "printed": "X.",
+     "target": "def-X",
+     "target_name": "Def. X",
+     "folio": 141
+    },
+    {
+     "phrase": "by (ii.),",
+     "printed": "(ii.)",
+     "target": "ax-ii",
+     "target_name": "Ax. (ii.)",
+     "folio": 141
+    },
+    {
+     "phrase": "by (iii.), (12), and VI.",
+     "printed": "(iii.)",
+     "target": "ax-iii",
+     "target_name": "Ax. (iii.)",
+     "folio": 141
+    },
+    {
+     "phrase": "by (iii.), (12), and VI.",
+     "printed": "(12)",
+     "target": "f-12",
+     "target_name": "(12)",
+     "folio": 141
+    },
+    {
+     "phrase": "by (iii.), (12), and VI.",
+     "printed": "VI.",
+     "target": "def-VI",
+     "target_name": "Def. VI",
+     "folio": 141
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_141.png; hires/folio_141.png crop (130,1080)-(1330,1560)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-13.1",
+   "name": "(13.1)",
+   "kind": "formula",
+   "item_id": "(13.1)",
+   "printed_label": "(13.1)",
+   "chapter": 13,
+   "folios": [
+    141
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch13-092"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "$\\bar{a}/a=0$, unless $a$ is inconsistent.",
+   "footnotes": [],
+   "cited": [
+    "(13)",
+    "(1.1)"
+   ],
+   "cited_ids": [
+    "f-13",
+    "f-1.1"
+   ],
+   "citations": [
+    {
+     "phrase": "This follows from (13) and (1.1).",
+     "printed": "(13)",
+     "target": "f-13",
+     "target_name": "(13)",
+     "folio": 141
+    },
+    {
+     "phrase": "This follows from (13) and (1.1).",
+     "printed": "(1.1)",
+     "target": "f-1.1",
+     "target_name": "(1.1)",
+     "folio": 141
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_141.png; hires/folio_141.png crop (130,1080)-(1330,1560)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-13.2",
+   "name": "(13.2)",
+   "kind": "formula",
+   "item_id": "(13.2)",
+   "printed_label": "(13.2)",
+   "chapter": 13,
+   "folios": [
+    141
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch13-093"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "$a/\\bar{a}=0$, unless $\\bar{a}$ is inconsistent.",
+   "footnotes": [],
+   "cited": [
+    "Ax. (iii.)",
+    "(13.1)"
+   ],
+   "cited_ids": [
+    "ax-iii",
+    "f-13.1"
+   ],
+   "citations": [
+    {
+     "phrase": "This follows from (iii.) by writing $\\bar{a}$ for $a$ in (13.1).",
+     "printed": "(iii.)",
+     "target": "ax-iii",
+     "target_name": "Ax. (iii.)",
+     "folio": 141
+    },
+    {
+     "phrase": "This follows from (iii.) by writing $\\bar{a}$ for $a$ in (13.1).",
+     "printed": "(13.1)",
+     "target": "f-13.1",
+     "target_name": "(13.1)",
+     "folio": 141
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_141.png; hires/folio_141.png crop (130,1080)-(1330,1560)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-14",
+   "name": "(14)",
+   "kind": "formula",
+   "item_id": "(14)",
+   "printed_label": "(14)",
+   "chapter": 13,
+   "folios": [
+    141
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch13-094",
+    "ch13-095"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $a/b=0$ and $a$ is not inconsistent, $b/a=0$.",
+   "footnotes": [],
+   "cited": [
+    "Ax. (iii.)",
+    "(12)",
+    "Def. X"
+   ],
+   "cited_ids": [
+    "ax-iii",
+    "f-12",
+    "def-X"
+   ],
+   "citations": [
+    {
+     "phrase": "by (iii.) and (12),",
+     "printed": "(iii.)",
+     "target": "ax-iii",
+     "target_name": "Ax. (iii.)",
+     "folio": 141
+    },
+    {
+     "phrase": "by (iii.) and (12),",
+     "printed": "(12)",
+     "target": "f-12",
+     "target_name": "(12)",
+     "folio": 141
+    },
+    {
+     "phrase": "by X.",
+     "printed": "X.",
+     "target": "def-X",
+     "target_name": "Def. X",
+     "folio": 141
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_141.png; hires/folio_141.png crop (130,1080)-(1330,1560)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-15",
+   "name": "(15)",
+   "kind": "formula",
+   "item_id": "(15)",
+   "printed_label": "(15)",
+   "chapter": 13,
+   "folios": [
+    141
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch13-102",
+    "ch13-103"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $h_1/h_2=0$, $h_1h_2/h=0$,",
+   "footnotes": [],
+   "cited": [
+    "Def. II",
+    "(8)",
+    "Ax. (iv. b)",
+    "(14)"
+   ],
+   "cited_ids": [
+    "def-II",
+    "f-8",
+    "ax-iv-b",
+    "f-14"
+   ],
+   "citations": [
+    {
+     "phrase": "by II.,",
+     "printed": "II.",
+     "target": "def-II",
+     "target_name": "Def. II",
+     "folio": 141
+    },
+    {
+     "phrase": "by (8),",
+     "printed": "(8)",
+     "target": "f-8",
+     "target_name": "(8)",
+     "folio": 141
+    },
+    {
+     "phrase": "by (iv. b),",
+     "printed": "(iv. b)",
+     "target": "ax-iv-b",
+     "target_name": "Ax. (iv. b)",
+     "folio": 141
+    },
+    {
+     "phrase": "by (14),",
+     "printed": "(14)",
+     "target": "f-14",
+     "target_name": "(14)",
+     "folio": 142
+    },
+    {
+     "phrase": "by (8).",
+     "printed": "(8)",
+     "target": "f-8",
+     "target_name": "(8)",
+     "folio": 142
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [
+    "The citation `by II.,' stands against the line $h_1h_2/h=h_1/h_2h\\mathbin{.}h_2/h$; it is given here as printed. The ledger remarks that the content of that line is the multiplication of Def.\\ X (row ch13-104)."
+   ],
+   "page_check": {
+    "images": "img_all/folio_141.png; img_all/folio_142.png (end of the derivation)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-15.1",
+   "name": "(15.1)",
+   "kind": "formula",
+   "item_id": "(15.1)",
+   "printed_label": "(15.1)",
+   "chapter": 13,
+   "folios": [
+    142
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch13-111",
+    "ch13-112"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $h_1h_2/h=0$ and $h_2h$ is not inconsistent, $h_1/h_2h=0$.",
+   "footnotes": [],
+   "cited": [
+    "Def. X",
+    "(6)"
+   ],
+   "cited_ids": [
+    "def-X",
+    "f-6"
+   ],
+   "citations": [
+    {
+     "phrase": "This, which is the converse of (15), follows from X. and (6).",
+     "printed": "X.",
+     "target": "def-X",
+     "target_name": "Def. X",
+     "folio": 142
+    },
+    {
+     "phrase": "This, which is the converse of (15), follows from X. and (6).",
+     "printed": "(6)",
+     "target": "f-6",
+     "target_name": "(6)",
+     "folio": 142
+    }
+   ],
+   "mentions": [
+    {
+     "phrase": "This, which is the converse of (15),",
+     "printed": "(15)",
+     "target": "f-15",
+     "target_name": "(15)",
+     "folio": 142
+    }
+   ],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_142.png; hires/folio_142.png crop (130,520)-(1330,1100)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-16",
+   "name": "(16)",
+   "kind": "formula",
+   "item_id": "(16)",
+   "printed_label": "(16)",
+   "chapter": 13,
+   "folios": [
+    142
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch13-113",
+    "ch13-114"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $h_1/h_2=1$, $(h_1+\\bar{h}_2)/h=1$,",
+   "footnotes": [],
+   "cited": [
+    "(1)",
+    "(15)",
+    "(1.3)",
+    "(12)",
+    "Ax. (iii.)"
+   ],
+   "cited_ids": [
+    "f-1",
+    "f-15",
+    "f-1.3",
+    "f-12",
+    "ax-iii"
+   ],
+   "citations": [
+    {
+     "phrase": "by (1),",
+     "printed": "(1)",
+     "target": "f-1",
+     "target_name": "(1)",
+     "folio": 142
+    },
+    {
+     "phrase": "by (15),",
+     "printed": "(15)",
+     "target": "f-15",
+     "target_name": "(15)",
+     "folio": 142
+    },
+    {
+     "phrase": "by (1.3),",
+     "printed": "(1.3)",
+     "target": "f-1.3",
+     "target_name": "(1.3)",
+     "folio": 142
+    },
+    {
+     "phrase": "by (12) and (iii.).",
+     "printed": "(12)",
+     "target": "f-12",
+     "target_name": "(12)",
+     "folio": 142
+    },
+    {
+     "phrase": "by (12) and (iii.).",
+     "printed": "(iii.)",
+     "target": "ax-iii",
+     "target_name": "Ax. (iii.)",
+     "folio": 142
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_142.png; hires/folio_142.png crop (130,520)-(1330,1100)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-16.1",
+   "name": "(16.1)",
+   "kind": "formula",
+   "item_id": "(16.1)",
+   "printed_label": "(16.1)",
+   "chapter": 13,
+   "folios": [
+    142
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch13-119",
+    "ch13-120",
+    "ch13-121"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "We may write (16) :\n\nIf $h_1/h_2=1$, $(h_2\\supset h_1)/h=1$, where `\\,$\\supset$\\,' symbolises `\\,implies.'",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [
+    {
+     "phrase": "We may write (16) :",
+     "printed": "(16)",
+     "target": "f-16",
+     "target_name": "(16)",
+     "folio": 142
+    }
+   ],
+   "ledger_notes": [],
+   "notes": [
+    "The paragraph continues: `Thus if $h_1$ follows from $h_2$, then it is always certain that $h_2$ implies $h_1$.'"
+   ],
+   "page_check": {
+    "images": "img_all/folio_142.png; hires/folio_142.png crop (130,520)-(1330,1100)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-16.2",
+   "name": "(16.2)",
+   "kind": "formula",
+   "item_id": "(16.2)",
+   "printed_label": "(16.2)",
+   "chapter": 13,
+   "folios": [
+    142
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch13-122",
+    "ch13-123"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $(h_1+\\bar{h}_2)/h=1$ and $h_2h$ is not inconsistent, $h_1/h_2h=1$.",
+   "footnotes": [],
+   "cited": [
+    "(16)",
+    "(15.1)",
+    "(1.4)"
+   ],
+   "cited_ids": [
+    "f-16",
+    "f-15.1",
+    "f-1.4"
+   ],
+   "citations": [
+    {
+     "phrase": "as in (16),",
+     "printed": "(16)",
+     "target": "f-16",
+     "target_name": "(16)",
+     "folio": 142
+    },
+    {
+     "phrase": "by (15.1),",
+     "printed": "(15.1)",
+     "target": "f-15.1",
+     "target_name": "(15.1)",
+     "folio": 142
+    },
+    {
+     "phrase": "by (1.4).",
+     "printed": "(1.4)",
+     "target": "f-1.4",
+     "target_name": "(1.4)",
+     "folio": 142
+    }
+   ],
+   "mentions": [
+    {
+     "phrase": "This is the converse of (14).",
+     "printed": "(14)",
+     "target": "f-14",
+     "target_name": "(14)",
+     "folio": 142
+    }
+   ],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_142.png; hires/folio_142.png crop (130,520)-(1330,1100)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-16.3",
+   "name": "(16.3)",
+   "kind": "formula",
+   "item_id": "(16.3)",
+   "printed_label": "(16.3)",
+   "chapter": 13,
+   "folios": [
+    142
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch13-127",
+    "ch13-128"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "We may write (16.2) :\n\nIf $(h_2\\supset h_1)/h=1$ and $h_2h$ is not inconsistent, $h_1/h_2h=1$.",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [
+    {
+     "phrase": "We may write (16.2) :",
+     "printed": "(16.2)",
+     "target": "f-16.2",
+     "target_name": "(16.2)",
+     "folio": 142
+    }
+   ],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_142.png; hires/folio_142.png crop (130,1250)-(1330,1800)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-17",
+   "name": "(17)",
+   "kind": "formula",
+   "item_id": "(17)",
+   "printed_label": "(17)",
+   "chapter": 13,
+   "folios": [
+    142
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch13-130",
+    "ch13-131"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $(h_1\\supset\\,:\\,a\\equiv b)/h=1$ and $h_1h$ is not inconsistent, $a/h_1h=b/h_1h$.",
+   "footnotes": [],
+   "cited": [
+    "(16.3)",
+    "(12)"
+   ],
+   "cited_ids": [
+    "f-16.3",
+    "f-12"
+   ],
+   "citations": [
+    {
+     "phrase": "This follows from (16.3) and (12).",
+     "printed": "(16.3)",
+     "target": "f-16.3",
+     "target_name": "(16.3)",
+     "folio": 142
+    },
+    {
+     "phrase": "This follows from (16.3) and (12).",
+     "printed": "(12)",
+     "target": "f-12",
+     "target_name": "(12)",
+     "folio": 142
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_142.png; hires/folio_142.png crop (130,1250)-(1330,1800)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-18",
+   "name": "(18)",
+   "kind": "formula",
+   "item_id": "(18)",
+   "printed_label": "(18)",
+   "chapter": 13,
+   "folios": [
+    142
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch13-132",
+    "ch13-133"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "$a/a=1$ or $\\bar{a}/\\bar{a}=1$.",
+   "footnotes": [],
+   "cited": [
+    "(13)",
+    "(1.3)"
+   ],
+   "cited_ids": [
+    "f-13",
+    "f-1.3"
+   ],
+   "citations": [
+    {
+     "phrase": "by (13).",
+     "printed": "(13)",
+     "target": "f-13",
+     "target_name": "(13)",
+     "folio": 142
+    },
+    {
+     "phrase": "by (1.3).",
+     "printed": "(1.3)",
+     "target": "f-1.3",
+     "target_name": "(1.3)",
+     "folio": 142
+    },
+    {
+     "phrase": "by (13).",
+     "printed": "(13)",
+     "target": "f-13",
+     "target_name": "(13)",
+     "folio": 142
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_142.png; hires/folio_142.png crop (130,1250)-(1330,1800)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-19",
+   "name": "(19)",
+   "kind": "formula",
+   "item_id": "(19)",
+   "printed_label": "(19)",
+   "chapter": 13,
+   "folios": [
+    142
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch13-138"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "$a\\bar{a}/h=0$,",
+   "footnotes": [],
+   "cited": [
+    "(18)",
+    "(1.1)",
+    "(1.2)",
+    "(15)"
+   ],
+   "cited_ids": [
+    "f-18",
+    "f-1.1",
+    "f-1.2",
+    "f-15"
+   ],
+   "citations": [
+    {
+     "phrase": "by (18),",
+     "printed": "(18)",
+     "target": "f-18",
+     "target_name": "(18)",
+     "folio": 142
+    },
+    {
+     "phrase": "by (1.1) and (1.2).",
+     "printed": "(1.1)",
+     "target": "f-1.1",
+     "target_name": "(1.1)",
+     "folio": 142
+    },
+    {
+     "phrase": "by (1.1) and (1.2).",
+     "printed": "(1.2)",
+     "target": "f-1.2",
+     "target_name": "(1.2)",
+     "folio": 142
+    },
+    {
+     "phrase": "by (15).",
+     "printed": "(15)",
+     "target": "f-15",
+     "target_name": "(15)",
+     "folio": 142
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [
+    "After the derivation the page continues (folio 143): `Thus it is impossible that both $a$ and its contradictory should be true. This is the Law of Contradiction.'"
+   ],
+   "page_check": {
+    "images": "img_all/folio_142.png; img_all/folio_143.png (remark after the derivation)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-20",
+   "name": "(20)",
+   "kind": "formula",
+   "item_id": "(20)",
+   "printed_label": "(20)",
+   "chapter": 13,
+   "folios": [
+    143
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch13-142"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "$(a+\\bar{a})/h=1$.",
+   "footnotes": [],
+   "cited": [
+    "Ax. (iii.)",
+    "(19)",
+    "(12)",
+    "(1.3)"
+   ],
+   "cited_ids": [
+    "ax-iii",
+    "f-19",
+    "f-12",
+    "f-1.3"
+   ],
+   "citations": [
+    {
+     "phrase": "by (iii.),",
+     "printed": "(iii.)",
+     "target": "ax-iii",
+     "target_name": "Ax. (iii.)",
+     "folio": 143
+    },
+    {
+     "phrase": "by (19) and (12),",
+     "printed": "(19)",
+     "target": "f-19",
+     "target_name": "(19)",
+     "folio": 143
+    },
+    {
+     "phrase": "by (19) and (12),",
+     "printed": "(12)",
+     "target": "f-12",
+     "target_name": "(12)",
+     "folio": 143
+    },
+    {
+     "phrase": "by (1.3).",
+     "printed": "(1.3)",
+     "target": "f-1.3",
+     "target_name": "(1.3)",
+     "folio": 143
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [
+    "After the derivation the page continues: `Thus it is certain that either $a$ or its contradictory is true. This is the Law of Excluded Middle.'"
+   ],
+   "page_check": {
+    "images": "img_all/folio_143.png",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-21",
+   "name": "(21)",
+   "kind": "formula",
+   "item_id": "(21)",
+   "printed_label": "(21)",
+   "chapter": 13,
+   "folios": [
+    143
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch13-146",
+    "ch13-147",
+    "ch13-148"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $a/h_1=1$ and $a/h_2=0$, $h_1h_2/h=0$.",
+   "footnotes": [],
+   "cited": [
+    "Def. X",
+    "(1)",
+    "(15)"
+   ],
+   "cited_ids": [
+    "def-X",
+    "f-1",
+    "f-15"
+   ],
+   "citations": [
+    {
+     "phrase": "by X.,",
+     "printed": "X.",
+     "target": "def-X",
+     "target_name": "Def. X",
+     "folio": 143
+    },
+    {
+     "phrase": "by hypothesis and (1),",
+     "printed": "(1)",
+     "target": "f-1",
+     "target_name": "(1)",
+     "folio": 143
+    },
+    {
+     "phrase": "by (15).",
+     "printed": "(15)",
+     "target": "f-15",
+     "target_name": "(15)",
+     "folio": 143
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_143.png",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-22",
+   "name": "(22)",
+   "kind": "formula",
+   "item_id": "(22)",
+   "printed_label": "(22)",
+   "chapter": 13,
+   "folios": [
+    143
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch13-158",
+    "ch13-159",
+    "ch13-160"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $a/h_1=0$ and $h_1/h=1$, $a/h=0$,",
+   "footnotes": [],
+   "cited": [
+    "(15)",
+    "(9)"
+   ],
+   "cited_ids": [
+    "f-15",
+    "f-9"
+   ],
+   "citations": [
+    {
+     "phrase": "by (15),",
+     "printed": "(15)",
+     "target": "f-15",
+     "target_name": "(15)",
+     "folio": 143
+    },
+    {
+     "phrase": "by (9),",
+     "printed": "(9)",
+     "target": "f-9",
+     "target_name": "(9)",
+     "folio": 143
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_143.png",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-23",
+   "name": "(23)",
+   "kind": "formula",
+   "item_id": "(23)",
+   "printed_label": "(23)",
+   "chapter": 13,
+   "folios": [
+    143
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch13-164",
+    "ch13-165",
+    "ch13-166"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $b/a=0$ and $b/\\bar{a}=0$, $b/h=0$.",
+   "footnotes": [],
+   "cited": [
+    "(15)",
+    "Def. II",
+    "Ax. (iv.)",
+    "(1.4)"
+   ],
+   "cited_ids": [
+    "f-15",
+    "def-II",
+    "ax-iv",
+    "f-1.4"
+   ],
+   "citations": [
+    {
+     "phrase": "by (15),",
+     "printed": "(15)",
+     "target": "f-15",
+     "target_name": "(15)",
+     "folio": 143
+    },
+    {
+     "phrase": "by II. and (iv.),",
+     "printed": "II.",
+     "target": "def-II",
+     "target_name": "Def. II",
+     "folio": 143
+    },
+    {
+     "phrase": "by II. and (iv.),",
+     "printed": "(iv.)",
+     "target": "ax-iv",
+     "target_name": "Ax. (iv.)",
+     "folio": 143
+    },
+    {
+     "phrase": "by (1.4).",
+     "printed": "(1.4)",
+     "target": "f-1.4",
+     "target_name": "(1.4)",
+     "folio": 143
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [
+    "The citation `by II. and (iv.),' is given here as printed; `(iv.)' is printed without a letter. The ledger remarks that Def.\\ II does not account for the step (row ch13-169)."
+   ],
+   "page_check": {
+    "images": "img_all/folio_143.png",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-24",
+   "name": "(24)",
+   "kind": "formula",
+   "item_id": "(24)",
+   "printed_label": "(24)",
+   "chapter": 14,
+   "folios": [
+    144
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch14-001"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "$(a+b)/h=a/h+b/h-ab/h$.",
+   "footnotes": [],
+   "cited": [
+    "Def. IX",
+    "Ax. (iii.)"
+   ],
+   "cited_ids": [
+    "def-IX",
+    "ax-iii"
+   ],
+   "citations": [
+    {
+     "phrase": "In IX. write $(a+b)$ for $a$, and $\\bar{a}b$ for $b$.",
+     "printed": "IX.",
+     "target": "def-IX",
+     "target_name": "Def. IX",
+     "folio": 144
+    },
+    {
+     "phrase": "by (iii.),",
+     "printed": "(iii.)",
+     "target": "ax-iii",
+     "target_name": "Ax. (iii.)",
+     "folio": 144
+    },
+    {
+     "phrase": "by (iii.) and IX.",
+     "printed": "(iii.)",
+     "target": "ax-iii",
+     "target_name": "Ax. (iii.)",
+     "folio": 144
+    },
+    {
+     "phrase": "by (iii.) and IX.",
+     "printed": "IX.",
+     "target": "def-IX",
+     "target_name": "Def. IX",
+     "folio": 144
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_144.png",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-24.1",
+   "name": "(24.1)",
+   "kind": "formula",
+   "item_id": "(24.1)",
+   "printed_label": "(24.1)",
+   "chapter": 14,
+   "folios": [
+    144
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch14-009",
+    "ch14-010"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $ab/h=0$, \\textit{i.e.} if $a$ and $b$ are exclusive alternatives relative to the hypothesis, then\n\\[ (a+b)/h=a/h+b/h. \\]",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [
+    "The page continues: `This is the ordinary rule for the addition of the probabilities of exclusive alternatives.'"
+   ],
+   "page_check": {
+    "images": "img_all/folio_144.png",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-24.2",
+   "name": "(24.2)",
+   "kind": "formula",
+   "item_id": "(24.2)",
+   "printed_label": "(24.2)",
+   "chapter": 14,
+   "folios": [
+    144
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch14-011"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "$ab/h+\\bar{a}b/h=b/h$,",
+   "footnotes": [],
+   "cited": [
+    "Ax. (iii.)",
+    "(19)",
+    "(8)"
+   ],
+   "cited_ids": [
+    "ax-iii",
+    "f-19",
+    "f-8"
+   ],
+   "citations": [
+    {
+     "phrase": "by (iii.),",
+     "printed": "(iii.)",
+     "target": "ax-iii",
+     "target_name": "Ax. (iii.)",
+     "folio": 144
+    },
+    {
+     "phrase": "by (19) and (8).",
+     "printed": "(19)",
+     "target": "f-19",
+     "target_name": "(19)",
+     "folio": 144
+    },
+    {
+     "phrase": "by (19) and (8).",
+     "printed": "(8)",
+     "target": "f-8",
+     "target_name": "(8)",
+     "folio": 144
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_144.png",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-24.3",
+   "name": "(24.3)",
+   "kind": "formula",
+   "item_id": "(24.3)",
+   "printed_label": "(24.3)",
+   "chapter": 14,
+   "folios": [
+    144
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch14-014"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "$(a+b)/h=a/h+b\\bar{a}/h$.",
+   "footnotes": [],
+   "cited": [
+    "(24)",
+    "(24.2)"
+   ],
+   "cited_ids": [
+    "f-24",
+    "f-24.2"
+   ],
+   "citations": [
+    {
+     "phrase": "This follows from (24) and (24.2).",
+     "printed": "(24)",
+     "target": "f-24",
+     "target_name": "(24)",
+     "folio": 144
+    },
+    {
+     "phrase": "This follows from (24) and (24.2).",
+     "printed": "(24.2)",
+     "target": "f-24.2",
+     "target_name": "(24.2)",
+     "folio": 144
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_144.png",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-24.4",
+   "name": "(24.4)",
+   "kind": "formula",
+   "item_id": "(24.4)",
+   "printed_label": "(24.4)",
+   "chapter": 14,
+   "folios": [
+    145
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch14-015",
+    "ch14-016"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "\\begin{align*}\n(a+b+c)/h&=(a+b)/h+c/h-(ac+bc)/h\\\\\n&=a/h+b/h+c/h-ab/h-bc/h-ca/h+abc/h.\n\\end{align*}",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_145.png; hires/folio_145.png crop (130,170)-(1330,1020)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-24.5",
+   "name": "(24.5)",
+   "kind": "formula",
+   "item_id": "(24.5)",
+   "printed_label": "(24.5)",
+   "chapter": 14,
+   "folios": [
+    145
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch14-017"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "And in general\n\\begin{multline*}\n(p_1+p_2+\\ldots+p_n)/h=\\Sigma p_r/h-\\Sigma p_sp_t/h+\\Sigma p_rp_sp_t/h\\ldots\\\\\n+(-1)^{n-1}p_1p_2\\ldots p_n/h.\n\\end{multline*}",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_145.png; hires/folio_145.png crop (130,170)-(1330,1020)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-24.6",
+   "name": "(24.6)",
+   "kind": "formula",
+   "item_id": "(24.6)",
+   "printed_label": "(24.6)",
+   "chapter": 14,
+   "folios": [
+    145
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch14-018",
+    "ch14-019"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $p_sp_t/h=0$ for all pairs of values of $s$ and $t$, it follows by repeated application of X. that\n\\[ (p_1+p_2+\\ldots+p_n)/h=\\sum_{1}^{n}p_r/h. \\]",
+   "footnotes": [],
+   "cited": [
+    "Def. X"
+   ],
+   "cited_ids": [
+    "def-X"
+   ],
+   "citations": [
+    {
+     "phrase": "it follows by repeated application of X. that",
+     "printed": "X.",
+     "target": "def-X",
+     "target_name": "Def. X",
+     "folio": 145
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [
+    "The citation `by repeated application of X.' stands inside the statement and is given here as printed."
+   ],
+   "page_check": {
+    "images": "img_all/folio_145.png; hires/folio_145.png crop (130,170)-(1330,1020)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-24.7",
+   "name": "(24.7)",
+   "kind": "formula",
+   "item_id": "(24.7)",
+   "printed_label": "(24.7)",
+   "chapter": 14,
+   "folios": [
+    145
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch14-020",
+    "ch14-021",
+    "ch14-022"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $p_sp_t/h=0$, etc., and $(p_1+p_2+\\ldots+p_n)/h=1$, \\textit{i.e.} if $p_1p_2\\ldots p_n$ form, relatively to $h$, a set of exclusive and exhaustive alternatives, then\n\\[ \\sum_{1}^{n}p_r/h=1. \\]",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_145.png; hires/folio_145.png crop (130,170)-(1330,1020)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-25",
+   "name": "(25)",
+   "kind": "formula",
+   "item_id": "(25)",
+   "printed_label": "(25)",
+   "chapter": 14,
+   "folios": [
+    145
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch14-023"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $p_1p_2\\ldots p_n$ form, relative to $h$, a set of exclusive and exhaustive alternatives,\n\\[ a/h=\\sum_{1}^{n}p_ra/h. \\]",
+   "footnotes": [],
+   "cited": [
+    "(9)",
+    "(24.6)",
+    "(8)"
+   ],
+   "cited_ids": [
+    "f-9",
+    "f-24.6",
+    "f-8"
+   ],
+   "citations": [
+    {
+     "phrase": "by (9) if $ah$ is not inconsistent ;",
+     "printed": "(9)",
+     "target": "f-9",
+     "target_name": "(9)",
+     "folio": 145
+    },
+    {
+     "phrase": "by (9), if $ah$ is not inconsistent.",
+     "printed": "(9)",
+     "target": "f-9",
+     "target_name": "(9)",
+     "folio": 145
+    },
+    {
+     "phrase": "by (24.6)",
+     "printed": "(24.6)",
+     "target": "f-24.6",
+     "target_name": "(24.6)",
+     "folio": 145
+    },
+    {
+     "phrase": "the result follows at once by (8).",
+     "printed": "(8)",
+     "target": "f-8",
+     "target_name": "(8)",
+     "folio": 145
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_145.png; hires/folio_145.png crop (130,170)-(1330,1020)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-25.1",
+   "name": "(25.1)",
+   "kind": "formula",
+   "item_id": "(25.1)",
+   "printed_label": "(25.1)",
+   "chapter": 14,
+   "folios": [
+    145
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch14-034",
+    "ch14-035"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $p_ra/h=\\mathrm{X}_r$, the above may be written\n\\[ p_r/ah=\\frac{\\mathrm{X}_r}{\\sum\\limits_{1}^{n}\\mathrm{X}_r}. \\]",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_145.png; hires/folio_145.png crop (130,1950)-(1330,2300)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-26",
+   "name": "(26)",
+   "kind": "formula",
+   "item_id": "(26)",
+   "printed_label": "(26)",
+   "chapter": 14,
+   "folios": [
+    146
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch14-036"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "$a/h=(a+\\bar{h})/h$.",
+   "footnotes": [],
+   "cited": [
+    "(24)",
+    "(13.1)",
+    "(8)"
+   ],
+   "cited_ids": [
+    "f-24",
+    "f-13.1",
+    "f-8"
+   ],
+   "citations": [
+    {
+     "phrase": "by (24),",
+     "printed": "(24)",
+     "target": "f-24",
+     "target_name": "(24)",
+     "folio": 146
+    },
+    {
+     "phrase": "by (13.1) and (8).",
+     "printed": "(13.1)",
+     "target": "f-13.1",
+     "target_name": "(13.1)",
+     "folio": 146
+    },
+    {
+     "phrase": "by (13.1) and (8).",
+     "printed": "(8)",
+     "target": "f-8",
+     "target_name": "(8)",
+     "folio": 146
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_146.png; hires/folio_146.png crop (130,170)-(1330,1130)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-26.1",
+   "name": "(26.1)",
+   "kind": "formula",
+   "item_id": "(26.1)",
+   "printed_label": "(26.1)",
+   "chapter": 14,
+   "folios": [
+    146
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch14-039"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "This may be written\n\\[ a/h=(h\\supset a)/h. \\]",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_146.png; hires/folio_146.png crop (130,170)-(1330,1130)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-27",
+   "name": "(27)",
+   "kind": "formula",
+   "item_id": "(27)",
+   "printed_label": "(27)",
+   "chapter": 14,
+   "folios": [
+    146
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch14-040",
+    "ch14-041"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $(a+b)/h=0$, $a/h=0$.",
+   "footnotes": [],
+   "cited": [
+    "(24)",
+    "Ax. (v.)"
+   ],
+   "cited_ids": [
+    "f-24",
+    "ax-v"
+   ],
+   "citations": [
+    {
+     "phrase": "by (24) and hypothesis",
+     "printed": "(24)",
+     "target": "f-24",
+     "target_name": "(24)",
+     "folio": 146
+    },
+    {
+     "phrase": "by (v.).",
+     "printed": "(v.)",
+     "target": "ax-v",
+     "target_name": "Ax. (v.)",
+     "folio": 146
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_146.png; hires/folio_146.png crop (130,170)-(1330,1130)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-27.1",
+   "name": "(27.1)",
+   "kind": "formula",
+   "item_id": "(27.1)",
+   "printed_label": "(27.1)",
+   "chapter": 14,
+   "folios": [
+    146
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch14-044",
+    "ch14-045",
+    "ch14-046"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $a/h=0$ and $b/h=0$, $(a+b)/h=0$.",
+   "footnotes": [],
+   "cited": [
+    "(24)"
+   ],
+   "cited_ids": [
+    "f-24"
+   ],
+   "citations": [
+    {
+     "phrase": "This follows from (24).",
+     "printed": "(24)",
+     "target": "f-24",
+     "target_name": "(24)",
+     "folio": 146
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_146.png; hires/folio_146.png crop (130,170)-(1330,1130)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-28",
+   "name": "(28)",
+   "kind": "formula",
+   "item_id": "(28)",
+   "printed_label": "(28)",
+   "chapter": 14,
+   "folios": [
+    146
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch14-047",
+    "ch14-048"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $a/h=1$, $(a+\\bar{b})/h=1$,",
+   "footnotes": [],
+   "cited": [
+    "(24.3)",
+    "(1.1)",
+    "(8)"
+   ],
+   "cited_ids": [
+    "f-24.3",
+    "f-1.1",
+    "f-8"
+   ],
+   "citations": [
+    {
+     "phrase": "by (24.3),",
+     "printed": "(24.3)",
+     "target": "f-24.3",
+     "target_name": "(24.3)",
+     "folio": 146
+    },
+    {
+     "phrase": "by (1.1) and (8), together with the hypothesis.",
+     "printed": "(1.1)",
+     "target": "f-1.1",
+     "target_name": "(1.1)",
+     "folio": 146
+    },
+    {
+     "phrase": "by (1.1) and (8), together with the hypothesis.",
+     "printed": "(8)",
+     "target": "f-8",
+     "target_name": "(8)",
+     "folio": 146
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [
+    "After the derivation the page continues: `That is to say, a certain proposition is implied by every proposition.'"
+   ],
+   "page_check": {
+    "images": "img_all/folio_146.png; hires/folio_146.png crop (130,170)-(1330,1130)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-28.1",
+   "name": "(28.1)",
+   "kind": "formula",
+   "item_id": "(28.1)",
+   "printed_label": "(28.1)",
+   "chapter": 14,
+   "folios": [
+    146
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch14-051",
+    "ch14-052"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $a/h=0$, $(\\bar{a}+b)/h=1$",
+   "footnotes": [],
+   "cited": [
+    "(28)"
+   ],
+   "cited_ids": [
+    "f-28"
+   ],
+   "citations": [
+    {
+     "phrase": "by substituting $\\bar{a}$ for $a$ and $b$ for $\\bar{b}$ in (28).",
+     "printed": "(28)",
+     "target": "f-28",
+     "target_name": "(28)",
+     "folio": 146
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [
+    "The sentence continues with the citation `by substituting $\\bar{a}$ for $a$ and $b$ for $\\bar{b}$ in (28).', and then: `That is to say, a certainly false proposition implies every proposition.'"
+   ],
+   "page_check": {
+    "images": "img_all/folio_146.png; hires/folio_146.png crop (130,170)-(1330,1130)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-29",
+   "name": "(29)",
+   "kind": "formula",
+   "item_id": "(29)",
+   "printed_label": "(29)",
+   "chapter": 14,
+   "folios": [
+    146
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch14-053",
+    "ch14-054"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $a/(h_1+h_2)=1$, $a/h_1=1$,",
+   "footnotes": [],
+   "cited": [
+    "(15)",
+    "(27)"
+   ],
+   "cited_ids": [
+    "f-15",
+    "f-27"
+   ],
+   "citations": [
+    {
+     "phrase": "by (15).",
+     "printed": "(15)",
+     "target": "f-15",
+     "target_name": "(15)",
+     "folio": 146
+    },
+    {
+     "phrase": "by (27),",
+     "printed": "(27)",
+     "target": "f-27",
+     "target_name": "(27)",
+     "folio": 146
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_146.png; hires/folio_146.png crop (130,1120)-(1330,2280)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-29.1",
+   "name": "(29.1)",
+   "kind": "formula",
+   "item_id": "(29.1)",
+   "printed_label": "(29.1)",
+   "chapter": 14,
+   "folios": [
+    146
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch14-058",
+    "ch14-059",
+    "ch14-060"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $a/h_1=1$ and $a/h_2=1$, $a/(h_1+h_2)=1$.",
+   "footnotes": [],
+   "cited": [
+    "(20)",
+    "(27.1)"
+   ],
+   "cited_ids": [
+    "f-20",
+    "f-27.1"
+   ],
+   "citations": [
+    {
+     "phrase": "As in (20)",
+     "printed": "(20)",
+     "target": "f-20",
+     "target_name": "(20)",
+     "folio": 146
+    },
+    {
+     "phrase": "by (27.1),",
+     "printed": "(27.1)",
+     "target": "f-27.1",
+     "target_name": "(27.1)",
+     "folio": 146
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [
+    "The derivation opens `As in (20)'; the number is given here as printed."
+   ],
+   "page_check": {
+    "images": "img_all/folio_146.png; hires/folio_146.png crop (130,1120)-(1330,2280)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-29.2",
+   "name": "(29.2)",
+   "kind": "formula",
+   "item_id": "(29.2)",
+   "printed_label": "(29.2)",
+   "chapter": 14,
+   "folios": [
+    146
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch14-063",
+    "ch14-064"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $a/(h_1+h_2)=0$, $a/h_1=0$.",
+   "footnotes": [],
+   "cited": [
+    "(29)"
+   ],
+   "cited_ids": [
+    "f-29"
+   ],
+   "citations": [
+    {
+     "phrase": "This follows from (29).",
+     "printed": "(29)",
+     "target": "f-29",
+     "target_name": "(29)",
+     "folio": 146
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_146.png; hires/folio_146.png crop (130,1120)-(1330,2280)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-29.3",
+   "name": "(29.3)",
+   "kind": "formula",
+   "item_id": "(29.3)",
+   "printed_label": "(29.3)",
+   "chapter": 14,
+   "folios": [
+    146
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch14-065",
+    "ch14-066",
+    "ch14-067"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $a/h_1=0$ and $a/h_2=0$, $a/(h_1+h_2)=0$.",
+   "footnotes": [],
+   "cited": [
+    "(29.1)"
+   ],
+   "cited_ids": [
+    "f-29.1"
+   ],
+   "citations": [
+    {
+     "phrase": "This follows from (29.1).",
+     "printed": "(29.1)",
+     "target": "f-29.1",
+     "target_name": "(29.1)",
+     "folio": 146
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_146.png; hires/folio_146.png crop (130,1120)-(1330,2280)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-30",
+   "name": "(30)",
+   "kind": "formula",
+   "item_id": "(30)",
+   "printed_label": "(30)",
+   "chapter": 14,
+   "folios": [
+    146
+   ],
+   "section": "3",
+   "ledger_rows": [
+    "ch14-068",
+    "ch14-069"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $a/h_1h_2=a/h_1$, then $a/h_1\\bar{h}_2=a/h_1$, if $h_1\\bar{h}_2$ is not inconsistent.",
+   "footnotes": [],
+   "cited": [
+    "(24.2)"
+   ],
+   "cited_ids": [
+    "f-24.2"
+   ],
+   "citations": [
+    {
+     "phrase": "by (24.2),",
+     "printed": "(24.2)",
+     "target": "f-24.2",
+     "target_name": "(24.2)",
+     "folio": 146
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [
+    "After the derivation the page continues (folio 147): `Thus, if a proposition is irrelevant to an argument, then the contradictory of the proposition is also irrelevant.'"
+   ],
+   "page_check": {
+    "images": "img_all/folio_146.png; hires/folio_146.png crop (130,1120)-(1330,2280); img_all/folio_147.png; hires/folio_147.png crop (130,150)-(1330,520) (remark after the derivation)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-31",
+   "name": "(31)",
+   "kind": "formula",
+   "item_id": "(31)",
+   "printed_label": "(31)",
+   "chapter": 14,
+   "folios": [
+    147
+   ],
+   "section": "3",
+   "ledger_rows": [
+    "ch14-076",
+    "ch14-077"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $a_2/a_1h=a_2/h$ and $a_2h$ is not inconsistent, $a_1/a_2h=a_1/h$.",
+   "footnotes": [],
+   "cited": [
+    "Ax. (iv. c)",
+    "Def. X"
+   ],
+   "cited_ids": [
+    "ax-iv-c",
+    "def-X"
+   ],
+   "citations": [
+    {
+     "phrase": "This follows by (iv. c),",
+     "printed": "(iv. c)",
+     "target": "ax-iv-c",
+     "target_name": "Ax. (iv. c)",
+     "folio": 147
+    },
+    {
+     "phrase": "by X.",
+     "printed": "X.",
+     "target": "def-X",
+     "target_name": "Def. X",
+     "folio": 147
+    }
+   ],
+   "mentions": [
+    {
+     "phrase": "(see XIV.)",
+     "printed": "XIV.",
+     "target": "def-XIV",
+     "target_name": "Def. XIV",
+     "folio": 147
+    },
+    {
+     "phrase": "(see XIII.)",
+     "printed": "XIII.",
+     "target": "def-XIII",
+     "target_name": "Def. XIII",
+     "folio": 147
+    }
+   ],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_147.png; hires/folio_147.png crop (130,170)-(1330,900)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-32",
+   "name": "(32)",
+   "kind": "formula",
+   "item_id": "(32)",
+   "printed_label": "(32)",
+   "chapter": 14,
+   "folios": [
+    147
+   ],
+   "section": "4",
+   "ledger_rows": [
+    "ch14-080",
+    "ch14-081"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $a/hh_1>a/h$, $h_1/ah>h_1/h$.",
+   "footnotes": [],
+   "cited": [
+    "Def. X"
+   ],
+   "cited_ids": [
+    "def-X"
+   ],
+   "citations": [
+    {
+     "phrase": "by X.,",
+     "printed": "X.",
+     "target": "def-X",
+     "target_name": "Def. X",
+     "folio": 147
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_147.png; hires/folio_147.png crop (130,170)-(1330,900)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-33",
+   "name": "(33)",
+   "kind": "formula",
+   "item_id": "(33)",
+   "printed_label": "(33)",
+   "chapter": 14,
+   "folios": [
+    147
+   ],
+   "section": "4",
+   "ledger_rows": [
+    "ch14-087"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $x$ is favourable to $a/h$, and $h_1$ is not less favourable to $a/hx$ than $x$ is to $a/hh_1$, then $h_1$ is favourable to $a/h$.",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_147.png; hires/folio_147.png crop (130,1380)-(1330,2300)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-33.1",
+   "name": "(33.1)",
+   "kind": "formula",
+   "item_id": "(33.1)",
+   "printed_label": "(33.1)",
+   "chapter": 14,
+   "folios": [
+    147
+   ],
+   "section": "4",
+   "ledger_rows": [
+    "ch14-089"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "\\textit{A fortiori}, if $x$ is favourable to $a/h$ and not favourable to $a/hh_1$, and if $h_1$ is not unfavourable to $a/hx$, then $h_1$ is favourable to $a/h$.",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_147.png; hires/folio_147.png crop (130,1380)-(1330,2300)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-34",
+   "name": "(34)",
+   "kind": "formula",
+   "item_id": "(34)",
+   "printed_label": "(34)",
+   "chapter": 14,
+   "folios": [
+    147
+   ],
+   "section": "4",
+   "ledger_rows": [
+    "ch14-090"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $x$ is favourable to $a/h$, and $h_1$ is not less favourable to $x/ha$ than $x$ is to $h_1/ha$, then $h_1$ is favourable to $a/h$.",
+   "footnotes": [],
+   "cited": [
+    "(33)"
+   ],
+   "cited_ids": [
+    "f-33"
+   ],
+   "citations": [
+    {
+     "phrase": "This follows by the same reasoning as (33),",
+     "printed": "(33)",
+     "target": "f-33",
+     "target_name": "(33)",
+     "folio": 147
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [
+    "The ledger's mark of a judged printing fault for (34) stands on the formula of the derivation (row ch14-091, folio 148), which is not transcribed here; the statement itself is given as printed."
+   ],
+   "page_check": {
+    "images": "img_all/folio_147.png; hires/folio_147.png crop (130,1380)-(1330,2300); hires/folio_148.png crop (130,170)-(1330,720)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-35",
+   "name": "(35)",
+   "kind": "formula",
+   "item_id": "(35)",
+   "printed_label": "(35)",
+   "chapter": 14,
+   "folios": [
+    148
+   ],
+   "section": "4",
+   "ledger_rows": [
+    "ch14-092"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $x$ is favourable to $a/h$, but not more favourable to it than $h_1x$ is, and not less favourable to it than to $a/hh_1$, then $h_1$ is favourable to $a/h$.",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_148.png; hires/folio_148.png crop (130,170)-(1330,720)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-36",
+   "name": "(36)",
+   "kind": "formula",
+   "item_id": "(36)",
+   "printed_label": "(36)",
+   "chapter": 14,
+   "folios": [
+    148
+   ],
+   "section": "5",
+   "ledger_rows": [
+    "ch14-094",
+    "ch14-095"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $a_1/h$ and $a_2/h$ are independent, $a_1a_2/h=a_1/h\\mathbin{.}a_2/h$.",
+   "footnotes": [],
+   "cited": [
+    "Def. X",
+    "Def. XIII"
+   ],
+   "cited_ids": [
+    "def-X",
+    "def-XIII"
+   ],
+   "citations": [
+    {
+     "phrase": "by X.,",
+     "printed": "X.",
+     "target": "def-X",
+     "target_name": "Def. X",
+     "folio": 148
+    },
+    {
+     "phrase": "by XIII.",
+     "printed": "XIII.",
+     "target": "def-XIII",
+     "target_name": "Def. XIII",
+     "folio": 148
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_148.png; hires/folio_148.png crop (130,1100)-(1330,2300)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-37",
+   "name": "(37)",
+   "kind": "formula",
+   "item_id": "(37)",
+   "printed_label": "(37)",
+   "chapter": 14,
+   "folios": [
+    148
+   ],
+   "section": "5",
+   "ledger_rows": [
+    "ch14-099",
+    "ch14-100"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $p_1/h=p_2/p_1h=p_3/p_1p_2h=\\ldots$,\n\\[ p_1p_2p_3\\ldots p_n/h=\\{p_1/h\\}^{n}. \\]",
+   "footnotes": [],
+   "cited": [
+    "Def. X"
+   ],
+   "cited_ids": [
+    "def-X"
+   ],
+   "citations": [
+    {
+     "phrase": "by repeated applications of X.",
+     "printed": "X.",
+     "target": "def-X",
+     "target_name": "Def. X",
+     "folio": 148
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_148.png; hires/folio_148.png crop (130,1100)-(1330,2300)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-38",
+   "name": "(38)",
+   "kind": "formula",
+   "item_id": "(38)",
+   "printed_label": "(38)",
+   "chapter": 14,
+   "folios": [
+    148
+   ],
+   "section": "6",
+   "ledger_rows": [
+    "ch14-102"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "$\\dfrac{a_1/bh}{a_2/bh}=\\dfrac{b/a_1h}{b/a_2h}\\cdot\\dfrac{a_1/h}{a_2/h}$, provided $bh$, $a_1h$, and $a_2h$ are each consistent.",
+   "footnotes": [],
+   "cited": [
+    "Def. X"
+   ],
+   "cited_ids": [
+    "def-X"
+   ],
+   "citations": [
+    {
+     "phrase": "by X.,",
+     "printed": "X.",
+     "target": "def-X",
+     "target_name": "Def. X",
+     "folio": 148
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [
+    {
+     "rows": [
+      "ch14-102"
+     ],
+     "text": "The point between the second and third fractions is printed at the height of the fraction bars and is set here as a raised point. The ledger writes it on the line."
+    }
+   ],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_148.png; hires/folio_148.png crop (130,1100)-(1330,2300)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-38.1",
+   "name": "(38.1)",
+   "kind": "formula",
+   "item_id": "(38.1)",
+   "printed_label": "(38.1)",
+   "chapter": 14,
+   "folios": [
+    148,
+    149
+   ],
+   "section": "6",
+   "ledger_rows": [
+    "ch14-106",
+    "ch14-107",
+    "ch14-108",
+    "ch14-109",
+    "ch14-110",
+    "ch14-111",
+    "ch14-112"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $a_1/h=p_1$, $a_2/h=p_2$, $b/a_1h=q_1$, $b/a_2h=q_2$, and $a_1/bh+a_2/bh=1$, then it easily follows that\n\\[ a_1/bh=\\frac{p_1q_1}{p_1q_1+p_2q_2}, \\]\nand\n\\[ a_2/bh=\\frac{p_2q_2}{p_1q_1+p_2q_2}. \\]",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_148.png; hires/folio_148.png crop (130,1100)-(1330,2300); img_all/folio_149.png",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-38.2",
+   "name": "(38.2)",
+   "kind": "formula",
+   "item_id": "(38.2)",
+   "printed_label": "(38.2)",
+   "chapter": 14,
+   "folios": [
+    149
+   ],
+   "section": "6",
+   "ledger_rows": [
+    "ch14-113",
+    "ch14-114",
+    "ch14-115"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $a_1/h=a_2/h$ the above reduces to\n\\[ a_1/bh=\\frac{q_1}{q_1+q_2}, \\]\nand\n\\[ a_2/bh=\\frac{q_2}{q_1+q_2}, \\]",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [
+    "The sentence continues after the second formula: `since $a_1/h\\neq 0$, unless $a_1h$ is inconsistent.' (ledger row ch14-116)."
+   ],
+   "page_check": {
+    "images": "img_all/folio_149.png",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-39",
+   "name": "(39)",
+   "kind": "formula",
+   "item_id": "(39)",
+   "printed_label": "(39)",
+   "chapter": 14,
+   "folios": [
+    150
+   ],
+   "section": "7",
+   "ledger_rows": [
+    "ch14-120",
+    "ch14-121"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "\\begin{align*}\na/h_1h_2h&=\\frac{ah_1h_2/h}{h_1h_2/h}=\\frac{ah_1h_2/h}{ah_1h_2/h+\\bar{a}h_1h_2/h}\\\\\n&=\\frac{u}{u+v},\n\\end{align*}\nwhere $u$ is the \\textit{\\`a priori} probability of the conclusion $a$ and both hypotheses $h_1$ and $h_2$ jointly, and $v$ is the \\textit{\\`a priori} probability of the contradictory of the conclusion and both hypotheses $h_1$ and $h_2$ jointly.",
+   "footnotes": [],
+   "cited": [
+    "Def. X",
+    "(24.2)"
+   ],
+   "cited_ids": [
+    "def-X",
+    "f-24.2"
+   ],
+   "citations": [
+    {
+     "phrase": "by X. and (24.2)",
+     "printed": "X.",
+     "target": "def-X",
+     "target_name": "Def. X",
+     "folio": 150
+    },
+    {
+     "phrase": "by X. and (24.2)",
+     "printed": "(24.2)",
+     "target": "f-24.2",
+     "target_name": "(24.2)",
+     "folio": 150
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [
+    "The citation `by X. and (24.2)' is printed at the right of the first line, before `$=\\frac{u}{u+v}$'."
+   ],
+   "page_check": {
+    "images": "img_all/folio_150.png; hires/folio_150.png crop (130,280)-(1330,1240)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-40",
+   "name": "(40)",
+   "kind": "formula",
+   "item_id": "(40)",
+   "printed_label": "(40)",
+   "chapter": 14,
+   "folios": [
+    150
+   ],
+   "section": "7",
+   "ledger_rows": [
+    "ch14-122",
+    "ch14-123",
+    "ch14-124",
+    "ch14-125"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "\\begin{align*}\na/h_1h_2=\\frac{ah_1/h_2}{ah_1/h_2+\\bar{a}h_1/h_2}&=\\frac{h_1/ah_2\\mathbin{.}q}{h_1/ah_2\\mathbin{.}q+h_1/\\bar{a}h_2\\mathbin{.}(1-q)},\\\\\n&=\\frac{h_2/ah_1\\mathbin{.}p}{h_2/ah_1\\mathbin{.}p+h_2/\\bar{a}h_1\\mathbin{.}(1-p)},\n\\end{align*}\nwhere $p=a/h_1$ and $q=a/h_2$.",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_150.png; hires/folio_150.png crop (130,280)-(1330,1240)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-40.1",
+   "name": "(40.1)",
+   "kind": "formula",
+   "item_id": "(40.1)",
+   "printed_label": "(40.1)",
+   "chapter": 14,
+   "folios": [
+    150
+   ],
+   "section": "7",
+   "ledger_rows": [
+    "ch14-126",
+    "ch14-127",
+    "ch14-128"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $p=\\tfrac{1}{2}$, $a/h_1h_2=\\dfrac{h_2/ah_1}{h_2/ah_1+h_2/\\bar{a}h_1}$,\n\nand increases with $\\dfrac{h_2/ah_1}{h_2/\\bar{a}h_1}$.",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [
+    {
+     "phrase": "The substance of propositions (41) to (49) below is derived in its entirety from his notes,",
+     "printed": "(41)",
+     "target": "f-41",
+     "target_name": "(41)",
+     "folio": 150
+    },
+    {
+     "phrase": "The substance of propositions (41) to (49) below is derived in its entirety from his notes,",
+     "printed": "(49)",
+     "target": "f-49",
+     "target_name": "(49)",
+     "folio": 150
+    }
+   ],
+   "ledger_notes": [],
+   "notes": [
+    "After the item the page has a paragraph that begins `These results are not very valuable' and ends `which I have his permission to print below.' The foot-note to that paragraph names the propositions (41) to (49). Neither is transcribed."
+   ],
+   "page_check": {
+    "images": "img_all/folio_150.png; hires/folio_150.png crops (130,280)-(1330,1240), (130,1180)-(1330,1420), (130,2100)-(1330,2260)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "def-XV",
+   "name": "Def. XV",
+   "kind": "definition",
+   "item_id": "Def. XV",
+   "printed_label": "XV.",
+   "chapter": 14,
+   "folios": [
+    150
+   ],
+   "section": "8",
+   "ledger_rows": [
+    "ch14-129"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "\\[ a/bh=\\{a^{h}b\\}a/h \\tag*{Def.} \\]",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [
+    "The definition is introduced by `Let us write' and followed by: `We may call $\\{a^{h}b\\}$ \\textit{the coefficient of influence} of $b$ upon $a$ on hypothesis $h$.'"
+   ],
+   "page_check": {
+    "images": "img_all/folio_150.png; hires/folio_150.png crop (130,1560)-(1330,2130)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "def-XVI",
+   "name": "Def. XVI",
+   "kind": "definition",
+   "item_id": "Def. XVI",
+   "printed_label": "XVI.",
+   "chapter": 14,
+   "folios": [
+    150
+   ],
+   "section": "8",
+   "ledger_rows": [
+    "ch14-131",
+    "ch14-132"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "\\[ \\{a^{h}b\\}\\cdot\\{ab^{h}c\\}=\\{a^{h}b^{h}c\\} \\tag*{Def.} \\]\nand similarly\n\\[ \\{a^{h}b\\}\\cdot\\{ab^{h}cd^{h}e\\}=\\{a^{h}b^{h}cd^{h}e\\}. \\]",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [
+    "The page continues: `These coefficients thus belong by definition to a general class of operators, which we may call \\textit{separative factors}.'"
+   ],
+   "page_check": {
+    "images": "img_all/folio_150.png; hires/folio_150.png crop (130,1560)-(1330,2130)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-41",
+   "name": "(41)",
+   "kind": "formula",
+   "item_id": "(41)",
+   "printed_label": "(41)",
+   "chapter": 14,
+   "folios": [
+    150
+   ],
+   "section": "8",
+   "ledger_rows": [
+    "ch14-133"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "\\[ ab/h=\\{a^{h}b\\}\\mathbin{.}a/h\\mathbin{.}b/h, \\]",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_150.png; hires/folio_150.png crop (130,1560)-(1330,2130)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-41.1",
+   "name": "(41.1)",
+   "kind": "formula",
+   "item_id": "(41.1)",
+   "printed_label": "(41$\\cdot$1)",
+   "chapter": 14,
+   "folios": [
+    151
+   ],
+   "section": "8",
+   "ledger_rows": [
+    "ch14-137"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "\\[ abc/h=\\{a^{h}b^{h}c\\}\\mathbin{.}a/h\\mathbin{.}b/h\\mathbin{.}c/h. \\]",
+   "footnotes": [],
+   "cited": [
+    "(41)"
+   ],
+   "cited_ids": [
+    "f-41"
+   ],
+   "citations": [
+    {
+     "phrase": "by (41),",
+     "printed": "(41)",
+     "target": "f-41",
+     "target_name": "(41)",
+     "folio": 151
+    },
+    {
+     "phrase": "by (41).",
+     "printed": "(41)",
+     "target": "f-41",
+     "target_name": "(41)",
+     "folio": 151
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [
+    "The number is printed with a raised point, `(41$\\cdot$1)'."
+   ],
+   "page_check": {
+    "images": "img_all/folio_151.png; hires/folio_151.png crop (130,170)-(1330,900)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-41.2",
+   "name": "(41.2)",
+   "kind": "formula",
+   "item_id": "(41.2)",
+   "printed_label": "(41.2)",
+   "chapter": 14,
+   "folios": [
+    151
+   ],
+   "section": "8",
+   "ledger_rows": [
+    "ch14-140"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "And in general\n\\[ abcd\\ldots/h=\\{a^{h}b^{h}c^{h}d^{h}\\ldots\\}\\mathbin{.}a/h\\mathbin{.}b/h\\mathbin{.}c/h\\mathbin{.}d/h\\ldots \\]",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_151.png; hires/folio_151.png crop (130,170)-(1330,900)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-42",
+   "name": "(42)",
+   "kind": "formula",
+   "item_id": "(42)",
+   "printed_label": "(42)",
+   "chapter": 14,
+   "folios": [
+    151
+   ],
+   "section": "8",
+   "ledger_rows": [
+    "ch14-141"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "\\[ \\{a^{h}b\\}=\\{b^{h}a\\}, \\]",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_151.png; hires/folio_151.png crop (130,170)-(1330,900)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-42.1",
+   "name": "(42.1)",
+   "kind": "formula",
+   "item_id": "(42.1)",
+   "printed_label": "(42.1)",
+   "chapter": 14,
+   "folios": [
+    151
+   ],
+   "section": "8",
+   "ledger_rows": [
+    "ch14-143"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "\\[ \\{a^{h}b^{h}c\\}=\\{a^{h}c^{h}b\\}, \\]",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_151.png; hires/folio_151.png crop (130,170)-(1330,900)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-42.2",
+   "name": "(42.2)",
+   "kind": "formula",
+   "item_id": "(42.2)",
+   "printed_label": "(42.2)",
+   "chapter": 14,
+   "folios": [
+    151
+   ],
+   "section": "8",
+   "ledger_rows": [
+    "ch14-145",
+    "ch14-146"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "And in general we have \\textit{a commutative rule}, by which the order of the terms may be always commuted---\n\n\\textit{e.g.}\n\\begin{gather*}\n\\{a^{h}bc^{h}\\,def\\,{}^{h}g\\}=\\{bc^{h}a^{h}g^{h}\\,def\\}\\\\\n\\{a^{h}bc^{h}\\,def\\,{}^{h}g\\}=\\{a^{h}cb^{h}\\,fed\\,{}^{h}g\\}.\n\\end{gather*}",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_151.png; hires/folio_151.png crops (130,170)-(1330,900), (130,880)-(1330,1640)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-43",
+   "name": "(43)",
+   "kind": "formula",
+   "item_id": "(43)",
+   "printed_label": "(43)",
+   "chapter": 14,
+   "folios": [
+    151
+   ],
+   "section": "8",
+   "ledger_rows": [
+    "ch14-147",
+    "ch14-151"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "As a multiplier the separative factor operates so as to separate the terms that may be associated (or joined) in the multiplicand.\n\nThus\n\\[ \\{ab^{h}cd^{h}e\\}\\mathbin{.}\\{a^{h}b\\}=\\{a^{h}b^{h}cd^{h}e\\}, \\]\n\\kOmit\n\nSimilarly (for example)\n\\[ \\{abc^{h}d^{h}ef\\}\\mathbin{.}\\{ab^{h}c\\}\\mathbin{.}\\{a^{h}b\\}=\\{a^{h}b^{h}c^{h}d^{h}ef\\}. \\]",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [
+    "At \\kOmit{} the page gives the derivation of the first example (`for $abcde/h=\\ldots$ and also $abcde/h=\\ldots$', ledger rows ch14-148 to ch14-150), which is not transcribed."
+   ],
+   "page_check": {
+    "images": "img_all/folio_151.png; hires/folio_151.png crops (130,880)-(1330,1640), (350,1080)-(1150,1500) zoom 2",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-44",
+   "name": "(44)",
+   "kind": "formula",
+   "item_id": "(44)",
+   "printed_label": "(44)",
+   "chapter": 14,
+   "folios": [
+    151
+   ],
+   "section": "8",
+   "ledger_rows": [
+    "ch14-152"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "\\[ \\{a^{h}b\\}\\cdot\\{ab\\}=\\{a^{h}b\\}. \\]",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [
+    {
+     "rows": [
+      "ch14-152"
+     ],
+     "text": "The point is printed at mid height, as in XVI.; the points of (43), in the lines above it, stand on the line. The ledger writes this point on the line."
+    }
+   ],
+   "notes": [
+    "The page continues: `For $ab/h=\\{ab\\}ab/h$. By a symbolic convention, therefore, we may put $\\{ab\\}=1$.' (ledger rows ch14-153, ch14-154)."
+   ],
+   "page_check": {
+    "images": "img_all/folio_151.png; hires/folio_151.png crops (130,880)-(1330,1640), (350,1080)-(1150,1500) zoom 2",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-44.1",
+   "name": "(44.1)",
+   "kind": "formula",
+   "item_id": "(44.1)",
+   "printed_label": "(44.1)",
+   "chapter": 14,
+   "folios": [
+    151
+   ],
+   "section": "8",
+   "ledger_rows": [
+    "ch14-155",
+    "ch14-156"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $\\{a^{h}b\\}=1$, it follows that $a/h$ and $b/h$ are independent arguments ; and conversely.",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_151.png; hires/folio_151.png crops (130,880)-(1330,1640), (130,1620)-(1330,2320)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-45",
+   "name": "(45)",
+   "kind": "formula",
+   "item_id": "(45)",
+   "printed_label": "(45)",
+   "chapter": 14,
+   "folios": [
+    151
+   ],
+   "section": "8",
+   "ledger_rows": [
+    "ch14-157"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "Rule of Repetition $\\{aa^{h}b\\}=\\{a^{h}b\\}$.",
+   "footnotes": [],
+   "cited": [
+    "Ax. (vi.)",
+    "(12)"
+   ],
+   "cited_ids": [
+    "ax-vi",
+    "f-12"
+   ],
+   "citations": [
+    {
+     "phrase": "by (vi.) and (12).",
+     "printed": "(vi.)",
+     "target": "ax-vi",
+     "target_name": "Ax. (vi.)",
+     "folio": 151
+    },
+    {
+     "phrase": "by (vi.) and (12).",
+     "printed": "(12)",
+     "target": "f-12",
+     "target_name": "(12)",
+     "folio": 151
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [
+    "The citation `by (vi.) and (12).' is given here as printed. The ledger remarks that the content of the step is $aa\\equiv a$ of (iii.) (row ch14-158)."
+   ],
+   "page_check": {
+    "images": "img_all/folio_151.png; hires/folio_151.png crop (130,1620)-(1330,2320)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-46",
+   "name": "(46)",
+   "kind": "formula",
+   "item_id": "(46)",
+   "printed_label": "(46)",
+   "chapter": 14,
+   "folios": [
+    151,
+    152
+   ],
+   "section": "8",
+   "ledger_rows": [
+    "ch14-159",
+    "ch14-160",
+    "ch14-161",
+    "ch14-162",
+    "ch14-163",
+    "ch14-164",
+    "ch14-165",
+    "ch14-166",
+    "ch14-167",
+    "ch14-168",
+    "ch14-169",
+    "ch14-170",
+    "ch14-171"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "\\textit{The Cumulative Formula} :\n\\begin{gather*}\nx/ah:x'/ah:x''/ah:\\ldots\\\\\n=x/h\\mathbin{.}a/xh:x'/h\\mathbin{.}a/x'h:x''/h\\mathbin{.}a/x''h:\\ldots\n\\end{gather*}\nTake $n+1$ propositions $a$, $b$, $c\\ldots$ Then by repetition\n\\begin{gather*}\nx/ah\\mathbin{.}x/bh\\mathbin{.}x/ch\\ldots:x'/a\\mathbin{.}x'b/\\mathbin{.}x'/c\\ldots:x''/a\\mathbin{.}x''/b\\mathbin{.}x''/c\\ldots:\\ldots\\\\\n=(x/h)^{n+1}a/xh\\mathbin{.}b/xh\\ldots:(x'/h)^{n+1}a/x'h\\mathbin{.}b/x'h\\ldots\\\\\n:(x''/h)^{n+1}a/x''h\\mathbin{.}b/x''h\\ldots\n\\end{gather*}\nwhich may be written\n\\begin{gather*}\n\\overset{n+1}{\\Pi}x/ah:\\overset{n+1}{\\Pi}x'/ah:\\overset{n+1}{\\Pi}x''/ah:\\ldots\\\\\n=(x/h)^{n+1}\\overset{n+1}{\\Pi}a/xh:(x'/h)^{n+1}\\overset{n+1}{\\Pi}a/x'h:\\ldots\n\\end{gather*}\nNow\n\\begin{gather*}\nx/habc\\ldots:x'/habc\\ldots:x''/habc\\ldots\\\\\n=x/h\\mathbin{.}(abc\\ldots)/xh:x'/h\\mathbin{.}(abc\\ldots)/x'h:\\ldots\n\\end{gather*}\nand\n\\begin{gather*}\nabc\\ldots/xh=\\{a^{xh}b^{xh}c\\ldots\\}\\overset{n+1}{\\Pi}a/xh\\\\\n\\therefore\\ (x/h)^{n}\\mathbin{.}x/habc\\ldots:(x'/h)^{n}\\mathbin{.}x'/habc\\ldots:(x''/h)^{n}\\mathbin{.}x''/habc\\ldots:\\ldots\\\\\n=\\{a^{xh}b^{xh}c\\ldots\\}x/ah\\mathbin{.}x/bh\\mathbin{.}x/ch\\ldots:\\{a^{x'h}b^{x'h}c\\ldots\\}x'/ah\\mathbin{.}x'/bh\\\\\n\\mathbin{.}x'/ch\\ldots:\\ldots\n\\end{gather*}\nwhich may be written\n\\[ (x/h)^{n}\\mathbin{.}x/habc\\ldots\\propto\\{a^{xh}b^{xh}c\\ldots\\}\\mathbin{.}x/ah\\mathbin{.}x/bh\\mathbin{.}x/ch\\ldots \\]\nwhere variations of $x$ are involved.",
+   "footnotes": [],
+   "cited": [
+    "(38)",
+    "(41.2)"
+   ],
+   "cited_ids": [
+    "f-38",
+    "f-41.2"
+   ],
+   "citations": [
+    {
+     "phrase": "by (38).",
+     "printed": "(38)",
+     "target": "f-38",
+     "target_name": "(38)",
+     "folio": 151
+    },
+    {
+     "phrase": "by (38),",
+     "printed": "(38)",
+     "target": "f-38",
+     "target_name": "(38)",
+     "folio": 152
+    },
+    {
+     "phrase": "by (41.2),",
+     "printed": "(41.2)",
+     "target": "f-41.2",
+     "target_name": "(41.2)",
+     "folio": 152
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [
+    {
+     "rows": [
+      "ch14-161"
+     ],
+     "text": "In the line after `Then by repetition' the second and third groups are printed without $h$, and the second term of the second group is printed with the solidus after the $b$ (`$x'b/$'). The ledger reads that term as $x'/b$ and remarks that $x'/ah$, $x'/bh$ would agree with the next line."
+    },
+    {
+     "rows": [
+      "ch14-162"
+     ],
+     "text": "The ledger judges the line that begins `$=(x/h)^{n+1}a/xh$' a fault of the print: with the head of the chain read as printed ($x'/a$, $x'/b\\ldots$, row ch14-161) the line is false, and the ledger sets against this row the form in which the head is corrected to $x'/ah$, $x'/bh\\ldots$"
+    }
+   ],
+   "notes": [
+    "Only the first proportion stands directly against the number. The item is transcribed as far as `where variations of $x$ are involved', because the formula that the following text calls the cumulative formula is reached only there; the citations printed at the right of three of the lines (`by (38).', `by (38),', `by (41.2),') are listed separately and left out of the transcription."
+   ],
+   "page_check": {
+    "images": "img_all/folio_151.png; hires/folio_151.png crops (130,1620)-(1330,2320), (130,2010)-(1330,2080) zoom 2; img_all/folio_152.png; hires/folio_152.png crops (130,150)-(1330,880), (130,820)-(1330,960)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-46.1",
+   "name": "(46.1)",
+   "kind": "formula",
+   "item_id": "(46.1)",
+   "printed_label": "(46.1).",
+   "chapter": 14,
+   "folios": [
+    152
+   ],
+   "section": "8",
+   "ledger_rows": [
+    "ch14-176",
+    "ch14-177"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $abc\\ldots/xh=\\{a^{xh}b^{xh}c\\ldots\\}\\,a/xh\\mathbin{.}b/xh\\mathbin{.}c/xh\\ldots$\n\nthen\\quad $x/habc\\ldots\\propto\\{a^{xh}b^{xh}c\\ldots\\}\\,x/ah\\mathbin{.}x/bh\\mathbin{.}x/ch\\ldots$",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [
+    {
+     "rows": [
+      "ch14-177"
+     ],
+     "text": "The consequent is printed without a factor $(x/h)^{n}$ on the left. The ledger judges this a fault of the print (the factor is present in the last line of (46))."
+    }
+   ],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_152.png; hires/folio_152.png crops (130,1960)-(1330,2180), (130,2060)-(1330,2330)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-46.2",
+   "name": "(46.2)",
+   "kind": "formula",
+   "item_id": "(46.2)",
+   "printed_label": "(46.2)",
+   "chapter": 14,
+   "folios": [
+    153
+   ],
+   "section": "8",
+   "ledger_rows": [
+    "ch14-178"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $x$, $x'$, $x''\\ldots$ are exclusive and exhaustive alternatives,\n\\[ x/habc\\ldots=\\frac{(x/h)^{-n}\\mathbin{.}\\{a^{xh}b^{xh}c\\ldots\\}\\overset{n-1}{\\Pi}x/ah}{\\Sigma[(x'/h)^{-n}\\mathbin{.}\\{a^{x'h}b^{x'h}c\\ldots\\}\\overset{n-1}{\\Pi}x'/ah]}, \\]",
+   "footnotes": [],
+   "cited": [
+    "(24.7)"
+   ],
+   "cited_ids": [
+    "f-24.7"
+   ],
+   "citations": [
+    {
+     "phrase": "by (24.7).",
+     "printed": "(24.7)",
+     "target": "f-24.7",
+     "target_name": "(24.7)",
+     "folio": 153
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [
+    {
+     "rows": [
+      "ch14-178"
+     ],
+     "text": "The print has the exponent $-n$ on $(x/h)$ together with $n-1$ above each $\\Pi$. The ledger judges the two indices not to agree with each other."
+    }
+   ],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_153.png; hires/folio_153.png crop (130,560)-(1330,1250)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-47",
+   "name": "(47)",
+   "kind": "formula",
+   "item_id": "(47)",
+   "printed_label": "(47).",
+   "chapter": 14,
+   "folios": [
+    153
+   ],
+   "section": "8",
+   "ledger_rows": [
+    "ch14-181",
+    "ch14-182"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "\\begin{multline*}\n\\frac{x/habc\\ldots}{x/h}=\\frac{a/h\\mathbin{.}b/h\\mathbin{.}c/h\\ldots}{abc\\ldots/h}\\cdot\\frac{abc\\ldots/xh}{a/xh\\mathbin{.}b/xh\\mathbin{.}c/xh\\ldots}\\\\\n\\cdot\\left[\\frac{x/ah}{x/h}\\cdot\\frac{x/bh}{x/h}\\ldots\\right].\n\\end{multline*}",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [
+    {
+     "rows": [
+      "ch14-181",
+      "ch14-182"
+     ],
+     "text": "The points between the fractions, before the square bracket and inside it are printed at the height of the fraction bars and are set here as raised points; the points inside the numerators and denominators stand on the line. The ledger writes all of them on the line."
+    }
+   ],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_153.png; hires/folio_153.png crop (130,560)-(1330,1250)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-47.1",
+   "name": "(47.1)",
+   "kind": "formula",
+   "item_id": "(47.1)",
+   "printed_label": "(47.1)",
+   "chapter": 14,
+   "folios": [
+    153
+   ],
+   "section": "8",
+   "ledger_rows": [
+    "ch14-187"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "The above formula may be written in the condensed form\n\\[ \\{abc\\ldots{}^{h}x\\}=\\frac{1}{\\{a^{h}b^{h}c^{h}\\ldots\\}}\\cdot\\{a^{xh}b^{xh}c^{xh}\\ldots\\}\\cdot[\\{a^{h}x\\}\\cdot\\{b^{h}x\\}\\cdot\\{c^{h}x\\}\\ldots]. \\]",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_153.png; hires/folio_153.png crop (130,1230)-(1330,2260)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-48",
+   "name": "(48)",
+   "kind": "formula",
+   "item_id": "(48)",
+   "printed_label": "(48).",
+   "chapter": 14,
+   "folios": [
+    153
+   ],
+   "section": "8",
+   "ledger_rows": [
+    "ch14-188"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "\\[ \\frac{\\{x/h\\}^{n}x/habc\\ldots}{\\{\\bar{x}/h\\}^{n}\\bar{x}/habc\\ldots}=\\frac{\\{a^{xh}b^{xh}c^{xh}\\ldots\\}}{\\{a^{\\bar{x}h}b^{\\bar{x}h}c^{\\bar{x}h}\\ldots\\}}\\cdot\\frac{x/ah\\mathbin{.}x/bh\\mathbin{.}x/ch\\ldots}{\\bar{x}/ah\\mathbin{.}\\bar{x}/bh\\mathbin{.}\\bar{x}/ch\\ldots}. \\]",
+   "footnotes": [],
+   "cited": [
+    "(46.2)"
+   ],
+   "cited_ids": [
+    "f-46.2"
+   ],
+   "citations": [
+    {
+     "phrase": "This follows at once from (46.2),",
+     "printed": "(46.2)",
+     "target": "f-46.2",
+     "target_name": "(46.2)",
+     "folio": 153
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [
+    {
+     "rows": [
+      "ch14-188"
+     ],
+     "text": "The point between the second and third fractions is printed at the height of the fraction bars and is set here as a raised point. The ledger writes it on the line."
+    }
+   ],
+   "notes": [
+    "After the citation the page continues: `since $x$ and $\\bar{x}$ are exclusive and exhaustive alternatives. (It is assumed that $xh$, $\\bar{x}h$, and $ah$, etc., are not inconsistent.)'"
+   ],
+   "page_check": {
+    "images": "img_all/folio_153.png; hires/folio_153.png crop (130,1230)-(1330,2260)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-48.1",
+   "name": "(48.1)",
+   "kind": "formula",
+   "item_id": "(48.1)",
+   "printed_label": "(48.1)",
+   "chapter": 14,
+   "folios": [
+    154
+   ],
+   "section": "8",
+   "ledger_rows": [
+    "ch14-190"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "\\[ \\frac{x/habcd\\ldots}{\\bar{x}/habcd\\ldots}:\\frac{x/hbcd\\ldots}{\\bar{x}/hbcd\\ldots}=\\frac{\\{a^{xh}bcd\\ldots\\}\\cdot x/ah}{\\{a^{\\bar{x}h}bcd\\ldots\\}\\cdot\\bar{x}/ah}:\\frac{x/h}{\\bar{x}/h}. \\]",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [
+    "The page continues: `This gives the effect on the odds (prob. $x$ : prob. $\\bar{x}$) of the extra knowledge $a$.'"
+   ],
+   "page_check": {
+    "images": "img_all/folio_154.png; hires/folio_154.png crop (130,150)-(1330,1000)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-49",
+   "name": "(49)",
+   "kind": "formula",
+   "item_id": "(49)",
+   "printed_label": "(49)",
+   "chapter": 14,
+   "folios": [
+    154
+   ],
+   "section": "8",
+   "ledger_rows": [
+    "ch14-191",
+    "ch14-192",
+    "ch14-193",
+    "ch14-194"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "When several data co-operate as evidence in favour of a proposition, they continually strengthen their own mutual probabilities, on the assumption that when the proposition is known to be true or to be false the data jointly are not counterdependent.\n\n\\textit{I.e.} if $\\{a^{xh}b^{xh}c\\ldots\\}$ and $\\{a^{\\bar{x}h}b^{\\bar{x}h}c\\ldots\\}$ are not less than unity, and $x/kh>x/h$ where $k$ is any of the data $a$, $b$, $c\\ldots$, then $\\{a^{h}b^{h}c^{h}d\\ldots\\}$ beginning with unity, continually increases, as the number of its terms is increased.",
+   "footnotes": [],
+   "cited": [
+    "(24.2)"
+   ],
+   "cited_ids": [
+    "f-24.2"
+   ],
+   "citations": [
+    {
+     "phrase": "by (24.2).",
+     "printed": "(24.2)",
+     "target": "f-24.2",
+     "target_name": "(24.2)",
+     "folio": 154
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_154.png; hires/folio_154.png crop (130,150)-(1330,1000)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-49.1",
+   "name": "(49.1)",
+   "kind": "formula",
+   "item_id": "(49.1)",
+   "printed_label": "(49.1)",
+   "chapter": 14,
+   "folios": [
+    155
+   ],
+   "section": "8",
+   "ledger_rows": [
+    "ch14-209",
+    "ch14-210",
+    "ch14-211",
+    "ch14-212",
+    "ch14-213",
+    "ch14-214",
+    "ch14-215"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "The above proposition can be generalised for the case of exclusive alternatives $x$, $x'$, $x''\\ldots$ (in place of $x$, $\\bar{x}$).\n\nFor $\\{a^{h}b^{h}c^{h}\\ldots\\}$\n\\begin{align*}\n&=x/h\\mathbin{.}\\{a^{xh}b^{xh}c\\ldots\\}\\{a^{h}x\\}\\ \\{b^{h}x\\}\\{c^{h}x\\}\\ldots\\\\\n&+x'/h\\mathbin{.}\\{a^{x'h}b^{x'h}c\\ldots\\}\\{a^{h}x'\\}\\ \\{b^{h}x'\\}\\{c^{h}x'\\}\\ldots\\\\\n&+x''/h\\mathbin{.}\\{a^{x''h}b^{x''h}c\\ldots\\}\\{a^{h}x''\\}\\ \\{b^{h}x''\\}\\{c^{h}x''\\}\\ldots+\\ldots\\ ;\n\\end{align*}\nfrom which it follows that, if $\\{a^{xh}b^{xh}c\\ldots\\}$\\,etc.\\ $\\nless 1$, and if $\\{a^{h}x\\}-1$, $\\{b^{h}x-1\\}$, $\\{c^{h}x-1\\}$, etc., have the same sign, then $\\{a^{h}b^{h}c\\ldots\\}$ is increasing (with the number of letters) from unity.",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [
+    "The braces in `$\\{a^{h}x\\}-1$, $\\{b^{h}x-1\\}$, $\\{c^{h}x-1\\}$' are placed as printed (ledger row ch14-214).",
+    "The page continues: `Mr.~Johnson describes this result as a generalisation of the corrected ``\\,middle term fallacy\\,'' (see Chap.~V. \\S\\,4).'"
+   ],
+   "page_check": {
+    "images": "img_all/folio_155.png; hires/folio_155.png crop (130,150)-(1330,800)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "def-XVII",
+   "name": "Def. XVII",
+   "kind": "definition",
+   "item_id": "Def. XVII",
+   "printed_label": "XVII.",
+   "chapter": 15,
+   "folios": [
+    158
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch15-001"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "$a/h+\\{a/h+[a/h+(a/h+\\ldots r\\text{ terms})]\\}=r\\mathbin{.}a/h$. \\hfill Def.",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_158.png; hires/folio_158.png crop (130,1380)-(1330,1760)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "def-XVIII",
+   "name": "Def. XVIII",
+   "kind": "definition",
+   "item_id": "Def. XVIII",
+   "printed_label": "XVIII.",
+   "chapter": 15,
+   "folios": [
+    158
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch15-002",
+    "ch15-003"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $r\\mathbin{.}a/h=b/f$, then $a/h=\\dfrac{1}{r}\\mathbin{.}b/f$. \\hfill Def.",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_158.png; hires/folio_158.png crop (130,1380)-(1330,1760)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "def-XIX",
+   "name": "Def. XIX",
+   "kind": "definition",
+   "item_id": "Def. XIX",
+   "printed_label": "XIX.",
+   "chapter": 15,
+   "folios": [
+    158
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch15-004",
+    "ch15-005"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $b/f=q\\mathbin{.}c/g$, then $\\dfrac{1}{r}\\mathbin{.}b/f=\\dfrac{q}{r}c/g$. \\hfill Def.",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_158.png; hires/folio_158.png crop (130,1380)-(1330,1760)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "ax-vii",
+   "name": "Ax. (vii.)",
+   "kind": "axiom",
+   "item_id": "Ax. (vii.)",
+   "printed_label": "(vii.)",
+   "chapter": 15,
+   "folios": [
+    159
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch15-012",
+    "ch15-013"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $q$ and $r$ are any finite integers and $q<r$, there exists a relation of probability which can be expressed, by means of the convention of the foregoing definitions, as $\\dfrac{q}{r}$.",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_159.png; hires/folio_159.png crop (130,150)-(1330,1000)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-50",
+   "name": "(50)",
+   "kind": "formula",
+   "item_id": "(50)",
+   "printed_label": "(50)",
+   "chapter": 15,
+   "folios": [
+    159
+   ],
+   "section": "3",
+   "ledger_rows": [
+    "ch15-014",
+    "ch15-015",
+    "ch15-016"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $a/f=\\dfrac{1}{m}$ and $b/h=\\dfrac{1}{n}$, $a/f+b/h=\\dfrac{m+n}{mn}$.",
+   "footnotes": [],
+   "cited": [
+    "Ax. (vii.)",
+    "Def. XIX"
+   ],
+   "cited_ids": [
+    "ax-vii",
+    "def-XIX"
+   ],
+   "citations": [
+    {
+     "phrase": "which exists by (vii.),",
+     "printed": "(vii.)",
+     "target": "ax-vii",
+     "target_name": "Ax. (vii.)",
+     "folio": 159
+    },
+    {
+     "phrase": "by (XIX.),",
+     "printed": "(XIX.)",
+     "target": "def-XIX",
+     "target_name": "Def. XIX",
+     "folio": 159
+    },
+    {
+     "phrase": "by (XIX.).",
+     "printed": "(XIX.)",
+     "target": "def-XIX",
+     "target_name": "Def. XIX",
+     "folio": 159
+    },
+    {
+     "phrase": "This probability exists in virtue of (vii.).",
+     "printed": "(vii.)",
+     "target": "ax-vii",
+     "target_name": "Ax. (vii.)",
+     "folio": 159
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_159.png; hires/folio_159.png crop (130,150)-(1330,1000)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-51",
+   "name": "(51)",
+   "kind": "formula",
+   "item_id": "(51)",
+   "printed_label": "(51)",
+   "chapter": 15,
+   "folios": [
+    162
+   ],
+   "section": "6",
+   "ledger_rows": [
+    "ch15-031",
+    "ch15-032"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "$xy/h$ always lies between\\textsuperscript{1} $x/h$ and $x/h+y/h-1$ and between $y/h$ and $x/h+y/h-1$.",
+   "footnotes": [
+    {
+     "mark": "1",
+     "text": "In this and the following theorems the term `\\,between\\,' includes the limits."
+    }
+   ],
+   "cited": [
+    "(24.2)",
+    "Def. X",
+    "(2)",
+    "(3)"
+   ],
+   "cited_ids": [
+    "f-24.2",
+    "def-X",
+    "f-2",
+    "f-3"
+   ],
+   "citations": [
+    {
+     "phrase": "by (24.2),",
+     "printed": "(24.2)",
+     "target": "f-24.2",
+     "target_name": "(24.2)",
+     "folio": 162
+    },
+    {
+     "phrase": "by X.",
+     "printed": "X.",
+     "target": "def-X",
+     "target_name": "Def. X",
+     "folio": 162
+    },
+    {
+     "phrase": "by (2) and (3),",
+     "printed": "(2)",
+     "target": "f-2",
+     "target_name": "(2)",
+     "folio": 162
+    },
+    {
+     "phrase": "by (2) and (3),",
+     "printed": "(3)",
+     "target": "f-3",
+     "target_name": "(3)",
+     "folio": 162
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_162.png; hires/folio_162.png crop (130,150)-(1330,1420)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-52",
+   "name": "(52)",
+   "kind": "formula",
+   "item_id": "(52)",
+   "printed_label": "(52)",
+   "chapter": 15,
+   "folios": [
+    162
+   ],
+   "section": "6",
+   "ledger_rows": [
+    "ch15-041"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "$x_1x_2\\ldots x_{n+1}/h$ is always greater than $\\sum\\limits_{1}^{n+1}x_r/h-n$.",
+   "footnotes": [],
+   "cited": [
+    "(51)"
+   ],
+   "cited_ids": [
+    "f-51"
+   ],
+   "citations": [
+    {
+     "phrase": "For by (51)",
+     "printed": "(51)",
+     "target": "f-51",
+     "target_name": "(51)",
+     "folio": 162
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [
+    {
+     "rows": [
+      "ch15-041"
+     ],
+     "text": "The print says `always greater than'. The ledger judges that the strict relation fails in a case of equality and that only `not less than' holds."
+    }
+   ],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_162.png; hires/folio_162.png crop (130,150)-(1330,1420)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-53",
+   "name": "(53)",
+   "kind": "formula",
+   "item_id": "(53)",
+   "printed_label": "(53)",
+   "chapter": 15,
+   "folios": [
+    162
+   ],
+   "section": "6",
+   "ledger_rows": [
+    "ch15-044",
+    "ch15-045"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "$xy/h+\\bar{x}\\bar{y}/h$ is always less than $x/h-y/h+1$, and less than $y/h-x/h+1$.",
+   "footnotes": [],
+   "cited": [
+    "(51)"
+   ],
+   "cited_ids": [
+    "f-51"
+   ],
+   "citations": [
+    {
+     "phrase": "For as in (51)",
+     "printed": "(51)",
+     "target": "f-51",
+     "target_name": "(51)",
+     "folio": 162
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [
+    {
+     "rows": [
+      "ch15-044",
+      "ch15-045"
+     ],
+     "text": "The print says `always less than'. The ledger judges that the strict relation fails in a case of equality and that only `not greater than' holds."
+    }
+   ],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_162.png; hires/folio_162.png crop (130,150)-(1330,1420)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-54",
+   "name": "(54)",
+   "kind": "formula",
+   "item_id": "(54)",
+   "printed_label": "(54)",
+   "chapter": 15,
+   "folios": [
+    162
+   ],
+   "section": "6",
+   "ledger_rows": [
+    "ch15-049"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "$xy/h-\\bar{x}\\bar{y}/h=x/h+y/h-1$.",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [
+    {
+     "phrase": "its close connection with conclusions (51) and (53) is obvious",
+     "printed": "(51)",
+     "target": "f-51",
+     "target_name": "(51)",
+     "folio": 162
+    },
+    {
+     "phrase": "its close connection with conclusions (51) and (53) is obvious",
+     "printed": "(53)",
+     "target": "f-53",
+     "target_name": "(53)",
+     "folio": 162
+    }
+   ],
+   "ledger_notes": [],
+   "notes": [
+    "The page continues: `This proposition, which follows immediately from the above, is really out of place here.'"
+   ],
+   "page_check": {
+    "images": "img_all/folio_162.png",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-55",
+   "name": "(55)",
+   "kind": "formula",
+   "item_id": "(55)",
+   "printed_label": "(55)",
+   "chapter": 15,
+   "folios": [
+    163
+   ],
+   "section": "7",
+   "ledger_rows": [
+    "ch15-050",
+    "ch15-051",
+    "ch15-052",
+    "ch15-053",
+    "ch15-054",
+    "ch15-055",
+    "ch15-056",
+    "ch15-067",
+    "ch15-068"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "A general method of solving these problems when we can throw our equations into a linear shape so far as all symbols of probability are concerned, is best shown in the following example :---\n\nSuppose we have\n\\begin{align*}\n\\lambda+\\nu&=a\\tag*{(i.)}\\\\\n\\lambda+\\sigma&=b\\tag*{(ii.)}\\\\\n\\lambda+\\nu+\\sigma&=c\\tag*{(iii.)}\\\\\n\\lambda+\\mu+\\nu+\\rho&=d\\tag*{(iv.)}\\\\\n\\lambda+\\mu+\\sigma+\\tau&=e\\tag*{(v.)}\\\\\n\\lambda+\\mu+\\nu+\\rho+\\sigma+\\tau+\\upsilon&=1\\tag*{(vi.)}\n\\end{align*}\nwhere $\\lambda$, $\\mu$, $\\nu$, $\\rho$, $\\sigma$, $\\tau$, $\\upsilon$ represent probabilities which are to be eliminated, and limits are to be found for $c$ in terms of the standard probabilities $a$, $b$, $d$, $e$, and 1.\n\n$\\lambda$, $\\mu$, etc., must all lie between 0 and 1.\n\n\\kOmit\n\nHence we have :\n\nUpper limits of $c$ :---$b+1-e$, $a+1-d$, $a+b$ (whichever is least) ;\n\nLower limits of $c$ :---$a$, $b$ (whichever is greatest).",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [
+    "At \\kOmit{} the page gives the elimination (from `From (i.) and (iii.)' to the line before `Hence we have :', ledger rows ch15-057 to ch15-066), which is not transcribed. The numbers (i.) to (vi.) cited there are the tags of the six equations of this example, not the axioms of Chapter XII."
+   ],
+   "page_check": {
+    "images": "img_all/folio_163.png; hires/folio_163.png crop (130,600)-(1330,2000)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-56",
+   "name": "(56)",
+   "kind": "formula",
+   "item_id": "(56)",
+   "printed_label": "(56)",
+   "chapter": 17,
+   "folios": [
+    186,
+    187,
+    188
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch17-001",
+    "ch17-006",
+    "ch17-007",
+    "ch17-008",
+    "ch17-009",
+    "ch17-010",
+    "ch17-011",
+    "ch17-012",
+    "ch17-013",
+    "ch17-019",
+    "ch17-020",
+    "ch17-021",
+    "ch17-022"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "The \\textit{\\`a priori} probabilities of two causes $\\mathrm{A}_1$ and $\\mathrm{A}_2$ are $c_1$ and $c_2$ respectively. The probability that if the cause $\\mathrm{A}_1$ occur, an event $\\mathrm{E}$ will accompany it (whether as a consequence of $\\mathrm{A}_1$ or not), is $p_1$, and the probability that $\\mathrm{E}$ will accompany $\\mathrm{A}_2$, if $\\mathrm{A}_2$ present itself, is $p_2$. Moreover, the event $\\mathrm{E}$ cannot appear in the absence of both the causes $\\mathrm{A}_1$ and $\\mathrm{A}_2$. Required the probability of the event $\\mathrm{E}$.\n\n\\kOmit\n\nLet $a_1$, $a_2$, $e$ assert the occurrences of the two causes and the event respectively, and let $h$ be the \\textit{data} of the problem.\n\nThen we have $a_1/h=c_1$, $a_2/h=c_2$, $e/a_1h=p_1$, $e/a_2h=p_2$ : we require $e/h$. Let $e/h=u$, and let $a_1a_2/eh=z$. Since the event cannot occur in the absence of both the causes,\n\\[ e/\\bar{a}_1\\bar{a}_2h=0. \\]\n\\kOmit\n\\[ \\therefore\\ u=\\frac{c_1p_1+c_2p_2}{1+z}, \\]\nwhere $z$ is the probability after the event that \\textit{both} the causes were present.\n\nIf we write $ea_1a_2/h=y$,\n\\[ y=a_1a_2/eh\\mathbin{.}e/h=uz, \\]\nso that\n\\[ u=(c_1p_1+c_2p_2)-y. \\]",
+   "footnotes": [],
+   "cited": [
+    "(24)"
+   ],
+   "cited_ids": [
+    "f-24"
+   ],
+   "citations": [
+    {
+     "phrase": "by (24).",
+     "printed": "(24)",
+     "target": "f-24",
+     "target_name": "(24)",
+     "folio": 188
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [
+    "The item is a problem. The first paragraph is the problem as printed under the number (folios 186--187). At the first \\kOmit{} the page discusses Boole's solution (folios 187--188). The second paragraph is the notation with which the solution opens, and the third is its result (folio 188); at the second \\kOmit{} the page gives the steps between them (ledger rows ch17-014 to ch17-018), which are not transcribed."
+   ],
+   "page_check": {
+    "images": "img_all/folio_186.png; hires/folio_186.png crop (130,1880)-(1330,2060); img_all/folio_187.png; hires/folio_187.png crop (130,150)-(1330,420); img_all/folio_188.png; hires/folio_188.png crops (130,420)-(1330,1500), (130,1480)-(1330,2020)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-56.1",
+   "name": "(56.1)",
+   "kind": "formula",
+   "item_id": "(56.1)",
+   "printed_label": "(56.1).",
+   "chapter": 17,
+   "folios": [
+    188,
+    189
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch17-029"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "Suppose that we wish to find limits for the solution which are independent of $y$ and $z$ :\n\n\\kOmit\n\n$\\therefore$ $u$ lies between\n\\[ \\text{the greatest of }\\left\\{\\begin{array}{l}c_1p_1\\\\c_2p_2\\end{array}\\right.\\text{ and the least of }\\left\\{\\begin{array}{l}c_1p_1+c_2p_2\\\\1-c_1(1-p_1)\\\\1-c_2(1-p_2).\\end{array}\\right. \\]",
+   "footnotes": [],
+   "cited": [
+    "(24.2)",
+    "(4)"
+   ],
+   "cited_ids": [
+    "f-24.2",
+    "f-4"
+   ],
+   "citations": [
+    {
+     "phrase": "by (24.2) and (4).",
+     "printed": "(24.2)",
+     "target": "f-24.2",
+     "target_name": "(24.2)",
+     "folio": 188
+    },
+    {
+     "phrase": "by (24.2) and (4).",
+     "printed": "(4)",
+     "target": "f-4",
+     "target_name": "(4)",
+     "folio": 188
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [
+    "At \\kOmit{} the page gives the steps from `then, since $y\\geqslant 0$, $u\\leqslant c_1p_1+c_2p_2$' to `$\\geqslant c_2p_2$' (folio 188, ledger rows ch17-023 to ch17-028), which are not transcribed. The page continues after the limits: `It will be seen that these numerical limits are the same as the limits obtained by Boole for the roots of his equations.'"
+   ],
+   "page_check": {
+    "images": "img_all/folio_188.png; hires/folio_188.png crop (130,1480)-(1330,2020); img_all/folio_189.png; hires/folio_189.png crop (130,150)-(1330,1300)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-56.2",
+   "name": "(56.2)",
+   "kind": "formula",
+   "item_id": "(56.2)",
+   "printed_label": "(56.2)",
+   "chapter": 17,
+   "folios": [
+    189
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch17-030"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "Suppose that the \\textit{\\`a priori} probabilities of the causes $c_1$ and $c_2$ are to be eliminated. The only limit we then have is $u<p_1+p_2$.",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [
+    {
+     "rows": [
+      "ch17-030"
+     ],
+     "text": "The print has the strict sign $<$. The ledger judges that equality can be reached and that only the inclusive form holds."
+    }
+   ],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_189.png; hires/folio_189.png crop (130,150)-(1330,1300)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-56.3",
+   "name": "(56.3)",
+   "kind": "formula",
+   "item_id": "(56.3)",
+   "printed_label": "(56.3)",
+   "chapter": 17,
+   "folios": [
+    189
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch17-031"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "Suppose that one of the \\textit{\\`a priori} probabilities $c_2$ is to be eliminated. We then have limits $c_1p_1\\leqslant u\\leqslant 1-c_1+c_1p_1$.",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [
+    "The paragraph continues: `If, therefore, $c_1$ is large, $u$ does not differ widely from $c_1p_1$.'"
+   ],
+   "page_check": {
+    "images": "img_all/folio_189.png; hires/folio_189.png crop (130,150)-(1330,1300)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-56.4",
+   "name": "(56.4)",
+   "kind": "formula",
+   "item_id": "(56.4)",
+   "printed_label": "(56.4)",
+   "chapter": 17,
+   "folios": [
+    189
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch17-032",
+    "ch17-033"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "Suppose $p_2$ is to be eliminated. We then have\n\\begin{align*}\nc_1p_1\\leqslant u&\\leqslant c_1p_1+c_2\\\\\n&\\leqslant c_1p_1+1-c_1.\n\\end{align*}",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [
+    "The page continues: `If therefore $c_1$ is large or $c_2$ small, $u$ does not differ widely from $c_1p_1$.'"
+   ],
+   "page_check": {
+    "images": "img_all/folio_189.png; hires/folio_189.png crop (130,150)-(1330,1300)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-56.5",
+   "name": "(56.5)",
+   "kind": "formula",
+   "item_id": "(56.5)",
+   "printed_label": "(56.5)",
+   "chapter": 17,
+   "folios": [
+    189
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch17-034",
+    "ch17-037"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $a_1/a_2h=a_1/h$, \\textit{i.e.} if our knowledge of each of the causes is independent, we have a closer approximation.\n\n\\kOmit\n\\[ \\therefore\\ u>c_1p_1+c_2p_2-c_1c_2. \\]",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [
+    {
+     "rows": [
+      "ch17-037"
+     ],
+     "text": "The print has the strict sign $>$. The ledger judges that equality can be reached and that only the inclusive form holds."
+    }
+   ],
+   "notes": [
+    "At \\kOmit{} the page gives two lines introduced by `For' ($y=ea_1a_2/h=\\ldots$ and $\\therefore\\ u=c_1p_1+c_2p_2-c_1c_2\\mathbin{.}e/a_1a_2h$, ledger rows ch17-035, ch17-036), which are not transcribed."
+   ],
+   "page_check": {
+    "images": "img_all/folio_189.png; hires/folio_189.png crops (130,150)-(1330,1300), (130,1280)-(1330,2300)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-57",
+   "name": "(57)",
+   "kind": "formula",
+   "item_id": "(57)",
+   "printed_label": "(57)",
+   "chapter": 17,
+   "folios": [
+    189,
+    190
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch17-038",
+    "ch17-039",
+    "ch17-053",
+    "ch17-054",
+    "ch17-055"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "We may now generalise (56) and discuss the case of $n$ causes. If an event can only happen as a consequence of one \\textit{or more} of certain causes $\\mathrm{A}_1$, $\\mathrm{A}_2$, $\\ldots$ $\\mathrm{A}_n$, and if $c_1$ is the \\textit{\\`a priori} probability of the cause $\\mathrm{A}_1$ and $p_1$ the probability that, if the cause $\\mathrm{A}_1$ be known to exist, the event $\\mathrm{E}$ will occur : required the probability of $\\mathrm{E}$.\n\n\\kOmit\n\\[ e/h=e\\bar{a}_1/h+ea_1/h=e\\bar{a}_1/h+e/a_1h\\mathbin{.}a_1/h=e\\bar{a}_1/h+c_1p_1 \\tag*{(i.)} \\]\n\\kOmit\n\\[ \\therefore\\ e/h=\\sum_{1}^{n}c_rp_r-\\sum_{2}^{n}e\\overline{\\bar{a}_1\\ldots\\bar{a}_{r-1}}a_r/h \\tag*{(ii.).} \\]\nLet\n\\[ e\\overline{\\bar{a}_1\\ldots\\bar{a}_{r-1}}a_r/h=n_r\\ ; \\]\nthen\n\\[ e/h=\\sum_{1}^{n}c_rp_r-\\sum_{2}^{n}n_r \\tag*{(iii.).} \\]",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [
+    {
+     "phrase": "We may now generalise (56)",
+     "printed": "(56)",
+     "target": "f-56",
+     "target_name": "(56)",
+     "folio": 189
+    }
+   ],
+   "ledger_notes": [],
+   "notes": [
+    "The item is a problem. The first paragraph is the problem as printed under the number (folio 189). Of the solution (folios 189--190) the three equations that the page tags (i.), (ii.) and (iii.) are transcribed, with the sentence that introduces $n_r$. At the first \\kOmit{} the page has a paragraph on Boole's problem VI. ending `The solution is as follows :'; at the second it gives the steps between (i.) and (ii.) (ledger rows ch17-040 to ch17-052). The tags (i.), (ii.), (iii.) belong to this solution and are not the axioms of Chapter XII.",
+    "In (ii.) and in the definition of $n_r$ the long bar is printed over $\\bar{a}_1\\ldots\\bar{a}_{r-1}$, above the bars of the single letters."
+   ],
+   "page_check": {
+    "images": "img_all/folio_189.png; hires/folio_189.png crop (130,1280)-(1330,2300); img_all/folio_190.png; hires/folio_190.png crops (130,150)-(1330,920), (130,900)-(1330,2100), (560,1255)-(1335,1373) zoom 2, (780,1270)-(960,1370) zoom 6",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": [
+     {
+      "images": "hires/folio_190.png crops (560,1255)-(1335,1373) zoom 2, (780,1270)-(960,1370) zoom 6, (830,1295)-(890,1345) zoom 16, (690,1280)-(800,1350) zoom 10 ; the pixels of (700,1290)-(900,1350), (1180,1290)-(1280,1340), (850,1195)-(930,1240), (850,1860)-(940,1900), (990,1955)-(1080,1995)",
+      "result": "The end of the equation tagged (iii.): is a stop printed after n_r, before the tag? Read: no stop. In the cut at zoom 6 a small mark is seen at the right of the index r. Pixel by pixel, the index r is 13 wide (x 859-871); its right-hand part (x 868-871, y 1320-1324, 4 by 5) stands one pixel clear of the stem. That part stands at the height and in the place of the terminal of the letter r as it is printed in c_r (x 728-732) and p_r (x 762-767) of the same line and in the n_r of the line `Let ... = n_r ;' (x 886-890); in those three the terminal is joined to the stem and the letter is 12 wide. In `m_r,' of (57.1) the terminal of the r is likewise clear of the stem (x 893-895, by two to three pixels) and the comma follows it. Without that part the r of (iii.) would have no terminal, so the mark is read as part of the letter. Nothing is printed between x 872 and the tag (iii.). For comparison, a stop printed after an index r, in `m_r.' at the end of (57.1) on the same page, is a round dot 5 to 6 wide and 6 high that begins 5 to the right of the letter (x 1046-1051, the r ending at x 1041), and the two stops of `(iii.).' are 7 wide and 7 high. The equation tagged (ii.) likewise has no stop before its tag. The ledger row ch17-055 ends with a stop; ledger_comparison.md lists the difference. The reading rests on one scan of the page (a two-level image)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "f-57.1",
+   "name": "(57.1)",
+   "kind": "formula",
+   "item_id": "(57.1)",
+   "printed_label": "(57.1)",
+   "chapter": 17,
+   "folios": [
+    190
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch17-056",
+    "ch17-060",
+    "ch17-061"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If our knowledge of the several causes is independent, if, that is to say, our knowledge of the existence of any one of them is not relevant to the probability of the existence of any other, so that $a_r/a_sh=a_r/h=c_r$, then\n\n\\kOmit\n\nLet\n\\[ e/\\overline{\\bar{a}_1\\ldots\\bar{a}_{r-1}}a_rh=m_r, \\]\nthen\n\\[ e/h=\\sum_{r=1}^{r=n}c_rp_r-\\sum_{r=2}^{r=n}c_r[1-\\prod_{s=1}^{s=r-1}(1-c_s)]m_r. \\]",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [
+    {
+     "rows": [
+      "ch17-059",
+      "ch17-061"
+     ],
+     "text": "The antecedent is printed as $a_r/a_sh=a_r/h=c_r$. The ledger judges that this condition, taken for each pair of causes, does not suffice for the last equation, which needs the independence of the causes taken together."
+    },
+    {
+     "rows": [
+      "ch17-060"
+     ],
+     "text": "In the definition of $m_r$ the long bar is printed over $\\bar{a}_1\\ldots\\bar{a}_{r-1}$, above the bars of the single letters, as in (57). The ledger transcription of this row does not show the long bar."
+    },
+    {
+     "rows": [
+      "ch17-058",
+      "ch17-059"
+     ],
+     "text": "In the lines left out at \\kOmit{} the same long bar is printed in the term $e/\\overline{\\bar{a}_1\\ldots\\bar{a}_{r-1}}a_rh$ of the second line and in the same term at the end of the third. (Inside the braces of the second line $\\bar{a}_1\\ldots\\bar{a}_{r-1}/a_rh$ is printed without a long bar.) The ledger transcriptions of these two rows do not show the long bar; for ch17-058 the remarks column of the ledger states it in words."
+    }
+   ],
+   "notes": [
+    "At \\kOmit{} the page gives, directly after `then', three lines that transform $e\\overline{\\bar{a}_1\\ldots\\bar{a}_{r-1}}a_r/h$ (ledger rows ch17-057 to ch17-059), which are not transcribed."
+   ],
+   "page_check": {
+    "images": "img_all/folio_190.png; hires/folio_190.png crops (130,900)-(1330,2100), (330,1585)-(1335,1920) zoom 2",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-57.2",
+   "name": "(57.2)",
+   "kind": "formula",
+   "item_id": "(57.2)",
+   "printed_label": "(57.2)",
+   "chapter": 17,
+   "folios": [
+    191
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch17-062",
+    "ch17-063",
+    "ch17-064",
+    "ch17-065"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "From equation (i.) it follows that $e/h\\geqslant c_1p_1$ and $e/h\\leqslant 1-c_1(1-p_1)$ ; and from equation (ii.) that $e/h\\leqslant\\sum\\limits_{1}^{n}c_rp_r$ ;\n\n$\\therefore$ $e/h$ lies between\n\\[ \\text{the greatest of }\\left\\{\\begin{array}{l}c_1p_1\\\\ \\vdots\\\\c_np_n\\end{array}\\right.\\text{ and the least of }\\left\\{\\begin{array}{l}\\sum\\limits_{1}^{n}c_rp_r\\\\1-c_1(1-p_1)\\\\ \\vdots\\\\1-c_n(1-p_n).\\end{array}\\right. \\]",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [
+    "`equation (i.)' and `equation (ii.)' are the equations so tagged in (57), not the axioms of Chapter XII."
+   ],
+   "page_check": {
+    "images": "img_all/folio_191.png; hires/folio_191.png crop (130,150)-(1330,1200)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-57.3",
+   "name": "(57.3)",
+   "kind": "formula",
+   "item_id": "(57.3)",
+   "printed_label": "(57.3)",
+   "chapter": 17,
+   "folios": [
+    191
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch17-066",
+    "ch17-067"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "Further, if the causes are independent it follows from (57.1) that\n\\[ e/h\\geqslant\\sum_{1}^{n}c_rp_r-\\sum_{2}^{n}c_r[1-\\prod_{1}^{r-1}(1-c_s)], \\]\nso that $e/h$ lies between\n\\[ \\text{the greatest of }\\left\\{\\begin{array}{l}\\sum\\limits_{1}^{n}c_rp_r-\\sum\\limits_{2}^{n}c_r[1-\\prod\\limits_{1}^{r-1}(1-c_s)]\\\\c_1p_1\\\\ \\vdots\\\\c_np_n\\end{array}\\right.\\text{ and the least of }\\left\\{\\begin{array}{l}\\sum\\limits_{1}^{n}c_rp_r\\\\1-c_1(1-p_1)\\\\ \\vdots\\\\1-c_n(1-p_n).\\end{array}\\right. \\]",
+   "footnotes": [],
+   "cited": [
+    "(57.1)"
+   ],
+   "cited_ids": [
+    "f-57.1"
+   ],
+   "citations": [
+    {
+     "phrase": "it follows from (57.1) that",
+     "printed": "(57.1)",
+     "target": "f-57.1",
+     "target_name": "(57.1)",
+     "folio": 191
+    }
+   ],
+   "mentions": [],
+   "ledger_notes": [
+    {
+     "rows": [
+      "ch17-066"
+     ],
+     "text": "The ledger judges that the printed condition of (57.1), on which this limit rests, does not suffice (see the note to (57.1))."
+    }
+   ],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_191.png; hires/folio_191.png crop (130,150)-(1330,1200)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-57.4",
+   "name": "(57.4)",
+   "kind": "formula",
+   "item_id": "(57.4)",
+   "printed_label": "(57.4)",
+   "chapter": 17,
+   "folios": [
+    191
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch17-068",
+    "ch17-069",
+    "ch17-070",
+    "ch17-071"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "Now consider the case in which $p_1=p_2=\\ldots=p_n=1$, \\textit{i.e.} in which any of the causes would be sufficient, and in which the causes are independent. Then $m_r=1$ ; so that\n\\begin{align*}\ne/h&=\\sum_{r=1}^{r=n}c_r-\\sum_{r=2}^{r=n}c_r[1-\\prod_{s=1}^{s=r-1}(1-c_s)]\\\\\n&=1-(1-c_1)(1-c_2)\\ldots(1-c_n).\n\\end{align*}",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [
+    {
+     "rows": [
+      "ch17-070",
+      "ch17-071"
+     ],
+     "text": "The ledger judges that the equation rests on (57.1) and that the printed condition of (57.1) does not suffice for it (see the note to (57.1))."
+    }
+   ],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_191.png; hires/folio_191.png crops (130,150)-(1330,1200), (130,1180)-(1330,2260)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-57.5",
+   "name": "(57.5)",
+   "kind": "formula",
+   "item_id": "(57.5)",
+   "printed_label": "(57.5)",
+   "chapter": 17,
+   "folios": [
+    191
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch17-072"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "Let $c_1$, $c_2\\ldots c_n$ be small quantities so that their squares and products may be neglected.\n\nThen\n\\[ e/h=\\Sigma c_rp_r, \\]\n\\textit{i.e.} the smaller the probabilities of the causes the more do they approach the condition of being mutually exclusive.\\textsuperscript{1}",
+   "footnotes": [
+    {
+     "mark": "1",
+     "text": "Boole arrives at this result, \\textit{Laws of Thought}, p.~345, but I doubt his proof."
+    }
+   ],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [
+    {
+     "rows": [
+      "ch17-072"
+     ],
+     "text": "The sign printed is $=$. The ledger reads the equation as an approximation, squares and products of the $c$'s being neglected."
+    }
+   ],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_191.png; hires/folio_191.png crop (130,1180)-(1330,2260)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-57.6",
+   "name": "(57.6)",
+   "kind": "formula",
+   "item_id": "(57.6)",
+   "printed_label": "(57.6)",
+   "chapter": 17,
+   "folios": [
+    191
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch17-073",
+    "ch17-074"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "The \\textit{\\`a post\\`eriori} probability of a particular cause $a_r$ after the event has been observed is\n\\begin{align*}\na_r/eh&=\\frac{e/a_rh\\mathbin{.}a_r/h}{e/h}\\\\\n&=\\frac{p_rc_r}{e/h}.\n\\end{align*}",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [
+    "The spelling `\\textit{\\`a post\\`eriori}', with an accent on the $e$, is as printed here; in (58.3) the word is printed without it. The page continues: `(This is Boole's problem IX., p.~357).'"
+   ],
+   "page_check": {
+    "images": "img_all/folio_191.png; hires/folio_191.png crops (130,1180)-(1330,2260), (130,1740)-(1330,1860) zoom 2",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-58",
+   "name": "(58)",
+   "kind": "formula",
+   "item_id": "(58)",
+   "printed_label": "(58)",
+   "chapter": 17,
+   "folios": [
+    192,
+    193
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch17-075",
+    "ch17-076",
+    "ch17-077",
+    "ch17-078",
+    "ch17-086"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "The probability of the occurrence of a certain natural phenomenon under given circumstances is $p$. There is also a probability $a$ of a permanent cause of the phenomenon, \\textit{i.e.} of a cause which would always produce the event under the circumstances supposed. What is the probability that the phenomenon, being observed $n$ times, will occur the $n+1^{th}$ ?\n\n\\kOmit\n\nIf $x_r$ asserts the occurrence of the event at the $r^{th}$ trial and $t$ the existence of the `\\,permanent cause\\,' we have\n\\[ x_r/h=p,\\ t/h=a,\\ x_r/th=1, \\]\nand we require\n\\[ x_{n+1}/x_1\\ldots x_nh=y_{n+1}. \\]\nIt is also assumed that if there is \\textit{no} permanent cause the probability of $x_s$ is not affected by the observations $x_r$, etc., \\textit{i.e.}\n\\[ x_s/x_r\\ldots x_t\\bar{t}h=x_s/\\bar{t}h,{}^{1} \\]\n\\kOmit\n\nso that\n\\[ y_{n+1}=\\frac{a+(p-a)\\left(\\dfrac{p-a}{1-a}\\right)^{n}}{a+(p-a)\\left(\\dfrac{p-a}{1-a}\\right)^{n-1}}. \\]",
+   "footnotes": [
+    {
+     "mark": "1",
+     "text": "This assumption, which is tacitly introduced by Boole, is not generally justifiable. I use it here, as my main purpose is to illustrate a method. The same problem, \\textit{without} this assumption, will be discussed in dealing with Pure Induction."
+    }
+   ],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [
+    "The item is a problem. The first paragraph is the problem as printed under the number; the second is the notation and the assumption with which the solution opens (folio 192); the last line is its result (folio 193). At the first \\kOmit{} the page has three sentences on Boole's problem X.; at the second it gives the steps of the solution (ledger rows ch17-079 to ch17-085), which are not transcribed."
+   ],
+   "page_check": {
+    "images": "img_all/folio_192.png; hires/folio_192.png crop (130,150)-(1330,1080); img_all/folio_193.png; hires/folio_193.png crop (130,150)-(1330,1250)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-58.1",
+   "name": "(58.1)",
+   "kind": "formula",
+   "item_id": "(58.1)",
+   "printed_label": "(58.1)",
+   "chapter": 17,
+   "folios": [
+    193
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch17-087",
+    "ch17-088"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "If $p=a$, $y_n=1$ ; for if an event can only occur as the result of a permanent cause, a single occurrence makes future occurrences certain under similar conditions.",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_193.png; hires/folio_193.png crop (130,150)-(1330,1250)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-58.2",
+   "name": "(58.2)",
+   "kind": "formula",
+   "item_id": "(58.2)",
+   "printed_label": "(58.2)",
+   "chapter": 17,
+   "folios": [
+    193
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch17-089",
+    "ch17-090",
+    "ch17-091",
+    "ch17-092",
+    "ch17-093",
+    "ch17-094",
+    "ch17-095"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "\\[ y_{n+1}-y_n=\\frac{a(p-a)\\left(\\dfrac{p-a}{1-a}\\right)^{n-2}\\left(1-\\dfrac{p-a}{1-a}\\right)}{\\left[a+(p-a)\\left(\\dfrac{p-a}{1-a}\\right)^{n-1}\\right]\\left[a+(p-a)\\left(\\dfrac{p-a}{1-a}\\right)^{n-2}\\right]}, \\]\n(by easy algebra) ;\n\nand $p$ is always $>a$ and $<1$.\n\nSo that $(p-a)\\left(\\dfrac{p-a}{1-a}\\right)^{r}$ is positive and decreases as $r$ increases,\n\\[ \\therefore\\ y_{n+1}>y_n. \\]\nAs $n$ increases $y_n=1-\\epsilon$, where\n\\[ \\epsilon=(p-a)\\left[1-\\left(\\frac{p-a}{1-a}\\right)\\right]\\frac{\\left(\\dfrac{p-a}{1-a}\\right)^{n-2}}{a+(p-a)\\left(\\dfrac{p-a}{1-a}\\right)^{n-2}}, \\]\nso that for any value of $\\eta$ however small a value of $n$ can be found such that $\\epsilon<\\eta$ so long as $a$ is not zero.",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [
+    {
+     "rows": [
+      "ch17-089"
+     ],
+     "text": "The ledger judges that the numerator of the first formula, as printed, lacks a factor $\\bigl(1-\\frac{p-a}{1-a}\\bigr)$ (the square of that bracket is needed)."
+    }
+   ],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_193.png; hires/folio_193.png crops (130,150)-(1330,1250), (130,1230)-(1330,2300), (1130,740)-(1370,900) zoom 4",
+    "result": "agrees",
+    "not_read_with_certainty": "After the first formula, at the right of the closing square bracket and below the level of the bar of the fraction, the page has one small faint mark. Whether it is a comma cannot be read. The transcription gives a comma, as row ch17-089 of the ledger does.",
+    "examined_under_enlargement": []
+   }
+  },
+  {
+   "id": "f-58.3",
+   "name": "(58.3)",
+   "kind": "formula",
+   "item_id": "(58.3)",
+   "printed_label": "(58.3)",
+   "chapter": 17,
+   "folios": [
+    193,
+    194
+   ],
+   "section": "2",
+   "ledger_rows": [
+    "ch17-096",
+    "ch17-097",
+    "ch17-098"
+   ],
+   "lead": "",
+   "lead_ledger_rows": [],
+   "statement": "$t_n$ the \\textit{\\`a posteriori} probability of a permanent cause after $n$ successful observations is\n\\[ t/x_1\\ldots x_nh=\\frac{x_1\\ldots x_n/th\\mathbin{.}t/h}{x_1\\ldots x_n/h}=\\frac{a}{y_1y_2\\ldots y_n}, \\]\n\\textit{i.e.}\n\\[ t_n=\\frac{a}{a+(p-a)\\left(\\dfrac{p-a}{1-a}\\right)^{n}}, \\]\n\\[ t_n=1-\\epsilon',\\text{ where }\\epsilon'=\\frac{(p-a)\\left(\\dfrac{p-a}{1-a}\\right)^{n}}{a+(p-a)\\left(\\dfrac{p-a}{1-a}\\right)^{n}}. \\]\nSo that $t_n$ approaches the limit unity as $n$ increases, so long as $a$ is not zero.",
+   "footnotes": [],
+   "cited": [],
+   "cited_ids": [],
+   "citations": [],
+   "mentions": [],
+   "ledger_notes": [
+    {
+     "rows": [
+      "ch17-097",
+      "ch17-098"
+     ],
+     "text": "The exponent of $\\bigl(\\frac{p-a}{1-a}\\bigr)$ in $t_n$ and in $\\epsilon'$ is printed as $n$. The ledger judges that it should be $n-1$."
+    }
+   ],
+   "notes": [],
+   "page_check": {
+    "images": "img_all/folio_193.png; hires/folio_193.png crop (130,1230)-(1330,2300); hires/folio_194.png crop (130,150)-(1330,500)",
+    "result": "agrees",
+    "not_read_with_certainty": "",
+    "examined_under_enlargement": []
+   }
+  }
+ ]
+}

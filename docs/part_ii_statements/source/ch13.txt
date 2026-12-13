@@ -1,0 +1,588 @@
+# Chapter XIII -- formulae (1)-(23).  1921 folios 139-143.
+
+=== f-1
+name: (1)
+label: (1)
+kind: formula
+item: (1)
+chapter: 13
+folio: 139
+section: 2
+rows: ch13-001
+seen: img_all/folio_139.png
+check: agrees
+cite: by IX., || IX. || def-IX || 139
+cite: by X. || X. || def-X || 139
+cite: by (iv. b), || (iv. b) || ax-iv-b || 139
+cite: by (iii.). || (iii.) || ax-iii || 139
+cite: by (ii.). || (ii.) || ax-ii || 139
+---
+$a/h+\bar{a}/h=1$.
+
+=== f-1.1
+name: (1.1)
+label: (1.1)
+kind: formula
+item: (1.1)
+chapter: 13
+folio: 139
+section: 2
+rows: ch13-007 ch13-008
+seen: img_all/folio_139.png
+check: agrees
+cite: by (1), || (1) || f-1 || 139
+cite: by (iv. b), || (iv. b) || ax-iv-b || 139
+cite: by (iv. c). || (iv. c) || ax-iv-c || 139
+---
+If $a/h=1$, $\bar{a}/h=0$,
+
+=== f-1.2
+name: (1.2)
+label: (1.2)
+kind: formula
+item: (1.2)
+chapter: 13
+folio: 139
+section: 2
+rows: ch13-012 ch13-013
+seen: img_all/folio_139.png
+check: agrees
+---
+Similarly, if $\bar{a}/h=1$, $a/h=0$.
+
+=== f-1.3
+name: (1.3)
+label: (1.3)
+kind: formula
+item: (1.3)
+chapter: 13
+folio: 139
+section: 2
+rows: ch13-014 ch13-015
+seen: img_all/folio_139.png
+check: agrees
+cite: by (1), || (1) || f-1 || 139
+cite: by (iv. b), || (iv. b) || ax-iv-b || 139
+cite: by (iv. c). || (iv. c) || ax-iv-c || 139
+---
+If $a/h=0$, $\bar{a}/h=1$,
+
+=== f-1.4
+name: (1.4)
+label: (1.4)
+kind: formula
+item: (1.4)
+chapter: 13
+folio: 139
+section: 2
+rows: ch13-019 ch13-020
+seen: img_all/folio_139.png
+check: agrees
+---
+Similarly, if $\bar{a}/h=0$, $a/h=1$.
+
+=== f-2
+name: (2)
+label: (2)
+kind: formula
+item: (2)
+chapter: 13
+folio: 139
+section: 2
+rows: ch13-021
+seen: img_all/folio_139.png
+check: agrees
+cite: by IV. || IV. || def-IV || 139
+---
+\[ a/h<1 \text{ or } a/h=1 \]
+
+=== f-3
+name: (3)
+label: (3)
+kind: formula
+item: (3)
+chapter: 13
+folio: 139
+section: 2
+rows: ch13-022
+seen: img_all/folio_139.png
+check: agrees
+cite: by V., || V. || def-V || 139
+note: After the citation the sentence continues: `\textit{i.e.} there are no negative probabilities.'
+---
+\[ a/h>0 \text{ or } a/h=0 \]
+
+=== f-4
+name: (4)
+label: (4)
+kind: formula
+item: (4)
+chapter: 13
+folio: 140
+section: 2
+rows: ch13-023
+seen: img_all/folio_140.png
+check: agrees
+cite: by X. and (iv. b). || X. || def-X || 140
+cite: by X. and (iv. b). || (iv. b) || ax-iv-b || 140
+---
+\[ ab/h<b/h \text{ or } ab/h=b/h \]
+
+=== f-5
+name: (5)
+label: (5)
+kind: formula
+item: (5)
+chapter: 13
+folio: 140
+section: 2
+rows: ch13-024 ch13-025 ch13-026
+seen: img_all/folio_140.png
+check: agrees
+cite: by (iv. b), || (iv. b) || ax-iv-b || 140
+cite: by V. || V. || def-V || 140
+---
+If $\mathrm{P}$ and $\mathrm{Q}$ are relations of probability and $\mathrm{P}+\mathrm{Q}=0$, then $\mathrm{P}=0$ and $\mathrm{Q}=0$.
+
+=== f-6
+name: (6)
+label: (6)
+kind: formula
+item: (6)
+chapter: 13
+folio: 140
+section: 2
+rows: ch13-033 ch13-034 ch13-035
+seen: img_all/folio_140.png
+check: agrees
+cite: by V. || V. || def-V || 140
+cite: by (iv. c), || (iv. c) || ax-iv-c || 140
+cite: by (iv. b). || (iv. b) || ax-iv-b || 140
+---
+If $\mathrm{PQ}=0$, $\mathrm{P}=0$ or $\mathrm{Q}=0$,
+
+=== f-7
+name: (7)
+label: (7)
+kind: formula
+item: (7)
+chapter: 13
+folio: 140
+section: 2
+rows: ch13-040 ch13-041 ch13-042
+seen: img_all/folio_140.png
+check: agrees
+cite: by (iv. b), || (iv. b) || ax-iv-b || 140
+cite: by (iv. b), || (iv. b) || ax-iv-b || 140
+cite: by IV., || IV. || def-IV || 140
+---
+If $\mathrm{PQ}=1$, $\mathrm{P}=1$ and $\mathrm{Q}=1$,
+
+=== f-8
+name: (8)
+label: (8)
+kind: formula
+item: (8)
+chapter: 13
+folio: 140
+section: 2
+rows: ch13-049 ch13-050 ch13-051
+seen: img_all/folio_140.png
+check: agrees
+cite: by X., || X. || def-X || 140
+cite: by (iv. b), || (iv. b) || ax-iv-b || 140
+cite: by (5), || (5) || f-5 || 140
+cite: whence the result by VI. || VI. || def-VI || 140
+note: The citation `by (5),' stands against the line `$\therefore$ unless $b/h=0$, $a/bh=0$'; it is given here as printed (ledger row ch13-055).
+---
+If $a/h=0$, $ab/h=0$ and $a/bh=0$ if $bh$ is not inconsistent.
+
+=== f-9
+name: (9)
+label: (9)
+kind: formula
+item: (9)
+chapter: 13
+folio: 140
+section: 2
+rows: ch13-056 ch13-057
+seen: img_all/folio_140.png
+check: agrees
+cite: by (1.1), || (1.1) || f-1.1 || 140
+cite: by (8) || (8) || f-8 || 140
+cite: by (1.4). || (1.4) || f-1.4 || 140
+---
+If $a/h=1$, $a/bh=1$ if $bh$ is not inconsistent.
+
+=== f-10
+name: (10)
+label: (10)
+kind: formula
+item: (10)
+chapter: 13
+folio: 140
+section: 2
+rows: ch13-061 ch13-062
+seen: img_all/folio_140.png; img_all/folio_141.png (end of the derivation)
+check: agrees
+cite: by X. || X. || def-X || 140
+cite: by (9) || (9) || f-9 || 140
+cite: by (iv. b), || (iv. b) || ax-iv-b || 140
+cite: the result follows from (8). || (8) || f-8 || 141
+---
+If $a/h=1$, $ab/h=b/ah=b/h$,
+
+=== f-11
+name: (11)
+label: (11)
+kind: formula
+item: (11)
+chapter: 13
+folio: 141
+section: 2
+rows: ch13-070 ch13-071
+seen: img_all/folio_141.png
+check: agrees
+cite: by X., || X. || def-X || 141
+cite: by (7). || (7) || f-7 || 141
+---
+If $ab/h=1$, $a/h=1$.
+
+=== f-12
+name: (12)
+label: (12)
+kind: formula
+item: (12)
+chapter: 13
+folio: 141
+section: 2
+rows: ch13-074 ch13-075
+seen: img_all/folio_141.png
+check: agrees
+cite: by X. || X. || def-X || 141
+cite: by VIII., || VIII. || def-VIII || 141
+cite: by (iv. b). || (iv. b) || ax-iv-b || 141
+---
+If $(a\equiv b)/h=1$, $a/h=b/h$,
+
+=== f-12.1
+name: (12.1)
+label: (12.1)
+kind: formula
+item: (12.1)
+chapter: 13
+folio: 141
+section: 2
+rows: ch13-079 ch13-080
+seen: img_all/folio_141.png; hires/folio_141.png crop (130,940)-(1330,1120)
+check: agrees
+cite: by X., || X. || def-X || 141
+cite: by (ii.), || (ii.) || ax-ii || 141
+cite: by (12), || (12) || f-12 || 141
+mention: In virtue of it and of axiom (ii.), || (ii.) || ax-ii || 141
+note: After the derivation the page continues: `This is the \textit{principle of equivalence}. In virtue of it and of axiom (ii.), if $(a\equiv b)/h=1$, we can substitute $a$ for $b$ and \textit{vice versa}, wherever they occur in a probability whose premisses include $h$.'
+---
+If $(a\equiv b)/h=1$ and $hx$ is not inconsistent,
+\[ a/hx=b/hx. \]
+
+=== f-13
+name: (13)
+label: (13)
+kind: formula
+item: (13)
+chapter: 13
+folio: 141
+section: 2
+rows: ch13-087
+seen: img_all/folio_141.png; hires/folio_141.png crop (130,1080)-(1330,1560)
+check: agrees
+cite: by (iii.), (12), and X., || (iii.) || ax-iii || 141
+cite: by (iii.), (12), and X., || (12) || f-12 || 141
+cite: by (iii.), (12), and X., || X. || def-X || 141
+cite: by (ii.), || (ii.) || ax-ii || 141
+cite: by (iii.), (12), and VI. || (iii.) || ax-iii || 141
+cite: by (iii.), (12), and VI. || (12) || f-12 || 141
+cite: by (iii.), (12), and VI. || VI. || def-VI || 141
+---
+$a/a=1$, unless $a$ is inconsistent.
+
+=== f-13.1
+name: (13.1)
+label: (13.1)
+kind: formula
+item: (13.1)
+chapter: 13
+folio: 141
+section: 2
+rows: ch13-092
+seen: img_all/folio_141.png; hires/folio_141.png crop (130,1080)-(1330,1560)
+check: agrees
+cite: This follows from (13) and (1.1). || (13) || f-13 || 141
+cite: This follows from (13) and (1.1). || (1.1) || f-1.1 || 141
+---
+$\bar{a}/a=0$, unless $a$ is inconsistent.
+
+=== f-13.2
+name: (13.2)
+label: (13.2)
+kind: formula
+item: (13.2)
+chapter: 13
+folio: 141
+section: 2
+rows: ch13-093
+seen: img_all/folio_141.png; hires/folio_141.png crop (130,1080)-(1330,1560)
+check: agrees
+cite: This follows from (iii.) by writing $\bar{a}$ for $a$ in (13.1). || (iii.) || ax-iii || 141
+cite: This follows from (iii.) by writing $\bar{a}$ for $a$ in (13.1). || (13.1) || f-13.1 || 141
+---
+$a/\bar{a}=0$, unless $\bar{a}$ is inconsistent.
+
+=== f-14
+name: (14)
+label: (14)
+kind: formula
+item: (14)
+chapter: 13
+folio: 141
+section: 2
+rows: ch13-094 ch13-095
+seen: img_all/folio_141.png; hires/folio_141.png crop (130,1080)-(1330,1560)
+check: agrees
+cite: by (iii.) and (12), || (iii.) || ax-iii || 141
+cite: by (iii.) and (12), || (12) || f-12 || 141
+cite: by X. || X. || def-X || 141
+---
+If $a/b=0$ and $a$ is not inconsistent, $b/a=0$.
+
+=== f-15
+name: (15)
+label: (15)
+kind: formula
+item: (15)
+chapter: 13
+folio: 141
+section: 2
+rows: ch13-102 ch13-103
+seen: img_all/folio_141.png; img_all/folio_142.png (end of the derivation)
+check: agrees
+cite: by II., || II. || def-II || 141
+cite: by (8), || (8) || f-8 || 141
+cite: by (iv. b), || (iv. b) || ax-iv-b || 141
+cite: by (14), || (14) || f-14 || 142
+cite: by (8). || (8) || f-8 || 142
+note: The citation `by II.,' stands against the line $h_1h_2/h=h_1/h_2h\mathbin{.}h_2/h$; it is given here as printed. The ledger remarks that the content of that line is the multiplication of Def.\ X (row ch13-104).
+---
+If $h_1/h_2=0$, $h_1h_2/h=0$,
+
+=== f-15.1
+name: (15.1)
+label: (15.1)
+kind: formula
+item: (15.1)
+chapter: 13
+folio: 142
+section: 2
+rows: ch13-111 ch13-112
+seen: img_all/folio_142.png; hires/folio_142.png crop (130,520)-(1330,1100)
+check: agrees
+cite: This, which is the converse of (15), follows from X. and (6). || X. || def-X || 142
+cite: This, which is the converse of (15), follows from X. and (6). || (6) || f-6 || 142
+mention: This, which is the converse of (15), || (15) || f-15 || 142
+---
+If $h_1h_2/h=0$ and $h_2h$ is not inconsistent, $h_1/h_2h=0$.
+
+=== f-16
+name: (16)
+label: (16)
+kind: formula
+item: (16)
+chapter: 13
+folio: 142
+section: 2
+rows: ch13-113 ch13-114
+seen: img_all/folio_142.png; hires/folio_142.png crop (130,520)-(1330,1100)
+check: agrees
+cite: by (1), || (1) || f-1 || 142
+cite: by (15), || (15) || f-15 || 142
+cite: by (1.3), || (1.3) || f-1.3 || 142
+cite: by (12) and (iii.). || (12) || f-12 || 142
+cite: by (12) and (iii.). || (iii.) || ax-iii || 142
+---
+If $h_1/h_2=1$, $(h_1+\bar{h}_2)/h=1$,
+
+=== f-16.1
+name: (16.1)
+label: (16.1)
+kind: formula
+item: (16.1)
+chapter: 13
+folio: 142
+section: 2
+rows: ch13-119 ch13-120 ch13-121
+seen: img_all/folio_142.png; hires/folio_142.png crop (130,520)-(1330,1100)
+check: agrees
+mention: We may write (16) : || (16) || f-16 || 142
+note: The paragraph continues: `Thus if $h_1$ follows from $h_2$, then it is always certain that $h_2$ implies $h_1$.'
+---
+We may write (16) :
+
+If $h_1/h_2=1$, $(h_2\supset h_1)/h=1$, where `\,$\supset$\,' symbolises `\,implies.'
+
+=== f-16.2
+name: (16.2)
+label: (16.2)
+kind: formula
+item: (16.2)
+chapter: 13
+folio: 142
+section: 2
+rows: ch13-122 ch13-123
+seen: img_all/folio_142.png; hires/folio_142.png crop (130,520)-(1330,1100)
+check: agrees
+cite: as in (16), || (16) || f-16 || 142
+cite: by (15.1), || (15.1) || f-15.1 || 142
+cite: by (1.4). || (1.4) || f-1.4 || 142
+mention: This is the converse of (14). || (14) || f-14 || 142
+---
+If $(h_1+\bar{h}_2)/h=1$ and $h_2h$ is not inconsistent, $h_1/h_2h=1$.
+
+=== f-16.3
+name: (16.3)
+label: (16.3)
+kind: formula
+item: (16.3)
+chapter: 13
+folio: 142
+section: 2
+rows: ch13-127 ch13-128
+seen: img_all/folio_142.png; hires/folio_142.png crop (130,1250)-(1330,1800)
+check: agrees
+mention: We may write (16.2) : || (16.2) || f-16.2 || 142
+---
+We may write (16.2) :
+
+If $(h_2\supset h_1)/h=1$ and $h_2h$ is not inconsistent, $h_1/h_2h=1$.
+
+=== f-17
+name: (17)
+label: (17)
+kind: formula
+item: (17)
+chapter: 13
+folio: 142
+section: 2
+rows: ch13-130 ch13-131
+seen: img_all/folio_142.png; hires/folio_142.png crop (130,1250)-(1330,1800)
+check: agrees
+cite: This follows from (16.3) and (12). || (16.3) || f-16.3 || 142
+cite: This follows from (16.3) and (12). || (12) || f-12 || 142
+---
+If $(h_1\supset\,:\,a\equiv b)/h=1$ and $h_1h$ is not inconsistent, $a/h_1h=b/h_1h$.
+
+=== f-18
+name: (18)
+label: (18)
+kind: formula
+item: (18)
+chapter: 13
+folio: 142
+section: 2
+rows: ch13-132 ch13-133
+seen: img_all/folio_142.png; hires/folio_142.png crop (130,1250)-(1330,1800)
+check: agrees
+cite: by (13). || (13) || f-13 || 142
+cite: by (1.3). || (1.3) || f-1.3 || 142
+cite: by (13). || (13) || f-13 || 142
+---
+$a/a=1$ or $\bar{a}/\bar{a}=1$.
+
+=== f-19
+name: (19)
+label: (19)
+kind: formula
+item: (19)
+chapter: 13
+folio: 142
+section: 2
+rows: ch13-138
+seen: img_all/folio_142.png; img_all/folio_143.png (remark after the derivation)
+check: agrees
+cite: by (18), || (18) || f-18 || 142
+cite: by (1.1) and (1.2). || (1.1) || f-1.1 || 142
+cite: by (1.1) and (1.2). || (1.2) || f-1.2 || 142
+cite: by (15). || (15) || f-15 || 142
+note: After the derivation the page continues (folio 143): `Thus it is impossible that both $a$ and its contradictory should be true. This is the Law of Contradiction.'
+---
+$a\bar{a}/h=0$,
+
+=== f-20
+name: (20)
+label: (20)
+kind: formula
+item: (20)
+chapter: 13
+folio: 143
+section: 2
+rows: ch13-142
+seen: img_all/folio_143.png
+check: agrees
+cite: by (iii.), || (iii.) || ax-iii || 143
+cite: by (19) and (12), || (19) || f-19 || 143
+cite: by (19) and (12), || (12) || f-12 || 143
+cite: by (1.3). || (1.3) || f-1.3 || 143
+note: After the derivation the page continues: `Thus it is certain that either $a$ or its contradictory is true. This is the Law of Excluded Middle.'
+---
+$(a+\bar{a})/h=1$.
+
+=== f-21
+name: (21)
+label: (21)
+kind: formula
+item: (21)
+chapter: 13
+folio: 143
+section: 2
+rows: ch13-146 ch13-147 ch13-148
+seen: img_all/folio_143.png
+check: agrees
+cite: by X., || X. || def-X || 143
+cite: by hypothesis and (1), || (1) || f-1 || 143
+cite: by (15). || (15) || f-15 || 143
+---
+If $a/h_1=1$ and $a/h_2=0$, $h_1h_2/h=0$.
+
+=== f-22
+name: (22)
+label: (22)
+kind: formula
+item: (22)
+chapter: 13
+folio: 143
+section: 2
+rows: ch13-158 ch13-159 ch13-160
+seen: img_all/folio_143.png
+check: agrees
+cite: by (15), || (15) || f-15 || 143
+cite: by (9), || (9) || f-9 || 143
+---
+If $a/h_1=0$ and $h_1/h=1$, $a/h=0$,
+
+=== f-23
+name: (23)
+label: (23)
+kind: formula
+item: (23)
+chapter: 13
+folio: 143
+section: 2
+rows: ch13-164 ch13-165 ch13-166
+seen: img_all/folio_143.png
+check: agrees
+cite: by (15), || (15) || f-15 || 143
+cite: by II. and (iv.), || II. || def-II || 143
+cite: by II. and (iv.), || (iv.) || ax-iv || 143
+cite: by (1.4). || (1.4) || f-1.4 || 143
+note: The citation `by II. and (iv.),' is given here as printed; `(iv.)' is printed without a letter. The ledger remarks that Def.\ II does not account for the step (row ch13-169).
+---
+If $b/a=0$ and $b/\bar{a}=0$, $b/h=0$.

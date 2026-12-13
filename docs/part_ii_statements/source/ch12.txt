@@ -1,0 +1,340 @@
+# Chapter XII -- definitions I-XIV, axioms (i.)-(vi.).  1921 folios 134-138.
+# Format: see ../README.md.  One block per item; the text after '---' is the printed statement.
+
+=== def-I
+name: Def. I
+label: I.
+kind: definition
+item: Def. I
+chapter: 12
+folio: 134
+section: 4
+rows: ch12-005
+seen: img_all/folio_134.png
+check: agrees
+---
+If there exists a relation of probability $\mathrm{P}$ between the proposition $a$ and the premiss $h$
+\[ a/h=\mathrm{P} \tag*{Def.} \]
+
+=== def-II
+name: Def. II
+label: II.
+kind: definition
+item: Def. II
+chapter: 12
+folio: 134
+section: 4
+rows: ch12-006
+seen: img_all/folio_134.png
+check: agrees
+footnote: 1 || These symbols were first employed by Leibnitz. See p.~155 below.
+---
+If $\mathrm{P}$ is the relation of certainty\textsuperscript{1}
+\[ \mathrm{P}=1 \tag*{Def.} \]
+
+=== def-III
+name: Def. III
+label: III.
+kind: definition
+item: Def. III
+chapter: 12
+folio: 134
+section: 4
+rows: ch12-007
+seen: img_all/folio_134.png
+check: agrees
+footnote: 1 || These symbols were first employed by Leibnitz. See p.~155 below.
+---
+If $\mathrm{P}$ is the relation of impossibility\textsuperscript{1}
+\[ \mathrm{P}=0 \tag*{Def.} \]
+
+=== def-IV
+name: Def. IV
+label: IV.
+kind: definition
+item: Def. IV
+chapter: 12
+folio: 134
+section: 4
+rows: ch12-008
+seen: img_all/folio_134.png
+check: agrees
+---
+If $\mathrm{P}$ is a relation of probability, but not the relation of certainty
+\[ \mathrm{P}<1. \tag*{Def.} \]
+
+=== def-V
+name: Def. V
+label: V.
+kind: definition
+item: Def. V
+chapter: 12
+folio: 134
+section: 4
+rows: ch12-009
+seen: img_all/folio_134.png
+check: agrees
+---
+If $\mathrm{P}$ is a relation of probability, but not the relation of impossibility
+\[ \mathrm{P}>0. \tag*{Def.} \]
+
+=== def-VI
+name: Def. VI
+label: VI.
+kind: definition
+item: Def. VI
+chapter: 12
+folio: 134
+section: 4
+rows: ch12-010
+seen: img_all/folio_134.png
+check: agrees
+---
+If $a/h=0$, the conjunction $ah$ is \textit{inconsistent}. \hfill Def.
+
+=== def-VII
+name: Def. VII
+label: VII.
+kind: definition
+item: Def. VII
+chapter: 12
+folio: 134
+section: 4
+rows: ch12-011
+seen: img_all/folio_134.png
+check: agrees
+---
+The class of propositions $a$ such that $a/h=1$ is \textit{the group specified by $h$} or (for short) \textit{the group $h$}. \hfill Def.
+
+=== def-VIII
+name: Def. VIII
+label: VIII.
+kind: definition
+item: Def. VIII
+chapter: 12
+folio: 134
+section: 4
+rows: ch12-012 ch12-013 ch12-014
+seen: img_all/folio_134.png
+check: agrees
+---
+If $b/ah=1$ and $a/bh=1$, $(a\equiv b)/h=1$. \hfill Def.
+
+=== ax-i
+name: Ax. (i.)
+label: (i.)
+kind: axiom
+item: Ax. (i.)
+chapter: 12
+folio: 135
+section: 5
+rows: ch12-015
+seen: img_all/folio_135.png; hires/folio_135.png crop (150,560)-(1320,1000)
+check: agrees
+---
+Provided that $a$ and $h$ are propositions or conjunctions of propositions or disjunctions of propositions, and that $h$ is not an inconsistent conjunction, there exists one and only one relation of probability $\mathrm{P}$ between $a$ as conclusion and $h$ as premiss. Thus any conclusion $a$ bears to any consistent premiss $h$ one and only one relation of probability.
+
+=== ax-ii
+name: Ax. (ii.)
+label: (ii.)
+kind: axiom
+item: Ax. (ii.)
+chapter: 12
+folio: 135
+section: 5
+rows: ch12-016 ch12-017
+seen: img_all/folio_135.png; hires/folio_135.png crop (150,560)-(1320,1000)
+check: agrees
+---
+If $(a\equiv b)/h=1$, and $x$ is a proposition, $x/ah=x/bh$. This is the Axiom of Equivalence.
+
+=== ax-iii
+name: Ax. (iii.)
+label: (iii.)
+kind: axiom
+item: Ax. (iii.)
+chapter: 12
+folio: 135
+section: 5
+rows: ch12-018 ch12-019 ch12-020 ch12-021 ch12-022 ch12-023
+seen: img_all/folio_135.png; hires/folio_135.png crop (560,810)-(960,960) zoom 3
+check: agrees
+ledger: ch12-018 || In the first line the bar is printed over `$+\,b$' only (it does not reach the $a$). The ledger transcribes the line as $(a+b\equiv\bar{a}\bar{b})/h=1$ and reads the bar as one bar over $a+b$.
+---
+\begin{gather*}
+(a\,\overline{+\,b}\equiv\bar{a}\bar{b})/h=1\\
+(aa\equiv a)/h=1\\
+(\bar{\bar{a}}\equiv a)/h=1\\
+(ab+\bar{a}b\equiv b)/h=1.
+\end{gather*}
+If $a/h=1$, $ah\equiv h$. That is to say, if $a$ is included in the group specified by $h$, $h$ and $ah$ are equivalent.
+
+=== def-IX
+name: Def. IX
+label: IX.
+kind: definition
+item: Def. IX
+chapter: 12
+folio: 135
+section: 6
+rows: ch12-026
+seen: img_all/folio_135.png
+check: agrees
+---
+\[ ab/h+a\bar{b}/h=a/h. \tag*{Def.} \]
+
+=== def-X
+name: Def. X
+label: X.
+kind: definition
+item: Def. X
+chapter: 12
+folio: 135
+section: 6
+rows: ch12-027
+seen: img_all/folio_135.png; hires/folio_135.png crop (130,1960)-(1330,2300); img_all/folio_136.png; hires/folio_136.png crop (130,130)-(1330,330)
+check: agrees
+mention: IX. may be read : || IX. || def-IX || 135
+mention: X. may be read : || X. || def-X || 136
+note: After the definition the page restates IX. and X. in words (`IX. may be read :', folio 135 ; `X. may be read :', folio 136). The two readings are not transcribed.
+---
+\[ ab/h=a/bh\mathbin{.}b/h=b/ah\mathbin{.}a/h. \tag*{Def.} \]
+
+=== def-XI
+name: Def. XI
+label: XI.
+kind: definition
+item: Def. XI
+chapter: 12
+folio: 136
+section: 6
+rows: ch12-028 ch12-029
+seen: img_all/folio_136.png
+check: agrees
+---
+If $\mathrm{PQ}=\mathrm{R}$, $\mathrm{P}=\dfrac{\mathrm{R}}{\mathrm{Q}}$. \hfill Def.
+
+=== def-XII
+name: Def. XII
+label: XII.
+kind: definition
+item: Def. XII
+chapter: 12
+folio: 136
+section: 6
+rows: ch12-030 ch12-031
+seen: img_all/folio_136.png
+check: agrees
+---
+If $\mathrm{P}+\mathrm{Q}=\mathrm{R}$, $\mathrm{P}=\mathrm{R}-\mathrm{Q}$. \hfill Def.
+
+=== ax-iv-a
+name: Ax. (iv. a)
+label: (iv. $a$)
+kind: axiom
+item: Ax. (iv. a)
+chapter: 12
+folio: 136
+section: 6
+rows: ch12-033 ch12-034 ch12-035 ch12-036
+leadrows: ch12-032
+seen: img_all/folio_136.png; hires/folio_136.png crop (150,1960)-(1320,2200)
+check: agrees
+lead: (iv.) If $\mathrm{P}$, $\mathrm{Q}$, $\mathrm{R}$ are relations of probability such that the products $\mathrm{PQ}$, $\mathrm{PR}$ and the sums $\mathrm{P}+\mathrm{Q}$, $\mathrm{P}+\mathrm{R}$ exist, then :
+---
+If $\mathrm{PQ}$ exists, $\mathrm{QP}$ exists, and $\mathrm{PQ}=\mathrm{QP}$. If $\mathrm{P}+\mathrm{Q}$ exists, $\mathrm{Q}+\mathrm{P}$ exists and $\mathrm{P}+\mathrm{Q}=\mathrm{Q}+\mathrm{P}$.
+
+=== ax-iv-b
+name: Ax. (iv. b)
+label: (iv. $b$)
+kind: axiom
+item: Ax. (iv. b)
+chapter: 12
+folio: 136
+section: 6
+rows: ch12-037 ch12-038 ch12-039 ch12-040 ch12-041 ch12-042 ch12-043 ch12-044 ch12-045 ch12-046
+leadrows: ch12-032
+seen: img_all/folio_136.png; hires/folio_136.png crop (150,1960)-(1320,2200)
+check: agrees
+lead: (iv.) If $\mathrm{P}$, $\mathrm{Q}$, $\mathrm{R}$ are relations of probability such that the products $\mathrm{PQ}$, $\mathrm{PR}$ and the sums $\mathrm{P}+\mathrm{Q}$, $\mathrm{P}+\mathrm{R}$ exist, then :
+---
+$\mathrm{PQ}<\mathrm{P}$ unless $\mathrm{Q}=1$ or $\mathrm{P}=0$ ; $\mathrm{P}+\mathrm{Q}>\mathrm{P}$ unless $\mathrm{Q}=0$.\\
+$\mathrm{PQ}=\mathrm{P}$ if $\mathrm{Q}=1$ or $\mathrm{P}=0$ ; $\mathrm{P}+\mathrm{Q}=\mathrm{P}$ if $\mathrm{Q}=0$.
+
+=== ax-iv-c
+name: Ax. (iv. c)
+label: (iv. $c$)
+kind: axiom
+item: Ax. (iv. c)
+chapter: 12
+folio: 136
+section: 6
+rows: ch12-047 ch12-048 ch12-049 ch12-050 ch12-051
+leadrows: ch12-032
+seen: img_all/folio_136.png; hires/folio_136.png crop (330,2050)-(800,2190) zoom 3
+check: agrees
+lead: (iv.) If $\mathrm{P}$, $\mathrm{Q}$, $\mathrm{R}$ are relations of probability such that the products $\mathrm{PQ}$, $\mathrm{PR}$ and the sums $\mathrm{P}+\mathrm{Q}$, $\mathrm{P}+\mathrm{R}$ exist, then :
+ledger: ch12-047 ch12-048 ch12-050 ch12-051 || The stacked sign is printed with $<$ above, $=$ in the middle and $>$ below. The ledger writes it with the glyph that has $>$ above.
+---
+If $\mathrm{PQ}\lesseqgtr\mathrm{PR}$, then $\mathrm{Q}\lesseqgtr\mathrm{R}$ unless $\mathrm{P}=0$. If $\mathrm{P}+\mathrm{Q}\lesseqgtr\mathrm{P}+\mathrm{R}$, then $\mathrm{Q}\lesseqgtr\mathrm{R}$ and conversely.
+
+=== ax-v
+name: Ax. (v.)
+label: (v.)
+kind: axiom
+item: Ax. (v.)
+chapter: 12
+folio: 137
+section: 6
+rows: ch12-061 ch12-062 ch12-063
+seen: img_all/folio_137.png; hires/folio_137.png crops (150,780)-(1320,900), (150,850)-(1320,1220)
+check: agrees
+---
+\begin{multline*}
+[\pm\mathrm{P}\pm\mathrm{Q}]+[\pm\mathrm{R}\pm\mathrm{S}]=[\pm\mathrm{P}\pm\mathrm{R}]-[\mp\mathrm{Q}\mp\mathrm{S}]=[\pm\mathrm{P}\pm\mathrm{R}]+{}\\
+{}[\pm\mathrm{Q}\pm\mathrm{S}]=[\pm\mathrm{P}\pm\mathrm{Q}]-[\mp\mathrm{R}\mp\mathrm{S}]
+\end{multline*}
+in every case in which the probabilities $[\pm\mathrm{P}\pm\mathrm{Q}]$, $[\pm\mathrm{R}\pm\mathrm{S}]$, $[\pm\mathrm{P}\pm\mathrm{R}]$, etc., exist, \textit{i.e.}, in which these sums satisfy the conditions necessary in order that a meaning may be given to them in the terms of our definition.
+
+=== ax-vi
+name: Ax. (vi.)
+label: (vi.)
+kind: axiom
+item: Ax. (vi.)
+chapter: 12
+folio: 137
+section: 6
+rows: ch12-064 ch12-065
+seen: img_all/folio_137.png; hires/folio_137.png crop (150,850)-(1320,1220)
+check: agrees
+---
+$\mathrm{P}(\mathrm{R}\pm\mathrm{S})=\mathrm{PR}\pm\mathrm{PS}$, if the sum $\mathrm{R}\pm\mathrm{S}$ and the products $\mathrm{PR}$ and $\mathrm{PS}$ exist as probabilities.
+
+=== def-XIII
+name: Def. XIII
+label: XIII.
+kind: definition
+item: Def. XIII
+chapter: 12
+folio: 138
+section: 8
+rows: ch12-070 ch12-071 ch12-072
+seen: img_all/folio_138.png
+check: agrees
+---
+If $a_1/a_2h=a_1/h$ and $a_2/a_1h=a_2/h$, the probabilities $a_1/h$ and $a_2/h$ are \textit{independent}. \hfill Def.
+
+=== def-XIV
+name: Def. XIV
+label: XIV.
+kind: definition
+item: Def. XIV
+chapter: 12
+folio: 138
+section: 8
+rows: ch12-073 ch12-074
+seen: img_all/folio_138.png
+check: agrees
+note: The heading printed above the definition is `\textit{Irrelevance} :\textsuperscript{1}', with the footnote `This is repeated for convenience of reference from Chapter IV. \S\,14. It is only necessary here to take account of \textit{irrelevance on the whole}, not of the more precise sense.'
+---
+If $a_1/a_2h=a_1/h$, $a_2$ is \textit{irrelevant on the whole}, or, for short, \textit{irrelevant} to $a_1/h$. \hfill Def.

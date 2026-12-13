@@ -1,0 +1,962 @@
+# Chapter XIV -- formulae (24)-(49.1), definitions XV-XVI.  1921 folios 144-155.
+
+=== f-24
+name: (24)
+label: (24)
+kind: formula
+item: (24)
+chapter: 14
+folio: 144
+section: 2
+rows: ch14-001
+seen: img_all/folio_144.png
+check: agrees
+cite: In IX. write $(a+b)$ for $a$, and $\bar{a}b$ for $b$. || IX. || def-IX || 144
+cite: by (iii.), || (iii.) || ax-iii || 144
+cite: by (iii.) and IX. || (iii.) || ax-iii || 144
+cite: by (iii.) and IX. || IX. || def-IX || 144
+---
+$(a+b)/h=a/h+b/h-ab/h$.
+
+=== f-24.1
+name: (24.1)
+label: (24.1)
+kind: formula
+item: (24.1)
+chapter: 14
+folio: 144
+section: 2
+rows: ch14-009 ch14-010
+seen: img_all/folio_144.png
+check: agrees
+note: The page continues: `This is the ordinary rule for the addition of the probabilities of exclusive alternatives.'
+---
+If $ab/h=0$, \textit{i.e.} if $a$ and $b$ are exclusive alternatives relative to the hypothesis, then
+\[ (a+b)/h=a/h+b/h. \]
+
+=== f-24.2
+name: (24.2)
+label: (24.2)
+kind: formula
+item: (24.2)
+chapter: 14
+folio: 144
+section: 2
+rows: ch14-011
+seen: img_all/folio_144.png
+check: agrees
+cite: by (iii.), || (iii.) || ax-iii || 144
+cite: by (19) and (8). || (19) || f-19 || 144
+cite: by (19) and (8). || (8) || f-8 || 144
+---
+$ab/h+\bar{a}b/h=b/h$,
+
+=== f-24.3
+name: (24.3)
+label: (24.3)
+kind: formula
+item: (24.3)
+chapter: 14
+folio: 144
+section: 2
+rows: ch14-014
+seen: img_all/folio_144.png
+check: agrees
+cite: This follows from (24) and (24.2). || (24) || f-24 || 144
+cite: This follows from (24) and (24.2). || (24.2) || f-24.2 || 144
+---
+$(a+b)/h=a/h+b\bar{a}/h$.
+
+=== f-24.4
+name: (24.4)
+label: (24.4)
+kind: formula
+item: (24.4)
+chapter: 14
+folio: 145
+section: 2
+rows: ch14-015 ch14-016
+seen: img_all/folio_145.png; hires/folio_145.png crop (130,170)-(1330,1020)
+check: agrees
+---
+\begin{align*}
+(a+b+c)/h&=(a+b)/h+c/h-(ac+bc)/h\\
+&=a/h+b/h+c/h-ab/h-bc/h-ca/h+abc/h.
+\end{align*}
+
+=== f-24.5
+name: (24.5)
+label: (24.5)
+kind: formula
+item: (24.5)
+chapter: 14
+folio: 145
+section: 2
+rows: ch14-017
+seen: img_all/folio_145.png; hires/folio_145.png crop (130,170)-(1330,1020)
+check: agrees
+---
+And in general
+\begin{multline*}
+(p_1+p_2+\ldots+p_n)/h=\Sigma p_r/h-\Sigma p_sp_t/h+\Sigma p_rp_sp_t/h\ldots\\
++(-1)^{n-1}p_1p_2\ldots p_n/h.
+\end{multline*}
+
+=== f-24.6
+name: (24.6)
+label: (24.6)
+kind: formula
+item: (24.6)
+chapter: 14
+folio: 145
+section: 2
+rows: ch14-018 ch14-019
+seen: img_all/folio_145.png; hires/folio_145.png crop (130,170)-(1330,1020)
+check: agrees
+cite: it follows by repeated application of X. that || X. || def-X || 145
+note: The citation `by repeated application of X.' stands inside the statement and is given here as printed.
+---
+If $p_sp_t/h=0$ for all pairs of values of $s$ and $t$, it follows by repeated application of X. that
+\[ (p_1+p_2+\ldots+p_n)/h=\sum_{1}^{n}p_r/h. \]
+
+=== f-24.7
+name: (24.7)
+label: (24.7)
+kind: formula
+item: (24.7)
+chapter: 14
+folio: 145
+section: 2
+rows: ch14-020 ch14-021 ch14-022
+seen: img_all/folio_145.png; hires/folio_145.png crop (130,170)-(1330,1020)
+check: agrees
+---
+If $p_sp_t/h=0$, etc., and $(p_1+p_2+\ldots+p_n)/h=1$, \textit{i.e.} if $p_1p_2\ldots p_n$ form, relatively to $h$, a set of exclusive and exhaustive alternatives, then
+\[ \sum_{1}^{n}p_r/h=1. \]
+
+=== f-25
+name: (25)
+label: (25)
+kind: formula
+item: (25)
+chapter: 14
+folio: 145
+section: 2
+rows: ch14-023
+seen: img_all/folio_145.png; hires/folio_145.png crop (130,170)-(1330,1020)
+check: agrees
+cite: by (9) if $ah$ is not inconsistent ; || (9) || f-9 || 145
+cite: by (9), if $ah$ is not inconsistent. || (9) || f-9 || 145
+cite: by (24.6) || (24.6) || f-24.6 || 145
+cite: the result follows at once by (8). || (8) || f-8 || 145
+---
+If $p_1p_2\ldots p_n$ form, relative to $h$, a set of exclusive and exhaustive alternatives,
+\[ a/h=\sum_{1}^{n}p_ra/h. \]
+
+=== f-25.1
+name: (25.1)
+label: (25.1)
+kind: formula
+item: (25.1)
+chapter: 14
+folio: 145
+section: 2
+rows: ch14-034 ch14-035
+seen: img_all/folio_145.png; hires/folio_145.png crop (130,1950)-(1330,2300)
+check: agrees
+---
+If $p_ra/h=\mathrm{X}_r$, the above may be written
+\[ p_r/ah=\frac{\mathrm{X}_r}{\sum\limits_{1}^{n}\mathrm{X}_r}. \]
+
+=== f-26
+name: (26)
+label: (26)
+kind: formula
+item: (26)
+chapter: 14
+folio: 146
+section: 2
+rows: ch14-036
+seen: img_all/folio_146.png; hires/folio_146.png crop (130,170)-(1330,1130)
+check: agrees
+cite: by (24), || (24) || f-24 || 146
+cite: by (13.1) and (8). || (13.1) || f-13.1 || 146
+cite: by (13.1) and (8). || (8) || f-8 || 146
+---
+$a/h=(a+\bar{h})/h$.
+
+=== f-26.1
+name: (26.1)
+label: (26.1)
+kind: formula
+item: (26.1)
+chapter: 14
+folio: 146
+section: 2
+rows: ch14-039
+seen: img_all/folio_146.png; hires/folio_146.png crop (130,170)-(1330,1130)
+check: agrees
+---
+This may be written
+\[ a/h=(h\supset a)/h. \]
+
+=== f-27
+name: (27)
+label: (27)
+kind: formula
+item: (27)
+chapter: 14
+folio: 146
+section: 2
+rows: ch14-040 ch14-041
+seen: img_all/folio_146.png; hires/folio_146.png crop (130,170)-(1330,1130)
+check: agrees
+cite: by (24) and hypothesis || (24) || f-24 || 146
+cite: by (v.). || (v.) || ax-v || 146
+---
+If $(a+b)/h=0$, $a/h=0$.
+
+=== f-27.1
+name: (27.1)
+label: (27.1)
+kind: formula
+item: (27.1)
+chapter: 14
+folio: 146
+section: 2
+rows: ch14-044 ch14-045 ch14-046
+seen: img_all/folio_146.png; hires/folio_146.png crop (130,170)-(1330,1130)
+check: agrees
+cite: This follows from (24). || (24) || f-24 || 146
+---
+If $a/h=0$ and $b/h=0$, $(a+b)/h=0$.
+
+=== f-28
+name: (28)
+label: (28)
+kind: formula
+item: (28)
+chapter: 14
+folio: 146
+section: 2
+rows: ch14-047 ch14-048
+seen: img_all/folio_146.png; hires/folio_146.png crop (130,170)-(1330,1130)
+check: agrees
+cite: by (24.3), || (24.3) || f-24.3 || 146
+cite: by (1.1) and (8), together with the hypothesis. || (1.1) || f-1.1 || 146
+cite: by (1.1) and (8), together with the hypothesis. || (8) || f-8 || 146
+note: After the derivation the page continues: `That is to say, a certain proposition is implied by every proposition.'
+---
+If $a/h=1$, $(a+\bar{b})/h=1$,
+
+=== f-28.1
+name: (28.1)
+label: (28.1)
+kind: formula
+item: (28.1)
+chapter: 14
+folio: 146
+section: 2
+rows: ch14-051 ch14-052
+seen: img_all/folio_146.png; hires/folio_146.png crop (130,170)-(1330,1130)
+check: agrees
+cite: by substituting $\bar{a}$ for $a$ and $b$ for $\bar{b}$ in (28). || (28) || f-28 || 146
+note: The sentence continues with the citation `by substituting $\bar{a}$ for $a$ and $b$ for $\bar{b}$ in (28).', and then: `That is to say, a certainly false proposition implies every proposition.'
+---
+If $a/h=0$, $(\bar{a}+b)/h=1$
+
+=== f-29
+name: (29)
+label: (29)
+kind: formula
+item: (29)
+chapter: 14
+folio: 146
+section: 2
+rows: ch14-053 ch14-054
+seen: img_all/folio_146.png; hires/folio_146.png crop (130,1120)-(1330,2280)
+check: agrees
+cite: by (15). || (15) || f-15 || 146
+cite: by (27), || (27) || f-27 || 146
+---
+If $a/(h_1+h_2)=1$, $a/h_1=1$,
+
+=== f-29.1
+name: (29.1)
+label: (29.1)
+kind: formula
+item: (29.1)
+chapter: 14
+folio: 146
+section: 2
+rows: ch14-058 ch14-059 ch14-060
+seen: img_all/folio_146.png; hires/folio_146.png crop (130,1120)-(1330,2280)
+check: agrees
+cite: As in (20) || (20) || f-20 || 146
+cite: by (27.1), || (27.1) || f-27.1 || 146
+note: The derivation opens `As in (20)'; the number is given here as printed.
+---
+If $a/h_1=1$ and $a/h_2=1$, $a/(h_1+h_2)=1$.
+
+=== f-29.2
+name: (29.2)
+label: (29.2)
+kind: formula
+item: (29.2)
+chapter: 14
+folio: 146
+section: 2
+rows: ch14-063 ch14-064
+seen: img_all/folio_146.png; hires/folio_146.png crop (130,1120)-(1330,2280)
+check: agrees
+cite: This follows from (29). || (29) || f-29 || 146
+---
+If $a/(h_1+h_2)=0$, $a/h_1=0$.
+
+=== f-29.3
+name: (29.3)
+label: (29.3)
+kind: formula
+item: (29.3)
+chapter: 14
+folio: 146
+section: 2
+rows: ch14-065 ch14-066 ch14-067
+seen: img_all/folio_146.png; hires/folio_146.png crop (130,1120)-(1330,2280)
+check: agrees
+cite: This follows from (29.1). || (29.1) || f-29.1 || 146
+---
+If $a/h_1=0$ and $a/h_2=0$, $a/(h_1+h_2)=0$.
+
+=== f-30
+name: (30)
+label: (30)
+kind: formula
+item: (30)
+chapter: 14
+folio: 146
+section: 3
+rows: ch14-068 ch14-069
+seen: img_all/folio_146.png; hires/folio_146.png crop (130,1120)-(1330,2280); img_all/folio_147.png; hires/folio_147.png crop (130,150)-(1330,520) (remark after the derivation)
+check: agrees
+cite: by (24.2), || (24.2) || f-24.2 || 146
+note: After the derivation the page continues (folio 147): `Thus, if a proposition is irrelevant to an argument, then the contradictory of the proposition is also irrelevant.'
+---
+If $a/h_1h_2=a/h_1$, then $a/h_1\bar{h}_2=a/h_1$, if $h_1\bar{h}_2$ is not inconsistent.
+
+=== f-31
+name: (31)
+label: (31)
+kind: formula
+item: (31)
+chapter: 14
+folio: 147
+section: 3
+rows: ch14-076 ch14-077
+seen: img_all/folio_147.png; hires/folio_147.png crop (130,170)-(1330,900)
+check: agrees
+cite: This follows by (iv. c), || (iv. c) || ax-iv-c || 147
+cite: by X. || X. || def-X || 147
+mention: (see XIV.) || XIV. || def-XIV || 147
+mention: (see XIII.) || XIII. || def-XIII || 147
+---
+If $a_2/a_1h=a_2/h$ and $a_2h$ is not inconsistent, $a_1/a_2h=a_1/h$.
+
+=== f-32
+name: (32)
+label: (32)
+kind: formula
+item: (32)
+chapter: 14
+folio: 147
+section: 4
+rows: ch14-080 ch14-081
+seen: img_all/folio_147.png; hires/folio_147.png crop (130,170)-(1330,900)
+check: agrees
+cite: by X., || X. || def-X || 147
+---
+If $a/hh_1>a/h$, $h_1/ah>h_1/h$.
+
+=== f-33
+name: (33)
+label: (33)
+kind: formula
+item: (33)
+chapter: 14
+folio: 147
+section: 4
+rows: ch14-087
+seen: img_all/folio_147.png; hires/folio_147.png crop (130,1380)-(1330,2300)
+check: agrees
+---
+If $x$ is favourable to $a/h$, and $h_1$ is not less favourable to $a/hx$ than $x$ is to $a/hh_1$, then $h_1$ is favourable to $a/h$.
+
+=== f-33.1
+name: (33.1)
+label: (33.1)
+kind: formula
+item: (33.1)
+chapter: 14
+folio: 147
+section: 4
+rows: ch14-089
+seen: img_all/folio_147.png; hires/folio_147.png crop (130,1380)-(1330,2300)
+check: agrees
+---
+\textit{A fortiori}, if $x$ is favourable to $a/h$ and not favourable to $a/hh_1$, and if $h_1$ is not unfavourable to $a/hx$, then $h_1$ is favourable to $a/h$.
+
+=== f-34
+name: (34)
+label: (34)
+kind: formula
+item: (34)
+chapter: 14
+folio: 147
+section: 4
+rows: ch14-090
+seen: img_all/folio_147.png; hires/folio_147.png crop (130,1380)-(1330,2300); hires/folio_148.png crop (130,170)-(1330,720)
+check: agrees
+cite: This follows by the same reasoning as (33), || (33) || f-33 || 147
+note: The ledger's mark of a judged printing fault for (34) stands on the formula of the derivation (row ch14-091, folio 148), which is not transcribed here; the statement itself is given as printed.
+---
+If $x$ is favourable to $a/h$, and $h_1$ is not less favourable to $x/ha$ than $x$ is to $h_1/ha$, then $h_1$ is favourable to $a/h$.
+
+=== f-35
+name: (35)
+label: (35)
+kind: formula
+item: (35)
+chapter: 14
+folio: 148
+section: 4
+rows: ch14-092
+seen: img_all/folio_148.png; hires/folio_148.png crop (130,170)-(1330,720)
+check: agrees
+---
+If $x$ is favourable to $a/h$, but not more favourable to it than $h_1x$ is, and not less favourable to it than to $a/hh_1$, then $h_1$ is favourable to $a/h$.
+
+=== f-36
+name: (36)
+label: (36)
+kind: formula
+item: (36)
+chapter: 14
+folio: 148
+section: 5
+rows: ch14-094 ch14-095
+seen: img_all/folio_148.png; hires/folio_148.png crop (130,1100)-(1330,2300)
+check: agrees
+cite: by X., || X. || def-X || 148
+cite: by XIII. || XIII. || def-XIII || 148
+---
+If $a_1/h$ and $a_2/h$ are independent, $a_1a_2/h=a_1/h\mathbin{.}a_2/h$.
+
+=== f-37
+name: (37)
+label: (37)
+kind: formula
+item: (37)
+chapter: 14
+folio: 148
+section: 5
+rows: ch14-099 ch14-100
+seen: img_all/folio_148.png; hires/folio_148.png crop (130,1100)-(1330,2300)
+check: agrees
+cite: by repeated applications of X. || X. || def-X || 148
+---
+If $p_1/h=p_2/p_1h=p_3/p_1p_2h=\ldots$,
+\[ p_1p_2p_3\ldots p_n/h=\{p_1/h\}^{n}. \]
+
+=== f-38
+name: (38)
+label: (38)
+kind: formula
+item: (38)
+chapter: 14
+folio: 148
+section: 6
+rows: ch14-102
+seen: img_all/folio_148.png; hires/folio_148.png crop (130,1100)-(1330,2300)
+check: agrees
+cite: by X., || X. || def-X || 148
+ledger: ch14-102 || The point between the second and third fractions is printed at the height of the fraction bars and is set here as a raised point. The ledger writes it on the line.
+---
+$\dfrac{a_1/bh}{a_2/bh}=\dfrac{b/a_1h}{b/a_2h}\cdot\dfrac{a_1/h}{a_2/h}$, provided $bh$, $a_1h$, and $a_2h$ are each consistent.
+
+=== f-38.1
+name: (38.1)
+label: (38.1)
+kind: formula
+item: (38.1)
+chapter: 14
+folio: 148 149
+section: 6
+rows: ch14-106 ch14-107 ch14-108 ch14-109 ch14-110 ch14-111 ch14-112
+seen: img_all/folio_148.png; hires/folio_148.png crop (130,1100)-(1330,2300); img_all/folio_149.png
+check: agrees
+---
+If $a_1/h=p_1$, $a_2/h=p_2$, $b/a_1h=q_1$, $b/a_2h=q_2$, and $a_1/bh+a_2/bh=1$, then it easily follows that
+\[ a_1/bh=\frac{p_1q_1}{p_1q_1+p_2q_2}, \]
+and
+\[ a_2/bh=\frac{p_2q_2}{p_1q_1+p_2q_2}. \]
+
+=== f-38.2
+name: (38.2)
+label: (38.2)
+kind: formula
+item: (38.2)
+chapter: 14
+folio: 149
+section: 6
+rows: ch14-113 ch14-114 ch14-115
+seen: img_all/folio_149.png
+check: agrees
+note: The sentence continues after the second formula: `since $a_1/h\neq 0$, unless $a_1h$ is inconsistent.' (ledger row ch14-116).
+---
+If $a_1/h=a_2/h$ the above reduces to
+\[ a_1/bh=\frac{q_1}{q_1+q_2}, \]
+and
+\[ a_2/bh=\frac{q_2}{q_1+q_2}, \]
+
+=== f-39
+name: (39)
+label: (39)
+kind: formula
+item: (39)
+chapter: 14
+folio: 150
+section: 7
+rows: ch14-120 ch14-121
+seen: img_all/folio_150.png; hires/folio_150.png crop (130,280)-(1330,1240)
+check: agrees
+cite: by X. and (24.2) || X. || def-X || 150
+cite: by X. and (24.2) || (24.2) || f-24.2 || 150
+note: The citation `by X. and (24.2)' is printed at the right of the first line, before `$=\frac{u}{u+v}$'.
+---
+\begin{align*}
+a/h_1h_2h&=\frac{ah_1h_2/h}{h_1h_2/h}=\frac{ah_1h_2/h}{ah_1h_2/h+\bar{a}h_1h_2/h}\\
+&=\frac{u}{u+v},
+\end{align*}
+where $u$ is the \textit{\`a priori} probability of the conclusion $a$ and both hypotheses $h_1$ and $h_2$ jointly, and $v$ is the \textit{\`a priori} probability of the contradictory of the conclusion and both hypotheses $h_1$ and $h_2$ jointly.
+
+=== f-40
+name: (40)
+label: (40)
+kind: formula
+item: (40)
+chapter: 14
+folio: 150
+section: 7
+rows: ch14-122 ch14-123 ch14-124 ch14-125
+seen: img_all/folio_150.png; hires/folio_150.png crop (130,280)-(1330,1240)
+check: agrees
+---
+\begin{align*}
+a/h_1h_2=\frac{ah_1/h_2}{ah_1/h_2+\bar{a}h_1/h_2}&=\frac{h_1/ah_2\mathbin{.}q}{h_1/ah_2\mathbin{.}q+h_1/\bar{a}h_2\mathbin{.}(1-q)},\\
+&=\frac{h_2/ah_1\mathbin{.}p}{h_2/ah_1\mathbin{.}p+h_2/\bar{a}h_1\mathbin{.}(1-p)},
+\end{align*}
+where $p=a/h_1$ and $q=a/h_2$.
+
+=== f-40.1
+name: (40.1)
+label: (40.1)
+kind: formula
+item: (40.1)
+chapter: 14
+folio: 150
+section: 7
+rows: ch14-126 ch14-127 ch14-128
+seen: img_all/folio_150.png; hires/folio_150.png crops (130,280)-(1330,1240), (130,1180)-(1330,1420), (130,2100)-(1330,2260)
+check: agrees
+mention: The substance of propositions (41) to (49) below is derived in its entirety from his notes, || (41) || f-41 || 150
+mention: The substance of propositions (41) to (49) below is derived in its entirety from his notes, || (49) || f-49 || 150
+note: After the item the page has a paragraph that begins `These results are not very valuable' and ends `which I have his permission to print below.' The foot-note to that paragraph names the propositions (41) to (49). Neither is transcribed.
+---
+If $p=\tfrac{1}{2}$, $a/h_1h_2=\dfrac{h_2/ah_1}{h_2/ah_1+h_2/\bar{a}h_1}$,
+
+and increases with $\dfrac{h_2/ah_1}{h_2/\bar{a}h_1}$.
+
+=== def-XV
+name: Def. XV
+label: XV.
+kind: definition
+item: Def. XV
+chapter: 14
+folio: 150
+section: 8
+rows: ch14-129
+seen: img_all/folio_150.png; hires/folio_150.png crop (130,1560)-(1330,2130)
+check: agrees
+note: The definition is introduced by `Let us write' and followed by: `We may call $\{a^{h}b\}$ \textit{the coefficient of influence} of $b$ upon $a$ on hypothesis $h$.'
+---
+\[ a/bh=\{a^{h}b\}a/h \tag*{Def.} \]
+
+=== def-XVI
+name: Def. XVI
+label: XVI.
+kind: definition
+item: Def. XVI
+chapter: 14
+folio: 150
+section: 8
+rows: ch14-131 ch14-132
+seen: img_all/folio_150.png; hires/folio_150.png crop (130,1560)-(1330,2130)
+check: agrees
+note: The page continues: `These coefficients thus belong by definition to a general class of operators, which we may call \textit{separative factors}.'
+---
+\[ \{a^{h}b\}\cdot\{ab^{h}c\}=\{a^{h}b^{h}c\} \tag*{Def.} \]
+and similarly
+\[ \{a^{h}b\}\cdot\{ab^{h}cd^{h}e\}=\{a^{h}b^{h}cd^{h}e\}. \]
+
+=== f-41
+name: (41)
+label: (41)
+kind: formula
+item: (41)
+chapter: 14
+folio: 150
+section: 8
+rows: ch14-133
+seen: img_all/folio_150.png; hires/folio_150.png crop (130,1560)-(1330,2130)
+check: agrees
+---
+\[ ab/h=\{a^{h}b\}\mathbin{.}a/h\mathbin{.}b/h, \]
+
+=== f-41.1
+name: (41.1)
+label: (41$\cdot$1)
+kind: formula
+item: (41.1)
+chapter: 14
+folio: 151
+section: 8
+rows: ch14-137
+seen: img_all/folio_151.png; hires/folio_151.png crop (130,170)-(1330,900)
+check: agrees
+cite: by (41), || (41) || f-41 || 151
+cite: by (41). || (41) || f-41 || 151
+note: The number is printed with a raised point, `(41$\cdot$1)'.
+---
+\[ abc/h=\{a^{h}b^{h}c\}\mathbin{.}a/h\mathbin{.}b/h\mathbin{.}c/h. \]
+
+=== f-41.2
+name: (41.2)
+label: (41.2)
+kind: formula
+item: (41.2)
+chapter: 14
+folio: 151
+section: 8
+rows: ch14-140
+seen: img_all/folio_151.png; hires/folio_151.png crop (130,170)-(1330,900)
+check: agrees
+---
+And in general
+\[ abcd\ldots/h=\{a^{h}b^{h}c^{h}d^{h}\ldots\}\mathbin{.}a/h\mathbin{.}b/h\mathbin{.}c/h\mathbin{.}d/h\ldots \]
+
+=== f-42
+name: (42)
+label: (42)
+kind: formula
+item: (42)
+chapter: 14
+folio: 151
+section: 8
+rows: ch14-141
+seen: img_all/folio_151.png; hires/folio_151.png crop (130,170)-(1330,900)
+check: agrees
+---
+\[ \{a^{h}b\}=\{b^{h}a\}, \]
+
+=== f-42.1
+name: (42.1)
+label: (42.1)
+kind: formula
+item: (42.1)
+chapter: 14
+folio: 151
+section: 8
+rows: ch14-143
+seen: img_all/folio_151.png; hires/folio_151.png crop (130,170)-(1330,900)
+check: agrees
+---
+\[ \{a^{h}b^{h}c\}=\{a^{h}c^{h}b\}, \]
+
+=== f-42.2
+name: (42.2)
+label: (42.2)
+kind: formula
+item: (42.2)
+chapter: 14
+folio: 151
+section: 8
+rows: ch14-145 ch14-146
+seen: img_all/folio_151.png; hires/folio_151.png crops (130,170)-(1330,900), (130,880)-(1330,1640)
+check: agrees
+---
+And in general we have \textit{a commutative rule}, by which the order of the terms may be always commuted---
+
+\textit{e.g.}
+\begin{gather*}
+\{a^{h}bc^{h}\,def\,{}^{h}g\}=\{bc^{h}a^{h}g^{h}\,def\}\\
+\{a^{h}bc^{h}\,def\,{}^{h}g\}=\{a^{h}cb^{h}\,fed\,{}^{h}g\}.
+\end{gather*}
+
+=== f-43
+name: (43)
+label: (43)
+kind: formula
+item: (43)
+chapter: 14
+folio: 151
+section: 8
+rows: ch14-147 ch14-151
+seen: img_all/folio_151.png; hires/folio_151.png crops (130,880)-(1330,1640), (350,1080)-(1150,1500) zoom 2
+check: agrees
+note: At \kOmit{} the page gives the derivation of the first example (`for $abcde/h=\ldots$ and also $abcde/h=\ldots$', ledger rows ch14-148 to ch14-150), which is not transcribed.
+---
+As a multiplier the separative factor operates so as to separate the terms that may be associated (or joined) in the multiplicand.
+
+Thus
+\[ \{ab^{h}cd^{h}e\}\mathbin{.}\{a^{h}b\}=\{a^{h}b^{h}cd^{h}e\}, \]
+\kOmit
+
+Similarly (for example)
+\[ \{abc^{h}d^{h}ef\}\mathbin{.}\{ab^{h}c\}\mathbin{.}\{a^{h}b\}=\{a^{h}b^{h}c^{h}d^{h}ef\}. \]
+
+=== f-44
+name: (44)
+label: (44)
+kind: formula
+item: (44)
+chapter: 14
+folio: 151
+section: 8
+rows: ch14-152
+seen: img_all/folio_151.png; hires/folio_151.png crops (130,880)-(1330,1640), (350,1080)-(1150,1500) zoom 2
+check: agrees
+note: The page continues: `For $ab/h=\{ab\}ab/h$. By a symbolic convention, therefore, we may put $\{ab\}=1$.' (ledger rows ch14-153, ch14-154).
+ledger: ch14-152 || The point is printed at mid height, as in XVI.; the points of (43), in the lines above it, stand on the line. The ledger writes this point on the line.
+---
+\[ \{a^{h}b\}\cdot\{ab\}=\{a^{h}b\}. \]
+
+=== f-44.1
+name: (44.1)
+label: (44.1)
+kind: formula
+item: (44.1)
+chapter: 14
+folio: 151
+section: 8
+rows: ch14-155 ch14-156
+seen: img_all/folio_151.png; hires/folio_151.png crops (130,880)-(1330,1640), (130,1620)-(1330,2320)
+check: agrees
+---
+If $\{a^{h}b\}=1$, it follows that $a/h$ and $b/h$ are independent arguments ; and conversely.
+
+=== f-45
+name: (45)
+label: (45)
+kind: formula
+item: (45)
+chapter: 14
+folio: 151
+section: 8
+rows: ch14-157
+seen: img_all/folio_151.png; hires/folio_151.png crop (130,1620)-(1330,2320)
+check: agrees
+cite: by (vi.) and (12). || (vi.) || ax-vi || 151
+cite: by (vi.) and (12). || (12) || f-12 || 151
+note: The citation `by (vi.) and (12).' is given here as printed. The ledger remarks that the content of the step is $aa\equiv a$ of (iii.) (row ch14-158).
+---
+Rule of Repetition $\{aa^{h}b\}=\{a^{h}b\}$.
+
+=== f-46
+name: (46)
+label: (46)
+kind: formula
+item: (46)
+chapter: 14
+folio: 151 152
+section: 8
+rows: ch14-159 ch14-160 ch14-161 ch14-162 ch14-163 ch14-164 ch14-165 ch14-166 ch14-167 ch14-168 ch14-169 ch14-170 ch14-171
+seen: img_all/folio_151.png; hires/folio_151.png crops (130,1620)-(1330,2320), (130,2010)-(1330,2080) zoom 2; img_all/folio_152.png; hires/folio_152.png crops (130,150)-(1330,880), (130,820)-(1330,960)
+check: agrees
+cite: by (38). || (38) || f-38 || 151
+cite: by (38), || (38) || f-38 || 152
+cite: by (41.2), || (41.2) || f-41.2 || 152
+note: Only the first proportion stands directly against the number. The item is transcribed as far as `where variations of $x$ are involved', because the formula that the following text calls the cumulative formula is reached only there; the citations printed at the right of three of the lines (`by (38).', `by (38),', `by (41.2),') are listed separately and left out of the transcription.
+ledger: ch14-161 || In the line after `Then by repetition' the second and third groups are printed without $h$, and the second term of the second group is printed with the solidus after the $b$ (`$x'b/$'). The ledger reads that term as $x'/b$ and remarks that $x'/ah$, $x'/bh$ would agree with the next line.
+ledger: ch14-162 || The ledger judges the line that begins `$=(x/h)^{n+1}a/xh$' a fault of the print: with the head of the chain read as printed ($x'/a$, $x'/b\ldots$, row ch14-161) the line is false, and the ledger sets against this row the form in which the head is corrected to $x'/ah$, $x'/bh\ldots$
+---
+\textit{The Cumulative Formula} :
+\begin{gather*}
+x/ah:x'/ah:x''/ah:\ldots\\
+=x/h\mathbin{.}a/xh:x'/h\mathbin{.}a/x'h:x''/h\mathbin{.}a/x''h:\ldots
+\end{gather*}
+Take $n+1$ propositions $a$, $b$, $c\ldots$ Then by repetition
+\begin{gather*}
+x/ah\mathbin{.}x/bh\mathbin{.}x/ch\ldots:x'/a\mathbin{.}x'b/\mathbin{.}x'/c\ldots:x''/a\mathbin{.}x''/b\mathbin{.}x''/c\ldots:\ldots\\
+=(x/h)^{n+1}a/xh\mathbin{.}b/xh\ldots:(x'/h)^{n+1}a/x'h\mathbin{.}b/x'h\ldots\\
+:(x''/h)^{n+1}a/x''h\mathbin{.}b/x''h\ldots
+\end{gather*}
+which may be written
+\begin{gather*}
+\overset{n+1}{\Pi}x/ah:\overset{n+1}{\Pi}x'/ah:\overset{n+1}{\Pi}x''/ah:\ldots\\
+=(x/h)^{n+1}\overset{n+1}{\Pi}a/xh:(x'/h)^{n+1}\overset{n+1}{\Pi}a/x'h:\ldots
+\end{gather*}
+Now
+\begin{gather*}
+x/habc\ldots:x'/habc\ldots:x''/habc\ldots\\
+=x/h\mathbin{.}(abc\ldots)/xh:x'/h\mathbin{.}(abc\ldots)/x'h:\ldots
+\end{gather*}
+and
+\begin{gather*}
+abc\ldots/xh=\{a^{xh}b^{xh}c\ldots\}\overset{n+1}{\Pi}a/xh\\
+\therefore\ (x/h)^{n}\mathbin{.}x/habc\ldots:(x'/h)^{n}\mathbin{.}x'/habc\ldots:(x''/h)^{n}\mathbin{.}x''/habc\ldots:\ldots\\
+=\{a^{xh}b^{xh}c\ldots\}x/ah\mathbin{.}x/bh\mathbin{.}x/ch\ldots:\{a^{x'h}b^{x'h}c\ldots\}x'/ah\mathbin{.}x'/bh\\
+\mathbin{.}x'/ch\ldots:\ldots
+\end{gather*}
+which may be written
+\[ (x/h)^{n}\mathbin{.}x/habc\ldots\propto\{a^{xh}b^{xh}c\ldots\}\mathbin{.}x/ah\mathbin{.}x/bh\mathbin{.}x/ch\ldots \]
+where variations of $x$ are involved.
+
+=== f-46.1
+name: (46.1)
+label: (46.1).
+kind: formula
+item: (46.1)
+chapter: 14
+folio: 152
+section: 8
+rows: ch14-176 ch14-177
+seen: img_all/folio_152.png; hires/folio_152.png crops (130,1960)-(1330,2180), (130,2060)-(1330,2330)
+check: agrees
+ledger: ch14-177 || The consequent is printed without a factor $(x/h)^{n}$ on the left. The ledger judges this a fault of the print (the factor is present in the last line of (46)).
+---
+If $abc\ldots/xh=\{a^{xh}b^{xh}c\ldots\}\,a/xh\mathbin{.}b/xh\mathbin{.}c/xh\ldots$
+
+then\quad $x/habc\ldots\propto\{a^{xh}b^{xh}c\ldots\}\,x/ah\mathbin{.}x/bh\mathbin{.}x/ch\ldots$
+
+=== f-46.2
+name: (46.2)
+label: (46.2)
+kind: formula
+item: (46.2)
+chapter: 14
+folio: 153
+section: 8
+rows: ch14-178
+seen: img_all/folio_153.png; hires/folio_153.png crop (130,560)-(1330,1250)
+check: agrees
+cite: by (24.7). || (24.7) || f-24.7 || 153
+ledger: ch14-178 || The print has the exponent $-n$ on $(x/h)$ together with $n-1$ above each $\Pi$. The ledger judges the two indices not to agree with each other.
+---
+If $x$, $x'$, $x''\ldots$ are exclusive and exhaustive alternatives,
+\[ x/habc\ldots=\frac{(x/h)^{-n}\mathbin{.}\{a^{xh}b^{xh}c\ldots\}\overset{n-1}{\Pi}x/ah}{\Sigma[(x'/h)^{-n}\mathbin{.}\{a^{x'h}b^{x'h}c\ldots\}\overset{n-1}{\Pi}x'/ah]}, \]
+
+=== f-47
+name: (47)
+label: (47).
+kind: formula
+item: (47)
+chapter: 14
+folio: 153
+section: 8
+rows: ch14-181 ch14-182
+seen: img_all/folio_153.png; hires/folio_153.png crop (130,560)-(1330,1250)
+check: agrees
+ledger: ch14-181 ch14-182 || The points between the fractions, before the square bracket and inside it are printed at the height of the fraction bars and are set here as raised points; the points inside the numerators and denominators stand on the line. The ledger writes all of them on the line.
+---
+\begin{multline*}
+\frac{x/habc\ldots}{x/h}=\frac{a/h\mathbin{.}b/h\mathbin{.}c/h\ldots}{abc\ldots/h}\cdot\frac{abc\ldots/xh}{a/xh\mathbin{.}b/xh\mathbin{.}c/xh\ldots}\\
+\cdot\left[\frac{x/ah}{x/h}\cdot\frac{x/bh}{x/h}\ldots\right].
+\end{multline*}
+
+=== f-47.1
+name: (47.1)
+label: (47.1)
+kind: formula
+item: (47.1)
+chapter: 14
+folio: 153
+section: 8
+rows: ch14-187
+seen: img_all/folio_153.png; hires/folio_153.png crop (130,1230)-(1330,2260)
+check: agrees
+---
+The above formula may be written in the condensed form
+\[ \{abc\ldots{}^{h}x\}=\frac{1}{\{a^{h}b^{h}c^{h}\ldots\}}\cdot\{a^{xh}b^{xh}c^{xh}\ldots\}\cdot[\{a^{h}x\}\cdot\{b^{h}x\}\cdot\{c^{h}x\}\ldots]. \]
+
+=== f-48
+name: (48)
+label: (48).
+kind: formula
+item: (48)
+chapter: 14
+folio: 153
+section: 8
+rows: ch14-188
+seen: img_all/folio_153.png; hires/folio_153.png crop (130,1230)-(1330,2260)
+check: agrees
+cite: This follows at once from (46.2), || (46.2) || f-46.2 || 153
+note: After the citation the page continues: `since $x$ and $\bar{x}$ are exclusive and exhaustive alternatives. (It is assumed that $xh$, $\bar{x}h$, and $ah$, etc., are not inconsistent.)'
+ledger: ch14-188 || The point between the second and third fractions is printed at the height of the fraction bars and is set here as a raised point. The ledger writes it on the line.
+---
+\[ \frac{\{x/h\}^{n}x/habc\ldots}{\{\bar{x}/h\}^{n}\bar{x}/habc\ldots}=\frac{\{a^{xh}b^{xh}c^{xh}\ldots\}}{\{a^{\bar{x}h}b^{\bar{x}h}c^{\bar{x}h}\ldots\}}\cdot\frac{x/ah\mathbin{.}x/bh\mathbin{.}x/ch\ldots}{\bar{x}/ah\mathbin{.}\bar{x}/bh\mathbin{.}\bar{x}/ch\ldots}. \]
+
+=== f-48.1
+name: (48.1)
+label: (48.1)
+kind: formula
+item: (48.1)
+chapter: 14
+folio: 154
+section: 8
+rows: ch14-190
+seen: img_all/folio_154.png; hires/folio_154.png crop (130,150)-(1330,1000)
+check: agrees
+note: The page continues: `This gives the effect on the odds (prob. $x$ : prob. $\bar{x}$) of the extra knowledge $a$.'
+---
+\[ \frac{x/habcd\ldots}{\bar{x}/habcd\ldots}:\frac{x/hbcd\ldots}{\bar{x}/hbcd\ldots}=\frac{\{a^{xh}bcd\ldots\}\cdot x/ah}{\{a^{\bar{x}h}bcd\ldots\}\cdot\bar{x}/ah}:\frac{x/h}{\bar{x}/h}. \]
+
+=== f-49
+name: (49)
+label: (49)
+kind: formula
+item: (49)
+chapter: 14
+folio: 154
+section: 8
+rows: ch14-191 ch14-192 ch14-193 ch14-194
+seen: img_all/folio_154.png; hires/folio_154.png crop (130,150)-(1330,1000)
+check: agrees
+cite: by (24.2). || (24.2) || f-24.2 || 154
+---
+When several data co-operate as evidence in favour of a proposition, they continually strengthen their own mutual probabilities, on the assumption that when the proposition is known to be true or to be false the data jointly are not counterdependent.
+
+\textit{I.e.} if $\{a^{xh}b^{xh}c\ldots\}$ and $\{a^{\bar{x}h}b^{\bar{x}h}c\ldots\}$ are not less than unity, and $x/kh>x/h$ where $k$ is any of the data $a$, $b$, $c\ldots$, then $\{a^{h}b^{h}c^{h}d\ldots\}$ beginning with unity, continually increases, as the number of its terms is increased.
+
+=== f-49.1
+name: (49.1)
+label: (49.1)
+kind: formula
+item: (49.1)
+chapter: 14
+folio: 155
+section: 8
+rows: ch14-209 ch14-210 ch14-211 ch14-212 ch14-213 ch14-214 ch14-215
+seen: img_all/folio_155.png; hires/folio_155.png crop (130,150)-(1330,800)
+check: agrees
+note: The braces in `$\{a^{h}x\}-1$, $\{b^{h}x-1\}$, $\{c^{h}x-1\}$' are placed as printed (ledger row ch14-214).
+note: The page continues: `Mr.~Johnson describes this result as a generalisation of the corrected ``\,middle term fallacy\,'' (see Chap.~V. \S\,4).'
+---
+The above proposition can be generalised for the case of exclusive alternatives $x$, $x'$, $x''\ldots$ (in place of $x$, $\bar{x}$).
+
+For $\{a^{h}b^{h}c^{h}\ldots\}$
+\begin{align*}
+&=x/h\mathbin{.}\{a^{xh}b^{xh}c\ldots\}\{a^{h}x\}\ \{b^{h}x\}\{c^{h}x\}\ldots\\
+&+x'/h\mathbin{.}\{a^{x'h}b^{x'h}c\ldots\}\{a^{h}x'\}\ \{b^{h}x'\}\{c^{h}x'\}\ldots\\
+&+x''/h\mathbin{.}\{a^{x''h}b^{x''h}c\ldots\}\{a^{h}x''\}\ \{b^{h}x''\}\{c^{h}x''\}\ldots+\ldots\ ;
+\end{align*}
+from which it follows that, if $\{a^{xh}b^{xh}c\ldots\}$\,etc.\ $\nless 1$, and if $\{a^{h}x\}-1$, $\{b^{h}x-1\}$, $\{c^{h}x-1\}$, etc., have the same sign, then $\{a^{h}b^{h}c\ldots\}$ is increasing (with the number of letters) from unity.
