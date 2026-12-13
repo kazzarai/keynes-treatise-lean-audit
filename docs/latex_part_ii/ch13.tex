@@ -1,0 +1,1002 @@
+% 道具 tools/latex_part_ii.py が作る。手で直さない。
+\KChapter{13}{第 XIII 章 The Fundamental Theorems of Necessary Inference}{139}{143}
+\KSumBegin
+\KSum{rows}{170}
+\KSum{f}{169}
+\KSum{n}{0}
+\KSum{b}{1}
+\KSum{r}{0}
+\KSum{conv}{169}
+\KSum{over}{1}
+\KSum{unconv}{0}
+\KSum{ok}{91}
+\KSum{eq}{78}
+\KSum{err}{0}
+\KSum{def}{0}
+\KSum{mi}{0}
+\KSumEnd
+\KErrBegin{0}
+\KErrEnd
+\KDiscBegin
+\KSrcColl{main}{13}{(2)}{139}{P2 → 7i th\KU{}13\KU{}2\KU{}src}{E}{7f Lean deviated from print; re-stated in printed form (7i)}
+\KSrcColl{main}{13}{(3)}{139}{P2 → 7i th\KU{}13\KU{}3\KU{}src}{E}{7f Lean deviated from print; re-stated in printed form (7i)}
+\KSrcColl{main}{13}{(5)}{140}{6b}{E}{Gutenberg tex garbled here; Lean follows the 1921 image}
+\KSrcColl{main}{13}{(10)}{140}{6b → 7i th\KU{}13\KU{}10\KU{}src}{E}{7f Lean deviated from print; re-stated in printed form (7i)}
+\KSrcColl{main}{13}{(11)}{141}{6b → 7i th\KU{}13\KU{}11\KU{}src}{E}{7f Lean deviated from print; re-stated in printed form (7i)}
+\KSrcColl{main}{13}{(15)}{141}{6b}{E}{Gutenberg tex garbled here; Lean follows the 1921 image}
+\KSrcColl{main}{13}{(16)}{142}{7c}{E}{Gutenberg tex garbled here; Lean follows the 1921 image}
+\KSrcColl{main}{13}{(18)}{142}{6b}{E}{Gutenberg tex garbled here; Lean follows the 1921 image}
+\KSrcColl{main}{13}{(21)}{143}{6b}{E}{Gutenberg tex garbled here; Lean follows the 1921 image}
+\KSrcColl{sixc}{13}{(1)}{139}{6c th\KU{}13\KU{}1\KU{}i}{T}{Printed a/h + ā/h = 1 has no proviso; Lean adds Cons h, since the step b/h = 1 in Keynes's proof exists only for a consistent premiss (Axiom (i)).}
+\KSrcColl{sixc}{13}{(12)}{141}{6c th\KU{}12\KU{}i, th\KU{}12\KU{}i\KU{}short}{T}{Printed "If (a≡b)/h = 1, a/h = b/h" has no proviso; Lean adds Cons h, the range in which (a≡b)/h exists (Axiom (i)).}
+\KSrcColl{sixc}{13}{(13)}{141}{6c th\KU{}13\KU{}13\KU{}conj\KU{}i}{T}{Printed "a/a = 1, unless a is inconsistent"; Lean states the premiss-(a∧h) form a/(a∧h) = 1 with Cons h and Cons (a∧h), because the 6c axiom set has no premiss substitution (Axiom (ii)).}
+\KSrcLedger{ch13.md}{第 3 回}{Lean が背景の h を足した形 (印刷 a/a・a/b・h₁/h₂・a/h₁ 等を \textasciigrave{}Pr α (α ∧ h)\textasciigrave{}・\textasciigrave{}Pr h₁ (h₂ ∧ h)\textasciigrave{} 等で述べる) は ≈ (一般形)。}
+\KSrcLedger{ch13.md}{第 4 回}{未だった式行 111 本 (証明行と (1.1)–(1.4)・ch13-086・ch13-129) を、その段で成り立つ関係として 1 行ずつ定理にした (担体は phase6c の KeynesI、新しい公理なし)。}
+\KSrcLedger{ch13.md}{第 4 回}{(e) 本公理系には前提側の置換 (公理 (ii)) も前提の連言の可換も無いので、(14)・(15)・(21) では前の行の結論の前提が次の行の仮定と順序違いになる箇所 (継ぎ目) がある。各行の定理はそれぞれ成り立つ。}
+\KSrcLedger{ch13.md}{第 5 回}{判定が変わった行は ch13-023 (≈ → ✓) の 1 行 (備考に理由)。}
+\KDiscEnd
+\KRowsBegin
+\KRow{ch13-001}{139}{2}{本文}{行内}{(1)}{式}
+\KFormI{a/h + \bar{a}/h = 1.}
+\KAnchor{2. (1)}
+\KVerdict{✓ P2/th\KU{}13\KU{}1 (3a/6a/6b/7a/7b/7c/7g/7h/7i にも); 6c/th\KU{}13\KU{}1\KU{}i (Cons h 付き)}
+\KRemark{言明}
+\KRowEnd
+\KRow{ch13-002}{139}{2}{本文}{表示}{(1)}{式}
+\KFormD{ab/h + \bar{a}b/h = b/h}
+\KAnchor{For … by IX.,}
+\KVerdict{✓ 10b/th\KU{}13\KU{}1\KU{}r002 (Cons h 付き)}
+\KRowEnd
+\KRow{ch13-003}{139}{2}{本文}{表示}{(1)}{式}
+\KFormD{a/bh \mathbin{.} b/h + \bar{a}/bh \mathbin{.} b/h = b/h}
+\KAnchor{by X.}
+\KVerdict{✓ 10b/th\KU{}13\KU{}1\KU{}r003 (Cons h 付き)}
+\KRowEnd
+\KRow{ch13-004}{139}{2}{本文}{表示}{(1)}{式}
+\KFormD{b/h = 1,\KT{ then }a/bh + \bar{a}/bh = 1}
+\KAnchor{Put … by (iv. b),}
+\KVerdict{✓ 10b/th\KU{}13\KU{}1\KU{}r004 (前提 hb; Cons h 付き)}
+\KRemark{関係 2}
+\KRowEnd
+\KRow{ch13-005}{139}{2}{本文}{表示}{(1)}{式}
+\KFormD{b/h = 1, bh\equiv h}
+\KAnchor{since … by (iii.).}
+\KVerdict{≈ 10b/th\KU{}13\KU{}1\KU{}r005 (bh≡h を (bh≡h)/h = 1 で; 前提 hb)}
+\KRemark{関係 2}
+\KRowEnd
+\KRow{ch13-006}{139}{2}{本文}{表示}{(1)}{式}
+\KRestate{ch13-001}
+\KFormD{a/h + \bar{a}/h = 1}
+\KAnchor{Thus … by (ii.).}
+\KVerdict{✓ 10b/th\KU{}13\KU{}1\KU{}r006 (b := ⊤ の経路; Cons h 付き)}
+\KRowEnd
+\KRow{ch13-007}{139}{2}{本文}{行内}{(1.1)}{式}
+\KFormI{a/h = 1}
+\KAnchor{(1.1) If a/h = 1,}
+\KVerdict{✓ 10b/th\KU{}13\KU{}1\KU{}1 (前提 h1; Cons h 付き)}
+\KRemark{言明 前件}
+\KRowEnd
+\KRow{ch13-008}{139}{2}{本文}{行内}{(1.1)}{式}
+\KFormI{\bar{a}/h = 0,}
+\KAnchor{If a/h = 1, ā/h = 0,}
+\KVerdict{✓ 10b/th\KU{}13\KU{}1\KU{}1 (結論)}
+\KRemark{言明 後件}
+\KRowEnd
+\KRow{ch13-009}{139}{2}{本文}{表示}{(1.1)}{式}
+\KRestate{ch13-001}
+\KFormD{a/h + \bar{a}/h = 1}
+\KAnchor{by (1),}
+\KVerdict{✓ 10b/th\KU{}13\KU{}1\KU{}1\KU{}r009}
+\KRowEnd
+\KRow{ch13-010}{139}{2}{本文}{表示}{(1.1)}{式}
+\KFormD{\therefore  a/h + \bar{a}/h = a/h = a/h + 0}
+\KAnchor{by (iv. b),}
+\KVerdict{✓ 10b/th\KU{}13\KU{}1\KU{}1\KU{}r010 (連鎖の二つの等号を連言で)}
+\KRemark{連鎖 (= 2 つ)}
+\KRowEnd
+\KRow{ch13-011}{139}{2}{本文}{表示}{(1.1)}{式}
+\KFormD{\therefore  \bar{a}/h = 0}
+\KAnchor{by (iv. c).}
+\KVerdict{✓ 10b/th\KU{}13\KU{}1\KU{}1\KU{}r011}
+\KRowEnd
+\KRow{ch13-012}{139}{2}{本文}{行内}{(1.2)}{式}
+\KFormI{\bar{a}/h = 1}
+\KAnchor{(1.2) Similarly, if ā/h = 1,}
+\KVerdict{✓ 10b/th\KU{}13\KU{}1\KU{}2 (前提 h1)}
+\KRowEnd
+\KRow{ch13-013}{139}{2}{本文}{行内}{(1.2)}{式}
+\KFormI{a/h = 0.}
+\KAnchor{if ā/h = 1, a/h = 0.}
+\KVerdict{✓ 10b/th\KU{}13\KU{}1\KU{}2 (結論)}
+\KRowEnd
+\KRow{ch13-014}{139}{2}{本文}{行内}{(1.3)}{式}
+\KFormI{a/h = 0}
+\KAnchor{(1.3) If a/h = 0,}
+\KVerdict{✓ 10b/th\KU{}13\KU{}1\KU{}3 (前提 h0)}
+\KRowEnd
+\KRow{ch13-015}{139}{2}{本文}{行内}{(1.3)}{式}
+\KFormI{\bar{a}/h = 1,}
+\KAnchor{If a/h = 0, ā/h = 1,}
+\KVerdict{✓ 10b/th\KU{}13\KU{}1\KU{}3 (結論)}
+\KRowEnd
+\KRow{ch13-016}{139}{2}{本文}{表示}{(1.3)}{式}
+\KRestate{ch13-001}
+\KFormD{a/h + \bar{a}/h = 1}
+\KAnchor{by (1),}
+\KVerdict{✓ 10b/th\KU{}13\KU{}1\KU{}3\KU{}r016}
+\KRowEnd
+\KRow{ch13-017}{139}{2}{本文}{表示}{(1.3)}{式}
+\KFormD{\therefore  0 + \bar{a}/h = 0 + 1}
+\KAnchor{by (iv. b),}
+\KVerdict{✓ 10b/th\KU{}13\KU{}1\KU{}3\KU{}r017 (前提 h0)}
+\KRowEnd
+\KRow{ch13-018}{139}{2}{本文}{表示}{(1.3)}{式}
+\KFormD{\therefore  \bar{a}/h = 1}
+\KAnchor{by (iv. c).}
+\KVerdict{✓ 10b/th\KU{}13\KU{}1\KU{}3\KU{}r018}
+\KRowEnd
+\KRow{ch13-019}{139}{2}{本文}{行内}{(1.4)}{式}
+\KFormI{\bar{a}/h = 0}
+\KAnchor{(1.4) Similarly, if ā/h = 0,}
+\KVerdict{✓ 10b/th\KU{}13\KU{}1\KU{}4 (前提 h0)}
+\KRowEnd
+\KRow{ch13-020}{139}{2}{本文}{行内}{(1.4)}{式}
+\KFormI{a/h = 1.}
+\KAnchor{if ā/h = 0, a/h = 1.}
+\KVerdict{✓ 10b/th\KU{}13\KU{}1\KU{}4 (結論)}
+\KRowEnd
+\KRow{ch13-021}{139}{2}{本文}{表示}{(2)}{式}
+\KFormD{a/h < 1\KT{ or }a/h = 1}
+\KAnchor{(2) … by IV.}
+\KVerdict{✓ 10j/th\KU{}13\KU{}r021; 旧: 7i/th\KU{}13\KU{}2\KU{}src}
+\KRemark{関係 2}
+\KRowEnd
+\KRow{ch13-022}{139}{2}{本文}{表示}{(3)}{式}
+\KFormD{a/h > 0\KT{ or }a/h = 0}
+\KAnchor{(3) … by V.,}
+\KVerdict{✓ 10j/th\KU{}13\KU{}r022; 旧: 7i/th\KU{}13\KU{}3\KU{}src}
+\KRemark{関係 2。直後「there are no negative probabilities」}
+\KRowEnd
+\KRow{ch13-023}{140}{2}{本文}{表示}{(4)}{式}
+\KFormD{ab/h < b/h\KT{ or }ab/h = b/h}
+\KAnchor{(4) … by X. and (iv. b).}
+\KVerdict{✓ 10j/th\KU{}13\KU{}r023 (「< or =」をそのまま選言で; 但し書きなし); 旧: 6b/th\KU{}13\KU{}4 (≤ で「< or =」を表す)}
+\KRemark{関係 2。第 5 回 (B63): ≈ → ✓。修復版の 10j/th\KU{}13\KU{}r023 は印刷の「< or =」をそのまま選言で述べる (Def. X 左形と範囲だけ; 但し書きなし)。旧 6b/th\KU{}13\KU{}4 は ≤ で表していた}
+\KRowEnd
+\KRow{ch13-024}{140}{2}{本文}{行内}{(5)}{式}
+\KFormI{P + Q = 0,}
+\KAnchor{relations of probability and P + Q = 0,}
+\KVerdict{≈ 10j/th\KU{}13\KU{}r025, th\KU{}13\KU{}r026 (前提 hs; P, Q を PrI α h, PrI β k で); 旧: 6b/th\KU{}13\KU{}5}
+\KRemark{言明 前件}
+\KRowEnd
+\KRow{ch13-025}{140}{2}{本文}{行内}{(5)}{式}
+\KFormI{P = 0}
+\KAnchor{then P = 0 and Q = 0.}
+\KVerdict{≈ 10j/th\KU{}13\KU{}r025 (結論 第 1 成分; P を PrI α h で); 旧: 6b/th\KU{}13\KU{}5}
+\KRemark{言明 後件 1}
+\KRowEnd
+\KRow{ch13-026}{140}{2}{本文}{行内}{(5)}{式}
+\KFormI{Q = 0.}
+\KAnchor{then P = 0 and Q = 0.}
+\KVerdict{≈ 10j/th\KU{}13\KU{}r026 (結論 第 2 成分; Q を PrI β k で); 旧: 6b/th\KU{}13\KU{}5}
+\KRemark{言明 後件 2}
+\KRowEnd
+\KRow{ch13-027}{140}{2}{本文}{表示}{(5)}{式}
+\KFormD{P + Q > P\KT{ unless }Q = 0}
+\KAnchor{by (iv. b),}
+\KVerdict{≈ 10b/th\KU{}13\KU{}5\KU{}r027 (P, Q を PrI α h, PrI β k で)}
+\KRemark{関係 2}
+\KRowEnd
+\KRow{ch13-028}{140}{2}{本文}{表示}{(5)}{式}
+\KFormD{P > 0\KT{ unless }P = 0}
+\KAnchor{and … by V.}
+\KVerdict{≈ 10b/th\KU{}13\KU{}5\KU{}r028 (P を PrI α h で)}
+\KRemark{関係 2}
+\KRowEnd
+\KRow{ch13-029}{140}{2}{本文}{表示}{(5)}{式}
+\KFormD{\therefore  P + Q > 0\KT{ unless }Q = 0.}
+\KAnchor{∴ P + Q > 0 unless}
+\KVerdict{≈ 10b/th\KU{}13\KU{}5\KU{}r029 (P, Q を PrI で)}
+\KRemark{関係 2}
+\KRowEnd
+\KRow{ch13-030}{140}{2}{本文}{行内}{(5)}{式}
+\KFormI{P + Q = 0,}
+\KAnchor{Hence, if P + Q = 0,}
+\KVerdict{≈ 10b/th\KU{}13\KU{}5\KU{}r031 (前提 hs; P, Q を PrI で)}
+\KRowEnd
+\KRow{ch13-031}{140}{2}{本文}{行内}{(5)}{式}
+\KFormI{Q = 0}
+\KAnchor{if P + Q = 0, Q = 0 and similarly}
+\KVerdict{≈ 10b/th\KU{}13\KU{}5\KU{}r031 (結論)}
+\KRowEnd
+\KRow{ch13-032}{140}{2}{本文}{行内}{(5)}{式}
+\KFormI{P = 0.}
+\KAnchor{and similarly P = 0.}
+\KVerdict{≈ 10b/th\KU{}13\KU{}5\KU{}r032 (P, Q を PrI で)}
+\KRowEnd
+\KRow{ch13-033}{140}{2}{本文}{行内}{(6)}{式}
+\KFormI{PQ = 0,}
+\KAnchor{(6) If PQ = 0,}
+\KVerdict{≈ 10j/th\KU{}13\KU{}r033 (前提 hm; P, Q を PrI で); 旧: 6b/th\KU{}13\KU{}6}
+\KRemark{言明}
+\KRowEnd
+\KRow{ch13-034}{140}{2}{本文}{行内}{(6)}{式}
+\KFormI{P = 0}
+\KAnchor{PQ = 0, P = 0 or Q = 0,}
+\KVerdict{≈ 10j/th\KU{}13\KU{}r033 (結論の左の選言肢; P を PrI で); 旧: 6b/th\KU{}13\KU{}6}
+\KRowEnd
+\KRow{ch13-035}{140}{2}{本文}{行内}{(6)}{式}
+\KFormI{Q = 0,}
+\KAnchor{P = 0 or Q = 0,}
+\KVerdict{≈ 10j/th\KU{}13\KU{}r033 (結論の右の選言肢; Q を PrI で); 旧: 6b/th\KU{}13\KU{}6}
+\KRowEnd
+\KRow{ch13-036}{140}{2}{本文}{表示}{(6)}{式}
+\KFormD{Q > 0\KT{ unless }Q = 0}
+\KAnchor{by V.}
+\KVerdict{≈ 10b/th\KU{}13\KU{}6\KU{}r036 (Q を PrI β k で)}
+\KRemark{関係 2}
+\KRowEnd
+\KRow{ch13-037}{140}{2}{本文}{表示}{(6)}{式}
+\KFormD{PQ > P \mathbin{.} 0\KT{ unless }Q = 0\KT{ or }P = 0}
+\KAnchor{Hence … by (iv. c),}
+\KVerdict{≈ 10b/th\KU{}13\KU{}6\KU{}r037 (P, Q を PrI で)}
+\KRemark{関係 3}
+\KRowEnd
+\KRow{ch13-038}{140}{2}{本文}{表示}{(6)}{式}
+\KFormD{PQ > 0\KT{ unless }Q = 0\KT{ or }P = 0}
+\KAnchor{i.e. … by (iv. b).}
+\KVerdict{≈ 10b/th\KU{}13\KU{}6\KU{}r038 (P, Q を PrI で)}
+\KRemark{関係 3}
+\KRowEnd
+\KRow{ch13-039}{140}{2}{本文}{行内}{(6)}{式}
+\KRestate{ch13-033}
+\KFormI{PQ = 0,}
+\KAnchor{Whence, if PQ = 0, the result follows.}
+\KVerdict{≈ 10b/th\KU{}13\KU{}6\KU{}r039 (前提 hm; P, Q を PrI で)}
+\KRowEnd
+\KRow{ch13-040}{140}{2}{本文}{行内}{(7)}{式}
+\KFormI{PQ = 1,}
+\KAnchor{(7) If PQ = 1,}
+\KVerdict{≈ 10j/th\KU{}13\KU{}r041, th\KU{}13\KU{}r042 (前提 hm; P, Q を PrI で); 旧: 6b/th\KU{}13\KU{}7 (7i にも)}
+\KRemark{言明}
+\KRowEnd
+\KRow{ch13-041}{140}{2}{本文}{行内}{(7)}{式}
+\KFormI{P = 1}
+\KAnchor{PQ = 1, P = 1 and Q = 1,}
+\KVerdict{≈ 10j/th\KU{}13\KU{}r041 (結論 第 1 成分; P を PrI で); 旧: 6b/th\KU{}13\KU{}7 (7i にも)}
+\KRowEnd
+\KRow{ch13-042}{140}{2}{本文}{行内}{(7)}{式}
+\KFormI{Q = 1,}
+\KAnchor{P = 1 and Q = 1,}
+\KVerdict{≈ 10j/th\KU{}13\KU{}r042 (結論 第 2 成分; Q を PrI で); 旧: 6b/th\KU{}13\KU{}7 (7i にも)}
+\KRowEnd
+\KRow{ch13-043}{140}{2}{本文}{表示}{(7)}{式}
+\KFormD{PQ < P\KT{ unless }P = 0\KT{ or }Q = 1}
+\KAnchor{by (iv. b),}
+\KVerdict{≈ 10b/th\KU{}13\KU{}7\KU{}r043 (P, Q を PrI で)}
+\KRemark{関係 3}
+\KRowEnd
+\KRow{ch13-044}{140}{2}{本文}{表示}{(7)}{式}
+\KFormD{PQ = P\KT{ if }P = 0\KT{ or }Q = 1}
+\KAnchor{by (iv. b),}
+\KVerdict{≈ 10b/th\KU{}13\KU{}7\KU{}r044 (P, Q を PrI で)}
+\KRemark{関係 3}
+\KRowEnd
+\KRow{ch13-045}{140}{2}{本文}{表示}{(7)}{式}
+\KFormD{P < 1\KT{ unless }P = 1}
+\KAnchor{and … by IV.,}
+\KVerdict{≈ 10b/th\KU{}13\KU{}7\KU{}r045 (P を PrI α h で)}
+\KRemark{関係 2}
+\KRowEnd
+\KRow{ch13-046}{140}{2}{本文}{表示}{(7)}{式}
+\KFormD{\therefore  PQ < 1\KT{ unless }P = 1.}
+\KAnchor{∴ PQ < 1 unless P = 1.}
+\KVerdict{≈ 10b/th\KU{}13\KU{}7\KU{}r046 (P, Q を PrI で)}
+\KRemark{関係 2}
+\KRowEnd
+\KRow{ch13-047}{140}{2}{本文}{行内}{(7)}{式}
+\KFormI{P = 1 ;}
+\KAnchor{Hence P = 1 ; similarly}
+\KVerdict{≈ 10b/th\KU{}13\KU{}7\KU{}r047 (前提 hm; P, Q を PrI で)}
+\KRowEnd
+\KRow{ch13-048}{140}{2}{本文}{行内}{(7)}{式}
+\KFormI{Q = 1.}
+\KAnchor{similarly Q = 1.}
+\KVerdict{≈ 10b/th\KU{}13\KU{}7\KU{}r048 (前提 hm; P, Q を PrI で)}
+\KRowEnd
+\KRow{ch13-049}{140}{2}{本文}{行内}{(8)}{式}
+\KFormI{a/h = 0,}
+\KAnchor{(8) If a/h = 0,}
+\KVerdict{✓ 10j/th\KU{}13\KU{}r050, th\KU{}13\KU{}r051 (前提 h0); 旧: 6b/th\KU{}13\KU{}8, th\KU{}13\KU{}8\KU{}conj (7c にも)}
+\KRemark{言明}
+\KRowEnd
+\KRow{ch13-050}{140}{2}{本文}{行内}{(8)}{式}
+\KFormI{ab/h = 0}
+\KAnchor{ab/h = 0 and a/bh = 0 if bh}
+\KVerdict{✓ 10j/th\KU{}13\KU{}r050 (結論); 旧: 6b/th\KU{}13\KU{}8\KU{}conj}
+\KRowEnd
+\KRow{ch13-051}{140}{2}{本文}{行内}{(8)}{式}
+\KFormI{a/bh = 0}
+\KAnchor{a/bh = 0 if bh is not inconsistent.}
+\KVerdict{✓ 10j/th\KU{}13\KU{}r051 (結論; 「bh が不整合でない」を Cons (b ∧ h) で); 旧: 6b/th\KU{}13\KU{}8 (前提 b/h ≠ 0)}
+\KRemark{但し書き「bh が不整合でなければ」}
+\KRowEnd
+\KRow{ch13-052}{140}{2}{本文}{表示}{(8)}{式}
+\KFormD{ab/h = b/ah \mathbin{.} a/h = a/bh \mathbin{.} b/h}
+\KAnchor{For … by X.,}
+\KVerdict{✓ 10b/th\KU{}13\KU{}8\KU{}r052 (連鎖の二つの等号を連言で)}
+\KRemark{連鎖}
+\KRowEnd
+\KRow{ch13-053}{140}{2}{本文}{表示}{(8)}{式}
+\KFormD{a/h = 0, b/ah \mathbin{.} a/h = 0}
+\KAnchor{and since … by (iv. b),}
+\KVerdict{✓ 10b/th\KU{}13\KU{}8\KU{}r053 (前提 h0)}
+\KRemark{関係 2 (「and since a/h = 0,」は行内に続く)}
+\KRowEnd
+\KRow{ch13-054}{140}{2}{本文}{表示}{(8)}{式}
+\KFormD{\therefore  ab/h = 0\KT{ and }a/bh \mathbin{.} b/h = 0,}
+\KAnchor{∴ ab/h = 0 and}
+\KVerdict{✓ 10b/th\KU{}13\KU{}8\KU{}r054 (前提 h0)}
+\KRemark{関係 2}
+\KRowEnd
+\KRow{ch13-055}{140}{2}{本文}{表示}{(8)}{式}
+\KFormD{\therefore \KT{ unless }b/h = 0, a/bh = 0}
+\KAnchor{by (5),}
+\KVerdict{✓ 10b/th\KU{}13\KU{}8\KU{}r055 (前提 h0)}
+\KRemark{関係 2。「whence the result by VI.」}
+\KRowEnd
+\KRow{ch13-056}{140}{2}{本文}{行内}{(9)}{式}
+\KFormI{a/h = 1,}
+\KAnchor{(9) If a/h = 1,}
+\KVerdict{✓ 10j/th\KU{}13\KU{}r057 (前提 h1; Cons h, Cons (b ∧ h) 付き); 旧: 6b/th\KU{}13\KU{}9 (7c にも)}
+\KRemark{言明}
+\KRowEnd
+\KRow{ch13-057}{140}{2}{本文}{行内}{(9)}{式}
+\KFormI{a/bh = 1}
+\KAnchor{a/bh = 1 if bh is not inconsistent.}
+\KVerdict{✓ 10j/th\KU{}13\KU{}r057 (結論; 「bh が不整合でない」を Cons (b ∧ h) で); 旧: 6b/th\KU{}13\KU{}9 (7c にも)}
+\KRowEnd
+\KRow{ch13-058}{140}{2}{本文}{表示}{(9)}{式}
+\KFormD{a/h = 1, \bar{a}/h = 0}
+\KAnchor{Since … by (1.1),}
+\KVerdict{✓ 10b/th\KU{}13\KU{}9\KU{}r058 (前提 h1; Cons h 付き)}
+\KRemark{関係 2}
+\KRowEnd
+\KRow{ch13-059}{140}{2}{本文}{行内}{(9)}{式}
+\KFormI{\therefore  \bar{a}/bh = 0}
+\KAnchor{∴ ā/bh = 0 by (8) if bh}
+\KVerdict{✓ 10b/th\KU{}13\KU{}9\KU{}r059 (「bh が不整合でない」を Cons (b ∧ h) で)}
+\KRowEnd
+\KRow{ch13-060}{140}{2}{本文}{表示}{(9)}{式}
+\KFormD{a/bh = 1}
+\KAnchor{whence … by (1.4).}
+\KVerdict{✓ 10b/th\KU{}13\KU{}9\KU{}r060}
+\KRowEnd
+\KRow{ch13-061}{140}{2}{本文}{行内}{(10)}{式}
+\KFormI{a/h = 1,}
+\KAnchor{(10) If a/h = 1,}
+\KVerdict{✓ 10j/th\KU{}13\KU{}r062 (前提 h1; Cons h 付き); 旧: 7i/th\KU{}13\KU{}10\KU{}src}
+\KRemark{言明}
+\KRowEnd
+\KRow{ch13-062}{140}{2}{本文}{行内}{(10)}{式}
+\KFormI{ab/h = b/ah = b/h,}
+\KAnchor{ab/h = b/ah = b/h,}
+\KVerdict{✓ 10j/th\KU{}13\KU{}r062 (連鎖の二つの等号を連言で; Cons h 付き); 旧: 7i/th\KU{}13\KU{}10\KU{}src}
+\KRemark{連鎖}
+\KRowEnd
+\KRow{ch13-063}{140}{2}{本文}{表示}{(10)}{式}
+\KRestate{ch13-052}
+\KFormD{ab/h = b/ah \mathbin{.} a/h = a/bh \mathbin{.} b/h}
+\KAnchor{by X.}
+\KVerdict{✓ 10b/th\KU{}13\KU{}10\KU{}r063 (連鎖の二つの等号を連言で)}
+\KRowEnd
+\KRow{ch13-064}{140}{2}{本文}{行内}{(10)}{式}
+\KFormI{a/h = 1,}
+\KAnchor{Since a/h = 1, a/bh = 1 by (9)}
+\KVerdict{✓ 10b/th\KU{}13\KU{}10\KU{}r065 (前提 h1)}
+\KRowEnd
+\KRow{ch13-065}{140}{2}{本文}{行内}{(10)}{式}
+\KFormI{a/bh = 1}
+\KAnchor{a/bh = 1 by (9) unless}
+\KVerdict{✓ 10b/th\KU{}13\KU{}10\KU{}r065 (結論の左の選言肢)}
+\KRowEnd
+\KRow{ch13-066}{140}{2}{本文}{行内}{(10)}{式}
+\KFormI{b/h = 0,}
+\KAnchor{by (9) unless b/h = 0,}
+\KVerdict{✓ 10b/th\KU{}13\KU{}10\KU{}r065 (例外の選言肢)}
+\KRowEnd
+\KRow{ch13-067}{140}{2}{本文}{表示}{(10)}{式}
+\KFormD{\therefore  b/ah \mathbin{.} a/h = b/ah\KT{ and }a/bh \mathbin{.} b/h = b/h}
+\KAnchor{by (iv. b),}
+\KVerdict{✓ 10b/th\KU{}13\KU{}10\KU{}r067}
+\KRemark{関係 2}
+\KRowEnd
+\KRow{ch13-068}{140}{2}{本文}{行内}{(10)}{式}
+\KFormI{b/h = 0.}
+\KAnchor{whence the result, unless b/h = 0.}
+\KVerdict{✓ 10b/th\KU{}13\KU{}10\KU{}r068 (例外の選言肢)}
+\KRowEnd
+\KRow{ch13-069}{141}{2}{本文}{行内}{(10)}{式}
+\KFormI{b/h = 0,}
+\KAnchor{If b/h = 0, the result follows from (8).}
+\KVerdict{✓ 10b/th\KU{}13\KU{}10\KU{}r069 (前提 h0)}
+\KRowEnd
+\KRow{ch13-070}{141}{2}{本文}{行内}{(11)}{式}
+\KFormI{ab/h = 1,}
+\KAnchor{(11) If ab/h = 1,}
+\KVerdict{✓ 10j/th\KU{}13\KU{}r071 (前提 h1); 旧: 7i/th\KU{}13\KU{}11\KU{}src}
+\KRemark{言明}
+\KRowEnd
+\KRow{ch13-071}{141}{2}{本文}{行内}{(11)}{式}
+\KFormI{a/h = 1.}
+\KAnchor{ab/h = 1, a/h = 1.}
+\KVerdict{✓ 10j/th\KU{}13\KU{}r071 (結論); 旧: 7i/th\KU{}13\KU{}11\KU{}src}
+\KRowEnd
+\KRow{ch13-072}{141}{2}{本文}{表示}{(11)}{式}
+\KFormD{ab/h = b/ah \mathbin{.} a/h}
+\KAnchor{For … by X.,}
+\KVerdict{✓ 10b/th\KU{}13\KU{}11\KU{}r072}
+\KRowEnd
+\KRow{ch13-073}{141}{2}{本文}{表示}{(11)}{式}
+\KFormD{\therefore  a/h = 1}
+\KAnchor{by (7).}
+\KVerdict{✓ 10b/th\KU{}13\KU{}11\KU{}r073 (前提 h1)}
+\KRowEnd
+\KRow{ch13-074}{141}{2}{本文}{行内}{(12)}{式}
+\KFormI{(a\equiv b)/h = 1,}
+\KAnchor{(12) If (a≡b)/h = 1,}
+\KVerdict{✓ 6b/th\KU{}13\KU{}12 (前提; 7c にも); 6c/th\KU{}12\KU{}i, th\KU{}12\KU{}i\KU{}short (Cons h 付き)}
+\KRemark{言明}
+\KRowEnd
+\KRow{ch13-075}{141}{2}{本文}{行内}{(12)}{式}
+\KFormI{a/h = b/h,}
+\KAnchor{(a≡b)/h = 1, a/h = b/h,}
+\KVerdict{✓ 6b/th\KU{}13\KU{}12 (結論; 7c にも); 6c/th\KU{}12\KU{}i, th\KU{}12\KU{}i\KU{}short}
+\KRowEnd
+\KRow{ch13-076}{141}{2}{本文}{表示}{(12)}{式}
+\KFormD{b/ah \mathbin{.} a/h = a/bh \mathbin{.} b/h}
+\KAnchor{by X.}
+\KVerdict{✓ 10b/th\KU{}13\KU{}12\KU{}r076}
+\KRowEnd
+\KRow{ch13-077}{141}{2}{本文}{表示}{(12)}{式}
+\KFormD{b/ah = 1, a/bh = 1}
+\KAnchor{and … by VIII.,}
+\KVerdict{✓ 10b/th\KU{}13\KU{}12\KU{}r077 (Cons (a ∧ h), Cons (b ∧ h) 付き; Def. VIII 逆向き)}
+\KRemark{関係 2。Def. VIII を逆向き (⇐) に使う箇所}
+\KRowEnd
+\KRow{ch13-078}{141}{2}{本文}{表示}{(12)}{式}
+\KFormD{\therefore  a/h = b/h}
+\KAnchor{by (iv. b).}
+\KVerdict{✓ 10b/th\KU{}13\KU{}12\KU{}r078 (Cons h 付き)}
+\KRowEnd
+\KRow{ch13-079}{141}{2}{本文}{行内}{(12.1)}{式}
+\KFormI{(a\equiv b)/h = 1}
+\KAnchor{(12.1) If (a≡b)/h = 1 and hx is}
+\KVerdict{✓ 10j/th\KU{}13\KU{}r080 (前提 hcert; Cons h 付き); 旧: 7c/th\KU{}13\KU{}12\KU{}1}
+\KRemark{言明 前件}
+\KRowEnd
+\KRow{ch13-080}{141}{2}{本文}{表示}{(12.1)}{式}
+\KFormD{a/hx = b/hx.}
+\KAnchor{a/hx = b/hx.}
+\KVerdict{≈ 10j/th\KU{}13\KU{}r080 (結論; 連言の順序 x ∧ h; 「hx が不整合でない」を Cons (x ∧ h) で); 旧: 7c/th\KU{}13\KU{}12\KU{}1}
+\KRemark{言明 後件 (表示)}
+\KRowEnd
+\KRow{ch13-081}{141}{2}{本文}{表示}{(12.1)}{式}
+\KFormD{a/hx \mathbin{.} x/h = x/ah \mathbin{.} a/h,}
+\KAnchor{a/hx . x/h = x/ah . a/h,}
+\KVerdict{≈ 10b/th\KU{}13\KU{}12\KU{}1\KU{}r081 (hx を x ∧ h で)}
+\KRowEnd
+\KRow{ch13-082}{141}{2}{本文}{表示}{(12.1)}{式}
+\KFormD{b/hx \mathbin{.} x/h = x/bh \mathbin{.} b/h}
+\KAnchor{and … by X.,}
+\KVerdict{≈ 10b/th\KU{}13\KU{}12\KU{}1\KU{}r082 (hx を x ∧ h で)}
+\KRowEnd
+\KRow{ch13-083}{141}{2}{本文}{表示}{(12.1)}{式}
+\KFormD{x/ah = x/bh}
+\KAnchor{by (ii.),}
+\KVerdict{✓ 10b/th\KU{}13\KU{}12\KU{}1\KU{}r083 (Cons h, Cons (a ∧ h) 付き)}
+\KRowEnd
+\KRow{ch13-084}{141}{2}{本文}{表示}{(12.1)}{式}
+\KFormD{a/h = b/h}
+\KAnchor{and … by (12),}
+\KVerdict{✓ 10b/th\KU{}13\KU{}12\KU{}1\KU{}r084 (Cons h 付き)}
+\KRowEnd
+\KRow{ch13-085}{141}{2}{本文}{表示}{(12.1)}{式}
+\KFormD{\therefore  a/hx = b/hx\KT{ unless }x/h = 0.}
+\KAnchor{∴ a/hx = b/hx unless}
+\KVerdict{≈ 10b/th\KU{}13\KU{}12\KU{}1\KU{}r085 (hx を x ∧ h で)}
+\KRemark{関係 2}
+\KRowEnd
+\KRow{ch13-086}{141}{2}{本文}{行内}{—}{式}
+\KFormI{(a\equiv b)/h = 1,}
+\KAnchor{axiom (ii.), if (a≡b)/h = 1, we can substitute}
+\KVerdict{≈ 10b/th\KU{}13\KU{}r086 (「wherever they occur」を命題論理の文脈 f で; 前提側は Cons 付き)}
+\KRemark{「principle of equivalence」の説明文}
+\KRowEnd
+\KRow{ch13-087}{141}{2}{本文}{行内}{(13)}{式}
+\KFormI{a/a = 1,}
+\KAnchor{(13) a/a = 1, unless a is inconsistent.}
+\KVerdict{≈ 6b/th\KU{}13\KU{}13 (前提に h を足した a/ah の形); 6c/th\KU{}13\KU{}13\KU{}conj\KU{}i}
+\KRemark{言明}
+\KRowEnd
+\KRow{ch13-088}{141}{2}{本文}{表示}{(13)}{式}
+\KFormD{a/a = aa/a = a/aa \mathbin{.} a/a}
+\KAnchor{For … by (iii.), (12), and X.,}
+\KVerdict{✓ 10b/th\KU{}13\KU{}13\KU{}r088 (前提 a そのもの; Cons a 付き; 連鎖を連言で)}
+\KRemark{連鎖}
+\KRowEnd
+\KRow{ch13-089}{141}{2}{本文}{行内}{(13)}{式}
+\KFormI{a/aa = 1}
+\KAnchor{whence a/aa = 1 by (ii.), unless}
+\KVerdict{✓ 10b/th\KU{}13\KU{}13\KU{}r089 (Cons a 付き)}
+\KRowEnd
+\KRow{ch13-090}{141}{2}{本文}{行内}{(13)}{式}
+\KFormI{a/a = 0,}
+\KAnchor{unless a/a = 0,}
+\KVerdict{≈ 10b/th\KU{}13\KU{}13\KU{}r090 (例外 a/a = 0 を Def. VI で ¬Cons a に結ぶ)}
+\KRowEnd
+\KRow{ch13-091}{141}{2}{本文}{行内}{(13)}{式}
+\KRestate{ch13-087}
+\KFormI{a/a = 1,}
+\KAnchor{i.e. a/a = 1, unless a is inconsistent by (iii.), (12), and VI.}
+\KVerdict{≈ 10b/th\KU{}13\KU{}13\KU{}r091 (h を足した a/ah の形)}
+\KRowEnd
+\KRow{ch13-092}{141}{2}{本文}{行内}{(13.1)}{式}
+\KFormI{\bar{a}/a = 0,}
+\KAnchor{(13.1) ā/a = 0, unless a is inconsistent.}
+\KVerdict{≈ 10j/th\KU{}13\KU{}r092 (h を足した ā/ah の形; Cons h, Cons (a ∧ h) 付き); 旧: 6b/th\KU{}13\KU{}13\KU{}1}
+\KRemark{「This follows from (13) and (1.1)」}
+\KRowEnd
+\KRow{ch13-093}{141}{2}{本文}{行内}{(13.2)}{式}
+\KFormI{a/\bar{a} = 0,}
+\KAnchor{(13.2) a/ā = 0, unless ā is inconsistent.}
+\KVerdict{≈ 10j/th\KU{}13\KU{}r093 (h を足した a/āh の形; Cons h, Cons (ā ∧ h) 付き); 旧: 6b/th\KU{}13\KU{}13\KU{}2}
+\KRemark{「by writing ā for a in (13.1)」}
+\KRowEnd
+\KRow{ch13-094}{141}{2}{本文}{行内}{(14)}{式}
+\KFormI{a/b = 0}
+\KAnchor{(14) If a/b = 0 and a is not inconsistent,}
+\KVerdict{≈ 10j/th\KU{}13\KU{}r095 (前提 h0; h を足した a/bh の形); 旧: 6b/th\KU{}13\KU{}14}
+\KRemark{言明}
+\KRowEnd
+\KRow{ch13-095}{141}{2}{本文}{行内}{(14)}{式}
+\KFormI{b/a = 0.}
+\KAnchor{not inconsistent, b/a = 0.}
+\KVerdict{≈ 10j/th\KU{}13\KU{}r095 (結論; h を足した b/ah の形; 「a が不整合でない」を Cons (a ∧ h) で); 旧: 6b/th\KU{}13\KU{}14}
+\KRowEnd
+\KRow{ch13-096}{141}{2}{本文}{表示}{(14)}{式}
+\KFormD{a/b = a/bf\KT{ and }b/a = b/af}
+\KAnchor{then … by (iii.) and (12),}
+\KVerdict{≈ 10b/th\KU{}13\KU{}14\KU{}r096 (bf, af を f ∧ b, f ∧ a で; 散文「f は全ての群に含まれる」を f/a = f/b = 1 で)}
+\KRemark{関係 2。f = 共通の仮定の群}
+\KRowEnd
+\KRow{ch13-097}{141}{2}{本文}{表示}{(14)}{式}
+\KFormD{a/bf \mathbin{.} b/f = b/af \mathbin{.} a/f}
+\KAnchor{and … by X.}
+\KVerdict{✓ 10b/th\KU{}13\KU{}14\KU{}r097}
+\KRowEnd
+\KRow{ch13-098}{141}{2}{本文}{表示}{(14)}{式}
+\KFormD{a/bf = 0}
+\KAnchor{Since … by hypothesis,}
+\KVerdict{≈ 10b/th\KU{}13\KU{}14\KU{}r098 (bf を f ∧ b で)}
+\KRowEnd
+\KRow{ch13-099}{141}{2}{本文}{表示}{(14)}{式}
+\KFormD{a/f \neq  0,}
+\KPrint{type $\neq$}
+\KAnchor{and … since a is not inconsistent,}
+\KVerdict{✓ 10b/th\KU{}13\KU{}14\KU{}r099 (「a が不整合でない」を Cons (a ∧ f) で)}
+\KRemark{≠ の活字}
+\KRowEnd
+\KRow{ch13-100}{141}{2}{本文}{表示}{(14)}{式}
+\KFormD{\therefore  b/af = 0,}
+\KAnchor{∴ b/af = 0,}
+\KVerdict{✓ 10b/th\KU{}13\KU{}14\KU{}r100 (前提 a/bf = 0)}
+\KRowEnd
+\KRow{ch13-101}{141}{2}{本文}{表示}{(14)}{式}
+\KRestate{ch13-095}
+\KFormD{b/a = 0.}
+\KAnchor{whence b/a = 0.}
+\KVerdict{≈ 10b/th\KU{}13\KU{}14\KU{}r101 (前提 b/af を b/(f ∧ a) で)}
+\KRowEnd
+\KRow{ch13-102}{141}{2}{本文}{行内}{(15)}{式}
+\KFormI{h_1/h_2 = 0,}
+\KAnchor{(15) If h₁/h₂ = 0,}
+\KVerdict{≈ 10j/th\KU{}13\KU{}r103 (前提 h0; h を足した h₁/h₂h の形); 旧: 6b/th\KU{}13\KU{}15}
+\KRemark{言明}
+\KRowEnd
+\KRow{ch13-103}{141}{2}{本文}{行内}{(15)}{式}
+\KFormI{h_1h_2/h = 0,}
+\KAnchor{h₁/h₂ = 0, h₁h₂/h = 0,}
+\KVerdict{✓ 10j/th\KU{}13\KU{}r103 (結論); 旧: 6b/th\KU{}13\KU{}15}
+\KRowEnd
+\KRow{ch13-104}{141}{2}{本文}{表示}{(15)}{式}
+\KFormD{h_1h_2/h = h_1/h_2h \mathbin{.} h_2/h}
+\KPrint{cited in print as ``by II.''}
+\KAnchor{by II.,}
+\KVerdict{✓ 10b/th\KU{}13\KU{}15\KU{}r104}
+\KRemark{印刷の引用は「by II.」(Def. II は確実性の定義; 内容は Def. X の乗法)。所見候補 (引用番号の誤り)。COLLATION は Gutenberg 側の崩れと記すが、初版画像も「II.」}
+\KRowEnd
+\KRow{ch13-105}{141}{2}{本文}{行内}{(15)}{式}
+\KRestate{ch13-102}
+\KFormI{h_1/h_2 = 0,}
+\KAnchor{and since h₁/h₂ = 0,}
+\KVerdict{≈ 10b/th\KU{}13\KU{}15\KU{}r106 (前提 h0)}
+\KRowEnd
+\KRow{ch13-106}{141}{2}{本文}{行内}{(15)}{式}
+\KFormI{h_1/h_2h = 0}
+\KAnchor{h₁/h₂h = 0 by (8), unless}
+\KVerdict{≈ 10b/th\KU{}13\KU{}15\KU{}r106 (h₂h を (8) が与える h ∧ h₂ で)}
+\KRowEnd
+\KRow{ch13-107}{141}{2}{本文}{行内}{(15)}{式}
+\KFormI{h/h_2 = 0,}
+\KAnchor{by (8), unless h/h₂ = 0, whence}
+\KVerdict{≈ 10b/th\KU{}13\KU{}15\KU{}r106 (例外の選言肢)}
+\KRowEnd
+\KRow{ch13-108}{141}{2}{本文}{行内}{(15)}{式}
+\KFormI{h/h_2 = 0.}
+\KAnchor{by (iv. b), unless h/h₂ = 0.}
+\KVerdict{≈ 10b/th\KU{}13\KU{}15\KU{}r108 (前段の結論を h₁/(h₂ ∧ h) の形で受ける)}
+\KRowEnd
+\KRow{ch13-109}{142}{2}{本文}{表示}{(15)}{式}
+\KFormD{h/h_2 = 0, h_2/h = 0}
+\KAnchor{If … by (14),}
+\KVerdict{≈ 10b/th\KU{}13\KU{}15\KU{}r109 (共通の背景 k を足した (14) の形)}
+\KRemark{関係 2}
+\KRowEnd
+\KRow{ch13-110}{142}{2}{本文}{表示}{(15)}{式}
+\KRestate{ch13-103}
+\KFormD{h_1h_2/h = 0}
+\KAnchor{by (8).}
+\KVerdict{✓ 10b/th\KU{}13\KU{}15\KU{}r110 (前提 h₂/h = 0)}
+\KRowEnd
+\KRow{ch13-111}{142}{2}{本文}{行内}{(15.1)}{式}
+\KFormI{h_1h_2/h = 0}
+\KAnchor{(15.1) If h₁h₂/h = 0 and h₂h is not}
+\KVerdict{✓ 10j/th\KU{}13\KU{}r112 (前提 h0); 旧: 7c/th\KU{}13\KU{}15\KU{}1}
+\KRemark{言明}
+\KRowEnd
+\KRow{ch13-112}{142}{2}{本文}{行内}{(15.1)}{式}
+\KFormI{h_1/h_2h = 0.}
+\KAnchor{not inconsistent, h₁/h₂h = 0.}
+\KVerdict{✓ 10j/th\KU{}13\KU{}r112 (結論; 「h₂h が不整合でない」を Cons (h₂ ∧ h) で); 旧: 7c/th\KU{}13\KU{}15\KU{}1}
+\KRemark{「converse of (15), follows from X. and (6)」}
+\KRowEnd
+\KRow{ch13-113}{142}{2}{本文}{行内}{(16)}{式}
+\KFormI{h_1/h_2 = 1,}
+\KAnchor{(16) If h₁/h₂ = 1,}
+\KVerdict{≈ 10j/th\KU{}13\KU{}r114 (前提 h1; h を足した h₁/h₂h の形; Cons h 付き); 旧: 7c/th\KU{}13\KU{}16}
+\KRemark{言明}
+\KRowEnd
+\KRow{ch13-114}{142}{2}{本文}{行内}{(16)}{式}
+\KFormI{(h_1 + \bar{h}_2)/h = 1,}
+\KAnchor{(h₁ + \KTbar{h}₂)/h = 1,}
+\KVerdict{✓ 10j/th\KU{}13\KU{}r114 (結論; Cons h 付き); 旧: 7c/th\KU{}13\KU{}16}
+\KRowEnd
+\KRow{ch13-115}{142}{2}{本文}{表示}{(16)}{式}
+\KFormD{\bar{h}_1/h_2 = 0}
+\KAnchor{by (1),}
+\KVerdict{≈ 10b/th\KU{}13\KU{}16\KU{}r115 (h を足した \KTbar{h}₁/h₂h の形)}
+\KRowEnd
+\KRow{ch13-116}{142}{2}{本文}{表示}{(16)}{式}
+\KFormD{\therefore  \bar{h}_1h_2/h = 0}
+\KAnchor{by (15),}
+\KVerdict{≈ 10b/th\KU{}13\KU{}16\KU{}r116 (前提 \KTbar{h}₁/h₂h = 0; h を足した (15) の形)}
+\KRowEnd
+\KRow{ch13-117}{142}{2}{本文}{表示}{(16)}{式}
+\KFormD{\therefore  \bar{h}_1\overline{h_2}/h = 1}
+\KOverride{ch13-117}{142}{img\KU{}all/hires/folio\KU{}142.png}{600 685 880 765 x6}{differs}
+\KPrint{in print a short bar stands over $h_1$, and a long rule runs from just after the letter $h_1$ (above its subscript 1) over $h_2$ to above the solidus; the ledger reads it as one bar over the whole of $\bar{h}_1h_2$}
+\KLedgerT{∴ (\KTbar{h}₁h₂ の上にバー)/h = 1}
+\KAnchor{by (1.3),}
+\KVerdict{✓ 10b/th\KU{}13\KU{}16\KU{}r117 (前提 \KTbar{h}₁h₂/h = 0)}
+\KRemark{\KTbar{h}₁h₂ 全体の上に 1 本のバー (内側の h₁ のバーと二重)}
+\KRowEnd
+\KRow{ch13-118}{142}{2}{本文}{表示}{(16)}{式}
+\KRestate{ch13-114}
+\KFormD{\therefore  (h_1 + \bar{h}_2)/h = 1}
+\KAnchor{by (12) and (iii.).}
+\KVerdict{✓ 10b/th\KU{}13\KU{}16\KU{}r118}
+\KRowEnd
+\KRow{ch13-119}{142}{2}{本文}{行内}{(16.1)}{式}
+\KFormI{h_1/h_2 = 1,}
+\KAnchor{(16.1) We may write (16) : If h₁/h₂ = 1,}
+\KVerdict{≈ 10j/th\KU{}13\KU{}r120 (前提 h1; h を足した h₁/h₂h の形; Cons h 付き); 旧: 7a/th\KU{}13\KU{}16\KU{}1}
+\KRemark{言明}
+\KRowEnd
+\KRow{ch13-120}{142}{2}{本文}{行内}{(16.1)}{式}
+\KFormI{(h_2 \supset  h_1)/h = 1,}
+\KAnchor{(h₂ ⊃ h₁)/h = 1, where}
+\KVerdict{✓ 10j/th\KU{}13\KU{}r120 (結論; ⊃ を def iimp (h₂ ⊃ h₁ := h₁ + \KTbar{h}₂、(16.1) の書き換えどおり) で); 旧: 7a/th\KU{}13\KU{}16\KU{}1 (⊃ を →)}
+\KRowEnd
+\KRow{ch13-121}{142}{2}{本文}{行内}{(16.1)}{裸記号}
+\KFormI{\supset }
+\KAnchor{where ‘ ⊃ ’ symbolises ‘ implies.’}
+\KVerdict{全 phase/→}
+\KRemark{含意記号の導入。裸記号 (補則 1、数えない)}
+\KRowEnd
+\KRow{ch13-122}{142}{2}{本文}{行内}{(16.2)}{式}
+\KFormI{(h_1 + \bar{h}_2)/h = 1}
+\KAnchor{(16.2) If (h₁ + \KTbar{h}₂)/h = 1 and h₂h is}
+\KVerdict{✓ 10j/th\KU{}13\KU{}r123 (前提 hcert; Cons h 付き); 旧: 7c/th\KU{}13\KU{}16\KU{}2}
+\KRemark{言明}
+\KRowEnd
+\KRow{ch13-123}{142}{2}{本文}{行内}{(16.2)}{式}
+\KFormI{h_1/h_2h = 1.}
+\KAnchor{not inconsistent, h₁/h₂h = 1.}
+\KVerdict{✓ 10j/th\KU{}13\KU{}r123 (結論; 「h₂h が不整合でない」を Cons (h₂ ∧ h) で); 旧: 7c/th\KU{}13\KU{}16\KU{}2}
+\KRowEnd
+\KRow{ch13-124}{142}{2}{本文}{表示}{(16.2)}{式}
+\KRestate{ch13-116}
+\KFormD{\bar{h}_1h_2/h = 0,}
+\KAnchor{as in (16),}
+\KVerdict{✓ 10b/th\KU{}13\KU{}16\KU{}2\KU{}r124 (前提 hcert)}
+\KRowEnd
+\KRow{ch13-125}{142}{2}{本文}{表示}{(16.2)}{式}
+\KFormD{\therefore  \bar{h}_1/h_2h = 0}
+\KAnchor{by (15.1), since h₂h is not inconsistent,}
+\KVerdict{✓ 10b/th\KU{}13\KU{}16\KU{}2\KU{}r125 (「h₂h が不整合でない」を Cons (h₂ ∧ h) で)}
+\KRowEnd
+\KRow{ch13-126}{142}{2}{本文}{表示}{(16.2)}{式}
+\KRestate{ch13-123}
+\KFormD{\therefore  h_1/h_2h = 1}
+\KAnchor{by (1.4).}
+\KVerdict{✓ 10b/th\KU{}13\KU{}16\KU{}2\KU{}r126}
+\KRemark{「converse of (14)」}
+\KRowEnd
+\KRow{ch13-127}{142}{2}{本文}{行内}{(16.3)}{式}
+\KFormI{(h_2 \supset  h_1)/h = 1}
+\KAnchor{(16.3) We may write (16.2) : If (h₂ ⊃ h₁)/h = 1}
+\KVerdict{✓ 10j/th\KU{}13\KU{}r128 (前提 hcert; ⊃ を def iimp で; Cons h 付き); 旧: 7a,7c/th\KU{}13\KU{}16\KU{}3}
+\KRemark{言明}
+\KRowEnd
+\KRow{ch13-128}{142}{2}{本文}{行内}{(16.3)}{式}
+\KFormI{h_1/h_2h = 1.}
+\KAnchor{not inconsistent, h₁/h₂h = 1.}
+\KVerdict{✓ 10j/th\KU{}13\KU{}r128 (結論; 「h₂h が不整合でない」を Cons (h₂ ∧ h) で); 旧: 7a,7c/th\KU{}13\KU{}16\KU{}3}
+\KRowEnd
+\KRow{ch13-129}{142}{2}{本文}{行内}{—}{式}
+\KFormI{h_2 \supset  h_1}
+\KAnchor{proves that, if h₂ ⊃ h₁ and h₂ belong to a group h₂h}
+\KVerdict{≈ 10b/th\KU{}13\KU{}r129 (「群に属する」を群 g の下での確実性で; ⊃ を (16.1) どおり h₁ + \KTbar{h}₂ で)}
+\KRemark{⊃ を関係記号として数える (裁定事項)}
+\KRowEnd
+\KRow{ch13-130}{142}{2}{本文}{行内}{(17)}{式}
+\KFormI{(h_1 \supset  : a\equiv b)/h = 1}
+\KAnchor{(17) If (h₁ ⊃ : a≡b)/h = 1 and h₁h is}
+\KVerdict{✓ 10j/th\KU{}13\KU{}r131 (前提 hcert; ⊃ を def iimp で; Cons h 付き); 旧: 7c/th\KU{}13\KU{}17}
+\KRemark{言明。「⊃ :」(ドット記法)}
+\KRowEnd
+\KRow{ch13-131}{142}{2}{本文}{行内}{(17)}{式}
+\KFormI{a/h_1h = b/h_1h.}
+\KPrint{line break before $= b/h_1h$ in print}
+\KAnchor{not inconsistent, a/h₁h = b/h₁h.}
+\KVerdict{✓ 10j/th\KU{}13\KU{}r131 (結論; 「h₁h が不整合でない」を Cons (h₁ ∧ h) で); 旧: 7c/th\KU{}13\KU{}17}
+\KRemark{行末で = b/h₁h が次行へ。「follows from (16.3) and (12)」}
+\KRowEnd
+\KRow{ch13-132}{142}{2}{本文}{行内}{(18)}{式}
+\KFormI{a/a = 1}
+\KAnchor{(18) a/a = 1 or ā/ā = 1.}
+\KVerdict{≈ 10j/th\KU{}13\KU{}r132 (左の選言肢; h を足した a/ah の形; Cons h 付き; 印刷の「or」どおり選言); 旧: 6b/th\KU{}13\KU{}18}
+\KRemark{言明}
+\KRowEnd
+\KRow{ch13-133}{142}{2}{本文}{行内}{(18)}{式}
+\KFormI{\bar{a}/\bar{a} = 1.}
+\KAnchor{a/a = 1 or ā/ā = 1.}
+\KVerdict{≈ 10j/th\KU{}13\KU{}r132 (右の選言肢; h を足した ā/āh の形); 旧: 6b/th\KU{}13\KU{}18}
+\KRowEnd
+\KRow{ch13-134}{142}{2}{本文}{表示}{(18)}{式}
+\KRestate{ch13-087}
+\KFormD{a/a = 1,\KT{ unless }a\KT{ is inconsistent},}
+\KAnchor{by (13).}
+\KVerdict{≈ 10b/th\KU{}13\KU{}18\KU{}r134 (h を足した a/ah の形)}
+\KRowEnd
+\KRow{ch13-135}{142}{2}{本文}{行内}{(18)}{式}
+\KFormI{a/h = 0,}
+\KAnchor{If a is inconsistent, a/h = 0, where h}
+\KVerdict{≈ 10b/th\KU{}13\KU{}18\KU{}r135 (「a が不整合」を ¬Cons (a ∧ h) で)}
+\KRowEnd
+\KRow{ch13-136}{142}{2}{本文}{表示}{(18)}{式}
+\KFormD{\bar{a}/h = 1}
+\KAnchor{therefore … by (1.3).}
+\KVerdict{≈ 10b/th\KU{}13\KU{}18\KU{}r136 (「a が不整合」を ¬Cons (a ∧ h) で)}
+\KRowEnd
+\KRow{ch13-137}{142}{2}{本文}{表示}{(18)}{式}
+\KRestate{ch13-133}
+\KFormD{\bar{a}/\bar{a} = 1}
+\KAnchor{and therefore … by (13).}
+\KVerdict{≈ 10b/th\KU{}13\KU{}18\KU{}r137 (h を足した ā/āh の形)}
+\KRowEnd
+\KRow{ch13-138}{142}{2}{本文}{行内}{(19)}{式}
+\KFormI{a\bar{a}/h = 0,}
+\KAnchor{(19) aā/h = 0,}
+\KVerdict{✓ 10j/th\KU{}13\KU{}r138 (Cons h 付き); 旧: P2/th\KU{}13\KU{}19 (3a にも)}
+\KRemark{言明}
+\KRowEnd
+\KRow{ch13-139}{142}{2}{本文}{表示}{(19)}{式}
+\KFormD{\bar{a}/\bar{a} = 1\KT{ or }a/a = 1}
+\KAnchor{by (18),}
+\KVerdict{≈ 10b/th\KU{}13\KU{}19\KU{}r139 (h を足した ā/āh, a/ah の形)}
+\KRemark{関係 2}
+\KRowEnd
+\KRow{ch13-140}{142}{2}{本文}{表示}{(19)}{式}
+\KFormD{\therefore  a/\bar{a} = 0\KT{ or }\bar{a}/a = 0}
+\KAnchor{by (1.1) and (1.2).}
+\KVerdict{≈ 10b/th\KU{}13\KU{}19\KU{}r140 (h を足した a/āh, ā/ah の形)}
+\KRemark{関係 2}
+\KRowEnd
+\KRow{ch13-141}{142}{2}{本文}{行内}{(19)}{式}
+\KRestate{ch13-138}
+\KFormI{a\bar{a}/h = 0}
+\KAnchor{In either case aā/h = 0 by (15).}
+\KVerdict{✓ 10b/th\KU{}13\KU{}19\KU{}r141 (Cons h 付き)}
+\KRemark{「Law of Contradiction」}
+\KRowEnd
+\KRow{ch13-142}{143}{2}{本文}{行内}{(20)}{式}
+\KFormI{(a + \bar{a})/h = 1.}
+\KAnchor{(20) (a + ā)/h = 1.}
+\KVerdict{✓ 10j/th\KU{}13\KU{}r142 (Cons h 付き); 旧: P2/th\KU{}13\KU{}20 (3a にも)}
+\KRemark{言明}
+\KRowEnd
+\KRow{ch13-143}{143}{2}{本文}{表示}{(20)}{式}
+\KFormD{(a\bar{a} \equiv  \KBarOver{a + \bar{a}})/h = 1}
+\KPrint{bar over the whole of $a + \bar{a}$ in print}
+\KAnchor{Since … by (iii.),}
+\KVerdict{✓ 10b/th\KU{}13\KU{}20\KU{}r143}
+\KRemark{a + ā 全体の上にバー}
+\KRowEnd
+\KRow{ch13-144}{143}{2}{本文}{表示}{(20)}{式}
+\KFormD{\KBarOver{a + \bar{a}}/h = 0}
+\KPrint{in print the long rule has the width of $a + \bar{a}$ but is set a little to the left: it begins before $a$ and ends above the middle of the short bar of $\bar{a}$}
+\KAnchor{by (19) and (12),}
+\KVerdict{✓ 10b/th\KU{}13\KU{}20\KU{}r144}
+\KRowEnd
+\KRow{ch13-145}{143}{2}{本文}{表示}{(20)}{式}
+\KRestate{ch13-142}
+\KFormD{\therefore  (a + \bar{a})/h = 1}
+\KAnchor{by (1.3).}
+\KVerdict{✓ 10b/th\KU{}13\KU{}20\KU{}r145}
+\KRemark{「Law of Excluded Middle」}
+\KRowEnd
+\KRow{ch13-146}{143}{2}{本文}{行内}{(21)}{式}
+\KFormI{a/h_1 = 1}
+\KAnchor{(21) If a/h₁ = 1 and}
+\KVerdict{≈ 10j/th\KU{}13\KU{}r148 (前提 h1; h を足した a/h₁h の形; Cons h 付き); 旧: 6b/th\KU{}13\KU{}21}
+\KRemark{言明}
+\KRowEnd
+\KRow{ch13-147}{143}{2}{本文}{行内}{(21)}{式}
+\KFormI{a/h_2 = 0,}
+\KAnchor{and a/h₂ = 0, h₁h₂/h = 0.}
+\KVerdict{≈ 10j/th\KU{}13\KU{}r148 (前提 h0; h を足した a/h₂h の形); 旧: 6b/th\KU{}13\KU{}21}
+\KRowEnd
+\KRow{ch13-148}{143}{2}{本文}{行内}{(21)}{式}
+\KFormI{h_1h_2/h = 0.}
+\KAnchor{a/h₂ = 0, h₁h₂/h = 0.}
+\KVerdict{✓ 10j/th\KU{}13\KU{}r148 (結論); 旧: 6b/th\KU{}13\KU{}21}
+\KRowEnd
+\KRow{ch13-149}{143}{2}{本文}{表示}{(21)}{式}
+\KFormD{a/h_1h_2 \mathbin{.} h_1/h_2 = h_1/ah_2 \mathbin{.} a/h_2,}
+\KAnchor{For}
+\KVerdict{≈ 10b/th\KU{}13\KU{}21\KU{}r149 (h を足した形)}
+\KRowEnd
+\KRow{ch13-150}{143}{2}{本文}{表示}{(21)}{式}
+\KFormD{\bar{a}/h_1h_2 \mathbin{.} h_2/h_1 = h_2/\bar{a}h_1 \mathbin{.} \bar{a}/h_1}
+\KAnchor{and … by X.,}
+\KVerdict{≈ 10b/th\KU{}13\KU{}21\KU{}r150 (h を足した形; h₁h₂ を h₂ ∧ (h₁ ∧ h) で)}
+\KRowEnd
+\KRow{ch13-151}{143}{2}{本文}{表示}{(21)}{式}
+\KFormD{\therefore  a/h_1h_2 \mathbin{.} h_1/h_2 = 0\KT{ and }\bar{a}/h_1h_2 \mathbin{.} h_2/h_1 = 0,}
+\KAnchor{∴ a/h₁h₂ . h₁/h₂ = 0 and}
+\KVerdict{≈ 10b/th\KU{}13\KU{}21\KU{}r151 (h を足した形)}
+\KRemark{関係 2}
+\KRowEnd
+\KRow{ch13-152}{143}{2}{本文}{行内}{(21)}{式}
+\KFormI{\bar{a}/h_1 = 0}
+\KAnchor{since, by hypothesis and (1), ā/h₁ = 0 and}
+\KVerdict{≈ 10b/th\KU{}13\KU{}21\KU{}r152 (h を足した形)}
+\KRowEnd
+\KRow{ch13-153}{143}{2}{本文}{行内}{(21)}{式}
+\KRestate{ch13-147}
+\KFormI{a/h_2 = 0,}
+\KAnchor{ā/h₁ = 0 and a/h₂ = 0,}
+\KVerdict{≈ 10b/th\KU{}13\KU{}21\KU{}r154 (前提 h0; h を足した形)}
+\KRowEnd
+\KRow{ch13-154}{143}{2}{本文}{表示}{(21)}{式}
+\KFormD{\therefore  a/h_1h_2 = 0\KT{ or }h_1/h_2 = 0,}
+\KAnchor{∴ a/h₁h₂ = 0 or h₁/h₂ = 0,}
+\KVerdict{≈ 10b/th\KU{}13\KU{}21\KU{}r154 (h を足した形)}
+\KRemark{関係 2}
+\KRowEnd
+\KRow{ch13-155}{143}{2}{本文}{表示}{(21)}{式}
+\KFormD{a/h_1h_2 = 1\KT{ or }h_2/h_1 = 0,}
+\KAnchor{and a/h₁h₂ = 1 or h₂/h₁ = 0,}
+\KVerdict{≈ 10b/th\KU{}13\KU{}21\KU{}r155 (h を足した形; a/h₁h₂ を a/(h₂ ∧ (h₁ ∧ h)) で)}
+\KRemark{関係 2。COLLATION 注記「(21) a/h₂」は Gutenberg 側の崩れ; 画像は a/h₁h₂ = 1}
+\KRowEnd
+\KRow{ch13-156}{143}{2}{本文}{表示}{(21)}{式}
+\KFormD{\therefore  h_1/h_2 = 0\KT{ or }h_2/h_1 = 0.}
+\KAnchor{∴ h₁/h₂ = 0 or h₂/h₁ = 0.}
+\KVerdict{≈ 10b/th\KU{}13\KU{}21\KU{}r156 (h を足した形)}
+\KRemark{関係 2}
+\KRowEnd
+\KRow{ch13-157}{143}{2}{本文}{行内}{(21)}{式}
+\KRestate{ch13-148}
+\KFormI{h_1h_2/h = 0}
+\KAnchor{In either case h₁h₂/h = 0 by (15).}
+\KVerdict{≈ 10b/th\KU{}13\KU{}21\KU{}r157 (h を足した形)}
+\KRowEnd
+\KRow{ch13-158}{143}{2}{本文}{行内}{(22)}{式}
+\KFormI{a/h_1 = 0}
+\KAnchor{(22) If a/h₁ = 0 and}
+\KVerdict{≈ 10j/th\KU{}13\KU{}r160 (前提 h0; h を足した a/h₁h の形; Cons h 付き); 旧: 6b/th\KU{}13\KU{}22}
+\KRemark{言明}
+\KRowEnd
+\KRow{ch13-159}{143}{2}{本文}{行内}{(22)}{式}
+\KFormI{h_1/h = 1,}
+\KAnchor{and h₁/h = 1, a/h = 0,}
+\KVerdict{✓ 10j/th\KU{}13\KU{}r160 (前提 h1); 旧: 6b/th\KU{}13\KU{}22}
+\KRowEnd
+\KRow{ch13-160}{143}{2}{本文}{行内}{(22)}{式}
+\KFormI{a/h = 0,}
+\KAnchor{h₁/h = 1, a/h = 0,}
+\KVerdict{✓ 10j/th\KU{}13\KU{}r160 (結論); 旧: 6b/th\KU{}13\KU{}22}
+\KRowEnd
+\KRow{ch13-161}{143}{2}{本文}{表示}{(22)}{式}
+\KFormD{ah_1/h = 0\KT{ by }(15), \therefore  h_1/ah \mathbin{.} a/h = 0,}
+\KAnchor{ah₁/h = 0 by (15),}
+\KVerdict{≈ 10b/th\KU{}13\KU{}22\KU{}r161 (h を足した a/h₁h の形)}
+\KRemark{関係 2 (1 行に「by (15), ∴」を挟む)}
+\KRowEnd
+\KRow{ch13-162}{143}{2}{本文}{表示}{(22)}{式}
+\KFormD{h_1/ah = 1\KT{ by }(9),\KT{ unless }a/h = 0.}
+\KAnchor{h₁/ah = 1 by (9), unless}
+\KVerdict{✓ 10b/th\KU{}13\KU{}22\KU{}r162 (前提 h1)}
+\KRemark{関係 2}
+\KRowEnd
+\KRow{ch13-163}{143}{2}{本文}{表示}{(22)}{式}
+\KRestate{ch13-160}
+\KFormD{\therefore \KT{ in any case }a/h = 0.}
+\KAnchor{∴ in any case a/h = 0.}
+\KVerdict{≈ 10b/th\KU{}13\KU{}22\KU{}r163 (h を足した a/h₁h の形)}
+\KRowEnd
+\KRow{ch13-164}{143}{2}{本文}{行内}{(23)}{式}
+\KFormI{b/a = 0}
+\KAnchor{(23) If b/a = 0 and}
+\KVerdict{≈ 10j/th\KU{}13\KU{}r166 (前提 h1; h を足した b/ah の形; Cons h 付き); 旧: 6b/th\KU{}13\KU{}23}
+\KRemark{言明}
+\KRowEnd
+\KRow{ch13-165}{143}{2}{本文}{行内}{(23)}{式}
+\KFormI{b/\bar{a} = 0,}
+\KAnchor{and b/ā = 0, b/h = 0.}
+\KVerdict{≈ 10j/th\KU{}13\KU{}r166 (前提 h2; h を足した b/āh の形); 旧: 6b/th\KU{}13\KU{}23}
+\KRowEnd
+\KRow{ch13-166}{143}{2}{本文}{行内}{(23)}{式}
+\KFormI{b/h = 0.}
+\KAnchor{b/ā = 0, b/h = 0.}
+\KVerdict{✓ 10j/th\KU{}13\KU{}r166 (結論); 旧: 6b/th\KU{}13\KU{}23}
+\KRowEnd
+\KRow{ch13-167}{143}{2}{本文}{表示}{(23)}{式}
+\KFormD{ab/h = 0\KT{ and }\bar{a}b/h = 0}
+\KAnchor{by (15),}
+\KVerdict{≈ 10b/th\KU{}13\KU{}23\KU{}r167 (h を足した b/ah, b/āh の形)}
+\KRemark{関係 2}
+\KRowEnd
+\KRow{ch13-168}{143}{2}{本文}{表示}{(23)}{式}
+\KFormD{\therefore  a/bh = 0\KT{ or }b/h = 0,}
+\KAnchor{∴ a/bh = 0 or b/h = 0,}
+\KVerdict{✓ 10b/th\KU{}13\KU{}23\KU{}r168 (前提 ab/h = 0)}
+\KRemark{関係 2}
+\KRowEnd
+\KRow{ch13-169}{143}{2}{本文}{表示}{(23)}{式}
+\KFormD{\bar{a}/bh = 0\KT{ or }b/h = 0}
+\KPrint{cited in print as ``by II. and (iv.)''}
+\KAnchor{and … by II. and (iv.),}
+\KVerdict{✓ 10b/th\KU{}13\KU{}23\KU{}r169 (前提 āb/h = 0)}
+\KRemark{関係 2。引用「by II. and (iv.)」も Def. II では説明がつかない (所見候補、ch13-104 と同種)}
+\KRowEnd
+\KRow{ch13-170}{143}{2}{本文}{表示}{(23)}{式}
+\KRestate{ch13-166}
+\KFormD{b/h = 0}
+\KAnchor{whence … by (1.4).}
+\KVerdict{≈ 10b/th\KU{}13\KU{}23\KU{}r170 (h を足した b/ah, b/āh の形)}
+\KRowEnd
+\KRowsEnd

@@ -1,0 +1,1486 @@
+% 道具 tools/latex_part_ii.py が作る。手で直さない。
+\KChapter{17}{第 XVII 章 Some Problems in Inverse Probability, including Averages}{186}{214}
+\KSumBegin
+\KSum{rows}{230}
+\KSum{f}{202}
+\KSum{n}{20}
+\KSum{b}{8}
+\KSum{r}{0}
+\KSum{conv}{218}
+\KSum{over}{12}
+\KSum{unconv}{0}
+\KSum{ok}{92}
+\KSum{eq}{72}
+\KSum{err}{19}
+\KSum{def}{19}
+\KSum{mi}{0}
+\KSumEnd
+\KErrBegin{19}
+\KErr{ch17-030}{189}{(56.2)}
+\KErr{ch17-037}{189}{(56.5)}
+\KErr{ch17-059}{190}{(57.1)}
+\KErr{ch17-061}{190}{(57.1)}
+\KErr{ch17-066}{191}{(57.3)}
+\KErr{ch17-070}{191}{(57.4)}
+\KErr{ch17-071}{191}{(57.4)}
+\KErr{ch17-072}{191}{(57.5)}
+\KErr{ch17-089}{193}{(58.2)}
+\KErr{ch17-097}{193}{(58.3)}
+\KErr{ch17-098}{193}{(58.3)}
+\KErr{ch17-103}{195}{U2}
+\KErr{ch17-161}{200}{(ii.)}
+\KErr{ch17-166}{200}{(iii.)}
+\KErr{ch17-179}{202}{(iv.)}
+\KErr{ch17-212}{207}{N2}
+\KErr{ch17-215}{207}{N3}
+\KErr{ch17-216}{207}{N4}
+\KErr{ch17-217}{207}{N4}
+\KErrEnd
+\KDiscBegin
+\KSrcColl{main}{17}{(56)}{186}{P5}{E}{relation to (38.1): note † below this table (B77: others/tp14x17/inverse\KU{}probability.lean)}
+\KSrcColl{main}{17}{(56.1)}{188}{P5}{E}{Gutenberg tex garbled here; Lean follows the 1921 image; the upper limits 1 − c\KU{}r(1 − p\KU{}r) hold only strictly (u < 1 − c\KU{}r(1 − p\KU{}r)) in structures where ā₁ā₂h is consistent (B69: others/tp15x17/limits\KU{}55\KU{}sharp.lean, strict\KU{}of\KU{}cons\KU{}absent); the printed ⩽ is not an error}
+\KSrcColl{main}{17}{(56.2)}{189}{P5}{S}{printed strict <; inclusive verified (P5); equality attainable; a narrower limit follows from the same problem: u(1 − p₁p₂) ⩽ p₁ + p₂ − 2p₁p₂ (B76: others/tp15x17/variants\KU{}56\KU{}2\KU{}to\KU{}56\KU{}5.lean, narrow\KU{}56\KU{}2\KU{}from\KU{}55), and for 0 ⩽ p\KU{}r < 1, p₁ + p₂ > 0 the values of u that occur (with a\KU{}r h consistent, 0 < c\KU{}r) are exactly 0 < u ⩽ (p₁ + p₂ − 2p₁p₂)/(1 − p₁p₂) (others/tp15x17/variants\KU{}56\KU{}sharp.lean, real2\KU{}iff), which is below p₁ + p₂ when 0 < p₁, 0 < p₂ (others/tp15x17/variants\KU{}56\KU{}arith.lean, M2\KU{}lt\KU{}sum); this is not recorded as a printed error}
+\KSrcColl{main}{17}{(56.3)}{189}{P5}{E}{the page reads "one of the à priori probabilities c₂ is to be eliminated" (folio 189): only c₂ is eliminated and p₂ stays known, though the printed limits do not contain p₂. On that reading a further upper limit follows from the same problem: u ⩽ p₂ + c₁p₁(1 − p₂) (B76: others/tp15x17/variants\KU{}56\KU{}2\KU{}to\KU{}56\KU{}5.lean, narrow\KU{}56\KU{}3\KU{}from\KU{}55; the values that occur for 0 < c₁, 0 ⩽ p₁ ⩽ 1, 0 < p₂ < 1: others/tp15x17/variants\KU{}56\KU{}sharp.lean, real3B\KU{}iff). If c₂ and p₂ are both taken as unknown, the printed limits are exactly the values that occur (real3A\KU{}iff; 0 < c₁, 0 ⩽ p₁ ⩽ 1); this is not recorded as a printed error}
+\KSrcColl{main}{17}{(56.4)}{189}{P5 → 7i th\KU{}17\KU{}56\KU{}4\KU{}src}{E}{7f Lean deviated from print; re-stated in printed form (7i)}
+\KSrcColl{main}{17}{(56.5)}{189}{P5}{S}{printed strict >; inclusive verified (P5); equality attainable; the print gives one lower limit; from the same problem (the data of (56) and a₁/a₂h = a₁/h) narrower limits follow, three lower and three upper: max(c₁p₁, c₂p₂, c₁p₁ + c₂p₂ − c₁c₂) ⩽ u ⩽ min(c₁p₁ + c₂p₂, c₂p₂ + c₁(1 − c₂), c₁p₁ + c₂(1 − c₁)) (B76: Lim5 in others/tp15x17/variants\KU{}56\KU{}arith.lean; others/tp15x17/variants\KU{}56\KU{}2\KU{}to\KU{}56\KU{}5.lean, narrow\KU{}56\KU{}5\KU{}from\KU{}55), and for 0 < c₁, 0 < c₂ these are exactly the values of u that occur (others/tp15x17/variants\KU{}56\KU{}sharp.lean, real5\KU{}iff); this is not recorded as a printed error}
+\KSrcColl{main}{17}{(57)}{189}{P5→7h}{E}{Gutenberg tex garbled here; Lean follows the 1921 image}
+\KSrcColl{main}{17}{(57.1)}{190}{6a → 7i th\KU{}17\KU{}57\KU{}1\KU{}src}{E}{7f Lean deviated from print; re-stated in printed form (7i)}
+\KSrcColl{main}{17}{(57.2)}{191}{P5 → 7i th\KU{}17\KU{}57\KU{}2\KU{}src}{E}{7f Lean deviated from print; re-stated in printed form (7i)}
+\KSrcColl{main}{17}{(57.3)}{191}{6a → 7i th\KU{}17\KU{}57\KU{}3\KU{}src}{E}{7f Lean deviated from print; re-stated in printed form (7i)}
+\KSrcColl{main}{17}{(58.2)}{193}{P5→7h}{F}{numerator lacks a factor (1−q); refuted at a=1/2,p=3/4,n=2 (7i Erratum58); corrected (1−q)\textasciicircum{}2 verified (7h core, 7i)}
+\KSrcColl{main}{17}{(58.3)}{193}{P5→7h}{F}{closed form exponent n should be n−1; refuted at n=1 (7i Erratum58); t\KU{}n·f(n)=a verified (7h)}
+\KSrcCollText{dagger}{† (38.1) と挑戦問題 (56) の関係 (B77 の所見 F-B77.1〜4、B78 で注記; 分類と本数は動かない)。根拠は \textasciigrave{}others/tp14x17/inverse\KU{}probability.lean\textasciigrave{} (名前空間 \textasciigrave{}TP14x17\textasciigrave{}) の定理で、Keynes の式ではなく報告者が足したものである (Keynes は (56) で (38)・(38.1) を引いていない)。記号は folio 188 のとおり: a₁/h = c₁、a₂/h = c₂、e/a₁h = p₁、e/a₂h = p₂、e/ā₁ā₂h = 0、u = e/h、z = a₁a₂/eh、y = ea₁a₂/h。「(38.1) の値」は c₁p₁/(c₁p₁ + c₂p₂) を指す: (38.1) (いわゆる Bayes の定理の形) の右辺に p\KU{}r := c\KU{}r、q\KU{}r := p\KU{}r を入れたもので、(38.1) の前件 a₁/bh + a₂/bh = 1 が成り立つときの値である。L・U は (56.1) の下限・上限。}
+\KSrcCollText{dagger}{**F-B77.1** (38.1) の前件 a₁/bh + a₂/bh = 1 は、挑戦問題 (b := e) では z = 0 にあたる: Cons h、e/h ≠ 0、e/ā₁ā₂h = 0 のとき、a₁/eh + a₂/eh = 1 ⇔ a₁a₂/eh = 0 (\textasciigrave{}sum\KU{}one\KU{}iff\KU{}z\KU{}zero\textasciigrave{})。u ≠ 0 のとき逆確率 a\KU{}r/eh は (38.1) の値の (1 + z) 倍で (\textasciigrave{}inverse\KU{}with\KU{}z\textasciigrave{})、z = 0 ならば (38.1) の値になる (\textasciigrave{}inverse\KU{}of\KU{}z\KU{}zero\textasciigrave{}; 定理はこの向きだけ)。u の側では、u ≠ 0 のとき z = 0 ⇔ u = c₁p₁ + c₂p₂ (\textasciigrave{}z\KU{}zero\KU{}iff\KU{}u\KU{}eq\KU{}sum\textasciigrave{}); このうち「y = 0 ならば u = c₁p₁ + c₂p₂」は既記録 (\textasciigrave{}others/gt12/interval\KU{}decision.lean\textasciigrave{} の \textasciigrave{}conv\KU{}excl\KU{}value\textasciigrave{}; y = uz (台帳 ch17-021) なので、u ≠ 0 では y = 0 と z = 0 は同じ条件) で、B77 が足したのは逆確率 a\KU{}r/eh の側と、(38.1) の前件との対応である。}
+\KSrcCollText{dagger}{**F-B77.2** (38.1) の値は、逆確率の限界 c₁p₁/U ⩽ a₁/eh ⩽ c₁p₁/L (\textasciigrave{}inverse\KU{}limits\KU{}i\textasciigrave{}; u ≠ 0。0 < c₁、0 < c₂、0 < p₁ のとき、公理 13 本と与件を満たし a₁/eh = v となる構造がある ⇔ p₁ ⩽ 1、p₂ ⩽ 1、L ⩽ U で v がこの限界のなかにある: \textasciigrave{}inverse\KU{}realized\KU{}iff\textasciigrave{}) の内側に来ない: 0 < c₁p₁、0 < U のとき (38.1) の値 ⩽ c₁p₁/U で、等しい ⇔ U = c₁p₁ + c₂p₂ (\textasciigrave{}textbook\KU{}le\KU{}lower\KU{}limit\textasciigrave{})。U = c₁p₁ + c₂p₂ のとき下の端、それ以外は限界の外 (下) にある (数値例 c₁ = c₂ = 4/5、p₁ = p₂ = 9/10: 限界は 18/23 ⩽ a₁/eh ⩽ 1 で、(38.1) の値は 1/2; \textasciigrave{}nine\KU{}limits\textasciigrave{}・\textasciigrave{}nine\KU{}textbook\KU{}outside\textasciigrave{})。0 < c₁p₁ を落とすと同値は偽 (\textasciigrave{}textbook\KU{}iff\KU{}needs\KU{}pos\textasciigrave{})。}
+\KSrcCollText{dagger}{**F-B77.3** 0 < c₁、0 < c₂ のとき、公理 13 本と (56) の与件を満たし a₁a₂/h = 0 となる構造がある ⇔ 与件が範囲内 (0 ⩽ c\KU{}r ⩽ 1、0 ⩽ p\KU{}r ⩽ 1) で c₁ + c₂ ⩽ 1 (\textasciigrave{}excl\KU{}possible\KU{}iff\textasciigrave{})。その与件では U = c₁p₁ + c₂p₂ (\textasciigrave{}U\KU{}eq\KU{}sum\KU{}of\KU{}add\KU{}le\KU{}one\textasciigrave{}) で、F-B77.2 の「下の端」の場合にあたる。同じ不等式 c₁ + c₂ ⩽ 1 は、(56.4) の連鎖の二行目「⩽ c₁p₁ + 1 − c₁」を一行目の c₁p₁ + c₂ との不等式として文字どおりに読むときに要る条件でもある (既記録は数値例 \textasciigrave{}others/tp15x17/variants\KU{}56\KU{}arith.lean\textasciigrave{} の \textasciigrave{}chain\KU{}56\KU{}4\KU{}numeric\textasciigrave{}: c₁ = c₂ = 4/5、p₁ = 9/10 でこの不等式は偽; phase16a の \textasciigrave{}th\KU{}17\KU{}56\KU{}4\KU{}i\textasciigrave{} と \textasciigrave{}others/tp15x17/variants\KU{}56\KU{}2\KU{}to\KU{}56\KU{}5.lean\textasciigrave{} の \textasciigrave{}lim\KU{}56\KU{}4\KU{}from\KU{}55\textasciigrave{} は二行目を u の上界と読んでいる)。}
+\KSrcCollText{dagger}{**F-B77.4** z = 0 であっても a₁a₂/h = 0 とはかぎらない: c₁ = c₂ = 1/4、p₁ = p₂ = 1/2 の与件を満たし、z = a₁a₂/eh = 0、a₁/eh = 1/2 で、a₁a₂/h = 1/8 となる構造がある (\textasciigrave{}quarter\KU{}z\KU{}zero\KU{}not\KU{}excl\textasciigrave{})。逆に a₁a₂/h = 0 かつ e/h ≠ 0 ならば z = 0 (\textasciigrave{}z\KU{}zero\KU{}of\KU{}excl\textasciigrave{})。これは \textasciigrave{}others/gt12/interval\KU{}decision.lean\textasciigrave{} の \textasciigrave{}excl\KU{}of\KU{}disjoint\textasciigrave{} (a₁a₂/h = 0 ならば y = ea₁a₂/h = 0) の逆向きが成り立たないことにあたる (上の構造では z = 0 なので y = uz = 0 だが、a₁a₂/h = 1/8)。}
+\KSrcLedger{ch17.md}{不等号の活字}{「⩽」「⩾」は印刷の「<」「>」の下に横線を添えた活字 (not greater than / not less than) を表す。狭義の「<」「>」と区別して転記した ((56.2) と (56.5) は狭義; COLLATION の S 判定と整合)。}
+\KSrcLedger{ch17.md}{第 4 回}{近似の「=」(ch17-072, 215, 216, 217) と N2 の左辺 φ(x) (ch17-212) は、等式としての反駁と修正形 (誤差評価・o(z³)・Maclaurin 級数) を置いて ✎ (裁定 (h) の「反駁が無い」理由が無くなった)。(57.1)(57.4) の ch17-059, 070 は、印刷の前提 aᵣ/a\KU{}sh = aᵣ/h (対独立) だけでは成り立たないことを 4 点一様の有限モデル (Erratum57) で示し、相互独立の前提での修正形と合わせて ✎。}
+\KSrcLedger{ch17.md}{第 5 回}{≈→✎ 3 行 (061 (57.1)・066 (57.3)・071 (57.4); 印刷の前件 056 は対独立 aᵣ/a\KU{}sh = aᵣ/h で、それだけでは成り立たない (059・070 と同じ理由、反駁は 10d の Erratum57 と同じ 4 世界モデル model\KU{}57\KU{}1/3/4\KU{}printed\KU{}fails)。修正形は相互独立 ā₁ … ā\KU{}\{r−1\}/aᵣh = Π(1 − c\KU{}s) を前提に)。}
+\KSrcLedger{ch17.md}{第 5 回}{内訳は ✓ 92・≈ 72・✎ 19・定 19・未 0。}
+\KSrcLedger{ch17.md}{第 5 回 r1}{folio 192 の印刷「x\KU{}s/xᵣ … x\KU{}t \KTbar{t}h = x\KU{}s/\KTbar{t}h」は本文「if there is no permanent cause the probability of x\KU{}s is not affected by the observations xᵣ, etc.」のとおり x\KU{}s が観測の外にある場合の式なので、欄を x\KU{}s が連鎖に入らない場合に限った}
+\KDiscEnd
+\KRowsBegin
+\KRow{ch17-001}{186}{2}{本文}{行内}{(56)}{裸記号}
+\KFormI{A_1, A_2 ; c_1, c_2 ; p_1 ; p_2}
+\KAnchor{(56) The à priori probabilities of two causes A₁ and A₂ are c₁ and c₂ respectively.}
+\KVerdict{5/th\KU{}17\KU{}56 (記号)}
+\KRemark{問題の言明 (式なし; 187 上段まで)。裸記号の並び (補則 1、数えない)}
+\KRowEnd
+\KRow{ch17-002}{187}{2}{本文}{表示}{—}{式}
+\KCite{Boole}
+\KFormD{[1 - c_1(1 - p_1) - u][1 - c_2(1 - p_2) - u] \div  (1 - u) = (u - c_1p_1)(u - c_2p_2) \div  (c_1p_1 + c_2p_2 - u)}
+\KPrint{2 built-up fractions in print}
+\KAnchor{u is that root of the equation}
+\KVerdict{≈ 10d/th\KU{}17\KU{}56\KU{}l002 (分母払い形; u = c₁p₁ + c₂p₂ を代入すると c₁p₁ . c₂p₂ . (1 − u) = 0 のときに限って成り立つ — 「do not reduce」)}
+\KRemark{Boole の方程式 (分数 2 つ)}
+\KRowEnd
+\KRow{ch17-003}{187}{2}{本文}{行内}{—}{記法}
+\KCite{Boole}
+\KFormI{\KT{not less than }c_1p_1\KT{ and }c_2p_2\KT{ and not greater than }1 - c_1(1 - p_1), 1 - c_2(1 - p_2),\KT{ or }c_1p_1 + c_2p_2.}
+\KAnchor{which is not less than c₁p₁ and c₂p₂ and not greater than}
+\KVerdict{未}
+\KRemark{関係は語}
+\KRowEnd
+\KRow{ch17-004}{187}{2}{本文}{行内}{—}{式}
+\KFormI{u = c_1p_1 + c_2p_2 ;}
+\KAnchor{the solution is u = c₁p₁ + c₂p₂ ; whereas Boole’s equations do not reduce to}
+\KVerdict{✓ 10d/th\KU{}17\KU{}56\KU{}l004 (前提: 排反を a₁a₂/h = 0、網羅を e/ā₁ā₂h = 0 で); phase16a\KU{}boole\KU{}challenge/th\KU{}17\KU{}56\KU{}l004\KU{}i・th\KU{}17\KU{}56\KU{}l004\KU{}cited (引用版に def\KU{}X\KU{}left\KU{}i が残る: 乗法の暗黙使用)}
+\KRemark{排反の場合}
+\KRowEnd
+\KRow{ch17-005}{187}{2}{脚注3}{行内}{—}{式}
+\KCite{Wilbraham}
+\KFormI{u = c_1p_1 + c_2p_2 - z,}
+\KAnchor{Wilbraham gave as the solution u = c₁p₁ + c₂p₂ − z, where z is necessarily less than either c₁p₁ or c₂p₂.}
+\KVerdict{≈ 10d/th\KU{}17\KU{}56\KU{}l005 (Wilbraham の z を ea₁a₂/h と同定; 「less than」は ≤ で)}
+\KRowEnd
+\KRow{ch17-006}{188}{2}{本文}{行内}{(56)}{式}
+\KFormI{a_1/h = c_1,}
+\KAnchor{Then we have a₁/h = c₁,}
+\KVerdict{定 10d/th\KU{}17\KU{}56\KU{}l018 (前提 hc₁); phase16a\KU{}boole\KU{}challenge/th\KU{}17\KU{}56\KU{}l018\KU{}i (前提 hc₁)}
+\KRemark{定義のみ（名付け）。B28d の 10d/th\KU{}17\KU{}56\KU{}l018, l004 (前提 hc₁) は定理の前提に置いて使う}
+\KRowEnd
+\KRow{ch17-007}{188}{2}{本文}{行内}{(56)}{式}
+\KFormI{a_2/h = c_2,}
+\KAnchor{a₂/h = c₂,}
+\KVerdict{定 10d/th\KU{}17\KU{}56\KU{}l018 (前提 hc₂); phase16a\KU{}boole\KU{}challenge/th\KU{}17\KU{}56\KU{}l018\KU{}i (前提 hc₂)}
+\KRemark{定義のみ（名付け）。B28d の 10d/th\KU{}17\KU{}56\KU{}l018 (前提 hc₂) は定理の前提に置いて使う}
+\KRowEnd
+\KRow{ch17-008}{188}{2}{本文}{行内}{(56)}{式}
+\KFormI{e/a_1h = p_1,}
+\KAnchor{e/a₁h = p₁,}
+\KVerdict{定 10d/th\KU{}17\KU{}56\KU{}l018 (前提 hp₁); phase16a\KU{}boole\KU{}challenge/th\KU{}17\KU{}56\KU{}l018\KU{}i (前提 hp₁)}
+\KRemark{定義のみ（名付け）。B28d の 10d/th\KU{}17\KU{}56\KU{}l018 (前提 hp₁) は定理の前提に置いて使う}
+\KRowEnd
+\KRow{ch17-009}{188}{2}{本文}{行内}{(56)}{式}
+\KFormI{e/a_2h = p_2 :}
+\KAnchor{e/a₂h = p₂ : we require e/h.}
+\KVerdict{定 10d/th\KU{}17\KU{}56\KU{}l018 (前提 hp₂); phase16a\KU{}boole\KU{}challenge/th\KU{}17\KU{}56\KU{}l018\KU{}i (前提 hp₂)}
+\KRemark{定義のみ（名付け）。B28d の 10d/th\KU{}17\KU{}56\KU{}l018 (前提 hp₂) は定理の前提に置いて使う}
+\KRowEnd
+\KRow{ch17-010}{188}{2}{本文}{行内}{(56)}{記法}
+\KFormI{e/h}
+\KAnchor{we require e/h.}
+\KVerdict{5/th\KU{}17\KU{}56 (Pr E h)}
+\KRowEnd
+\KRow{ch17-011}{188}{2}{本文}{行内}{(56)}{式}
+\KFormI{e/h = u,}
+\KAnchor{Let e/h = u, and}
+\KVerdict{定 10d/th\KU{}17\KU{}56\KU{}l018 (前提 hu); phase16a\KU{}boole\KU{}challenge/th\KU{}17\KU{}56\KU{}l018\KU{}i (前提 hu)}
+\KRemark{定義のみ（名付け）。B28d の 10d/th\KU{}17\KU{}56\KU{}l018, l021 (前提 hu) は定理の前提に置いて使う}
+\KRowEnd
+\KRow{ch17-012}{188}{2}{本文}{行内}{(56)}{式}
+\KFormI{a_1a_2/eh = z.}
+\KAnchor{and let a₁a₂/eh = z.}
+\KVerdict{定 10d/th\KU{}17\KU{}56\KU{}l021 (前提 hz); phase16a\KU{}boole\KU{}challenge/th\KU{}17\KU{}56\KU{}l019\KU{}i (前提 hz)}
+\KRemark{定義のみ（名付け）。B28d の 10d/th\KU{}17\KU{}56\KU{}l021 (前提 hz) は定理の前提に置いて使う}
+\KRowEnd
+\KRow{ch17-013}{188}{2}{本文}{表示}{(56)}{式}
+\KFormD{e/\bar{a}_1\bar{a}_2h = 0.}
+\KAnchor{Since the event cannot occur in the absence of both the causes,}
+\KVerdict{✓ 10d/th\KU{}17\KU{}56\KU{}l014 (前提 hexh); phase16a\KU{}boole\KU{}challenge/th\KU{}17\KU{}56\KU{}l014\KU{}i (前提 hexh)}
+\KRowEnd
+\KRow{ch17-014}{188}{2}{本文}{行内}{(56)}{式}
+\KFormI{\bar{a}_1\bar{a}_2/eh = 0,}
+\KAnchor{It follows from this that ā₁ā₂/eh = 0, unless}
+\KVerdict{✓ 10d/th\KU{}17\KU{}56\KU{}l014 (結論の第 1 選言); phase16a\KU{}boole\KU{}challenge/th\KU{}17\KU{}56\KU{}l014\KU{}i (段そのものが逆確率、def\KU{}X 左右両形: 乗法の暗黙使用)}
+\KRowEnd
+\KRow{ch17-015}{188}{2}{本文}{行内}{(56)}{式}
+\KFormI{e/h = 0,}
+\KAnchor{unless e/h = 0,}
+\KVerdict{✓ 10d/th\KU{}17\KU{}56\KU{}l014 (「unless e/h = 0」を第 2 選言で); phase16a\KU{}boole\KU{}challenge/th\KU{}17\KU{}56\KU{}l014\KU{}i (第 2 選言)}
+\KRowEnd
+\KRow{ch17-016}{188}{2}{本文}{表示}{(56)}{式}
+\KFormD{(a_1 + a_2)/eh = 1,}
+\KAnchor{i.e.}
+\KVerdict{✓ 5/th\KU{}17\KU{}56 (前提 hexh); phase16a\KU{}boole\KU{}challenge/th\KU{}17\KU{}56\KU{}l016\KU{}i・th\KU{}17\KU{}56\KU{}l016\KU{}cited (def\KU{}X は (1) と代入原理 (12) を経る)}
+\KRowEnd
+\KRow{ch17-017}{188}{2}{本文}{表示}{(56)}{式}
+\KFormD{a_1/eh + a_2/eh = 1 + a_1a_2/eh}
+\KAnchor{whence … by (24).}
+\KVerdict{✓ 10d/th\KU{}17\KU{}56\KU{}l017 (前提 (a₁ + a₂)/eh = 1 と Cons (eh)); phase16a\KU{}boole\KU{}challenge/th\KU{}17\KU{}56\KU{}l017\KU{}i・th\KU{}17\KU{}56\KU{}l017\KU{}cited (def\KU{}X は (24) を経る)}
+\KRowEnd
+\KRow{ch17-018}{188}{2}{本文}{表示}{(56)}{式}
+\KFormD{a_1/eh = c_1p_1/u\KT{ and }a_2/eh = c_2p_2/u,}
+\KPrint{built-up fraction in print}
+\KAnchor{Now}
+\KVerdict{✓ 10d/th\KU{}17\KU{}56\KU{}l018 (u ≠ 0); phase16a\KU{}boole\KU{}challenge/th\KU{}17\KU{}56\KU{}l018\KU{}i (第 14 章 (38) の Bayes 反転 th\KU{}14\KU{}38\KU{}full\KU{}i と同じ公理の組: 乗法の暗黙使用)}
+\KRemark{関係 2 (分数)}
+\KRowEnd
+\KRow{ch17-019}{188}{2}{本文}{表示}{(56)}{式}
+\KFormD{\therefore  u = (c_1p_1 + c_2p_2)/(1 + z),}
+\KPrint{built-up fraction in print}
+\KAnchor{∴}
+\KVerdict{≈ 5/th\KU{}17\KU{}56 (分母払い形 u = p₁c₁ + p₂c₂ − zu; u, c, p, z を Pr で); phase16a\KU{}boole\KU{}challenge/th\KU{}17\KU{}56\KU{}l019\KU{}i・th\KU{}17\KU{}56\KU{}l019\KU{}cited (印刷の分数形)}
+\KRemark{分数。(56) の結論}
+\KRowEnd
+\KRow{ch17-020}{188}{2}{本文}{行内}{(56)}{式}
+\KFormI{ea_1a_2/h = y,}
+\KAnchor{If we write ea₁a₂/h = y,}
+\KVerdict{定 10d/th\KU{}17\KU{}56\KU{}l021 (前提 hy); phase16a\KU{}boole\KU{}challenge/th\KU{}17\KU{}56\KU{}l021\KU{}i (前提 hy)}
+\KRemark{定義のみ（名付け）。B28d の 10d/th\KU{}17\KU{}56\KU{}l021 (前提 hy) は定理の前提に置いて使う}
+\KRowEnd
+\KRow{ch17-021}{188}{2}{本文}{表示}{(56)}{式}
+\KFormD{y = a_1a_2/eh \mathbin{.} e/h = uz,}
+\KVerdict{✓ 10d/th\KU{}17\KU{}56\KU{}l021 (連鎖 2 段); phase16a\KU{}boole\KU{}challenge/th\KU{}17\KU{}56\KU{}l021\KU{}i (def\KU{}X 右形: 乗法の暗黙使用)}
+\KRemark{連鎖}
+\KRowEnd
+\KRow{ch17-022}{188}{2}{本文}{表示}{(56)}{式}
+\KFormD{u = (c_1p_1 + c_2p_2) - y.}
+\KAnchor{so that}
+\KVerdict{≈ 5/th\KU{}17\KU{}56\KU{}raw (c₁p₁ を Def. X で ea₁/h、y を ea₁a₂/h に代入); phase16a\KU{}boole\KU{}challenge/th\KU{}17\KU{}56\KU{}l022\KU{}i・th\KU{}17\KU{}56\KU{}l022\KU{}cited}
+\KRowEnd
+\KRow{ch17-023}{188}{2}{本文}{行内}{(56.1)}{式}
+\KFormI{y \geqslant  0,}
+\KPrint{type: a line below $>$}
+\KAnchor{then, since y ⩾ 0,}
+\KVerdict{✓ 10d/th\KU{}17\KU{}56\KU{}l023 (範囲公理); phase16a\KU{}boole\KU{}challenge/th\KU{}17\KU{}56\KU{}l023\KU{}i}
+\KRemark{活字は > の下に横線}
+\KRowEnd
+\KRow{ch17-024}{188}{2}{本文}{行内}{(56.1)}{式}
+\KFormI{u \leqslant  c_1p_1 + c_2p_2.}
+\KAnchor{u ⩽ c₁p₁ + c₂p₂. Again}
+\KVerdict{≈ 5/th\KU{}17\KU{}56\KU{}1 (第 3 成分; c, p を Pr で、積の順序 p₁c₁); phase16a\KU{}boole\KU{}challenge/th\KU{}17\KU{}56\KU{}l024\KU{}i・th\KU{}17\KU{}56\KU{}l024\KU{}cited}
+\KRowEnd
+\KRow{ch17-025}{188}{2}{本文}{表示}{(56.1)}{式}
+\KFormD{e/h = e\bar{a}_1/h + ea_1/h \leqslant  \bar{a}_1/h + ea_1/h \leqslant  1 - c_1 + c_1p_1}
+\KAnchor{by (24.2) and (4).}
+\KVerdict{✓ 10d/th\KU{}17\KU{}56\KU{}l025 (連鎖 3 段; 第 2 の ⩽ は実際には等号); phase16a\KU{}boole\KU{}challenge/th\KU{}17\KU{}56\KU{}l025\KU{}i・th\KU{}17\KU{}56\KU{}l025\KU{}cited (引用 (24.2)・(4) の外で def\KU{}X\KU{}left\KU{}i が残る: 乗法の暗黙使用)}
+\KRemark{関係 3 (= ⩽ ⩽)}
+\KRowEnd
+\KRow{ch17-026}{188}{2}{本文}{行内}{(56.1)}{式}
+\KFormI{e/h \leqslant  1 - c_2 + c_2p_2.}
+\KAnchor{Similarly e/h ⩽ 1 − c₂ + c₂p₂.}
+\KVerdict{≈ 5/th\KU{}17\KU{}56\KU{}1 (第 5 成分; c, p を Pr で); phase16a\KU{}boole\KU{}challenge/th\KU{}17\KU{}56\KU{}l026\KU{}i (乗法の暗黙使用、ch17-025 と同じ)}
+\KRowEnd
+\KRow{ch17-027}{188}{2}{本文}{行内}{(56.1)}{式}
+\KFormI{e/h \geqslant  c_1p_1}
+\KAnchor{From the same equations it appears that e/h ⩾ c₁p₁ and}
+\KVerdict{≈ 5/th\KU{}17\KU{}56\KU{}1 (第 1 成分; c, p を Pr で); phase16a\KU{}boole\KU{}challenge/th\KU{}17\KU{}56\KU{}l027\KU{}i・th\KU{}17\KU{}56\KU{}l027\KU{}cited (引用版に def\KU{}X\KU{}left\KU{}i が残る: 乗法の暗黙使用)}
+\KRowEnd
+\KRow{ch17-028}{188}{2}{本文}{行内}{(56.1)}{式}
+\KFormI{\geqslant  c_2p_2.}
+\KAnchor{and ⩾ c₂p₂.}
+\KVerdict{≈ 5/th\KU{}17\KU{}56\KU{}1 (第 2 成分; c, p を Pr で); phase16a\KU{}boole\KU{}challenge/th\KU{}17\KU{}56\KU{}l027\KU{}i・th\KU{}17\KU{}56\KU{}l027\KU{}cited (第 2 成分)}
+\KRemark{左辺省略}
+\KRowEnd
+\KRow{ch17-029}{189}{2}{本文}{表示}{(56.1)}{式}
+\KFormD{\therefore  u\KT{ lies between the greatest of }\{c_1p_1, c_2p_2\}\KT{ and the least of }\{c_1p_1 + c_2p_2, 1 - c_1(1 - p_1), 1 - c_2(1 - p_2)\}.}
+\KPrint{stacked in braces over 3 lines in print}
+\KAnchor{∴ u lies between}
+\KVerdict{≈ 5/th\KU{}17\KU{}56\KU{}1 (語の between を 5 不等式の連言で); phase16a\KU{}boole\KU{}challenge/th\KU{}17\KU{}56\KU{}1\KU{}i・th\KU{}17\KU{}56\KU{}1\KU{}cited}
+\KRemark{波括弧で縦に並ぶ (印刷 3 行) を 1 本に数える (裁定事項)}
+\KRowEnd
+\KRow{ch17-030}{189}{2}{本文}{行内}{(56.2)}{式}
+\KFormI{u < p_1 + p_2.}
+\KPrint{strict $<$; checked on an enlarged crop}
+\KAnchor{The only limit we then have is u < p₁ + p₂.}
+\KVerdict{✎ 5/th\KU{}17\KU{}56\KU{}2 (修正形 ≤; 印刷の狭義 < は S 判定); 反例 phase15a\KU{}ch05\KU{}ch08/th\KU{}17\KU{}56\KU{}2\KU{}strict\KU{}cm・th\KU{}17\KU{}56\KU{}2\KU{}eq\KU{}model (phase5 の公理を写した PrLaws を満たす 4 世界の数え上げモデルで、a₂ が e と両立しないとき u = p₁ + p₂ = 1/2; PrLaws は phase5 の公理系と同じではない: iii\KU{}true を前提が空でない場合に弱め、ax\KU{}iii\KU{}op・def\KU{}XI を含まず、担体は有限集合 (Fin 4 の部分集合) の上の数え上げ確率モデル (値は ℚ)); phase16a\KU{}boole\KU{}challenge/th\KU{}17\KU{}56\KU{}2\KU{}i・th\KU{}17\KU{}56\KU{}2\KU{}cited (修正形 ≤)}
+\KRemark{狭義の < (切り出しで確認)}
+\KColl{17}{(56.2)}{189}{P5}{S}{printed strict <; inclusive verified (P5); equality attainable; a narrower limit follows from the same problem: u(1 − p₁p₂) ⩽ p₁ + p₂ − 2p₁p₂ (B76: others/tp15x17/variants\KU{}56\KU{}2\KU{}to\KU{}56\KU{}5.lean, narrow\KU{}56\KU{}2\KU{}from\KU{}55), and for 0 ⩽ p\KU{}r < 1, p₁ + p₂ > 0 the values of u that occur (with a\KU{}r h consistent, 0 < c\KU{}r) are exactly 0 < u ⩽ (p₁ + p₂ − 2p₁p₂)/(1 − p₁p₂) (others/tp15x17/variants\KU{}56\KU{}sharp.lean, real2\KU{}iff), which is below p₁ + p₂ when 0 < p₁, 0 < p₂ (others/tp15x17/variants\KU{}56\KU{}arith.lean, M2\KU{}lt\KU{}sum); this is not recorded as a printed error}
+\KRowEnd
+\KRow{ch17-031}{189}{2}{本文}{行内}{(56.3)}{式}
+\KFormI{c_1p_1 \leqslant  u \leqslant  1 - c_1 + c_1p_1.}
+\KAnchor{We then have limits c₁p₁ ⩽ u ⩽ 1 − c₁ + c₁p₁.}
+\KVerdict{≈ 5/th\KU{}17\KU{}56\KU{}3 (c, p を Pr で); phase16a\KU{}boole\KU{}challenge/th\KU{}17\KU{}56\KU{}3\KU{}i・th\KU{}17\KU{}56\KU{}3\KU{}cited}
+\KRemark{関係 2}
+\KRowEnd
+\KRow{ch17-032}{189}{2}{本文}{表示}{(56.4)}{式}
+\KFormD{c_1p_1 \leqslant  u \leqslant  c_1p_1 + c_2}
+\KAnchor{We then have}
+\KVerdict{≈ 7i/th\KU{}17\KU{}56\KU{}4\KU{}src (第 1・2 成分; c, p を Pr で); 5/th\KU{}17\KU{}56\KU{}4; phase16a\KU{}boole\KU{}challenge/th\KU{}17\KU{}56\KU{}4\KU{}i・th\KU{}17\KU{}56\KU{}4\KU{}cited (第 1・2 成分)}
+\KRemark{関係 2}
+\KRowEnd
+\KRow{ch17-033}{189}{2}{本文}{表示}{(56.4)}{式}
+\KFormD{\leqslant  c_1p_1 + 1 - c_1.}
+\KAnchor{⩽ c₁p₁ + 1 − c₁.}
+\KVerdict{≈ 7i/th\KU{}17\KU{}56\KU{}4\KU{}src (第 3 成分; c, p を Pr で); phase16a\KU{}boole\KU{}challenge/th\KU{}17\KU{}56\KU{}4\KU{}i・th\KU{}17\KU{}56\KU{}4\KU{}cited (第 3 成分)}
+\KRemark{連鎖の 2 行目}
+\KRowEnd
+\KRow{ch17-034}{189}{2}{本文}{行内}{(56.5)}{式}
+\KFormI{a_1/a_2h = a_1/h,}
+\KAnchor{(56.5) If a₁/a₂h = a₁/h, i.e. if our knowledge of each of the causes is independent,}
+\KVerdict{✓ 5/th\KU{}17\KU{}56\KU{}5 (前提 hindep); phase16a\KU{}boole\KU{}challenge/th\KU{}17\KU{}56\KU{}5\KU{}i (前提 hind)}
+\KRemark{言明 前件}
+\KRowEnd
+\KRow{ch17-035}{189}{2}{本文}{表示}{(56.5)}{式}
+\KFormD{y = ea_1a_2/h = e/a_1a_2h \mathbin{.} a_1/a_2h \mathbin{.} a_2/h = e/a_1a_2h \mathbin{.} c_1c_2,}
+\KAnchor{For}
+\KVerdict{✓ 10d/th\KU{}17\KU{}56\KU{}l035 (連鎖 3 段; 前提 a₁/a₂h = a₁/h); phase16a\KU{}boole\KU{}challenge/th\KU{}17\KU{}56\KU{}l035\KU{}i (def\KU{}X 左形 2 回: 乗法の暗黙使用)}
+\KRemark{連鎖 (= 3 つ)}
+\KRowEnd
+\KRow{ch17-036}{189}{2}{本文}{表示}{(56.5)}{式}
+\KFormD{\therefore  u = c_1p_1 + c_2p_2 - c_1c_2 \mathbin{.} e/a_1a_2h,}
+\KAnchor{∴}
+\KVerdict{✓ 10d/th\KU{}17\KU{}56\KU{}l036; phase16a\KU{}boole\KU{}challenge/th\KU{}17\KU{}56\KU{}l036\KU{}i・th\KU{}17\KU{}56\KU{}l036\KU{}cited}
+\KRowEnd
+\KRow{ch17-037}{189}{2}{本文}{表示}{(56.5)}{式}
+\KFormD{\therefore  u > c_1p_1 + c_2p_2 - c_1c_2.}
+\KPrint{strict $>$; checked on an enlarged crop}
+\KAnchor{∴}
+\KVerdict{✎ 5/th\KU{}17\KU{}56\KU{}5 (修正形 ≥; 印刷の狭義 > は S 判定); 反例 phase15a\KU{}ch05\KU{}ch08/th\KU{}17\KU{}56\KU{}5\KU{}strict\KU{}cm・th\KU{}17\KU{}56\KU{}5\KU{}eq\KU{}model (同じモデルで e = a₁ + a₂、e/a₁a₂h = 1 のとき u = c₁p₁ + c₂p₂ − c₁c₂ = 3/4; PrLaws は phase5 の公理系と同じではない: iii\KU{}true を前提が空でない場合に弱め、ax\KU{}iii\KU{}op・def\KU{}XI を含まず、担体は有限集合 (Fin 4 の部分集合) の上の数え上げ確率モデル (値は ℚ)); phase16a\KU{}boole\KU{}challenge/th\KU{}17\KU{}56\KU{}5\KU{}i・th\KU{}17\KU{}56\KU{}5\KU{}cited (修正形 ≥)}
+\KRemark{狭義の > (切り出しで確認)}
+\KColl{17}{(56.5)}{189}{P5}{S}{printed strict >; inclusive verified (P5); equality attainable; the print gives one lower limit; from the same problem (the data of (56) and a₁/a₂h = a₁/h) narrower limits follow, three lower and three upper: max(c₁p₁, c₂p₂, c₁p₁ + c₂p₂ − c₁c₂) ⩽ u ⩽ min(c₁p₁ + c₂p₂, c₂p₂ + c₁(1 − c₂), c₁p₁ + c₂(1 − c₁)) (B76: Lim5 in others/tp15x17/variants\KU{}56\KU{}arith.lean; others/tp15x17/variants\KU{}56\KU{}2\KU{}to\KU{}56\KU{}5.lean, narrow\KU{}56\KU{}5\KU{}from\KU{}55), and for 0 < c₁, 0 < c₂ these are exactly the values of u that occur (others/tp15x17/variants\KU{}56\KU{}sharp.lean, real5\KU{}iff); this is not recorded as a printed error}
+\KRowEnd
+\KRow{ch17-038}{189}{2}{本文}{行内}{(57)}{裸記号}
+\KFormI{A_1, A_2, \ldots  A_n ; c_1 ; p_1 ; E}
+\KAnchor{or more of certain causes A₁, A₂, … Aₙ, and if c₁ is the à priori probability}
+\KVerdict{5,6a/th\KU{}17\KU{}57}
+\KRemark{問題の言明 (式なし)。裸記号の並び (補則 1、数えない)}
+\KRowEnd
+\KRow{ch17-039}{189}{2}{本文}{表示}{(57) (i.)}{式}
+\KFormD{e/h = e\bar{a}_1/h + ea_1/h = e\bar{a}_1/h + e/a_1h \mathbin{.} a_1/h = e\bar{a}_1/h + c_1p_1}
+\KPrint{number (i.) at the end of the line in print}
+\KAnchor{The solution is as follows :}
+\KVerdict{✓ 10d/th\KU{}17\KU{}57\KU{}l039 (連鎖 3 段)}
+\KRemark{連鎖 (= 3 つ)。番号 (i.) は行末}
+\KRowEnd
+\KRow{ch17-040}{189}{2}{本文}{表示}{(57)}{式}
+\KFormD{e\bar{a}_1/h = e\bar{a}_1\bar{a}_2/h + e\bar{a}_1/a_2h \mathbin{.} a_2/h = e\bar{a}_1\bar{a}_2/h + c_2 \mathbin{.} e\bar{a}_1/a_2h,}
+\KVerdict{✓ 10d/th\KU{}17\KU{}57\KU{}l040 (連鎖 2 段)}
+\KRemark{連鎖}
+\KRowEnd
+\KRow{ch17-041}{189}{2}{本文}{表示}{(57)}{式}
+\KFormD{e\bar{a}_1/a_2h = e/a_2h - ea_1/a_2h = p_2 - (1/c_2) \mathbin{.} ea_1a_2/h,}
+\KPrint{built-up fraction $1/c_2$ in print}
+\KVerdict{✓ 10d/th\KU{}17\KU{}57\KU{}l041 (連鎖 2 段; c₂ ≠ 0)}
+\KRemark{連鎖 (分数 1/c₂)}
+\KRowEnd
+\KRow{ch17-042}{190}{2}{本文}{表示}{(57)}{式}
+\KFormD{\therefore  e/h = e\bar{a}_1\bar{a}_2/h + c_1p_1 + c_2p_2 - ea_1a_2/h,}
+\KAnchor{∴}
+\KVerdict{✓ 10d/th\KU{}17\KU{}57\KU{}l042}
+\KRowEnd
+\KRow{ch17-043}{190}{2}{本文}{表示}{(57)}{式}
+\KFormD{e\bar{a}_1\bar{a}_2/h = e\bar{a}_1\bar{a}_2\bar{a}_3/h + e\bar{a}_1\bar{a}_2a_3/h,}
+\KVerdict{✓ 10d/th\KU{}17\KU{}57\KU{}l043}
+\KRowEnd
+\KRow{ch17-044}{190}{2}{本文}{表示}{(57)}{式}
+\KFormD{e\bar{a}_1\bar{a}_2a_3/h = e\bar{a}_1\bar{a}_2/a_3h \mathbin{.} c_3 = c_3\{e/a_3h - e\overline{\bar{a}_1\bar{a}}_2/a_3h\}}
+\KOverride{ch17-044}{190}{img\KU{}all/hires/folio\KU{}190.png}{150 130 1445 480 x2}{scope}
+\KPrint{the ledger marks an upper bar here without giving its extent; the extent is taken from the page image: the long rule runs from $\bar{a}_1$ to the letter of $\bar{a}_2$ (the subscript 2 is not under the rule)}
+\KLedgerT{eā₁ā₂a₃/h = eā₁ā₂/a₃h . c₃ = c₃\{e/a₃h − eā₁ā₂ (上にバー)/a₃h\}}
+\KPrint{second term in the braces: a further bar over $\bar{a}_1\bar{a}_2$ (double bar) in print}
+\KAnchor{and}
+\KVerdict{✓ 10d/th\KU{}17\KU{}57\KU{}l044 (連鎖 2 段)}
+\KRemark{連鎖。波括弧内の第 2 項は ā₁ā₂ の上にさらにバー (二重バー)}
+\KRowEnd
+\KRow{ch17-045}{190}{2}{本文}{表示}{(57)}{式}
+\KFormD{= c_3p_3 - e\overline{\bar{a}_1\bar{a}}_2a_3/h,}
+\KOverride{ch17-045}{190}{img\KU{}all/hires/folio\KU{}190.png}{150 130 1445 480 x2}{scope}
+\KPrint{the ledger marks an upper bar here without giving its extent; the extent is taken from the page image: the long rule runs from $\bar{a}_1$ to the letter of $\bar{a}_2$ (the subscript 2 and $a_3$ are not under the rule)}
+\KLedgerT{= c₃p₃ − eā₁ā₂a₃ (上にバー)/h,}
+\KAnchor{= c₃p₃ −}
+\KVerdict{✓ 10d/th\KU{}17\KU{}57\KU{}l045}
+\KRemark{連鎖の 2 行目}
+\KRowEnd
+\KRow{ch17-046}{190}{2}{本文}{表示}{(57)}{式}
+\KFormD{\therefore  e/h = e\bar{a}_1\bar{a}_2\bar{a}_3/h + c_1p_1 + c_2p_2 + c_3p_3 - e\bar{\bar{a}}_1a_2/h - e\overline{\bar{a}_1\bar{a}}_2a_3/h.}
+\KOverride{ch17-046}{190}{img\KU{}all/hires/folio\KU{}190.png}{840 415 1100 500 x6}{scope}
+\KPrint{the ledger marks an upper bar here without giving its extent; the extent is taken from the page image: in the term with $a_2$, two short bars, one above the other, over the letter $a$ of $a_1$ (a double bar, not a long rule); in the term with $a_3$, the long rule runs from $\bar{a}_1$ to the letter of $\bar{a}_2$ (the subscript 2 and $a_3$ are not under the rule)}
+\KLedgerT{∴ e/h = eā₁ā₂ā₃/h + c₁p₁ + c₂p₂ + c₃p₃ − eā₁a₂ (上にバー)/h − eā₁ā₂a₃ (上にバー)/h.}
+\KAnchor{∴}
+\KVerdict{✓ 10d/th\KU{}17\KU{}57\KU{}l046 (二重バーを inot (inot a₁) で)}
+\KRowEnd
+\KRow{ch17-047}{190}{2}{本文}{表示}{(57)}{式}
+\KFormD{e\bar{a}_1\bar{a}_2 \ldots  \bar{a}_{r-1}/h = e\bar{a}_1\bar{a}_2 \ldots  \bar{a}_{r-1}\bar{a}_r/h + e\bar{a}_1\bar{a}_2 \ldots  \bar{a}_{r-1}a_r/h}
+\KAnchor{In general}
+\KVerdict{✓ 10d/th\KU{}17\KU{}57\KU{}l047 (ā₁…ā\KU{}k を nb a k で)}
+\KRowEnd
+\KRow{ch17-048}{190}{2}{本文}{表示}{(57)}{式}
+\KFormD{= e\bar{a}_1 \ldots  \bar{a}_r/h + e\bar{a}_1 \ldots  \bar{a}_{r-1}/a_rh \mathbin{.} c_r}
+\KVerdict{✓ 10d/th\KU{}17\KU{}57\KU{}l048}
+\KRemark{連鎖の 2 行目}
+\KRowEnd
+\KRow{ch17-049}{190}{2}{本文}{表示}{(57)}{式}
+\KFormD{= e\bar{a}_1 \ldots  \bar{a}_r/h + c_r\{e/a_rh - e\overline{\bar{a}_1 \ldots  \bar{a}_{r-1}}/a_rh\}}
+\KOverride{ch17-049}{190}{img\KU{}all/hires/folio\KU{}190.png}{854 679 1188 764 x6}{scope}
+\KPrint{the ledger marks an upper bar here without giving its extent; the extent is taken from the page image: the long bar is set over $\bar{a}_1 \ldots \bar{a}_{r-1}$; the printed rule is longer here than in the other lines of this page: it begins above $e$ (the right three fifths of the letter lie under it), covers the subscript $r-1$, and ends just before the top of the solidus}
+\KLedgerT{= eā₁ … āᵣ/h + cᵣ\{e/aᵣh − eā₁ … ā\KU{}\{r−1\} (上にバー)/aᵣh\}}
+\KVerdict{✓ 10d/th\KU{}17\KU{}57\KU{}l049}
+\KRemark{3 行目}
+\KRowEnd
+\KRow{ch17-050}{190}{2}{本文}{表示}{(57)}{式}
+\KFormD{= e\bar{a}_1 \ldots  \bar{a}_r/h + c_rp_r - e\overline{\bar{a}_1 \ldots  \bar{a}}_{r-1}a_r/h,}
+\KOverride{ch17-050}{190}{img\KU{}all/hires/folio\KU{}190.png}{700 670 1300 820 x4}{scope}
+\KPrint{the ledger marks an upper bar here without giving its extent; the extent is taken from the page image: the long rule runs from $\bar{a}_1$ to the letter of the last $\bar{a}$ (the subscript $r-1$ and $a_r$ are not under the rule)}
+\KLedgerT{= eā₁ … āᵣ/h + cᵣpᵣ − eā₁ … ā\KU{}\{r−1\}aᵣ (上にバー)/h,}
+\KVerdict{✓ 10d/th\KU{}17\KU{}57\KU{}l050}
+\KRemark{4 行目}
+\KRowEnd
+\KRow{ch17-051}{190}{2}{本文}{表示}{(57)}{式}
+\KFormD{\therefore \KT{ finally we have }e/h = e\bar{a}_1 \ldots  \bar{a}_n/h + \sum _1^n c_rp_r - \sum _2^n e\overline{\bar{a} \ldots  \bar{a}}_{r-1}a_r/h.}
+\KOverride{ch17-051}{190}{img\KU{}all/hires/folio\KU{}190.png}{600 800 1400 910 x3}{scope}
+\KPrint{the ledger marks an upper bar here without giving its extent; the extent is taken from the page image: the long rule runs from the first $\bar{a}$ to the letter of the last $\bar{a}$ (the subscript $r-1$ and $a_r$ are not under the rule)}
+\KLedgerT{∴ finally we have e/h = eā₁ … āₙ/h + Σ₁ⁿ cᵣpᵣ − Σ₂ⁿ eā … ā\KU{}\{r−1\}aᵣ (上にバー)/h.}
+\KPrint{$n$ above and $1$ below the first $\Sigma$, $n$ above and $2$ below the second, in print}
+\KPrint{subscript 1 of $\bar{a}$ missing in print}
+\KAnchor{∴ finally we have}
+\KVerdict{✓ 10d/th\KU{}17\KU{}57\KU{}l051 (印刷の ā の添字 1 の欠けは ā₁ と読む)}
+\KRemark{Σ の上下に n, 1 / n, 2}
+\KRowEnd
+\KRow{ch17-052}{190}{2}{本文}{表示}{(57)}{式}
+\KFormD{e\bar{a}_1 \ldots  \bar{a}_n/h = 0,}
+\KAnchor{But since the n causes are supposed to be exhaustive}
+\KVerdict{✓ 10l/th\KU{}17\KU{}r053 (前提 hexh; ā₁ … āₙ は nb a n); 旧: 7i/th\KU{}17\KU{}57\KU{}1\KU{}src}
+\KRemark{第 5 回 (B65): ≈→✓ (前提行; nb は印刷どおりの並置で、negChain の ⊤ の頭が無い)}
+\KRowEnd
+\KRow{ch17-053}{190}{2}{本文}{表示}{(57) (ii.)}{式}
+\KFormD{\therefore  e/h = \sum _1^n c_rp_r - \sum _2^n e\overline{\bar{a}_1 \ldots  \bar{a}}_{r-1}a_r/h}
+\KOverride{ch17-053}{190}{img\KU{}all/hires/folio\KU{}190.png}{100 900 1445 1380 x2}{scope}
+\KPrint{the ledger marks an upper bar here without giving its extent; the extent is taken from the page image: the long rule runs from $\bar{a}_1$ to the letter of the last $\bar{a}$ (the subscript $r-1$ and $a_r$ are not under the rule)}
+\KLedgerT{∴ e/h = Σ₁ⁿ cᵣpᵣ − Σ₂ⁿ eā₁ … ā\KU{}\{r−1\}aᵣ (上にバー)/h}
+\KPrint{number (ii.) at the end of the line in print}
+\KAnchor{∴}
+\KVerdict{✓ 10l/th\KU{}17\KU{}r053 (補正項は e‾(ā₁ … ā\KU{}\{r−1\})aᵣ/h のまま; Σ は Icc); 旧: 5,6a/th\KU{}17\KU{}57}
+\KRemark{番号 (ii.) は行末。第 5 回 (B65): ≈→✓ (補正項を Def. X で置換せず印刷の形で)}
+\KRowEnd
+\KRow{ch17-054}{190}{2}{本文}{表示}{(57)}{式}
+\KFormD{e\overline{\bar{a}_1 \ldots  \bar{a}}_{r-1}a_r/h = n_r ;}
+\KOverride{ch17-054}{190}{img\KU{}all/hires/folio\KU{}190.png}{100 900 1445 1380 x2}{scope}
+\KPrint{the ledger marks an upper bar here without giving its extent; the extent is taken from the page image: the long rule runs from $\bar{a}_1$ to the letter of the last $\bar{a}$ (the subscript $r-1$ and $a_r$ are not under the rule)}
+\KLedgerT{eā₁ … ā\KU{}\{r−1\}aᵣ (上にバー)/h = nᵣ ;}
+\KAnchor{Let}
+\KVerdict{定 10d/th\KU{}17\KU{}57\KU{}l054 (前提 hnr)}
+\KRemark{定義のみ（名付け）。B28d の 10d/th\KU{}17\KU{}57\KU{}l054 (前提 hnr) は定理の前提に置いて使う}
+\KRowEnd
+\KRow{ch17-055}{190}{2}{本文}{表示}{(57) (iii.)}{式}
+\KFormD{e/h = \sum _1^n c_rp_r - \sum _2^n n_r.}
+\KPrint{number (iii.) at the end of the line in print}
+\KAnchor{then}
+\KVerdict{✓ 10l/th\KU{}17\KU{}r055 (前提 hnr: nᵣ の約束); 旧: 5,6a/th\KU{}17\KU{}57}
+\KRemark{番号 (iii.) は行末。第 5 回 (B65): ≈→✓ (nᵣ は前提に)}
+\KRowEnd
+\KRow{ch17-056}{190}{2}{本文}{行内}{(57.1)}{式}
+\KFormI{a_r/a_{s}h = a_r/h = c_r,}
+\KAnchor{so that aᵣ/a\KU{}sh = aᵣ/h = cᵣ, then}
+\KVerdict{≈ 10l/th\KU{}17\KU{}r056 (前提 hind: r = 1, s = 2 の aᵣ/a\KU{}sh = aᵣ/h = cᵣ; 結論 ā₁/a₂h = 1 − c₁)、10l/th\KU{}17\KU{}r056\KU{}n2 (n = 2 では印刷の前件から (57.1) が出る); 一般の r では印刷の対独立から相互独立 ā₁ … ā\KU{}\{r−1\}/aᵣh = Π(1 − c\KU{}s) は出ない: 10l/model\KU{}57\KU{}pairwise\KU{}only; 旧: 6a/th\KU{}17\KU{}57\KU{}1, 7i/th\KU{}17\KU{}57\KU{}1\KU{}src}
+\KRemark{言明 前件 (連鎖)。第 5 回 (B65): ≈ のまま (前件行だが、(57.1) 本体 (061) は印刷の前件では成り立たず、修正形の前提 hmut はこの行の形と違う — 裁定事項)}
+\KRowEnd
+\KRow{ch17-057}{190}{2}{本文}{表示}{(57.1)}{式}
+\KFormD{e\overline{\bar{a}_1 \ldots  \bar{a}}_{r-1}a_r/h = e\overline{\bar{a}_1 \ldots  \bar{a}}_{r-1}/a_rh \mathbin{.} c_r}
+\KOverride{ch17-057}{190}{img\KU{}all/hires/folio\KU{}190.png}{100 1380 1445 1700 x2}{scope}
+\KPrint{the ledger marks an upper bar here without giving its extent; the extent is taken from the page image: on both sides the long rule runs from $\bar{a}_1$ to the letter of the last $\bar{a}$ (the subscript $r-1$ is not under the rule); on the left side the printed rule begins a little to the left, above the right half of $e$}
+\KLedgerT{eā₁ … ā\KU{}\{r−1\}aᵣ (上にバー)/h = eā₁ … ā\KU{}\{r−1\} (上にバー)/aᵣh . cᵣ}
+\KVerdict{✓ 10d/th\KU{}17\KU{}57\KU{}l057}
+\KRowEnd
+\KRow{ch17-058}{190}{2}{本文}{表示}{(57.1)}{式}
+\KFormD{= c_r \mathbin{.} e/\overline{\bar{a}_1 \ldots  \bar{a}}_{r-1}a_rh\{1 - \bar{a}_1 \ldots  \bar{a}_{r-1}/a_rh\}}
+\KOverride{ch17-058}{190}{img\KU{}all/hires/folio\KU{}190.png}{100 1640 1445 2000 x2}{differs}
+\KPrint{long rule after $e/$ in print, from $\bar{a}_1$ to the letter of the last $\bar{a}$ (the subscript $r-1$ is not under the rule); the ledger transcription omits this rule (its remark mentions it); the printed rule is set a little to the left here: it begins above the top of the solidus and ends above the middle of the short bar of the last $\bar{a}$; no long rule inside the braces in print}
+\KLedgerT{= cᵣ . e/ā₁ … ā\KU{}\{r−1\}aᵣh\{1 − ā₁ … ā\KU{}\{r−1\}/aᵣh\}}
+\KPrint{the upper bar is over $\bar{a}_1 \ldots  \bar{a}_{r-1}$ in print; reading checked at full size}
+\KVerdict{✓ 10d/th\KU{}17\KU{}57\KU{}l058}
+\KRemark{連鎖の 2 行目。印刷は e/ā₁ … (上のバーは ā₁ … ā\KU{}\{r−1\} の上; 判読は原寸で確認)}
+\KRowEnd
+\KRow{ch17-059}{190}{2}{本文}{表示}{(57.1)}{式}
+\KFormD{= c_r[1 - \prod _1^{r-1}(1 - c_1) \ldots  (1 - c_{r-1})]e/\overline{\bar{a}_1 \ldots  \bar{a}}_{r-1}a_rh.}
+\KOverride{ch17-059}{190}{img\KU{}all/hires/folio\KU{}190.png}{100 1640 1445 2000 x2}{differs}
+\KPrint{long rule after $e/$ in print, from $\bar{a}_1$ to the letter of the last $\bar{a}$ (the subscript $r-1$ is not under the rule); the ledger transcription omits this rule}
+\KLedgerT{= cᵣ[1 − Π₁\textasciicircum{}\{r−1\}(1 − c₁) … (1 − c\KU{}\{r−1\})]e/ā₁ … ā\KU{}\{r−1\}aᵣh.}
+\KPrint{$r - 1$ above and $1$ below $\Pi$ in print}
+\KPrint{the factors are also written out after $\Pi$, as printed}
+\KVerdict{✎ 10d/th\KU{}17\KU{}57\KU{}l059 (修正形: 前提を相互独立 ā₁…ā\KU{}\{r−1\}/aᵣh = Π(1 − c\KU{}s) に); 反駁 10d/Erratum57.th\KU{}17\KU{}57\KU{}l059\KU{}printed\KU{}fails (印刷の対独立だけでは 1/2 ≠ 3/8)}
+\KRemark{Π の上に r − 1、下に 1。「Π(1 − c₁) … (1 − c\KU{}\{r−1\})」と Π の後に積の各因子も書いてある (印刷どおり)。所見候補 (B28d): 印刷の前提 aᵣ/a\KU{}sh = aᵣ/h (対独立) からこの行は出ない (相互独立が要る)}
+\KColl{17}{(57.1)}{190}{6a → 7i th\KU{}17\KU{}57\KU{}1\KU{}src}{E}{7f Lean deviated from print; re-stated in printed form (7i)}
+\KRowEnd
+\KRow{ch17-060}{190}{2}{本文}{表示}{(57.1)}{式}
+\KFormD{e/\overline{\bar{a}_1 \ldots  \bar{a}}_{r-1}a_rh = m_r,}
+\KOverride{ch17-060}{190}{img\KU{}all/hires/folio\KU{}190.png}{100 1640 1445 2000 x2}{differs}
+\KPrint{long rule after $e/$ in print, from $\bar{a}_1$ to the letter of the last $\bar{a}$ (the subscript $r-1$ is not under the rule); the ledger transcription omits this rule}
+\KLedgerT{e/ā₁ … ā\KU{}\{r−1\}aᵣh = mᵣ,}
+\KAnchor{Let}
+\KVerdict{定 10d/th\KU{}17\KU{}57\KU{}l059 (前提 hm)}
+\KRemark{定義のみ（名付け）。B28d の 10d/th\KU{}17\KU{}57\KU{}l059 (前提 hm) は定理の前提に置いて使う}
+\KRowEnd
+\KRow{ch17-061}{190}{2}{本文}{表示}{(57.1)}{式}
+\KFormD{e/h = \sum _{r=1}^{r=n} c_rp_r - \sum _{r=2}^{r=n} c_r[1 - \prod _{s=1}^{s=r-1}(1 - c_{s})]m_r.}
+\KAnchor{then}
+\KVerdict{✎ 10l/th\KU{}17\KU{}r061 (修正形: 前提 hmut を相互独立 ā₁ … ā\KU{}\{r−1\}/aᵣh = Π(1 − c\KU{}s) に); 反駁 10l/model\KU{}57\KU{}1\KU{}printed\KU{}fails (対独立だけでは e/h = 3/4 ≠ 7/8; 10d/Erratum57 と同じ 4 世界モデル); 旧: 7i/th\KU{}17\KU{}57\KU{}1\KU{}src, 6a/th\KU{}17\KU{}57\KU{}1}
+\KRemark{COLLATION: 7i で印刷形を再定理化。第 5 回 (B65): ≈→✎ (印刷の前件 056 (対独立) だけでは成り立たない; 059 と同じ理由。7i の IndepChain は相互独立なので印刷形の再定理化ではなかった)}
+\KColl{17}{(57.1)}{190}{6a → 7i th\KU{}17\KU{}57\KU{}1\KU{}src}{E}{7f Lean deviated from print; re-stated in printed form (7i)}
+\KRowEnd
+\KRow{ch17-062}{191}{2}{本文}{行内}{(57.2)}{式}
+\KFormI{e/h \geqslant  c_1p_1}
+\KAnchor{(57.2) From equation (i.) it follows that e/h ⩾ c₁p₁ and}
+\KVerdict{✓ 10l/th\KU{}17\KU{}r062 (前提 hc₁, hp₁: c₁, p₁ の約束); 旧: 7i/th\KU{}17\KU{}57\KU{}2\KU{}src, 5/th\KU{}17\KU{}57\KU{}2}
+\KRemark{第 5 回 (B65): ≈→✓ (c, p は前提に)}
+\KRowEnd
+\KRow{ch17-063}{191}{2}{本文}{行内}{(57.2)}{式}
+\KFormI{e/h \leqslant  1 - c_1(1 - p_1) ;}
+\KAnchor{e/h ⩽ 1 − c₁(1 − p₁) ; and from equation (ii.) that}
+\KVerdict{✓ 10l/th\KU{}17\KU{}r063 (Cons h 付き; 前提 hc₁, hp₁); 旧: 7i/th\KU{}17\KU{}57\KU{}2\KU{}src}
+\KRemark{第 5 回 (B65): ≈→✓ (c, p は前提に)}
+\KRowEnd
+\KRow{ch17-064}{191}{2}{本文}{行内}{(57.2)}{式}
+\KFormI{e/h \leqslant  \sum _1^n c_rp_r ;}
+\KAnchor{and from equation (ii.) that e/h ⩽ Σcᵣpᵣ ;}
+\KVerdict{✓ 10l/th\KU{}17\KU{}r064 (前提 hexh; Σ は Icc 1 n); 旧: 7i/th\KU{}17\KU{}57\KU{}2\KU{}src}
+\KRemark{Σ の上に n、下に 1。第 5 回 (B65): ≈→✓ (c, p は前提に)}
+\KRowEnd
+\KRow{ch17-065}{191}{2}{本文}{表示}{(57.2)}{式}
+\KFormD{\therefore  e/h\KT{ lies between the greatest of }\{c_1p_1, \vdots , c_np_n\}\KT{ and the least of }\{\sum _1^n c_rp_r, 1 - c_1(1 - p_1), \vdots , 1 - c_n(1 - p_n)\}.}
+\KPrint{braces over 4 lines in print}
+\KAnchor{∴ e/h lies between}
+\KVerdict{≈ 10l/th\KU{}17\KU{}r065 (語の between を連言で; greatest/least を ∀ r で); 旧: 7i/th\KU{}17\KU{}57\KU{}2\KU{}src}
+\KRemark{波括弧 (印刷 4 行) を 1 本。第 5 回 (B65): 修復版の枠へ付け替え (判定は変えない)}
+\KRowEnd
+\KRow{ch17-066}{191}{2}{本文}{表示}{(57.3)}{式}
+\KFormD{e/h \geqslant  \sum _1^n c_rp_r - \sum _2^n c_r[1 - \prod _1^{r-1}(1 - c_{s})],}
+\KPrint{type $\geqslant$; checked on an enlarged crop}
+\KAnchor{Further, if the causes are independent it follows from (57.1) that}
+\KVerdict{✎ 10l/th\KU{}17\KU{}r066 (修正形: independent を相互独立 hmut で); 反駁 10l/model\KU{}57\KU{}3\KU{}printed\KU{}fails (対独立だけでは下限 7/8 が e/h = 3/4 を超える); 旧: 7i/th\KU{}17\KU{}57\KU{}3\KU{}src, 6a/th\KU{}17\KU{}57\KU{}3}
+\KRemark{活字は ⩾ (切り出しで確認)。第 5 回 (B65): ≈→✎ (061 と同じ理由)}
+\KColl{17}{(57.3)}{191}{6a → 7i th\KU{}17\KU{}57\KU{}3\KU{}src}{E}{7f Lean deviated from print; re-stated in printed form (7i)}
+\KRowEnd
+\KRow{ch17-067}{191}{2}{本文}{表示}{(57.3)}{式}
+\KFormD{e/h\KT{ lies between the greatest of }\{\sum _1^n c_rp_r - \sum _2^n c_r[1 - \prod _1^{r-1}(1 - c_{s})], c_1p_1, \vdots , c_np_n\}\KT{ and the least of }\{\sum _1^n c_rp_r, 1 - c_1(1 - p_1), \vdots , 1 - c_n(1 - p_n)\}.}
+\KPrint{braces over 4 lines in print}
+\KAnchor{so that e/h lies between}
+\KVerdict{≈ 10d/th\KU{}17\KU{}57\KU{}l067 (語の between を連言で; 独立を相互独立の形で)}
+\KRemark{波括弧 (印刷 4 行) を 1 本}
+\KRowEnd
+\KRow{ch17-068}{191}{2}{本文}{行内}{(57.4)}{式}
+\KFormI{p_1 = p_2 = \ldots  = p_n = 1,}
+\KAnchor{Now consider the case in which p₁ = p₂ = … = pₙ = 1,}
+\KVerdict{✓ 10d/th\KU{}17\KU{}57\KU{}l070 (前提 h068)}
+\KRemark{連鎖}
+\KRowEnd
+\KRow{ch17-069}{191}{2}{本文}{行内}{(57.4)}{式}
+\KFormI{m_r = 1 ;}
+\KAnchor{Then mᵣ = 1 ; so that}
+\KVerdict{✓ 10d/th\KU{}17\KU{}57\KU{}l069 (前提 ‾(ā₁…ā\KU{}\{r−1\})/aᵣh ≠ 0 と aᵣ/h ≠ 0 を補う — 公理 (i) の但し書き)}
+\KRowEnd
+\KRow{ch17-070}{191}{2}{本文}{表示}{(57.4)}{式}
+\KFormD{e/h = \sum _{r=1}^{r=n} c_r - \sum _{r=2}^{r=n} c_r[1 - \prod _{s=1}^{s=r-1}(1 - c_{s})]}
+\KAnchor{so that}
+\KVerdict{✎ 10d/th\KU{}17\KU{}57\KU{}l070 (修正形: 前提を相互独立の形に); 反駁 10d/Erratum57.th\KU{}17\KU{}57\KU{}l070\KU{}printed\KU{}fails (対独立だけでは e/h = 3/4 ≠ 7/8)}
+\KRemark{第 1 行。所見候補 (B28d): 対独立だけでは成り立たない (ch17-059 と同じ)}
+\KColl{17}{(57.4)}{191}{6a}{E}{}
+\KRowEnd
+\KRow{ch17-071}{191}{2}{本文}{表示}{(57.4)}{式}
+\KFormD{= 1 - (1 - c_1)(1 - c_2) \ldots  (1 - c_n).}
+\KAnchor{= 1 −}
+\KVerdict{✎ 10l/th\KU{}17\KU{}r071 (直前の項との等式 (望遠鏡和 10l/telescope57) と先頭 e/h との等式を連言で; 前提 hmut 相互独立、p = 1); 反駁 10l/model\KU{}57\KU{}4\KU{}printed\KU{}fails (対独立だけでは e/h = 3/4 ≠ 7/8); 旧: 6a/th\KU{}17\KU{}57\KU{}4}
+\KRemark{第 2 行。第 5 回 (B65): ≈→✎ (070 と同じ理由)}
+\KColl{17}{(57.4)}{191}{6a}{E}{}
+\KRowEnd
+\KRow{ch17-072}{191}{2}{本文}{表示}{(57.5)}{式}
+\KFormD{e/h = \sum c_rp_r,}
+\KAnchor{Then}
+\KVerdict{✎ 10d/th\KU{}17\KU{}57\KU{}l072 (修正形: 0 ≤ Σcᵣpᵣ − e/h ≤ Σ₂ⁿ cᵣΣ\KU{}\{s<r\}c\KU{}s); 反駁 10d/Erratum57.th\KU{}17\KU{}57\KU{}l072\KU{}printed\KU{}fails (等式としては 3/4 ≠ 1)}
+\KRemark{「squares and products may be neglected」の近似。近似の「=」(B28d で誤差評価を修正形に)}
+\KColl{17}{(57.5)}{191}{6a}{E}{}
+\KRowEnd
+\KRow{ch17-073}{191}{2}{本文}{表示}{(57.6)}{式}
+\KFormD{a_r/eh = e/a_rh \mathbin{.} a_r/h \div  e/h}
+\KPrint{built-up fraction in print}
+\KAnchor{after the event has been observed is}
+\KVerdict{✓ 10l/th\KU{}17\KU{}r073 (除法の但し書き e/h ≠ 0); 旧: 5/th\KU{}17\KU{}57\KU{}6}
+\KRemark{分数。第 5 回 (B65): 修復版の枠へ付け替え (判定は変えない)}
+\KRowEnd
+\KRow{ch17-074}{191}{2}{本文}{表示}{(57.6)}{式}
+\KFormD{= p_rc_r \div  e/h.}
+\KPrint{built-up fraction in print}
+\KAnchor{= pᵣcᵣ/(e/h).}
+\KVerdict{✓ 10l/th\KU{}17\KU{}r074 (前提 hcr, hpr: pᵣ, cᵣ の約束; 直前の項と先頭との等式を連言で); 旧: 5/th\KU{}17\KU{}57\KU{}6}
+\KRemark{連鎖の 2 行目 (分数)。「Boole’s problem IX.」。第 5 回 (B65): ≈→✓ (pᵣ, cᵣ は前提に)}
+\KRowEnd
+\KRow{ch17-075}{192}{2}{本文}{行内}{(58)}{裸記号}
+\KFormI{p ; a ; n + 1^{{th}}}
+\KAnchor{The probability of the occurrence of a certain natural phenomenon under given circumstances is p.}
+\KVerdict{5/th\KU{}17\KU{}58; 7h/th\KU{}17\KU{}58\KU{}closed}
+\KRemark{問題の言明 (式なし)。裸記号 (補則 1、数えない)}
+\KRowEnd
+\KRow{ch17-076}{192}{2}{本文}{表示}{(58)}{式}
+\KFormD{x_r/h = p, t/h = a, x_r/th = 1,}
+\KAnchor{we have}
+\KVerdict{✓ 10l/th\KU{}17\KU{}r076 (前提 hxh, hta, hxt; 結論は 079 の q の値); 10l/Boole58 (欄 hxh・hta・hxt、添字は 1 ≤ r ≤ N (試行の数 N)); 旧: 7h/q\KU{}value, 7h/th\KU{}17\KU{}58\KU{}closed}
+\KRemark{関係 3。第 5 回 (B65): 修復版の枠へ付け替え (判定は変えない)。第 5 回 r1: Boole58 に試行の数 N を添えた (076 の判定は不変)}
+\KRowEnd
+\KRow{ch17-077}{192}{2}{本文}{表示}{(58)}{式}
+\KFormD{x_{n+1}/x_1 \ldots  x_nh = y_{n+1}.}
+\KAnchor{and we require}
+\KVerdict{定 10d/th\KU{}17\KU{}58\KU{}l083 (前提 hy)}
+\KRemark{定義のみ（名付け）。B28d の 10d/th\KU{}17\KU{}58\KU{}l083, l084 (前提 hy) は定理の前提に置いて使う}
+\KRowEnd
+\KRow{ch17-078}{192}{2}{本文}{表示}{(58)}{式}
+\KFormD{x_{s}/x_r \ldots  x_{t} \bar{t}h = x_{s}/\bar{t}h,^1}
+\KAnchor{i.e.}
+\KVerdict{≈ 10l/th\KU{}17\KU{}r078 (前提 Boole58.neg078: x\KU{}s が連鎖 x₁ … x\KU{}k に入らない場合 (s = k + 1、1 ≤ k < N) に限る。印刷の一般形 (k < s ≤ N) は 10l/neg078\KU{}general、一般形 ⇒ 欄の形は 10l/neg078\KU{}of\KU{}general; 結論は (58) の閉形式 a + (p − a)((p − a)/(1 − a))\textasciicircum{}\{k−1\} (1 ≤ k ≤ N)、others/tp17x20 とは独立に 10l 内で証明); 充足可能性 10l/boole58\KU{}satisfiable (公理群 13 本を満たす 16 世界モデル、N = 3、a = 1/2、p = 3/4、q = 1/2); 旧形 (s に範囲なし、10d/Boole58 と同形) の退化 10l/boole58\KU{}old\KU{}degenerate (q = q²)・10l/boole58\KU{}old\KU{}inconsistent (a < p < 1 と矛盾)、同モデルでの反駁 10l/model\KU{}old\KU{}neg078\KU{}fails; 旧: 7h/th\KU{}17\KU{}58\KU{}closed}
+\KRemark{脚注 1 (Boole の暗黙の仮定; 純粋帰納で扱う)。第 5 回 (B65): ≈ のまま (印刷の xᵣ … x\KU{}t は任意の部分列)。第 5 回 r1: 第 5 回の前提 neg078 は s に範囲が無く、s = k = 1 で x₁/x₁\KTbar{t}h = x₁/\KTbar{t}h となり q = q² を強制していた (読み手役の指摘を Lean で確認)。印刷「the probability of x\KU{}s is not affected by the observations xᵣ, etc.」どおり x\KU{}s を観測の外に限った。≈ のまま (連鎖は先頭からの x₁ … x\KU{}k; 印刷の xᵣ … x\KU{}t は任意の部分列)}
+\KRowEnd
+\KRow{ch17-079}{192}{2}{本文}{表示}{(58)}{式}
+\KFormD{x_{s}/\bar{t}h = x_{s} \bar{t}/h \div  \bar{t}/h = (x_{s}/h - x_{s} t/h) \div  \bar{t}/h = (p - a)/(1 - a),}
+\KPrint{3 built-up fractions in print}
+\KVerdict{✓ 10d/th\KU{}17\KU{}58\KU{}l079 (連鎖 3 段)}
+\KRemark{連鎖 (分数 3 つ)}
+\KRowEnd
+\KRow{ch17-080}{192}{2}{本文}{表示}{(58)}{式}
+\KFormD{x_r/x_1 \ldots  x_{r-1}h = x_rt/x_1 \ldots  x_{r-1}h + x_r\bar{t}/x_1 \ldots  x_{r-1}h}
+\KVerdict{✓ 10d/th\KU{}17\KU{}58\KU{}l080}
+\KRemark{第 1 行}
+\KRowEnd
+\KRow{ch17-081}{192}{2}{本文}{表示}{(58)}{式}
+\KFormD{= t/x_1 \ldots  x_{r-1}h + x_r/\bar{t}x_1 \ldots  x_{r-1}h \mathbin{.} \bar{t}/x_1 \ldots  x_{r-1}h}
+\KVerdict{✓ 10d/th\KU{}17\KU{}58\KU{}l081 (前提 Boole58: t の下で xᵣ は確実)}
+\KRemark{第 2 行}
+\KRowEnd
+\KRow{ch17-082}{192}{2}{本文}{表示}{(58)}{式}
+\KFormD{= x_1 \ldots  x_{r-1}t/h \div  x_1 \ldots  x_{r-1}/h + ((p - a)/(1 - a)) \mathbin{.} (x_1 \ldots  x_{r-1}/\bar{t}h \mathbin{.} \bar{t}/h \div  x_1 \ldots  x_{r-1}/h)}
+\KPrint{built-up fraction in print}
+\KVerdict{✓ 10d/th\KU{}17\KU{}58\KU{}l082}
+\KRemark{第 3 行 (分数)}
+\KRowEnd
+\KRow{ch17-083}{192}{2}{本文}{表示}{(58)}{式}
+\KFormD{= a \div  (y_1y_2 \ldots  y_{r-1}) + ((p - a)/(1 - a)) \mathbin{.} (((p - a)/(1 - a))^{r-1}(1 - a) \div  (y_1y_2 \ldots  y_{r-1})),}
+\KPrint{built-up fraction in print}
+\KVerdict{✓ 10d/th\KU{}17\KU{}58\KU{}l083}
+\KRemark{第 4 行 (分数)}
+\KRowEnd
+\KRow{ch17-084}{192}{2}{本文}{表示}{(58)}{式}
+\KFormD{y_r = (a + (p - a)((p - a)/(1 - a))^{r-1}) \div  (y_1y_2 \ldots  y_{r-1}).}
+\KPrint{built-up fraction in print}
+\KAnchor{i.e.}
+\KVerdict{✓ 10d/th\KU{}17\KU{}58\KU{}l084}
+\KRemark{分数}
+\KRowEnd
+\KRow{ch17-085}{192}{2}{本文}{表示}{(58)}{式}
+\KFormD{y_1 = p\KT{ and }y_2 = (a + (p - a)((p - a)/(1 - a))) \div  y_1,}
+\KPrint{built-up fraction in print}
+\KAnchor{Also}
+\KVerdict{✓ 10d/th\KU{}17\KU{}58\KU{}l085 (y₁ ≠ 0)}
+\KRemark{関係 2 (分数)}
+\KRowEnd
+\KRow{ch17-086}{193}{2}{本文}{表示}{(58)}{式}
+\KFormD{y_{n+1} = (a + (p - a)((p - a)/(1 - a))^n) \div  (a + (p - a)((p - a)/(1 - a))^{n-1}).}
+\KPrint{built-up fraction with 2 levels in print}
+\KAnchor{so that}
+\KVerdict{✓ 10l/th\KU{}17\KU{}r086 (但し書き x₁ … xₙ/h ≠ 0 = y\KU{}\{n+1\} の存在; y の約束は前提 hy; 閉形式は 10l/th\KU{}17\KU{}r078; 1 ≤ n、n + 1 ≤ N); 旧: 7h/th\KU{}17\KU{}58\KU{}closed}
+\KRemark{分数 (2 段)。第 5 回 (B65): ≈→✓ (印刷の分数の形そのまま; p − a = (1 − a)q の置換なし)。第 5 回 r1: 前提 Boole58 を印刷どおり (x\KU{}s は観測の外) に直した上で証明し直した (✓ のまま; 078 の備考)}
+\KRowEnd
+\KRow{ch17-087}{193}{2}{本文}{行内}{(58.1)}{式}
+\KFormI{p = a,}
+\KAnchor{(58.1) If p = a, yₙ = 1 ;}
+\KVerdict{✓ 10l/th\KU{}17\KU{}r088 (前提 h087: p = a); 旧: 7h/th\KU{}17\KU{}58\KU{}1\KU{}src, 5/th\KU{}17\KU{}58\KU{}1}
+\KRemark{第 5 回 (B65): ≈→✓ (前提行; q = 0 への置換なし)}
+\KRowEnd
+\KRow{ch17-088}{193}{2}{本文}{行内}{(58.1)}{式}
+\KFormI{y_n = 1 ;}
+\KAnchor{yₙ = 1 ; for if an event can only occur}
+\KVerdict{✓ 10l/th\KU{}17\KU{}r088 (結論 yₙ = 1、2 ≤ n ≤ N; 但し書き a ≠ 0 = yₙ の存在); 旧: 7h/th\KU{}17\KU{}58\KU{}1\KU{}src}
+\KRemark{第 5 回 (B65): ≈→✓ (除算あり、印刷の形)。第 5 回 r1: 直した前提 Boole58 の上で証明し直した (✓ のまま; 078 の備考)}
+\KRowEnd
+\KRow{ch17-089}{193}{2}{本文}{表示}{(58.2)}{式}
+\KFormD{y_{n+1} - y_n = a(p - a)((p - a)/(1 - a))^{n-2}(1 - (p - a)/(1 - a)) \div  ([a + (p - a)((p - a)/(1 - a))^{n-1}][a + (p - a)((p - a)/(1 - a))^{n-2}]),}
+\KPrint{built-up fraction with 3 levels in print}
+\KAnchor{(58.2) … (by easy algebra) ;}
+\KVerdict{✎ 7i/th\KU{}17\KU{}58\KU{}2\KU{}numerator, Erratum58.corrected\KU{}58\KU{}2\KU{}holds (修正形 (1 − q)²); 反駁 7i/Erratum58.printed\KU{}58\KU{}2\KU{}false}
+\KRemark{分数 (3 段)}
+\KColl{17}{(58.2)}{193}{P5→7h}{F}{numerator lacks a factor (1−q); refuted at a=1/2,p=3/4,n=2 (7i Erratum58); corrected (1−q)\textasciicircum{}2 verified (7h core, 7i)}
+\KRowEnd
+\KRow{ch17-090}{193}{2}{本文}{行内}{(58.2)}{式}
+\KFormI{p\KT{ is always }> a\KT{ and }< 1.}
+\KAnchor{and p is always > a and < 1.}
+\KVerdict{✓ 10l/th\KU{}17\KU{}r092 (前提 h090: a < p ∧ p < 1 を印刷の形で); 旧: 7h/th\KU{}17\KU{}58\KU{}2\KU{}src}
+\KRemark{関係 2。第 5 回 (B65): ≈→✓ (q への置換なし)。第 5 回 r1: 直した前提 Boole58 の上で証明し直した (✓ のまま)。旧形の Boole58 はこの前件 a < p < 1 と矛盾していた (10l/boole58\KU{}old\KU{}inconsistent)}
+\KRowEnd
+\KRow{ch17-091}{193}{2}{本文}{行内}{(58.2)}{記法}
+\KFormI{(p - a)((p - a)/(1 - a))^r\KT{ is positive and decreases as }r\KT{ increases},}
+\KAnchor{So that (p − a)((p − a)/(1 − a))ʳ is positive and decreases as r increases,}
+\KVerdict{未}
+\KRemark{関係は語}
+\KRowEnd
+\KRow{ch17-092}{193}{2}{本文}{表示}{(58.2)}{式}
+\KFormD{\therefore  y_{n+1} > y_n.}
+\KAnchor{∴}
+\KVerdict{✓ 10l/th\KU{}17\KU{}r092 (結論 y\KU{}\{n+1\} > yₙ、2 ≤ n、n + 1 ≤ N; 前提 0 < a は folio 193 本文「so long as a is not zero」の条件 — 形式化の境界); 旧: 7h/th\KU{}17\KU{}58\KU{}2\KU{}src, 7i/th\KU{}17\KU{}58\KU{}2\KU{}numerator}
+\KRemark{言明。第 5 回 (B65): ≈→✓ (除算あり、印刷の形)。第 5 回 r1: 直した前提 Boole58 の上で証明し直した (✓ のまま; 078 の備考)}
+\KRowEnd
+\KRow{ch17-093}{193}{2}{本文}{行内}{(58.2)}{式}
+\KFormI{y_n = 1 - \epsilon ,}
+\KAnchor{As n increases yₙ = 1 − ε, where}
+\KVerdict{✓ 10d/th\KU{}17\KU{}58\KU{}l093}
+\KRowEnd
+\KRow{ch17-094}{193}{2}{本文}{表示}{(58.2)}{式}
+\KFormD{\epsilon  = (p - a)[1 - ((p - a)/(1 - a))] ((p - a)/(1 - a))^{n-2} \div  (a + (p - a)((p - a)/(1 - a))^{n-2}),}
+\KPrint{built-up fraction with 2 levels in print}
+\KAnchor{where}
+\KVerdict{定 10d/th\KU{}17\KU{}58\KU{}l093 (前提 h094)}
+\KRemark{定義のみ（名付け）。B28d の 10d/th\KU{}17\KU{}58\KU{}l093 (前提 h094: ε の定義) は定理の前提に置いて使う。分数 (2 段)}
+\KRowEnd
+\KRow{ch17-095}{193}{2}{本文}{行内}{(58.2)}{式}
+\KFormI{\epsilon  < \eta }
+\KAnchor{a value of n can be found such that ε < η so long as a is not zero.}
+\KVerdict{✓ 10d/th\KU{}17\KU{}58\KU{}l095 (「a value of n can be found」を ∃ n で)}
+\KRowEnd
+\KRow{ch17-096}{193}{2}{本文}{表示}{(58.3)}{式}
+\KFormD{t/x_1 \ldots  x_nh = x_1 \ldots  x_n/th \mathbin{.} t/h \div  x_1 \ldots  x_n/h = a \div  (y_1y_2 \ldots  y_n),}
+\KPrint{2 built-up fractions in print}
+\KAnchor{after n successful observations is}
+\KVerdict{✓ 10d/th\KU{}17\KU{}58\KU{}l096 (連鎖 2 段)}
+\KRemark{連鎖 (分数 2 つ)}
+\KRowEnd
+\KRow{ch17-097}{193}{2}{本文}{表示}{(58.3)}{式}
+\KFormD{t_n = a \div  (a + (p - a)((p - a)/(1 - a))^n),}
+\KPrint{built-up fraction with 2 levels in print}
+\KAnchor{i.e.}
+\KVerdict{✎ 7h/th\KU{}17\KU{}58\KU{}3\KU{}src と th\KU{}17\KU{}58\KU{}closed (修正形: 指数 n − 1); 反駁 7i/Erratum58.printed\KU{}58\KU{}3\KU{}false}
+\KRemark{分数 (2 段)}
+\KColl{17}{(58.3)}{193}{P5→7h}{F}{closed form exponent n should be n−1; refuted at n=1 (7i Erratum58); t\KU{}n·f(n)=a verified (7h)}
+\KRowEnd
+\KRow{ch17-098}{193}{2}{本文}{表示}{(58.3)}{式}
+\KFormD{t_n = 1 - \epsilon ',\KT{ where }\epsilon ' = (p - a)((p - a)/(1 - a))^n \div  (a + (p - a)((p - a)/(1 - a))^n).}
+\KPrint{built-up fraction with 2 levels in print}
+\KPrint{the exponent in $\epsilon'$ is $n$ in print (the corrected form in the verdict has $n - 1$)}
+\KVerdict{✎ 10d/th\KU{}17\KU{}58\KU{}l098 (修正形: 指数 n − 1); 反駁 10d/th\KU{}17\KU{}58\KU{}l098\KU{}printed\KU{}fails (a = 1/2, p = 3/4, n = 1 で 2/3 ≠ 4/5)}
+\KRemark{関係 2 (分数 2 段)。folio 194 上段「So that tₙ approaches the limit unity as n increases」。所見候補 (B28d): ε′ の指数 n は n − 1 (ch17-097 と同じ誤り)}
+\KColl{17}{(58.3)}{193}{P5→7h}{F}{closed form exponent n should be n−1; refuted at n=1 (7i Erratum58); t\KU{}n·f(n)=a verified (7h)}
+\KRowEnd
+\KRow{ch17-099}{194}{4}{本文}{行内}{—}{裸記号}
+\KFormI{b_1, \ldots  b_r \ldots  b_n ; a_r ; x_r ; y_r}
+\KAnchor{Let us assume that the real value of the quantity is either b₁, … bᵣ … bₙ, and let aᵣ represent the conclusion}
+\KVerdict{9x/IProp (a, x), ℝ (y)}
+\KRemark{記号の導入。裸記号の並び (補則 1、数えない)}
+\KRowEnd
+\KRow{ch17-100}{194}{4}{本文}{表示}{U1}{式}
+\KFormD{a_{s}/x_{p}h = x_{p}/a_{s}h \mathbin{.} a_{s}/h \div  \sum _{r=1}^{r=n} x_{p}/a_rh \mathbin{.} a_r/h}
+\KPrint{built-up fraction in print}
+\KPrint{$r = n$ above and $r = 1$ below $\Sigma$ in print}
+\KAnchor{The application of the theorem of inverse probability yields the following result :}
+\KVerdict{✓ 9x/th\KU{}17\KU{}1911\KU{}U1\KU{}src}
+\KRemark{分数。Σ の上下に r = n, r = 1}
+\KRowEnd
+\KRow{ch17-101}{194}{4}{本文}{行内}{—}{裸記号}
+\KFormI{y_1 \ldots  y_{m}}
+\KAnchor{Next, let us suppose that a number of measurements y₁ … y\KU{}m}
+\KVerdict{9x/ℝ (y)}
+\KRemark{裸記号の並び (補則 1、数えない)}
+\KRowEnd
+\KRow{ch17-102}{195}{4}{本文}{行内}{—}{記法}
+\KFormI{a_{s}/x_1x_2 \ldots  x_{m}h.}
+\KAnchor{We require the value of a\KU{}s/x₁x₂ … x\KU{}mh. As before,}
+\KVerdict{9x/th\KU{}17\KU{}1911\KU{}U2\KU{}src (左辺 PrI (a s) (iand (iconj m x) h))}
+\KRowEnd
+\KRow{ch17-103}{195}{4}{本文}{表示}{U2}{式}
+\KFormD{a_{s}/x_1x_2 \ldots  x_{m}h = x_1 \ldots  x_{m}/a_{s}h \mathbin{.} a_{s}/h \div  \sum _{r=1}^{r=x} x_1 \ldots  x_{m}/a_rh \mathbin{.} a_r/h.}
+\KPrint{upper limit of $\Sigma$ printed $r = x$ (a misprint for $r = n$)}
+\KAnchor{As before,}
+\KVerdict{✎ 9x/th\KU{}17\KU{}1911\KU{}U2\KU{}corrected (修正形: 上限 r = n); 9x/th\KU{}17\KU{}1911\KU{}U2\KU{}src は印刷の上限 r = x の形が部分和 = 全和のときに限ることを示す}
+\KRemark{Σ の上限が「r = x」(r = n の誤植; 9x ヘッダ F195 U2) — 所見候補 (1911 からの継承)}
+\KRowEnd
+\KRow{ch17-104}{195}{4}{本文}{行内}{U3}{式}
+\KFormI{x_r/x_{p} \ldots  x_{s}a_rh = x_r/a_rh.}
+\KAnchor{We assume, in fact, that xᵣ/x\KU{}p … x\KU{}saᵣh = xᵣ/aᵣh.}
+\KVerdict{≈ 9x/IndepGiven (def は先頭と残りの連言の連鎖形); 定理 9x/th\KU{}17\KU{}1911\KU{}U4\KU{}src の前提 hind}
+\KRowEnd
+\KRow{ch17-105}{195}{4}{本文}{表示}{U4}{式}
+\KFormD{x_1 \ldots  x_{m}/a_{s}h = \prod _{q=1}^{q=m} x_{q}/a_{s}h.}
+\KPrint{$q = m$ above and $q = 1$ below $\Pi$ in print}
+\KAnchor{it follows from the ordinary rule for the multiplication of independent probabilities that}
+\KVerdict{≈ 9x/th\KU{}17\KU{}1911\KU{}U4\KU{}src (一般の前提 H に a\KU{}s ∧ h を代入; iconj と ∏ は連言と Π の記法)}
+\KRemark{Π の上下に q = m, q = 1}
+\KRowEnd
+\KRow{ch17-106}{195}{4}{本文}{表示}{U5}{式}
+\KFormD{a_{s}/x_1x_2 \ldots  x_{m}h = a_{s}/h \mathbin{.} \prod _{q=1}^{q=m} x_{q}/a_{s}h \div  \sum _{r=1}^{r=n}[\prod _{q=1}^{q=m} x_{q}/a_rh \mathbin{.} a_r/h].}
+\KPrint{built-up fraction in print}
+\KAnchor{Hence}
+\KVerdict{✓ 9x/th\KU{}17\KU{}1911\KU{}U5\KU{}src}
+\KRemark{分数}
+\KRowEnd
+\KRow{ch17-107}{196}{4}{本文}{行内}{U6}{式}
+\KFormI{a_1/h = a_2/h = \ldots  = a_n/h.}
+\KAnchor{Let us assume that a₁/h = a₂/h = … = aₙ/h.}
+\KVerdict{≈ 9x/th\KU{}17\KU{}1911\KU{}U6\KU{}src (前提 hU6: 各 aᵣ/h が共通値 c に等しい形)}
+\KRemark{連鎖}
+\KRowEnd
+\KRow{ch17-108}{196}{4}{本文}{行内}{U7}{記法}
+\KFormI{\prod _{q=1}^{q=m} x_{q}/a_{s}h}
+\KAnchor{We require, therefore, the value of b\KU{}s, which makes the expression Π x\KU{}q/a\KU{}sh a maximum.}
+\KVerdict{9x/th\KU{}17\KU{}1911\KU{}U7\KU{}src (argmax)}
+\KRemark{「a maximum」は語}
+\KRowEnd
+\KRow{ch17-109}{196}{4}{本文}{行内}{U8}{式}
+\KFormI{x_{q}/a_{s}h = f(y_{q}, b_{s}),}
+\KAnchor{We assume, that is to say, x\KU{}q/a\KU{}sh = f(y\KU{}q, b\KU{}s), and we have to find the value of b\KU{}s, namely y,}
+\KVerdict{✓ 10d/th\KU{}17\KU{}U8\KU{}l109 (前提 h109)}
+\KRemark{9x の境界記録 (hf) と実際の定理文の食い違い — 所見候補}
+\KRowEnd
+\KRow{ch17-110}{196}{4}{本文}{行内}{U7}{記法}
+\KFormI{\prod _{q=1}^{q=m} f(y_{q}, y)}
+\KAnchor{which makes Π f(y\KU{}q, y) a maximum.}
+\KVerdict{9x/IsMostProbable}
+\KRowEnd
+\KRow{ch17-111}{196}{4}{本文}{行内}{U9}{式}
+\KFormI{\sum _{q=1}^{q=m} f'(y_{q}, y) \div  f(y_{q}, y) = 0,^2}
+\KAnchor{we have Σ f′(y\KU{}q,y)/f(y\KU{}q,y) = 0,² where}
+\KVerdict{✓ 9x/th\KU{}17\KU{}1911\KU{}U9\KU{}src (結論)}
+\KRemark{脚注 2 (f(y\KU{}q, y) は 0 にならない)}
+\KRowEnd
+\KRow{ch17-112}{196}{4}{本文}{行内}{U9}{式}
+\KFormI{f' = df/dy.}
+\KPrint{built-up fraction in print}
+\KAnchor{where f′ = df/dy.}
+\KVerdict{≈ 9x/th\KU{}17\KU{}1911\KU{}U9\KU{}src (前提 hder: f′ = df/dy を HasDerivAt で)}
+\KRemark{分数}
+\KRowEnd
+\KRow{ch17-113}{196}{4}{本文}{行内}{U9}{式}
+\KFormI{\sum  f'_{q}/f_{q} = 0.}
+\KPrint{built-up fraction in print}
+\KAnchor{written for brevity in the form Σ f′\KU{}q/f\KU{}q = 0.}
+\KVerdict{✓ 9x/th\KU{}17\KU{}1911\KU{}U9\KU{}src (結論の略記)}
+\KRemark{分数}
+\KRowEnd
+\KRow{ch17-114}{196}{4}{脚注1}{行内}{—}{式}
+\KCite{Gauss}
+\KFormI{e_{q} = b_{s} - y_{q}.}
+\KAnchor{where e\KU{}q is the error and e\KU{}q = b\KU{}s − y\KU{}q.}
+\KVerdict{定 10d/th\KU{}17\KU{}N1\KU{}l114 (前提 h114)}
+\KRemark{定義のみ（名付け）。B28d の 10d/th\KU{}17\KU{}N1\KU{}l114 (前提 h114) は定理の前提に置いて使う。Gauss の仮定 (誤差のみの関数)}
+\KRowEnd
+\KRow{ch17-115}{196}{4}{脚注2}{行内}{—}{記法}
+\KFormI{f(y_{q}, y)}
+\KAnchor{none of the expressions f(y\KU{}q,y) can vanish.}
+\KVerdict{9x/th\KU{}17\KU{}1911\KU{}U9\KU{}src (前提 hpos: f ≠ 0)}
+\KRowEnd
+\KRow{ch17-116}{197}{5}{本文}{行内}{—}{記法}
+\KFormI{f(y_{q}, y)}
+\KAnchor{For the law of error determines the form of f(y\KU{}q,y).}
+\KVerdict{9x/th\KU{}17\KU{}1911\KU{}U9\KU{}src (実関数 f)}
+\KRowEnd
+\KRow{ch17-117}{197}{5}{本文}{行内}{—}{式}
+\KRestate{ch17-113}
+\KFormI{\sum  f'_{q}/f_{q} = 0}
+\KAnchor{And the form of f(y\KU{}q,y) determines the algebraic relation Σ f′\KU{}q/f\KU{}q = 0 between the measurements}
+\KVerdict{✓ 9x/th\KU{}17\KU{}1911\KU{}U9\KU{}src (結論の略記)}
+\KRemark{再掲}
+\KRowEnd
+\KRow{ch17-118}{197}{5}{本文}{行内}{—}{記法}
+\KFormI{f(y_{q}, y) ; y_{q} ; y}
+\KAnchor{It may be well to repeat that f(y\KU{}q,y) denotes the probability}
+\KVerdict{9x/th\KU{}17\KU{}1911\KU{}U9\KU{}src (実関数 f)}
+\KRowEnd
+\KRow{ch17-119}{197}{5}{本文}{表示}{(i.)}{式}
+\KFormD{\sum  f'_{q}/f_{q} = 0\KT{ must be equivalent to }\sum (y - y_{q}) = 0,}
+\KAnchor{(i.) …}
+\KVerdict{≈ 9x/th\KU{}17\KU{}1911\KU{}5\KU{}src (f\KU{}q に (5) を代入、Σ f′\KU{}q/f\KU{}q を Σ log f\KU{}q の微分で); 9x/th\KU{}17\KU{}1911\KU{}i\KU{}2\KU{}src は m = 2, 3 の場合を前提に置く}
+\KRemark{関係 2 (「must be equivalent to」は語だが両辺が式; 2 本に分けず 1 本 — 裁定事項)}
+\KRowEnd
+\KRow{ch17-120}{197}{5}{本文}{表示}{(i.)}{式}
+\KFormD{y\KT{ must equal }(1/m) \sum _{q=1}^{q=m} y_{q}.}
+\KAnchor{since the most probable value y must equal}
+\KVerdict{≈ 9x/th\KU{}17\KU{}1911\KU{}i\KU{}1\KU{}src (def amean は (Σ y\KU{}q)/m の形)}
+\KRemark{「must equal」は語 (= の語形)}
+\KRowEnd
+\KRow{ch17-121}{197}{5}{本文}{表示}{(i.)}{式}
+\KFormD{\therefore  f'_{q}/f_{q} = \phi ''(y)(y - y_{q})}
+\KAnchor{∴ … where φ″(y) is some function which is not zero and is independent of y\KU{}q.}
+\KVerdict{≈ 9x/th\KU{}17\KU{}1911\KU{}i\KU{}2\KU{}src (φ″(y) を t ごとの定数 c で)}
+\KRowEnd
+\KRow{ch17-122}{197}{5}{本文}{表示}{(i.)}{式}
+\KFormD{\log  f_{q} = \int \phi ''(y)(y - y_{q})dy + \psi (y_{q})}
+\KAnchor{Integrating,}
+\KVerdict{≈ 10d/th\KU{}17\KU{}i\KU{}l122 (∫ を原始関数 G で、ψ(y\KU{}q) を積分定数で)}
+\KRowEnd
+\KRow{ch17-123}{197}{5}{本文}{表示}{(i.)}{式}
+\KFormD{= \phi '(y)(y - y_{q}) - \phi (y) + \psi (y_{q}).}
+\KVerdict{≈ 9x/th\KU{}17\KU{}1911\KU{}i\KU{}3\KU{}src (∫φ″(y)(y − y\KU{}q)dy = φ′(y)(y − y\KU{}q) − φ(y) を HasDerivAt で)}
+\KRemark{連鎖の 2 行目}
+\KRowEnd
+\KRow{ch17-124}{197}{5}{本文}{表示}{(i.)}{式}
+\KFormD{f_{q} = e^{\phi '(y)(y - y_{q}) - \phi (y) + \psi (y_{q})}.}
+\KPrint{printed without the factor $A$}
+\KAnchor{So that}
+\KVerdict{≈ 9x/th\KU{}17\KU{}1911\KU{}5\KU{}src (定理文の中の法則の式; A を外に出し ψ に吸収)}
+\KRemark{A なしで印刷 ((5) F204 は A あり; 9x ヘッダ F197 (i)-4)}
+\KRowEnd
+\KRow{ch17-125}{197}{5}{本文}{行内}{(i.)}{式}
+\KFormI{\phi (y) = - k^2y^2}
+\KAnchor{If we put φ(y) = − k²y² and}
+\KVerdict{✓ 10d/th\KU{}17\KU{}i\KU{}l125 (前提 h125)}
+\KRowEnd
+\KRow{ch17-126}{197}{5}{本文}{行内}{(i.)}{式}
+\KFormI{\psi (y_{q}) = - k^2y_{q}^2 + \log  A,}
+\KAnchor{and ψ(y\KU{}q) = − k²y\KU{}q² + log A, we obtain}
+\KVerdict{✓ 10d/th\KU{}17\KU{}i\KU{}l125 (前提 h126)}
+\KRowEnd
+\KRow{ch17-127}{197}{5}{本文}{行内}{(i.)}{式}
+\KFormI{f_{q} = Ae^{-k^2(y - y_{q})^2},}
+\KAnchor{we obtain f\KU{}q = Ae\textasciicircum{}\{−k²(y−y\KU{}q)²\}, the form normally assumed.}
+\KVerdict{≈ 9x/th\KU{}17\KU{}1911\KU{}i\KU{}5\KU{}src (f\KU{}q = e\textasciicircum{}\{(5) の指数\} に φ, ψ を代入した指数の恒等式)}
+\KRowEnd
+\KRow{ch17-128}{197}{5}{本文}{行内}{(i.)}{式}
+\KFormI{= Ae^{-k^2z_{q}^2},}
+\KAnchor{= Ae\textasciicircum{}\{−k²z\KU{}q²\}, where z\KU{}q is the absolute magnitude of the error}
+\KVerdict{≈ 9x/th\KU{}17\KU{}1911\KU{}i\KU{}5\KU{}law (z\KU{}q を ∣y − y\KU{}q∣ で)}
+\KRemark{連鎖の続き (行頭)}
+\KRowEnd
+\KRow{ch17-129}{198}{5}{本文}{行内}{(i.)}{記法}
+\KFormI{Be^{\theta (y - y_{q})^2},}
+\KAnchor{In this case f\KU{}q must be of the form Be\textasciicircum{}\{θ(y−y\KU{}q)²\},}
+\KVerdict{9x/th\KU{}17\KU{}1911\KU{}i\KU{}6\KU{}src ((i)-6)}
+\KRemark{「must be of the form」は語}
+\KRowEnd
+\KRow{ch17-130}{198}{5}{本文}{表示}{(i.)}{式}
+\KFormD{\therefore  \phi '(y)(y - y_{q}) - \phi (y) + \psi (y_{q}) = \theta (y - y_{q})^2.}
+\KAnchor{∴}
+\KVerdict{✓ 9x/th\KU{}17\KU{}1911\KU{}i\KU{}6\KU{}src (前提 hid)}
+\KRowEnd
+\KRow{ch17-131}{198}{5}{本文}{表示}{(i.)}{式}
+\KFormD{\phi ''(y) = 2 (d/d(y - y_{q})^2) \theta (y - y_{q})^2.}
+\KAnchor{Differentiating with respect to y,}
+\KVerdict{✓ 9x/th\KU{}17\KU{}1911\KU{}i\KU{}6\KU{}src (結論 第 1 成分; θ′ は d/d(y − y\KU{}q)² の記法、y ≠ y\KU{}q を補う)}
+\KRowEnd
+\KRow{ch17-132}{198}{5}{本文}{行内}{(i.)}{式}
+\KFormI{\therefore  (d/d(y - y_{q})^2) \theta (y - y_{q})^2 = - k^2}
+\KAnchor{∴ … = − k² where k is constant ; integrating,}
+\KVerdict{✓ 10d/th\KU{}17\KU{}i\KU{}l132 (θ′ は d/d(y − y\KU{}q)² の記法; −k² の負号は範囲 Be\textasciicircum{}θ ≤ 1 から)}
+\KRowEnd
+\KRow{ch17-133}{198}{5}{本文}{行内}{(i.)}{式}
+\KFormI{\theta (y - y_{q})^2 = - k^2(y - y_{q})^2 + \log  C}
+\KAnchor{integrating, θ(y−y\KU{}q)² = − k²(y−y\KU{}q)² + log C and we have}
+\KVerdict{≈ 9x/th\KU{}17\KU{}1911\KU{}i\KU{}6\KU{}integrate (−k² を c、log C を θ 0 で)}
+\KRowEnd
+\KRow{ch17-134}{198}{5}{本文}{行内}{(i.)}{式}
+\KRestate{ch17-127}
+\KFormI{f_{q} = Ae^{-k^2(y - y_{q})^2}}
+\KAnchor{and we have f\KU{}q = Ae\textasciicircum{}\{−k²(y−y\KU{}q)²\} (where A = BC).}
+\KVerdict{≈ 9x/th\KU{}17\KU{}1911\KU{}i\KU{}5\KU{}src (ch17-127 と同じ関係; 9x/th\KU{}17\KU{}1911\KU{}i\KU{}6\KU{}integrate は θ の一次式まで)}
+\KRowEnd
+\KRow{ch17-135}{198}{5}{本文}{行内}{(i.)}{式}
+\KFormI{A = BC}
+\KAnchor{(where A = BC).}
+\KVerdict{定 10d/th\KU{}17\KU{}i\KU{}l135 (前提 h135)}
+\KRemark{定義のみ（名付け）。B28d の 10d/th\KU{}17\KU{}i\KU{}l135 (前提 h135) は定理の前提に置いて使う}
+\KRowEnd
+\KRow{ch17-136}{198}{5}{本文}{行内}{(ii.)}{式}
+\KFormI{\sum  f'_{q}/f_{q} = 0\KT{ must be equivalent to }\prod _{q=1}^{q=m} y_{q} = y^m,}
+\KAnchor{In this case Σ f′\KU{}q/f\KU{}q = 0 must be equivalent to Π y\KU{}q = yᵐ, i.e. to}
+\KVerdict{≈ 10d/th\KU{}17\KU{}ii\KU{}l136 (f\KU{}q に (7) を代入、Σ f′\KU{}q/f\KU{}q を Σ log f\KU{}q の微分で)}
+\KRowEnd
+\KRow{ch17-137}{198}{5}{本文}{表示}{(ii.)}{式}
+\KFormD{\sum  \log  (y_{q}/y) = 0.}
+\KPrint{built-up fraction in print}
+\KAnchor{i.e. to}
+\KVerdict{✓ 9x/th\KU{}17\KU{}1911\KU{}ii\KU{}1\KU{}src}
+\KRemark{分数}
+\KRowEnd
+\KRow{ch17-138}{198}{5}{本文}{表示}{(ii.)}{式}
+\KFormD{f_{q} = A e^{\phi '(y) \log  (y_{q}/y) + \int (\phi '(y)/y)dy + \psi (y_{q})}.}
+\KAnchor{Proceeding as before, we find that the law of error is}
+\KVerdict{≈ 9x/th\KU{}17\KU{}1911\KU{}7\KU{}src (定理文の中の法則の式; ∫(φ′(y)/y)dy を原始関数 Φ で)}
+\KRowEnd
+\KRow{ch17-139}{198}{5}{本文}{表示}{(ii.)}{式}
+\KFormD{\phi '(y) \log  (y_{q}/y) + \int (\phi '(y)/y) dy + \psi (y_{q}) = \phi (y - y_{q})^2}
+\KAnchor{For we must have}
+\KVerdict{≈ 9x/th\KU{}17\KU{}1911\KU{}ii\KU{}3\KU{}src (前提 hid; ∫ を Φ、右辺の φ を θ で — T)}
+\KRemark{右辺の φ は左辺の φ と別物 (記号の使い回し; 9x ヘッダ F198 (ii)-3)}
+\KRowEnd
+\KRow{ch17-140}{198}{5}{本文}{表示}{(ii.)}{式}
+\KFormD{\KT{or }\phi ''(y) \log  (y_{q}/y) = (d/dy) \phi (y - y_{q})^2,}
+\KAnchor{or … which is impossible.}
+\KVerdict{≈ 9x/th\KU{}17\KU{}1911\KU{}ii\KU{}3\KU{}src (結論: d/dy を θ′ と連鎖律で展開); ii\KU{}3\KU{}impossible は「which is impossible」}
+\KRowEnd
+\KRow{ch17-141}{198}{5}{本文}{行内}{(ii.)}{式}
+\KFormI{\phi '(y) = - ky,}
+\KPrint{first power of $k$ in print}
+\KAnchor{seems to be obtained by putting φ′(y) = − ky, ψ(y\KU{}q) = 0.}
+\KVerdict{✓ 10d/th\KU{}17\KU{}ii\KU{}l141 (前提 h141; 積分定数は A に吸収)}
+\KRemark{k の 1 乗 ((8) F205 と F200 は k²; 9x ヘッダ F198 (ii)-4) — 所見候補 (1921 内部の不整合)}
+\KRowEnd
+\KRow{ch17-142}{198}{5}{本文}{行内}{(ii.)}{式}
+\KFormI{\psi (y_{q}) = 0.}
+\KAnchor{ψ(y\KU{}q) = 0. This gives}
+\KVerdict{✓ 10d/th\KU{}17\KU{}ii\KU{}l141 (前提 h142)}
+\KRowEnd
+\KRow{ch17-143}{198}{5}{本文}{行内}{(ii.)}{式}
+\KFormI{f_{q} = A(y/y_{q})^{ky} e^{-ky}.}
+\KPrint{built-up fraction in print}
+\KAnchor{This gives f\KU{}q = A(y/y\KU{}q)\textasciicircum{}\{ky\} e\textasciicircum{}\{−ky\}.}
+\KVerdict{≈ 9x/th\KU{}17\KU{}1911\KU{}ii\KU{}4\KU{}src ((7) に代入した指数形 = 印刷の冪の形)}
+\KRemark{分数}
+\KRowEnd
+\KRow{ch17-144}{199}{5}{本文}{行内}{(ii.)}{式}
+\KFormI{f(l_{q}, l) = Ae^{-k^2(l_{q} - l)^2}.}
+\KAnchor{Then, if l\KU{}q, etc., obey the normal law of error, f(l\KU{}q,l) = Ae\textasciicircum{}\{−k²(l\KU{}q−l)²\}.}
+\KVerdict{✓ 10d/th\KU{}17\KU{}ii\KU{}l144 (前提 h144)}
+\KRowEnd
+\KRow{ch17-145}{199}{5}{本文}{表示}{(ii.)}{式}
+\KFormD{f(y_{q}, y) = Ae^{-k^2(\log  y_{q} - \log  y)^2}}
+\KAnchor{Hence the law of error for y\KU{}q, etc., is determined by}
+\KVerdict{≈ 9x/th\KU{}17\KU{}1911\KU{}9\KU{}src (定理文の左辺の法則の式)}
+\KRowEnd
+\KRow{ch17-146}{199}{5}{本文}{表示}{(ii.)}{式}
+\KFormD{= Ae^{-k^2(\log  (y_{q}/y))^2},}
+\KVerdict{✓ 9x/th\KU{}17\KU{}1911\KU{}9\KU{}src (連鎖の等号)}
+\KRemark{連鎖の 2 行目}
+\KRowEnd
+\KRow{ch17-147}{199}{5}{本文}{行内}{(ii.)}{式}
+\KFormI{\psi (y_{q}) = - k^2(\log  y_{q})^2,}
+\KAnchor{For if we put ψ(y\KU{}q) = − k²(log y\KU{}q)², and}
+\KVerdict{✓ 10d/th\KU{}17\KU{}ii\KU{}l147 (前提 h147)}
+\KRowEnd
+\KRow{ch17-148}{199}{5}{本文}{行内}{(ii.)}{式}
+\KFormI{\phi '(y) = 2k^2 \log  y,}
+\KAnchor{and φ′(y) = 2k² log y, we have}
+\KVerdict{✓ 10d/th\KU{}17\KU{}ii\KU{}l147 (前提 h148)}
+\KRowEnd
+\KRow{ch17-149}{199}{5}{本文}{表示}{(ii.)}{式}
+\KFormD{f_{q} = Ae^{2k^2 \log  y \log  (y_{q}/y) + \int 2k^2 (\log  y/y) dy - k^2(\log  y_{q})^2}}
+\KAnchor{we have}
+\KVerdict{≈ 9x/th\KU{}17\KU{}1911\KU{}ii\KU{}6\KU{}src, th\KU{}17\KU{}1911\KU{}ii\KU{}6\KU{}int (∫ を HasDerivAt で評価した形)}
+\KRemark{第 1 行}
+\KRowEnd
+\KRow{ch17-150}{199}{5}{本文}{表示}{(ii.)}{式}
+\KFormD{= Ae^{2k^2 \log  y \log  y_{q} - 2k^2(\log  y)^2 + k^2(\log  y)^2 - k^2(\log  y_{q})^2}}
+\KVerdict{✓ 10d/th\KU{}17\KU{}ii\KU{}l150 (連鎖の第 2 行)}
+\KRemark{第 2 行}
+\KRowEnd
+\KRow{ch17-151}{199}{5}{本文}{表示}{(ii.)}{式}
+\KRestate{ch17-146}
+\KFormD{= Ae^{-k^2(\log  (y_{q}/y))^2}.}
+\KVerdict{≈ 9x/th\KU{}17\KU{}1911\KU{}ii\KU{}6\KU{}src (連鎖の頭 = 第 3 行; ∫ を評価済み)}
+\KRemark{第 3 行}
+\KRowEnd
+\KRow{ch17-152}{199}{5}{本文}{行内}{(ii.)}{式}
+\KCite{Kapteyn}
+\KFormI{z = F(y),}
+\KAnchor{which are given by z = F(y), and that the frequency curve of these quantities z is normal.}
+\KVerdict{定 10d/th\KU{}17\KU{}ii\KU{}l152 (前提 h152)}
+\KRemark{定義のみ（名付け）。B28d の 10d/th\KU{}17\KU{}ii\KU{}l152 (前提 h152) は定理の前提に置いて使う}
+\KRowEnd
+\KRow{ch17-153}{200}{5}{本文}{行内}{(ii.)}{式}
+\KFormI{f_{q} = A(y/y_{q})^{k^2y} e^{-k^2y},}
+\KAnchor{Similarly if we start from the simplest geometric law of error, namely, f\KU{}q = A(y/y\KU{}q)\textasciicircum{}\{k²y\} e\textasciicircum{}\{−k²y\},}
+\KVerdict{≈ 9x/th\KU{}17\KU{}1911\KU{}ii\KU{}8\KU{}src (左辺の法則の式)}
+\KRemark{k² (F198 の k と不整合)}
+\KRowEnd
+\KRow{ch17-154}{200}{5}{本文}{行内}{(ii.)}{式}
+\KFormI{\log  y = l}
+\KAnchor{by writing log y = l and log y\KU{}q = l\KU{}q,}
+\KVerdict{定 10d/th\KU{}17\KU{}ii\KU{}l154 (前提 h154)}
+\KRemark{定義のみ（名付け）。B28d の 10d/th\KU{}17\KU{}ii\KU{}l154 (前提 h154) は定理の前提に置いて使う}
+\KRowEnd
+\KRow{ch17-155}{200}{5}{本文}{行内}{(ii.)}{式}
+\KFormI{\log  y_{q} = l_{q},}
+\KAnchor{and log y\KU{}q = l\KU{}q, the corresponding arithmetic law,}
+\KVerdict{定 10d/th\KU{}17\KU{}ii\KU{}l154 (前提 h155)}
+\KRemark{定義のみ（名付け）。B28d の 10d/th\KU{}17\KU{}ii\KU{}l154 (前提 h155) は定理の前提に置いて使う}
+\KRowEnd
+\KRow{ch17-156}{200}{5}{本文}{行内}{(ii.)}{式}
+\KFormI{f_{q} = Ae^{k^2e^l(l - l_{q}) - k^2e^l},}
+\KPrint{print reads $e^l$}
+\KAnchor{the corresponding arithmetic law, namely, f\KU{}q = Ae\textasciicircum{}\{k²eˡ(l−l\KU{}q)−k²eˡ\},}
+\KVerdict{≈ 9x/th\KU{}17\KU{}1911\KU{}ii\KU{}8\KU{}src (右辺; l を log y で)}
+\KRemark{印刷は eˡ (Gutenberg の el 崩れは画像で否定; 9x ヘッダ F200 (ii)-8)}
+\KRowEnd
+\KRow{ch17-157}{200}{5}{本文}{行内}{(ii.)}{式}
+\KFormI{\phi (l) = k^2e^l}
+\KAnchor{by putting φ(l) = k²eˡ and ψ(l\KU{}q) = 0.}
+\KVerdict{✓ 10d/th\KU{}17\KU{}ii\KU{}l157 (前提 h157)}
+\KRowEnd
+\KRow{ch17-158}{200}{5}{本文}{行内}{(ii.)}{式}
+\KFormI{\psi (l_{q}) = 0.}
+\KAnchor{and ψ(l\KU{}q) = 0.}
+\KVerdict{✓ 10d/th\KU{}17\KU{}ii\KU{}l157 (前提 h158)}
+\KRowEnd
+\KRow{ch17-159}{200}{5}{本文}{表示}{(ii.)}{式}
+\KFormD{f_{q} = Ae^{\phi '(y)(y - y_{q}) - \phi (y) + \psi (y_{q})},}
+\KAnchor{And, in general, corresponding to the arithmetic law}
+\KVerdict{≈ 9x/th\KU{}17\KU{}1911\KU{}5\KU{}src (定理文の中の法則の式 (5))}
+\KRowEnd
+\KRow{ch17-160}{200}{5}{本文}{表示}{(ii.)}{式}
+\KFormD{f_{q} = Ae^{\phi '_1(z) \log  (z_{q}/z) + \int (\phi _1(z)/z) dz + \psi _1(z_{q})},}
+\KPrint{the integral in the exponent is printed $\int \frac{\phi _1(z)}{z}\,dz$, with no prime on $\phi _1$; the next line (ch17-161, after ``where'') has $\phi _1'(z)$ in the same integral}
+\KAnchor{we have the geometric law}
+\KVerdict{≈ 10d/th\KU{}17\KU{}ii\KU{}l160 (積分項を where 行の ∫φ₁′(z)/z dz で読む (T-3)、∫ を Φ₁ で; 対応は ch17-161 の修正形)}
+\KRemark{9x ヘッダ F200 (ii)-9 T-3}
+\KRowEnd
+\KRow{ch17-161}{200}{5}{本文}{表示}{(ii.)}{式}
+\KFormD{y = \log  z, y_{q} = \log  z_{q}, \int (\phi _1'(z)/z) dz = \phi (\log  z)\KT{ and }\psi _1(z_{q}) = \psi (\log  z_{q}).}
+\KAnchor{where}
+\KVerdict{✎ 10d/th\KU{}17\KU{}ii\KU{}l161 (修正形: ∫φ₁′(z)/z dz = −φ(log z)); 反駁 10d/th\KU{}17\KU{}ii\KU{}l161\KU{}printed\KU{}fails}
+\KRemark{関係 4}
+\KRowEnd
+\KRow{ch17-162}{200}{5}{本文}{行内}{(iii.)}{式}
+\KFormI{\sum  f'_{q}/f_{q} = 0\KT{ must be equivalent to }\sum (1/y_{q} - 1/y) = 0.}
+\KAnchor{In this case, Σ f′\KU{}q/f\KU{}q = 0 must be equivalent to Σ(1/y\KU{}q − 1/y) = 0.}
+\KVerdict{≈ 9x/th\KU{}17\KU{}1911\KU{}10\KU{}src (f\KU{}q に (10) を代入、Σ f′\KU{}q/f\KU{}q を Σ log f\KU{}q の微分で)}
+\KRowEnd
+\KRow{ch17-163}{200}{5}{本文}{行内}{(iii.)}{式}
+\KFormI{f_{q} = Ae^{\phi '(y)[1/y_{q} - 1/y] - \int (\phi '(y)/y^2) dy + \psi (y_{q})}.}
+\KAnchor{Proceeding as before, we find that f\KU{}q = Ae\textasciicircum{}\{…\}.}
+\KVerdict{≈ 9x/th\KU{}17\KU{}1911\KU{}10\KU{}src (定理文の中の法則の式; ∫ を Φ で)}
+\KRowEnd
+\KRow{ch17-164}{200}{5}{本文}{行内}{(iii.)}{式}
+\KFormI{\phi '(y) = - k^2y^2}
+\KAnchor{A simple form of this is obtained by putting φ′(y) = − k²y² and}
+\KVerdict{✓ 10d/th\KU{}17\KU{}iii\KU{}l164 (前提 h164; 積分定数は A に吸収)}
+\KRowEnd
+\KRow{ch17-165}{200}{5}{本文}{行内}{(iii.)}{式}
+\KFormI{\psi (y_{q}) = - k^2y_{q}.}
+\KAnchor{and ψ(y\KU{}q) = − k²y\KU{}q. Then}
+\KVerdict{✓ 10d/th\KU{}17\KU{}iii\KU{}l164 (前提 h165)}
+\KRowEnd
+\KRow{ch17-166}{200}{5}{本文}{行内}{(iii.)}{式}
+\KFormI{f_{q} = Ae^{(k^2/y_{q})(y - y_{q})^2} = Ae^{-k^2z_{q}^2/y_{q}}.}
+\KPrint{no minus sign in the first exponent in print}
+\KAnchor{Then f\KU{}q = Ae\textasciicircum{}\{(k²/y\KU{}q)(y−y\KU{}q)²\} = Ae\textasciicircum{}\{−k²z\KU{}q²/y\KU{}q\}.}
+\KVerdict{✎ 9x/th\KU{}17\KU{}1911\KU{}11\KU{}src (修正形: 第 1 の指数に負号); 反駁 9x/th\KU{}17\KU{}1911\KU{}iii\KU{}3\KU{}printed\KU{}fails}
+\KRemark{連鎖。第 1 の指数に負号が無い (9x ヘッダ F200 (iii)-3; 1911 は負号あり) — 所見候補 F}
+\KRowEnd
+\KRow{ch17-167}{201}{5}{本文}{行内}{(iv.)}{記法}
+\KFormI{(m + 1)/2\KT{ th }; m/2\KT{ th }; (m/2 + 1)\KT{ th}}
+\KPrint{built-up fraction in print}
+\KAnchor{the most probable value of the quantity is the (m+1)/2 th, and, if the number is even, all values between the m/2 th and the (m/2 + 1) th}
+\KVerdict{9x/IsMedian ((iv)-1)}
+\KRemark{分数}
+\KRowEnd
+\KRow{ch17-168}{201}{5}{本文}{行内}{(iv.)}{記法}
+\KFormI{\sum _1^m \vert y_{q} - y\vert \KT{ a minimum}}
+\KAnchor{found, that is to say, by making Σ∣y\KU{}q − y∣ a minimum where}
+\KVerdict{9x/th\KU{}17\KU{}1911\KU{}iv\KU{}2\KU{}src ((iv)-2; Fechner)}
+\KRemark{「a minimum」は語}
+\KRowEnd
+\KRow{ch17-169}{201}{5}{本文}{行内}{(iv.)}{記法}
+\KFormI{\vert y_{q} - y\vert }
+\KAnchor{∣y\KU{}q − y∣ is the difference always reckoned positive between y\KU{}q and y.}
+\KVerdict{9x/th\KU{}17\KU{}1911\KU{}iv\KU{}2\KU{}src ((iv)-2; Fechner)}
+\KRowEnd
+\KRow{ch17-170}{201}{5}{本文}{行内}{(iv.)}{式}
+\KFormI{\vert y - y_{q}\vert  = z_{q}.}
+\KAnchor{Write ∣y − y\KU{}q∣ = z\KU{}q.}
+\KVerdict{定 10d/th\KU{}17\KU{}iv\KU{}l170 (前提 h170)}
+\KRemark{定義のみ（名付け）。B28d の 10d/th\KU{}17\KU{}iv\KU{}l170 (前提 h170) は定理の前提に置いて使う}
+\KRowEnd
+\KRow{ch17-171}{201}{5}{本文}{行内}{(iv.)}{記法}
+\KFormI{\sum _1^m z_{q}\KT{ is to be a minimum}}
+\KAnchor{Then since Σz\KU{}q is to be a minimum we must have}
+\KVerdict{未 (記号の約束 z\KU{}q)}
+\KRowEnd
+\KRow{ch17-172}{201}{5}{本文}{行内}{(iv.)}{式}
+\KFormI{\sum _1^m (y - y_{q})/z_{q} = 0.}
+\KPrint{built-up fraction in print}
+\KAnchor{we must have Σ (y − y\KU{}q)/z\KU{}q = 0.}
+\KVerdict{≈ 9x/th\KU{}17\KU{}1911\KU{}iv\KU{}3\KU{}src (z\KU{}q を ∣y − y\KU{}q∣ で)}
+\KRemark{分数}
+\KRowEnd
+\KRow{ch17-173}{201}{5}{本文}{表示}{(iv.)}{式}
+\KFormD{f_{q} = Ae^{\int ((y - y_{q})/z_{q}) \phi ''(y)dy + \psi (y_{q})}.}
+\KAnchor{Whence, proceeding as before, we have}
+\KVerdict{≈ 10d/th\KU{}17\KU{}iv\KU{}l173 (∫ を原始関数 E\KU{}q で、z\KU{}q を ∣y − y\KU{}q∣ で)}
+\KRowEnd
+\KRow{ch17-174}{201}{5}{本文}{表示}{(iv.)}{式}
+\KFormD{\phi ''(y) = - k^2,}
+\KAnchor{The simplest case of this is obtained by putting}
+\KVerdict{✓ 10d/th\KU{}17\KU{}iv\KU{}l174 (前提 h174; φ′ の積分定数 0 を補う)}
+\KRowEnd
+\KRow{ch17-175}{201}{5}{本文}{表示}{(iv.)}{式}
+\KFormD{\psi (y_{q}) = ((y - y_{q})/z_{q}) k^2y_{q},}
+\KPrint{built-up fraction in print}
+\KVerdict{✓ 10d/th\KU{}17\KU{}iv\KU{}l174 (前提 h175)}
+\KRemark{分数}
+\KRowEnd
+\KRow{ch17-176}{201}{5}{本文}{表示}{(iv.)}{式}
+\KFormD{f_{q} = Ae^{-k^2\vert y - y_{q}\vert } = Ae^{-k^2z_{q}}.}
+\KAnchor{whence}
+\KVerdict{≈ 9x/th\KU{}17\KU{}1911\KU{}iv\KU{}5\KU{}src ((12) に代入した指数の恒等式; z\KU{}q を ∣y − y\KU{}q∣ で)}
+\KRemark{連鎖}
+\KRowEnd
+\KRow{ch17-177}{201}{5}{本文}{行内}{(iv.)}{式}
+\KRestate{ch17-176}
+\KFormI{f_{q} = Ae^{-k^2z_{q}},}
+\KAnchor{The median law of error, f\KU{}q = Ae\textasciicircum{}\{−k²z\KU{}q\}, where z\KU{}q is the absolute amount of the error}
+\KVerdict{≈ 9x/th\KU{}17\KU{}1911\KU{}iv\KU{}5\KU{}src (同前の再掲)}
+\KRemark{再掲}
+\KRowEnd
+\KRow{ch17-178}{202}{5}{本文}{行内}{(iv.)}{式}
+\KCite{Laplace}
+\KFormI{z = \phi (y),}
+\KAnchor{He begins by assuming a law of error z = φ(y), where z is the probability of an error y ;}
+\KVerdict{定 10d/th\KU{}17\KU{}iv\KU{}l178 (前提 h178)}
+\KRemark{定義のみ（名付け）。B28d の 10d/th\KU{}17\KU{}iv\KU{}l178 (前提 h178) は定理の前提に置いて使う}
+\KRowEnd
+\KRow{ch17-179}{202}{5}{本文}{行内}{(iv.)}{式}
+\KCite{Laplace}
+\KFormI{\phi (z) = (m/2)e^{-my}.}
+\KPrint{print reads $\phi (z)$, just after defining $z = \phi (y)$}
+\KAnchor{arrives at the result φ(z) = (m/2)e\textasciicircum{}\{−my\}.}
+\KVerdict{✎ 9x/th\KU{}17\KU{}1911\KU{}iv\KU{}6\KU{}corrected (修正形); 反駁 9x/th\KU{}17\KU{}1911\KU{}iv\KU{}6\KU{}src (印刷の φ(z) の読み)}
+\KRemark{印刷は φ(z) (z = φ(y) と定義した直後; 9x ヘッダ F202 (iv)-6) — 所見候補}
+\KRowEnd
+\KRow{ch17-180}{203}{6}{本文}{行内}{(v.)}{式}
+\KFormI{\sum \theta (y_{q}, y) = 0}
+\KPrint{``$= 0$'' is present in print}
+\KAnchor{(v.) If Σθ(y\KU{}q,y) = 0 is the law of relation between the measurements and the most probable value}
+\KVerdict{✓ 9x/th\KU{}17\KU{}1911\KU{}1\KU{}src (θ q は θ(y\KU{}q, y) の記法)}
+\KRemark{印刷に「= 0」あり (Gutenberg の欠落は画像で否定)}
+\KRowEnd
+\KRow{ch17-181}{203}{6}{本文}{行内}{(v.)}{式}
+\KFormI{f_{q} = Ae^{\int \theta (y_{q} y)\phi ''(y)dy + \psi (y_{q})}.}
+\KPrint{no comma in $\theta (y_{q} y)$ in the exponent in print}
+\KAnchor{then the law of error f\KU{}q(y\KU{}q,y) is given by f\KU{}q = Ae\textasciicircum{}\{…\}.}
+\KVerdict{≈ 9x/th\KU{}17\KU{}1911\KU{}1\KU{}src (定理文の中の法則の式; ∫θφ″dy を HasDerivAt と定数 c で)}
+\KRemark{指数内の θ(y\KU{}q y) はコンマなし (活字)}
+\KRowEnd
+\KRow{ch17-182}{203}{6}{本文}{行内}{(v.)}{式}
+\KFormI{f_{q}\KT{ lies between }0\KT{ and }1,}
+\KAnchor{Since f\KU{}q lies between 0 and 1,}
+\KVerdict{≈ 9x/th\KU{}17\KU{}1911\KU{}v\KU{}2\KU{}src (前提 hA, hlt: 0 < A と A e\textasciicircum{}E < 1 の形)}
+\KRemark{語による範囲}
+\KRowEnd
+\KRow{ch17-183}{203}{6}{本文}{行内}{(v.)}{式}
+\KFormI{\int \theta (y_{q} y)\phi ''(y)dy + \psi (y_{q}) + \log  A\KT{ must be negative}}
+\KAnchor{∫θ(y\KU{}q y)φ″(y)dy + ψ(y\KU{}q) + log A must be negative for all values of y\KU{}q and y that are physically possible ;}
+\KVerdict{≈ 9x/th\KU{}17\KU{}1911\KU{}v\KU{}2\KU{}src (結論 E + log A < 0; ∫ の項を E で)}
+\KRemark{「must be negative」は < 0 の語形}
+\KRowEnd
+\KRow{ch17-184}{203}{6}{本文}{表示}{(v.)}{式}
+\KFormD{\sum Ae^{\int \theta (y_{q} y)\phi ''(y)dy + \psi (y_{q})} = 1,}
+\KAnchor{and, since the values of y\KU{}q are between them exhaustive,}
+\KVerdict{≈ 9x/th\KU{}17\KU{}1911\KU{}v\KU{}3\KU{}src (前提 hnorm; 指数を E で)}
+\KRemark{正規化条件}
+\KRowEnd
+\KRow{ch17-185}{203}{6}{本文}{行内}{(vi.)}{記法}
+\KFormI{Ae^{-k^2f(y - y_{q})^2},}
+\KAnchor{The most general form of the law of error, when it is assumed that positive and negative errors of the same magnitude are equally probable, is Ae\textasciicircum{}\{−k²f(y−y\KU{}q)²\},}
+\KVerdict{9x/th\KU{}17\KU{}1911\KU{}2\KU{}src ((vi)-1 = (2))}
+\KRemark{「is」は語 (式の名付けではない) → 記法 (裁定事項)}
+\KRowEnd
+\KRow{ch17-186}{203}{6}{本文}{表示}{(vi.)}{式}
+\KFormD{\sum (y - y_{q})f'(y - y_{q})^2 = 0,\KT{ where }f'(y - y_{q})^2 = (d/d(y - y_{q})^2) f(y - y_{q})^2.}
+\KAnchor{is given by the equation}
+\KVerdict{≈ 9x/th\KU{}17\KU{}1911\KU{}2\KU{}src (第 1 の関係は結論、where の関係は前提 hF の HasDerivAt; f を F で)}
+\KRemark{関係 2}
+\KRowEnd
+\KRow{ch17-187}{203}{6}{本文}{行内}{(vi.)}{式}
+\KFormI{f(y - y_{q})^2 = (y - y_{q})^2 ;}
+\KAnchor{The arithmetic mean is a special case of this obtained by putting f(y−y\KU{}q)² = (y−y\KU{}q)² ;}
+\KVerdict{✓ 10d/th\KU{}17\KU{}vi\KU{}l187 (前提 h187)}
+\KRowEnd
+\KRow{ch17-188}{203}{6}{本文}{行内}{(vi.)}{式}
+\KFormI{f(y - y_{q})^2 = + \surd ((y - y_{q})^2).}
+\KPrint{the radical sign has a line over the whole of $(y - y_{q})^2$ in print; the outer parentheses are the ledger's one-line notation}
+\KAnchor{and the median is a special case obtained by putting f(y−y\KU{}q)² = + √(y−y\KU{}q)².}
+\KVerdict{✓ 10d/th\KU{}17\KU{}vi\KU{}l188 (前提 h188)}
+\KRemark{根号は (y − y\KU{}q)² 全体}
+\KRowEnd
+\KRow{ch17-189}{203}{6}{本文}{表示}{(vi.)}{式}
+\KFormD{f(y - y_{q})^2 = (y - y_{q})^4,}
+\KPrint{fourth power in print}
+\KAnchor{We can obtain other special cases by putting}
+\KVerdict{✓ 10d/th\KU{}17\KU{}vi\KU{}l189 (前提 h189)}
+\KRemark{印刷は 4 乗 (Gutenberg の 2 は画像で否定)}
+\KRowEnd
+\KRow{ch17-190}{203}{6}{本文}{行内}{(vi.)}{記法}
+\KFormI{Ae^{-k^2(y - y_{q})^4}}
+\KAnchor{when the law of error is Ae\textasciicircum{}\{−k²(y−y\KU{}q)⁴\} and the most probable values are the roots of}
+\KVerdict{9x/th\KU{}17\KU{}1911\KU{}vi\KU{}3\KU{}law ((vi)-3)}
+\KRowEnd
+\KRow{ch17-191}{203}{6}{本文}{行内}{(vi.)}{式}
+\KFormI{my^3 - 3y^2\sum y_{q} + 3y\sum y_{q}^2 - \sum y_{q}^3 = 0 ;}
+\KAnchor{and the most probable values are the roots of my³ − 3y²Σy\KU{}q + 3yΣy\KU{}q² − Σy\KU{}q³ = 0 ;}
+\KVerdict{✓ 9x/th\KU{}17\KU{}1911\KU{}vi\KU{}3\KU{}src (同値の右辺); th\KU{}17\KU{}1911\KU{}vi\KU{}3\KU{}stationary}
+\KRowEnd
+\KRow{ch17-192}{203}{6}{本文}{行内}{(vi.)}{式}
+\KFormI{f(y - y_{q})^2 = \log  (y - y_{q})^2,}
+\KAnchor{and by putting f(y−y\KU{}q)² = log (y−y\KU{}q)², when the law of error is}
+\KVerdict{✓ 10d/th\KU{}17\KU{}vi\KU{}l192 (前提 h192)}
+\KRowEnd
+\KRow{ch17-193}{203}{6}{本文}{行内}{(vi.)}{記法}
+\KFormI{A \div  (y - y_{q})^{2k^2}}
+\KPrint{built-up fraction in print}
+\KPrint{print reads $2k^2$}
+\KAnchor{when the law of error is A/(y−y\KU{}q)\textasciicircum{}\{2k²\} and}
+\KVerdict{9x/th\KU{}17\KU{}1911\KU{}vi\KU{}4\KU{}law ((vi)-4) (th\KU{}17\KU{}1911\KU{}vi\KU{}4\KU{}exceeds\KU{}one)}
+\KRemark{分数 (印刷は 2k²; Gutenberg の崩れは画像で否定)}
+\KRowEnd
+\KRow{ch17-194}{203}{6}{本文}{行内}{(vi.)}{式}
+\KFormI{\sum  1/(y - y_{q}) = 0.}
+\KPrint{built-up fraction in print}
+\KAnchor{the most probable values the roots of Σ 1/(y−y\KU{}q) = 0.}
+\KVerdict{✓ 9x/th\KU{}17\KU{}1911\KU{}vi\KU{}4\KU{}src (同値の右辺)}
+\KRemark{分数}
+\KRowEnd
+\KRow{ch17-195}{204}{7}{本文}{表示}{(1)}{式}
+\KFormD{f_{q} = Ae^{\int \phi ''(y) \theta (y_{q} y)dy + \psi (y_{q})},}
+\KAnchor{(1) The most general form of the law of error is}
+\KVerdict{≈ 9x/th\KU{}17\KU{}1911\KU{}1\KU{}src (定理文の中の法則の式; ∫ を HasDerivAt と定数 c で)}
+\KRowEnd
+\KRow{ch17-196}{204}{7}{本文}{行内}{(1)}{式}
+\KRestate{ch17-180}
+\KFormI{\sum \theta (y_{q} y) = 0,}
+\KAnchor{leading to the equation Σθ(y\KU{}q y) = 0, connecting the most probable value and the actual measurements,}
+\KVerdict{✓ 9x/th\KU{}17\KU{}1911\KU{}1\KU{}src (同値の右辺)}
+\KRowEnd
+\KRow{ch17-197}{204}{7}{本文}{行内}{(2)}{式}
+\KFormI{f_{q} = Ae^{-k^2f(y - y_{q})^2},}
+\KAnchor{the most general form is f\KU{}q = Ae\textasciicircum{}\{−k²f(y−y\KU{}q)²\}, leading to the equation}
+\KVerdict{≈ 9x/th\KU{}17\KU{}1911\KU{}2\KU{}src (定理文の中の法則の式; f を F で)}
+\KRowEnd
+\KRow{ch17-198}{204}{7}{本文}{行内}{(2)}{式}
+\KRestate{ch17-186}
+\KFormI{\sum (y - y_{q})f'(y - y_{q})^2 = 0,}
+\KAnchor{leading to the equation Σ(y−y\KU{}q)f′(y−y\KU{}q)² = 0, where}
+\KVerdict{✓ 9x/th\KU{}17\KU{}1911\KU{}2\KU{}src (同値の右辺; f を F と書く束縛変数名の違い)}
+\KRowEnd
+\KRow{ch17-199}{204}{7}{本文}{行内}{(2)}{式}
+\KFormI{f'z = (d/dz) fz.}
+\KPrint{built-up fraction in print}
+\KAnchor{where f′z = (d/dz) fz.}
+\KVerdict{≈ 9x/th\KU{}17\KU{}1911\KU{}2\KU{}src (前提 hF: f′ を HasDerivAt で)}
+\KRemark{分数}
+\KRowEnd
+\KRow{ch17-200}{204}{7}{本文}{行内}{(3)}{式}
+\KRestate{ch17-127}
+\KFormI{f_{q} = Ae^{-k^2(y - y_{q})^2} = Ae^{-k^2z_{q}^2},}
+\KAnchor{(3) f\KU{}q = Ae\textasciicircum{}\{−k²(y−y\KU{}q)²\} = Ae\textasciicircum{}\{−k²z\KU{}q²\}, where}
+\KVerdict{≈ 9x/th\KU{}17\KU{}1911\KU{}3\KU{}abs (logLik\KU{}normal の本体と ∣·∣ の形の一致; z\KU{}q を ∣y − y\KU{}q∣ で); 9x/th\KU{}17\KU{}1911\KU{}3\KU{}src}
+\KRemark{連鎖}
+\KRowEnd
+\KRow{ch17-201}{204}{7}{本文}{行内}{(3)}{式}
+\KRestate{ch17-170}
+\KFormI{z_{q} = \vert y - y_{q}\vert ,}
+\KAnchor{where z\KU{}q = ∣y − y\KU{}q∣, leading to the arithmetic mean}
+\KVerdict{定 10d/th\KU{}17\KU{}3\KU{}l201 (前提 h201)}
+\KRemark{定義のみ（名付け）。B28d の 10d/th\KU{}17\KU{}3\KU{}l201 (前提 h201) は定理の前提に置いて使う}
+\KRowEnd
+\KRow{ch17-202}{204}{7}{本文}{行内}{(4)}{式}
+\KRestate{ch17-176}
+\KFormI{f_{q} = Ae^{-k^2z_{q}},}
+\KAnchor{(4) f\KU{}q = Ae\textasciicircum{}\{−k²z\KU{}q\}, leading to the median.}
+\KVerdict{≈ 9x/th\KU{}17\KU{}1911\KU{}4\KU{}src (logLik\KU{}median の本体; z\KU{}q を ∣y − y\KU{}q∣ で)}
+\KRowEnd
+\KRow{ch17-203}{204}{7}{本文}{行内}{(5)}{式}
+\KRestate{ch17-159}
+\KFormI{f_{q} = Ae^{\phi '(y)(y - y_{q}) - \phi (y) + \psi (y_{q})},}
+\KPrint{print reads $\phi '(y)(y - y_{q})$}
+\KAnchor{(5) The most general form leading to the arithmetic mean is f\KU{}q = Ae\textasciicircum{}\{…\}, with the special cases (3), and}
+\KVerdict{≈ 9x/th\KU{}17\KU{}1911\KU{}5\KU{}src (定理文の中の法則の式)}
+\KRemark{印刷は φ′(y)(y − y\KU{}q) (Gutenberg の (y) 欠落は画像で否定)}
+\KRowEnd
+\KRow{ch17-204}{204}{7}{本文}{行内}{(6)}{式}
+\KFormI{f_{q} = Ae^{k^2e^y(y - y_{q}) - k^2e^y}.}
+\KAnchor{(6) f\KU{}q = Ae\textasciicircum{}\{k²eʸ(y−y\KU{}q)−k²eʸ\}.}
+\KVerdict{≈ 9x/th\KU{}17\KU{}1911\KU{}6\KU{}src (定理文の中の法則の式)}
+\KRowEnd
+\KRow{ch17-205}{204}{7}{本文}{行内}{(7)}{式}
+\KRestate{ch17-138}
+\KFormI{f_{q} = Ae^{\phi '(y) \log  (y_{q}/y) + \int (\phi '(y)/y) dy + \psi (y_{q})},}
+\KAnchor{(7) The most general form leading to the geometric mean is f\KU{}q = Ae\textasciicircum{}\{…\}, with the special cases :}
+\KVerdict{≈ 9x/th\KU{}17\KU{}1911\KU{}7\KU{}src (定理文の中の法則の式; ∫ を Φ で)}
+\KRowEnd
+\KRow{ch17-206}{205}{7}{本文}{行内}{(8)}{式}
+\KRestate{ch17-153}
+\KFormI{f_{q} = A(y/y_{q})^{k^2y} e^{-k^2y},}
+\KAnchor{(8) f\KU{}q = A(y/y\KU{}q)\textasciicircum{}\{k²y\} e\textasciicircum{}\{−k²y\}, and}
+\KVerdict{≈ 9x/th\KU{}17\KU{}1911\KU{}8\KU{}src (右辺の法則の式); th\KU{}17\KU{}1911\KU{}8\KU{}leads\KU{}gmean}
+\KRemark{k² (F198 の (ii.) は k)}
+\KRowEnd
+\KRow{ch17-207}{205}{7}{本文}{行内}{(9)}{式}
+\KRestate{ch17-146}
+\KFormI{f_{q} = Ae^{-k^2(\log  (y_{q}/y))^2}.}
+\KAnchor{(9) f\KU{}q = Ae\textasciicircum{}\{−k²(log y\KU{}q/y)²\}.}
+\KVerdict{≈ 9x/th\KU{}17\KU{}1911\KU{}9\KU{}src (右辺の法則の式); th\KU{}17\KU{}1911\KU{}9\KU{}leads\KU{}gmean (logLik\KU{}mcal の本体)}
+\KRowEnd
+\KRow{ch17-208}{205}{7}{本文}{行内}{(10)}{式}
+\KRestate{ch17-163}
+\KFormI{f_{q} = A e^{\phi '(y)[1/y_{q} - 1/y] - \int (\phi '(y)/y^2) + \psi (y_{q})},}
+\KPrint{no $dy$ after the integral, as printed}
+\KAnchor{(10) The most general form leading to the harmonic mean is f\KU{}q = A e\textasciicircum{}\{…\}, with the special case}
+\KVerdict{≈ 9x/th\KU{}17\KU{}1911\KU{}10\KU{}src (定理文の中の法則の式; ∫ を Φ で)}
+\KRemark{積分に dy なし (印刷どおり; 9x ヘッダ F205 (10))}
+\KRowEnd
+\KRow{ch17-209}{205}{7}{本文}{行内}{(11)}{式}
+\KRestate{ch17-166}
+\KFormI{f_{q} = Ae^{-k^2(y - y_{q})^2/y_{q}} = Ae^{-k^2z_{q}^2/y_{q}}.}
+\KAnchor{(11) f\KU{}q = Ae\textasciicircum{}\{…\} = Ae\textasciicircum{}\{…\}.}
+\KVerdict{≈ 9x/th\KU{}17\KU{}1911\KU{}11\KU{}src (第 2 成分が連鎖の等号、z\KU{}q を ∣y − y\KU{}q∣ で); th\KU{}17\KU{}1911\KU{}11\KU{}leads\KU{}hmean}
+\KRemark{連鎖。ここでは両方の指数に負号あり (F200 (iii.) の第 1 の指数と不整合)}
+\KRowEnd
+\KRow{ch17-210}{205}{7}{本文}{表示}{(12)}{式}
+\KFormD{f_{q} = Ae^{\phi '(y)((y - y_{q})/z_{q}) + \psi (y_{q})},}
+\KAnchor{(12) The most general form leading to the median is}
+\KVerdict{≈ 9x/th\KU{}17\KU{}1911\KU{}12\KU{}src (定理文の中の法則の式; z\KU{}q を ∣y − y\KU{}q∣ で)}
+\KRemark{「with the special case (4)」}
+\KRowEnd
+\KRow{ch17-211}{205}{7}{本文}{行内}{—}{裸記号}
+\KFormI{f_{q} ; y_{q} ; y}
+\KAnchor{In each of these expressions, f\KU{}q is the probability of a measurement y\KU{}q, given that the true value is y.}
+\KVerdict{9x}
+\KRemark{裸記号の並び (補則 1、数えない)}
+\KRowEnd
+\KRow{ch17-212}{207}{9}{本文}{行内}{N2}{式}
+\KFormI{\phi (x) = \phi (0) + z\phi '(0) + (z^2/2!)\phi ''(0) + (z^3/3!)\phi '''(o) + \ldots }
+\KPrint{the $o$ in $\phi '''(o)$ is a lower-case letter in print}
+\KPrint{left side reads $\phi (x)$ in print}
+\KAnchor{Then φ(x) = φ(0) + zφ′(0) + …}
+\KVerdict{✎ 10d/th\KU{}17\KU{}N2\KU{}l212 (修正形: 左辺 φ(z)、冪級数展開の範囲で); 反駁 10d/th\KU{}17\KU{}N2\KU{}l212\KU{}printed\KU{}fails}
+\KRemark{左辺が φ(x) (右辺は z; 9x ヘッダ F207 N2) — 所見候補。φ‴(o) の o は小文字 (活字)。B28d: 左辺 φ(x) の反駁と φ(z) の Maclaurin 級数}
+\KRowEnd
+\KRow{ch17-213}{207}{9}{本文}{行内}{N3}{式}
+\KFormI{\phi (z) = \phi (- z),}
+\KAnchor{i.e. φ(z) = φ(−z), so that φ′(0) and φ‴(0) vanish.}
+\KVerdict{✓ 9x/th\KU{}17\KU{}1921\KU{}N3\KU{}src (前提 heven)}
+\KRowEnd
+\KRow{ch17-214}{207}{9}{本文}{行内}{N3}{記法}
+\KFormI{\phi '(0)\KT{ and }\phi '''(0)\KT{ vanish}}
+\KAnchor{so that φ′(0) and φ‴(0) vanish.}
+\KVerdict{9x/th\KU{}17\KU{}1921\KU{}N3\KU{}src (φ′(0) = φ‴(0) = 0)}
+\KRemark{「vanish」は語 (= 0 の語形だが記法とした; 裁定事項)}
+\KRowEnd
+\KRow{ch17-215}{207}{9}{本文}{行内}{N3}{式}
+\KFormI{\phi (z) = \phi (0) + \tfrac{1}{2}z^2\phi ''(0).}
+\KAnchor{Since we may neglect z⁴ in comparison with z², φ(z) = φ(0) + ½z²φ″(0).}
+\KVerdict{✎ 10d/th\KU{}17\KU{}N3\KU{}l215 (修正形: 差は o(z³)); 反駁 10d/th\KU{}17\KU{}N3\KU{}l215\KU{}printed\KU{}fails}
+\KRemark{近似の「=」(B28d で o(z³) を修正形に)}
+\KRowEnd
+\KRow{ch17-216}{207}{9}{本文}{行内}{N4}{式}
+\KFormI{a + bz^2 = ae^{bz^2/a},}
+\KPrint{the exponent is the built-up fraction $bz^2/a$ in print}
+\KAnchor{But (neglecting z⁴ and higher powers) a + bz² = ae\textasciicircum{}\{bz²/a\}, so that}
+\KVerdict{✎ 10d/th\KU{}17\KU{}N4\KU{}l216 (修正形: 差は b²z⁴/a 以下); 反駁 10d/th\KU{}17\KU{}N4\KU{}l216\KU{}printed\KU{}fails}
+\KRemark{指数は分数 bz²/a。近似の「=」(B28d で反駁を置き、裁定 (h) の理由が無くなったので ✎)}
+\KRowEnd
+\KRow{ch17-217}{207}{9}{本文}{行内}{N4}{式}
+\KFormI{\phi (z) = ae^{bz^2/a}.}
+\KAnchor{so that φ(z) = ae\textasciicircum{}\{bz²/a\}.}
+\KVerdict{✎ 10d/th\KU{}17\KU{}N4\KU{}l217 (修正形: 差の評価); 反駁 10d/th\KU{}17\KU{}N4\KU{}l217\KU{}printed\KU{}fails}
+\KRemark{近似の「=」(B28d)}
+\KRowEnd
+\KRow{ch17-218}{207}{9}{本文}{行内}{N4}{記法}
+\KFormI{ae^{bz^2/a} ; a + bz^2}
+\KAnchor{obtains the form ae\textasciicircum{}\{bz²/a\} by neglecting higher powers of z, so that this expression is really equivalent to a + bz².}
+\KVerdict{9x/th\KU{}17\KU{}1921\KU{}N4\KU{}order (同前)}
+\KRemark{「equivalent to」は語}
+\KRowEnd
+\KRow{ch17-219}{208}{9}{本文}{行内}{N5}{裸記号}
+\KFormI{x_1x_2 \ldots  x_n}
+\KAnchor{For suppose that x₁x₂ … xₙ are a set of observations of an unknown quantity x.}
+\KVerdict{9x/th\KU{}17\KU{}1921\KU{}N5\KU{}src}
+\KRemark{裸記号の並び (補則 1、数えない)}
+\KRowEnd
+\KRow{ch17-220}{208}{9}{本文}{行内}{N5}{式}
+\KFormI{x = (1/n)\sum x_r}
+\KPrint{built-up fraction in print}
+\KAnchor{Then, by this principle, x = (1/n)Σxᵣ gives the most probable value of x.}
+\KVerdict{≈ 9x/amean (def は (Σxᵣ)/n の形); 定理 9x/th\KU{}17\KU{}1911\KU{}i\KU{}1\KU{}src (t = amean y)}
+\KRemark{分数}
+\KRowEnd
+\KRow{ch17-221}{208}{9}{本文}{行内}{N5}{記法}
+\KFormI{x_1^2, x_2^2 \ldots  x_n^2,}
+\KAnchor{our observations, assuming that we can multiply correctly, would be x₁², x₂² … xₙ²,}
+\KVerdict{9x/amean (定義); th\KU{}17\KU{}1921\KU{}N5\KU{}src}
+\KRowEnd
+\KRow{ch17-222}{208}{9}{本文}{行内}{N5}{式}
+\KFormI{x^2 = (1/n)\sum x_r^2.}
+\KAnchor{and the most probable value of x² = (1/n)Σxᵣ².}
+\KVerdict{✓ 10d/th\KU{}17\KU{}N5\KU{}l222}
+\KRowEnd
+\KRow{ch17-223}{208}{9}{本文}{行内}{N5}{式}
+\KFormI{((1/n)\sum x_r)^2 \neq  (1/n)\sum x_r^2.}
+\KPrint{print reads $\neq$}
+\KAnchor{But ((1/n)Σxᵣ)² ≠ (1/n)Σxᵣ².}
+\KVerdict{≈ 10d/th\KU{}17\KU{}N5\KU{}l223 (≠ を「一般には」の意味で: 等号は観測値が全部等しいときに限る)}
+\KRemark{印刷は ≠ (Gutenberg の = は画像で否定; 9x ヘッダ F208 N5)}
+\KRowEnd
+\KRow{ch17-224}{208}{9}{本文}{行内}{N5}{式}
+\KFormI{(1/n)\sum f(x_r) \neq  f((1/n)\sum x_r).}
+\KAnchor{And in general, (1/n)Σf(xᵣ) ≠ f((1/n)Σxᵣ).}
+\KVerdict{≈ 10d/th\KU{}17\KU{}N5\KU{}l224 (同前: そのような f があるのは観測値が全部等しくはないときに限る)}
+\KRowEnd
+\KRow{ch17-225}{210}{10}{本文}{行内}{N6}{裸記号}
+\KFormI{x_1, x_2, x_3 \ldots  x_r}
+\KAnchor{the most probable values of a set of unknowns x₁, x₂, x₃ … xᵣ,}
+\KVerdict{9x (N6: 形式化対象外)}
+\KRemark{裸記号の並び (補則 1、数えない)}
+\KRowEnd
+\KRow{ch17-226}{210}{10}{本文}{表示}{N6}{式}
+\KFormD{a_1x_1 + a_2x_2 + \ldots  + a_rx_r = V_1,}
+\KAnchor{equations of observation of the following type :}
+\KVerdict{≈ 10d/th\KU{}17\KU{}N6\KU{}l226 (係数 a, b, …, k を行列 A の行で)}
+\KRemark{観測方程式 1}
+\KRowEnd
+\KRow{ch17-227}{210}{10}{本文}{表示}{N6}{式}
+\KFormD{b_1x_1 + b_2x_2 + \ldots  + b_rx_r = V_2,}
+\KVerdict{≈ 10d/th\KU{}17\KU{}N6\KU{}l226 (係数を行列 A の行で)}
+\KRemark{観測方程式 2}
+\KRowEnd
+\KRow{ch17-228}{210}{10}{本文}{表示}{N6}{式}
+\KFormD{k_1x_1 + k_2x_2 + \ldots  + k_rx_r = V_n,}
+\KVerdict{≈ 10d/th\KU{}17\KU{}N6\KU{}l226 (係数を行列 A の行で)}
+\KRemark{観測方程式 n (間に点線 1 行)}
+\KRowEnd
+\KRow{ch17-229}{210}{10}{本文}{行内}{N6}{式}
+\KFormI{(n > r).}
+\KAnchor{and the a’s, b’s, etc., are supposed known (n > r).}
+\KVerdict{✓ 10d/th\KU{}17\KU{}N6\KU{}l226 (前提 h229: r < n)}
+\KRowEnd
+\KRow{ch17-230}{210}{10}{本文}{行内}{N7}{式}
+\KFormI{y = ke^{-h^2x^2},}
+\KPrint{the exponent is $h^2x^2$ in print}
+\KAnchor{these proofs involve the normal law of error y = ke\textasciicircum{}\{−h²x²\},}
+\KVerdict{✓ 10d/th\KU{}17\KU{}N7\KU{}l230 (前提 h230; 係数 k と指数の h は別の文字)}
+\KRemark{指数は h²x² (台帳\KU{}1911番号.md の N7 は k²x² と転記; 画像は h²) — 所見候補 (台帳側の転記)}
+\KRowEnd
+\KRowsEnd

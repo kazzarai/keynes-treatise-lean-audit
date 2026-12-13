@@ -1,0 +1,845 @@
+% 道具 tools/latex_part_ii.py が作る。手で直さない。
+\KChapter{16}{第 XVI 章 Observations on the Theorems of Chapter XIV. and their Developments, including Testimony}{164}{185}
+\KSumBegin
+\KSum{rows}{134}
+\KSum{f}{89}
+\KSum{n}{41}
+\KSum{b}{4}
+\KSum{r}{0}
+\KSum{conv}{134}
+\KSum{over}{0}
+\KSum{unconv}{0}
+\KSum{ok}{59}
+\KSum{eq}{16}
+\KSum{err}{1}
+\KSum{def}{7}
+\KSum{mi}{6}
+\KSumEnd
+\KErrBegin{1}
+\KErr{ch16-111}{182}{—}
+\KErrEnd
+\KDiscBegin
+\KNoColl
+\KSrcLedger{ch16.md}{第 4 回}{(d) ch16-111 の分母 (1 − x₂) は (1 − x₁) であるべきで、修正形・印刷形が成り立つ条件 (x₁ = x₂)・有限の確率モデル (6/7 ≠ 9/11) を置いて ✎ (所見候補 F16.1)。}
+\KSrcLedger{ch16.md}{B51}{裸の「未」6 行 (ch16-003, 046, 056, 082, 083, 084) をすべて 未 (他の著者の式: …) とした (Boole・Maxwell の式。反駁の定理がある行はその名前を書いた; ✎ は Keynes の印刷の誤りに限るので付けない)。}
+\KDiscEnd
+\KRowsBegin
+\KRow{ch16-001}{164}{1}{本文}{行内}{—}{記法}
+\KRestate{ch12-072}
+\KFormI{a_1/h\KT{ and }a_2/h\KT{ are independent arguments}}
+\KAnchor{a meaning was given to the statement that}
+\KVerdict{P2/Independent}
+\KRowEnd
+\KRow{ch16-002}{164}{1}{本文}{行内}{—}{式}
+\KRestate{ch14-095}
+\KFormI{a_1a_2/h = a_1/h \mathbin{.} a_2/h.}
+\KPrint{cited in print as ``Theorem (33)''}
+\KAnchor{In Theorem (33) of Chapter XIV. it was shown that, if a₁/h and a₂/h are independent,}
+\KVerdict{✓ 10l/th\KU{}16\KU{}r002 (前提 hind: a₁/a₂h = a₁/h); 旧: 3a,3b,3c/th\KU{}14\KU{}36}
+\KRemark{引用「Theorem (33)」は (36) であるべき — 所見候補 (引用番号)。第 7 回 (B65): 修復版の枠へ付け替え (判定は変えない)}
+\KRowEnd
+\KRow{ch16-003}{168}{6}{本文}{行内}{—}{式}
+\KCite{Boole}
+\KFormI{\KT{Prob. }x = p}
+\KAnchor{the data of a problem can be of the form, “ Prob. x = p,”}
+\KVerdict{未 (他の著者の式: Boole の記法 Prob. x = p。反駁 10h/th\KU{}16\KU{}r003\KU{}premissless\KU{}fails (前提を書かない読みは成り立たない)、前提を明示した形 10h/th\KU{}16\KU{}r003)}
+\KRemark{Boole の記法。第 5 回: 他の著者の式への ✎ は裁定待ちなので印刷どおり未。反駁 (前提を書かない読み「どの整合な前提 e でも x/e = p」は成り立たない: 10h/th\KU{}16\KU{}r003\KU{}premissless\KU{}fails、前提を明示した形 x/xk = 1, x/\KTbar{x}k = 0: th\KU{}16\KU{}r003) は所見候補 F16.3}
+\KRowEnd
+\KRow{ch16-004}{168}{6}{脚注2}{行内}{—}{記法}
+\KCite{Boole}
+\KFormI{cp / (1 - p + cp)}
+\KPrint{built-up fraction in print}
+\KAnchor{arrives at the result}
+\KVerdict{未}
+\KRemark{分数 (関係記号なし)}
+\KRowEnd
+\KRow{ch16-005}{169}{7}{本文}{行内}{—}{記法}
+\KFormI{(\tfrac{1}{2})^2}
+\KAnchor{assumes without hesitation that the chance is (½)².}
+\KVerdict{未}
+\KRowEnd
+\KRow{ch16-006}{169}{7}{本文}{行内}{—}{記法}
+\KFormI{\tfrac{1}{2}}
+\KAnchor{the à priori chance of heads at the first toss is ½,}
+\KVerdict{未}
+\KRowEnd
+\KRow{ch16-007}{169}{7}{本文}{行内}{—}{記法}
+\KRestate{ch16-005}
+\KFormI{(\tfrac{1}{2})^2}
+\KAnchor{to put the probability somewhat higher than (½)².}
+\KVerdict{未}
+\KRowEnd
+\KRow{ch16-008}{170}{8}{本文}{行内}{—}{記法}
+\KFormI{\tfrac{1}{2}}
+\KAnchor{even at the first toss differed from ½ by an amount unknown.}
+\KVerdict{未}
+\KRowEnd
+\KRow{ch16-009}{170}{8}{本文}{行内}{—}{式}
+\KFormI{\KT{‘heads at first toss’ }= h_1}
+\KAnchor{Let us write ‘ heads at first toss ’ = h₁ ;}
+\KVerdict{定 10h/coin\KU{}h₁}
+\KRemark{定義のみ（名付け）。記号の約束 (= を含む)。10h では def coin\KU{}h₁ (原子 heads 1) を置き、定理にはしない}
+\KRowEnd
+\KRow{ch16-010}{170}{8}{本文}{行内}{—}{式}
+\KFormI{\KT{‘heads at second toss’ }= h_2.}
+\KAnchor{‘ heads at second toss ’ = h₂.}
+\KVerdict{定 10h/coin\KU{}h₂}
+\KRemark{定義のみ（名付け）。10h では def coin\KU{}h₂ (原子 heads 2)}
+\KRowEnd
+\KRow{ch16-011}{170}{8}{本文}{行内}{—}{式}
+\KFormI{h_1/h = h_2/h = \tfrac{1}{2},}
+\KAnchor{Then h₁/h = h₂/h = ½, and}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r011 (連鎖を連言で; Cons h 付き)}
+\KRemark{連鎖。形式化の境界: 表と裏の等確率 (Principle of Indifference)・排反・網羅は散文の条件で、前提に置く}
+\KRowEnd
+\KRow{ch16-012}{170}{8}{本文}{行内}{—}{式}
+\KFormI{h_1h_2/h = h_2/h_1h \mathbin{.} h_1/h.}
+\KAnchor{and h₁h₂/h = h₂/h₁h . h₁/h. Hence}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r012}
+\KRowEnd
+\KRow{ch16-013}{170}{8}{本文}{行内}{—}{式}
+\KFormI{h_1h_2/h = \{h_1/h\}^2}
+\KAnchor{Hence h₁h₂/h = \{h₁/h\}² only if}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r013 (h₁/h = h₂/h = ½ のもとで、only if を ↔ で)}
+\KRowEnd
+\KRow{ch16-014}{170}{8}{本文}{行内}{—}{式}
+\KFormI{h_2/h_1h = h_2/h,}
+\KAnchor{only if h₂/h₁h = h₂/h, i.e. if the knowledge}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r014 (前提 h014); th\KU{}16\KU{}r013 (↔ の右辺)}
+\KRowEnd
+\KRow{ch16-015}{170}{8}{本文}{行内}{—}{記法}
+\KFormI{h_2/h_1h ; h_2/h}
+\KAnchor{In general, it is true that h₂/h₁h will not differ greatly from h₂/h}
+\KVerdict{未}
+\KRemark{「will not differ greatly」は語}
+\KRowEnd
+\KRow{ch16-016}{170}{8}{本文}{行内}{—}{記法}
+\KFormI{\tfrac{1}{4}}
+\KAnchor{and ¼ will, therefore, give a good approximation}
+\KVerdict{未}
+\KRowEnd
+\KRow{ch16-017}{170}{8}{本文}{行内}{—}{裸記号}
+\KFormI{h_1, t_1, h_2, t_2 ; h_1', t_1', h_2', t_2'}
+\KAnchor{Let h₁, t₁, h₂, t₂ denote heads and tails respectively}
+\KVerdict{未}
+\KRemark{記号の導入。裸記号の並び (補則 1、数えない)}
+\KRowEnd
+\KRow{ch16-018}{171}{8}{本文}{表示}{—}{式}
+\KFormD{(h_2h_2' + t_2t_2')(h_1h_1' + t_1t_1')/h = (h_2h_2' + t_2t_2')/(h_1h_1' + t_1t_1', h)}
+\KAnchor{agreement between the two coins twice running, is}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r018 (前提のコンマ (…, h) を iand で、+ を ior で)}
+\KRemark{第 1 行。前提にコンマ区切り「(…, h)」の記法}
+\KRowEnd
+\KRow{ch16-019}{171}{8}{本文}{表示}{—}{記法}
+\KFormD{\mathbin{.} (h_1h_1' + t_1t_1')/h.}
+\KAnchor{. (h₁h₁′ + t₁t₁′)/h.}
+\KVerdict{未}
+\KRemark{第 2 行 (積の続き、関係記号なし)}
+\KRowEnd
+\KRow{ch16-020}{171}{8}{本文}{行内}{—}{式}
+\KFormI{h_2h_2'/(h_1h_1' + t_1t_1', h) = t_2t_2'/(h_1h_1' + t_1t_1', h)}
+\KAnchor{Since … by the Principle of Indifference, and}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r022 (前提 h020)}
+\KRemark{形式化の境界: Principle of Indifference は散文で、前提に置く}
+\KRowEnd
+\KRow{ch16-021}{171}{8}{本文}{行内}{—}{式}
+\KFormI{h_2h_2't_2t_2'/h = 0.}
+\KAnchor{and h₂h₂′t₂t₂′/h = 0.}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r021 (Cons h 付き; 前提 h₂t₂/h = 0)}
+\KRemark{形式化の境界: 表と裏の排反は散文で、前提 h₂t₂/h = 0 に置く}
+\KRowEnd
+\KRow{ch16-022}{171}{8}{本文}{表示}{—}{式}
+\KFormD{\therefore  (h_2h_2' + t_2t_2')/(h_1h_1' + t_1t_1', h) = 2 \mathbin{.} h_2h_2'/(h_1h_1' + t_1t_1', h)}
+\KAnchor{by (24.1).}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r022 (Cons 付き; (24.1) は th\KU{}24\KU{}i)}
+\KRowEnd
+\KRow{ch16-023}{171}{8}{本文}{表示}{—}{式}
+\KFormD{(h_1h_1' + t_1t_1')/h = 2h_1h_1'/h.}
+\KAnchor{Similarly}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r023 (前提 h₁h₁′/h = t₁t₁′/h)}
+\KRemark{形式化の境界: 「Similarly」(第 1 投の Principle of Indifference) を前提に置く}
+\KRowEnd
+\KRow{ch16-024}{171}{8}{本文}{行内}{—}{式}
+\KFormI{h_1/h_1'h = h_1/h,}
+\KAnchor{We may assume that h₁/h₁′h = h₁/h, i.e. that heads with one coin is irrelevant}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r026 (前提 h024)}
+\KRemark{形式化の境界: 貨幣どうしの無関係性 (散文の i.e.) を前提に置く}
+\KRowEnd
+\KRow{ch16-025}{171}{8}{本文}{行内}{—}{式}
+\KFormI{h_1/h = h_1'/h = \tfrac{1}{2}}
+\KAnchor{and h₁/h = h₁′/h = ½ by the Principle of Indifference, so that}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r025 (連鎖を連言で; Cons h 付き)}
+\KRemark{連鎖。形式化の境界: Principle of Indifference を表と裏の等確率・排反・網羅の前提で}
+\KRowEnd
+\KRow{ch16-026}{171}{8}{本文}{表示}{—}{式}
+\KFormD{(h_1h_1' + t_1t_1')/h = 2(\tfrac{1}{2})^2 = \tfrac{1}{2}.}
+\KAnchor{so that}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r026 (連鎖を連言で)}
+\KRemark{連鎖}
+\KRowEnd
+\KRow{ch16-027}{171}{8}{本文}{表示}{—}{式}
+\KFormD{\therefore  (h_2h_2' + t_2t_2')(h_1h_1' + t_1t_1')/h = 2h_2h_2'/(h_1h_1' + t_1t_1', h) \mathbin{.} \tfrac{1}{2}}
+\KAnchor{∴}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r027 (本文の仮定は構造 LaplaceCoins)}
+\KRowEnd
+\KRow{ch16-028}{171}{8}{本文}{表示}{—}{式}
+\KFormD{= h_2h_2'/(h_1h_1' + t_1t_1', h)}
+\KAnchor{= h₂h₂′/(h₁h₁′ + t₁t₁′, h)}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r028 (直前の項と先頭との等式を連言で)}
+\KRemark{連鎖の 2 行目}
+\KRowEnd
+\KRow{ch16-029}{171}{8}{本文}{表示}{—}{式}
+\KFormD{= \tfrac{1}{2}h_2/(h_2', h_1h_1' + t_1t_1', h),}
+\KAnchor{= ½h₂/(h₂′, h₁h₁′ + t₁t₁′, h),}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r029 (直前の項と先頭との等式を連言で)}
+\KRemark{3 行目}
+\KRowEnd
+\KRow{ch16-030}{171}{8}{本文}{行内}{—}{式}
+\KFormI{h'_2/(h_1h_1' + t_1t_1', h) = h_2'/h = \tfrac{1}{2}.}
+\KPrint{runs over two lines in print}
+\KPrint{print has both $h'_2$ (prime between $h$ and the subscript) and $h_2'$}
+\KAnchor{since, (h₁h₁′ + t₁t₁′) being irrelevant to h′₂/h,}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r030 (連鎖を連言で; 前提 hirr)}
+\KRemark{連鎖 (2 行にまたがる)。印刷は h′₂ (プライムが h と添字の間) と h₂′ が混在。形式化の境界: (h₁h₁′ + t₁t₁′) の無関係性 (散文) を前提 hirr に置く}
+\KRowEnd
+\KRow{ch16-031}{171}{8}{本文}{行内}{—}{式}
+\KFormI{h_2/(h_2', h_1h_1' + t_1t_1', h)\KT{ is greater than }\tfrac{1}{2},}
+\KAnchor{Now h₂/(h₂′, h₁h₁′ + t₁t₁′, h) is greater than ½, since}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r031 (前提 h031; 帰結は確率 > ¼), th\KU{}16\KU{}r032\KU{}nearer}
+\KRemark{語による不等号。形式化の境界: 「greater than ½」の理由 (一度一致したこと) は散文で、関係を前提に置く}
+\KRowEnd
+\KRow{ch16-032}{171}{8}{本文}{行内}{—}{式}
+\KFormI{\KT{it is less than }h_2/h_1h :}
+\KAnchor{But it is less than h₂/h₁h : for we may assume}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r032, th\KU{}16\KU{}r032\KU{}nearer}
+\KRowEnd
+\KRow{ch16-033}{171}{8}{本文}{行内}{—}{式}
+\KFormI{h_2/(h_2', h_1h_1' + t_1t_1', h)\KT{ is less than }h_2/(h_2', h_1h_1', h),}
+\KAnchor{for we may assume that}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r032 (前提 h033)}
+\KRemark{形式化の境界: 「we may assume」の関係を前提に置く}
+\KRowEnd
+\KRow{ch16-034}{171}{8}{本文}{行内}{—}{式}
+\KFormI{h_2/(h_2', h_1h_1', h) = h_2/h_1h,}
+\KAnchor{and also that h₂/(h₂′, h₁h₁′, h) = h₂/h₁h, i.e.}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r032 (前提 h034)}
+\KRemark{形式化の境界: 「we may assume」の関係を前提に置く}
+\KRowEnd
+\KRow{ch16-035}{171}{8}{本文}{行内}{—}{記法}
+\KFormI{\tfrac{1}{4} ; h_1h_2/h}
+\KAnchor{a probability nearer to ¼ than is h₁h₂/h.}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r032\KU{}nearer (¼ < 確率 < h₁h₂/h)}
+\KRowEnd
+\KRow{ch16-036}{171}{8}{本文}{行内}{—}{式}
+\KFormI{h_2/(h_2', h_1h_1' + t_1t_1', h) = \tfrac{1}{2},}
+\KAnchor{If h₂/(h₂′, h₁h₁′ + t₁t₁′, h) = ½, then the probability is exactly ¼.}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r036 (前提 h036)}
+\KRowEnd
+\KRow{ch16-037}{171}{8}{本文}{行内}{—}{記法}
+\KFormI{\tfrac{1}{4}}
+\KAnchor{then the probability is exactly ¼.}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r036}
+\KRowEnd
+\KRow{ch16-038}{171}{9}{本文}{行内}{—}{記法}
+\KFormI{\tfrac{1}{2} ; \tfrac{1}{2}}
+\KAnchor{the existence of iron upon Sirius is ½, and that similarly … is also ½.}
+\KVerdict{未}
+\KRowEnd
+\KRow{ch16-039}{171}{9}{本文}{行内}{—}{記法}
+\KFormI{(\tfrac{1}{2})^{{68}} ; 1 - (\tfrac{1}{2})^{{68}}}
+\KAnchor{will be found on Sirius is (½)⁶⁸, and that at least one will be found there is 1 − (½)⁶⁸}
+\KVerdict{未}
+\KRowEnd
+\KRow{ch16-040}{172}{9}{本文}{行内}{—}{記法}
+\KFormI{\tfrac{1}{2}}
+\KAnchor{The probability of iron on Sirius is not ½.}
+\KVerdict{未}
+\KRowEnd
+\KRow{ch16-041}{172}{9}{脚注1}{行内}{—}{記法}
+\KCite{Stumpf}
+\KFormI{\KFrac{1}{z}}
+\KAnchor{the chance of iron is 1/z, where z is the number of possible atomic weights}
+\KVerdict{未}
+\KRowEnd
+\KRow{ch16-042}{172}{9}{脚注1}{行内}{—}{記法}
+\KCite{Nitsche}
+\KFormI{\KFrac{1}{69}}
+\KAnchor{the chance of each being 1/69.}
+\KVerdict{未}
+\KRowEnd
+\KRow{ch16-043}{172}{10}{本文}{行内}{—}{記法}
+\KCite{Maxwell}
+\KFormI{\phi (x)}
+\KAnchor{If φ(x) represents the probability that the component of velocity}
+\KVerdict{未}
+\KRowEnd
+\KRow{ch16-044}{172}{10}{本文}{行内}{—}{記法}
+\KCite{Maxwell}
+\KFormI{\phi (x)\phi (y)\phi (z).}
+\KAnchor{parallel to the three axes is φ(x)φ(y)φ(z).}
+\KVerdict{未}
+\KRowEnd
+\KRow{ch16-045}{172}{10}{本文}{行内}{—}{式}
+\KCite{Maxwell}
+\KFormI{\phi (x)\phi (y)\phi (z) = F(v),}
+\KAnchor{we have φ(x)φ(y)φ(z) = F(v), where}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r045 (Maxwell の前提 054・055・056 付き; F(v) = V(v)/h)}
+\KRemark{「where v² = …」(ch16-046) は v の名付けで導出に使わないので前提に置かない}
+\KRowEnd
+\KRow{ch16-046}{172}{10}{本文}{行内}{—}{式}
+\KCite{Maxwell}
+\KFormI{v^2 = x^2 + y^2 + z^2.}
+\KAnchor{where v² = x² + y² + z².}
+\KVerdict{未 (他の著者の式: Maxwell の v の名付け v² = x² + y² + z²。def なし; 10h/th\KU{}16\KU{}r046 は ch16-057 の補題で、行には対応づけない)}
+\KRemark{定義のみ（名付け）。v の名付けで ch16-045 の導出に使わないので前提に置かない (10h の th\KU{}16\KU{}r046 は ch16-057 の補題として残し、行には対応づけない)}
+\KRowEnd
+\KRow{ch16-047}{173}{10}{本文}{行内}{—}{記法}
+\KCite{Maxwell}
+\KFormI{Ge^{-k^2x^2}.}
+\KAnchor{that φ(x) must be of the form Ge\textasciicircum{}\{−k²x²\}.}
+\KVerdict{未}
+\KRemark{「must be of the form」は語}
+\KRowEnd
+\KRow{ch16-048}{173}{10}{本文}{行内}{—}{記法}
+\KFormI{\phi (x), \phi (y),\KT{ and }\phi (z)}
+\KAnchor{argue that φ(x), φ(y), and φ(z) cannot, as he assumes, represent independent probabilities}
+\KVerdict{未}
+\KRowEnd
+\KRow{ch16-049}{173}{10}{本文}{行内}{—}{記法}
+\KFormI{X(x) ; Y(y)\KT{ and }Z(z) ; V(v)}
+\KAnchor{by X(x), the corresponding propositions relative to the axes of Y and Z by Y(y) and Z(z), and … by V(v)}
+\KVerdict{未}
+\KRemark{命題記号の導入}
+\KRowEnd
+\KRow{ch16-050}{173}{10}{本文}{行内}{—}{式}
+\KFormI{X(x)/h = \phi (x)}
+\KAnchor{Then if X(x)/h = φ(x) it is a justifiable inference}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r053 (前提 h050), th\KU{}16\KU{}r051 (前提)}
+\KRowEnd
+\KRow{ch16-051}{173}{10}{本文}{行内}{—}{式}
+\KFormI{Y(y)/h = \phi (y)}
+\KAnchor{from the Principle of Indifference that Y(y)/h = φ(y) and}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r051 (Principle of Indifference を軸の対称 Y(t)/h = X(t)/h の前提で)}
+\KRemark{形式化の境界: Principle of Indifference は散文で、軸の対称の前提に置く}
+\KRowEnd
+\KRow{ch16-052}{173}{10}{本文}{行内}{—}{式}
+\KFormI{Z(z)/h = \phi (z).}
+\KAnchor{and Z(z)/h = φ(z).}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r052 (同上)}
+\KRemark{形式化の境界: 同上}
+\KRowEnd
+\KRow{ch16-053}{173}{10}{本文}{行内}{—}{式}
+\KCite{Maxwell}
+\KFormI{X(x)Y(y)Z(z)/h = \phi (x)\phi (y)\phi (z).}
+\KAnchor{Maxwell infers from this that}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r053}
+\KRowEnd
+\KRow{ch16-054}{173}{10}{本文}{行内}{—}{式}
+\KFormI{Y(y)/X(x) \mathbin{.} h = Y(y)/h}
+\KAnchor{That is to say, he assumes that}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r053 (前提 h054)}
+\KRemark{前提に「X(x) . h」(ドット) の記法。形式化の境界: Maxwell の仮定 (散文の「he assumes」) を前提に置く}
+\KRowEnd
+\KRow{ch16-055}{173}{10}{本文}{行内}{—}{式}
+\KFormI{Z(z)/Y(y) \mathbin{.} X(x) \mathbin{.} h = Z(z)/h.}
+\KAnchor{and that Z(z)/Y(y) . X(x) . h = Z(z)/h.}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r053 (前提 h055)}
+\KRemark{形式化の境界: 同上}
+\KRowEnd
+\KRow{ch16-056}{173}{10}{本文}{行内}{—}{式}
+\KCite{Maxwell}
+\KFormI{X(x)Y(y)Z(z)/h = V(v)/h,}
+\KAnchor{But Maxwell goes on to infer that}
+\KVerdict{未 (他の著者の式: Maxwell の推論。反駁 10h/th\KU{}16\KU{}r056\KU{}fails、≤ の形 10h/th\KU{}16\KU{}r056\KU{}le)}
+\KRemark{第 5 回: 他の著者の式への ✎ は裁定待ちなので印刷どおり未 (th\KU{}16\KU{}r045 では前提 h056 として使う)。反駁 (10h/th\KU{}16\KU{}r056\KU{}fails: V(v)/X(x)Y(y)Z(z)h = 1 と V(v)·¬X(x)Y(y)Z(z)/h > 0 のとき不成立、th\KU{}16\KU{}r056\KU{}le: ≤、th\KU{}16\KU{}r056\KU{}iff) は所見候補 F16.4}
+\KRowEnd
+\KRow{ch16-057}{173}{10}{本文}{行内}{—}{式}
+\KRestate{ch16-046}
+\KFormI{v^2 = x^2 + y^2 + z^2.}
+\KAnchor{where v² = x² + y² + z². It is here,}
+\KVerdict{≈ 10h/th\KU{}16\KU{}r057 (非負の v が一意に定まる形)}
+\KRowEnd
+\KRow{ch16-058}{173}{10}{本文}{行内}{—}{記法}
+\KFormI{X(x)Y(y)Z(z)\KT{ and }V(v)\KT{ are not equivalent}}
+\KAnchor{The propositions X(x)Y(y)Z(z) and V(v) are not equivalent.}
+\KVerdict{未}
+\KRemark{関係は語}
+\KRowEnd
+\KRow{ch16-059}{174}{10}{本文}{行内}{—}{式}
+\KFormI{V(v)/h\KT{ is much greater than the probability }X(x)Y(y)Z(z)/h.}
+\KAnchor{Thus the probability V(v)/h is much greater than the probability X(x)Y(y)Z(z)/h.}
+\KVerdict{≈ 10h/th\KU{}16\KU{}r059 (「much greater」を > で)}
+\KRemark{語による不等号}
+\KRowEnd
+\KRow{ch16-060}{174}{10}{本文}{行内}{—}{式}
+\KFormI{V(v)/h = \phi (v) ;}
+\KAnchor{extension of the preceding argument to put V(v)/h = φ(v) ; for}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r060 (前提 h060; 帰結 φ(x)φ(y)φ(z) ≤ φ(v))}
+\KRemark{形式化の境界: 「a legitimate extension of the preceding argument」は散文で、関係を前提に置く}
+\KRowEnd
+\KRow{ch16-061}{175}{12}{本文}{行内}{—}{記法}
+\KCite{Bayes}
+\KFormI{\KFrac{b}{N} ; \KFrac{P}{N}}
+\KAnchor{the probability of the second b/N and the probability of both together P/N, and, it}
+\KVerdict{未}
+\KRemark{Bayes の引用 (Todhunter 経由)}
+\KRowEnd
+\KRow{ch16-062}{175}{12}{本文}{行内}{—}{記法}
+\KCite{Bayes}
+\KFormI{\KFrac{P}{b}}
+\KAnchor{the probability I am in the right is P/b.”}
+\KVerdict{未}
+\KRowEnd
+\KRow{ch16-063}{176}{12}{本文}{行内}{—}{式}
+\KCite{Bayes}
+\KFormI{ab/h = a/bh \mathbin{.} b/h}
+\KAnchor{this corresponds to ab/h = a/bh . b/h and therefore}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r063}
+\KRemark{Bayes の文の Keynes 記法への翻訳}
+\KRowEnd
+\KRow{ch16-064}{176}{12}{本文}{行内}{—}{式}
+\KFormI{a/bh = ab/h \div  b/h ;}
+\KPrint{built-up fraction in print}
+\KAnchor{and therefore a/bh = ab/h ÷ b/h ; for}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r064 (Cons (b∧h) 付き)}
+\KRemark{分数}
+\KRowEnd
+\KRow{ch16-065}{176}{12}{本文}{行内}{—}{式}
+\KCite{Bayes}
+\KFormI{ab/h = P/N,}
+\KPrint{built-up fraction in print}
+\KAnchor{for ab/h = P/N,}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r067 (前提 h065)}
+\KRemark{分数}
+\KRowEnd
+\KRow{ch16-066}{176}{12}{本文}{行内}{—}{式}
+\KCite{Bayes}
+\KFormI{b/h = b/N,}
+\KPrint{built-up fraction in print}
+\KAnchor{b/h = b/N,}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r067 (前提 h066; Bayes の値 b を bN と書く)}
+\KRemark{分数}
+\KRowEnd
+\KRow{ch16-067}{176}{12}{本文}{行内}{—}{式}
+\KCite{Bayes}
+\KFormI{a/bh = P/b.}
+\KPrint{built-up fraction in print}
+\KAnchor{a/bh = P/b. The direct and indeed fundamental dependence}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r067 (P/b を P/bN と書く; Cons (b∧h) 付き)}
+\KRemark{分数}
+\KRowEnd
+\KRow{ch16-068}{177}{13}{本文}{行内}{—}{裸記号}
+\KCite{Donkin}
+\KFormI{h_1h_2h_3 \ldots  ; p_1p_2p_3 \ldots  ; h_{m+1}}
+\KAnchor{mutually exclusive hypotheses h₁h₂h₃ … of which the probabilities … are p₁p₂p₃ …}
+\KVerdict{未}
+\KRemark{Donkin の引用。裸記号の並び (補則 1、数えない)}
+\KRowEnd
+\KRow{ch16-069}{177}{13}{本文}{行内}{—}{裸記号}
+\KFormI{h_1 \ldots  h_{m}}
+\KAnchor{the truth of one of the hypotheses h₁ … h\KU{}m to the exclusion of the rest}
+\KVerdict{未}
+\KRemark{裸記号の並び (補則 1、数えない)}
+\KRowEnd
+\KRow{ch16-070}{177}{13}{本文}{行内}{—}{式}
+\KFormI{h_r/a = p_r,}
+\KAnchor{and let hᵣ/a = pᵣ, hᵣ/aa′ = pᵣ′ ; then}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r072 (前提 h070)}
+\KRowEnd
+\KRow{ch16-071}{177}{13}{本文}{行内}{—}{式}
+\KFormI{h_r/aa' = p_r' ;}
+\KAnchor{hᵣ/aa′ = pᵣ′ ; then}
+\KVerdict{≈ 10h/th\KU{}16\KU{}r072 (前提 h071; 前提の連言 aa′ を a′∧a)}
+\KRowEnd
+\KRow{ch16-072}{177}{13}{本文}{表示}{—}{式}
+\KFormD{p_r' = h_r/aa' = h_ra'/a \div  a'/a = (a'/h_ra \mathbin{.} p_r) \div  a'/a,}
+\KPrint{2 built-up fractions in print}
+\KAnchor{then}
+\KVerdict{≈ 10h/th\KU{}16\KU{}r072 (連鎖の各段を連言で; 前提 aa′ を a′∧a)}
+\KRemark{連鎖 (分数 2 つ)}
+\KRowEnd
+\KRow{ch16-073}{177}{13}{本文}{行内}{—}{式}
+\KFormI{\therefore  p_r'/p_r = p_{s}'/p_{s},\KT{ etc.},}
+\KPrint{built-up fraction in print}
+\KAnchor{∴ pᵣ′/pᵣ = p\KU{}s′/p\KU{}s, etc., if}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r073 (除法の但し書き pᵣ, pₛ ≠ 0)}
+\KRemark{分数}
+\KRowEnd
+\KRow{ch16-074}{177}{13}{本文}{行内}{—}{式}
+\KFormI{a'/h_ra = a'/h_{s}a,}
+\KAnchor{if a′/hᵣa = a′/h\KU{}sa, which is the condition already explained.}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r073 (前提 h074)}
+\KRowEnd
+\KRow{ch16-075}{178}{14}{本文}{行内}{—}{式}
+\KFormI{p_1 = p_2,}
+\KPrint{cited in print as formula (38$\cdot$2), with a raised dot}
+\KAnchor{the à priori probabilities of the hypotheses a₁ and a₂ drop out if p₁ = p₂, and}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r075 (前提 h075; (38.1) の前提と Cons (b∧h) 付き)}
+\KRemark{引用「formula (38·2)」(中黒)}
+\KRowEnd
+\KRow{ch16-076}{178}{15}{脚注4}{行内}{—}{記法}
+\KCite{Whately}
+\KFormI{\tfrac{2}{5} ; 3/7}
+\KPrint{read from a 2x enlarged crop}
+\KAnchor{be supposed ⅖, and in the other case 3/7 ; then}
+\KVerdict{未}
+\KRemark{2 倍切り出しで判読}
+\KRowEnd
+\KRow{ch16-077}{179}{15}{脚注4 (続き)}{行内}{—}{記法}
+\KCite{Whately}
+\KFormI{\tfrac{3}{5}\KT{ and }4/7}
+\KAnchor{then the opposite probabilities will be ⅗ and 4/7, which}
+\KVerdict{未}
+\KRemark{folio 178 脚注 4 の続き (179 上段)}
+\KRowEnd
+\KRow{ch16-078}{179}{15}{脚注4 (続き)}{行内}{—}{記法}
+\KCite{Whately}
+\KFormI{12/35}
+\KAnchor{multiplied together give 12/35 as the probability against the conclusion}
+\KVerdict{未}
+\KRowEnd
+\KRow{ch16-079}{179}{15}{脚注1}{行内}{—}{記法}
+\KCite{De Morgan}
+\KFormI{3/10}
+\KAnchor{suppose argument from analogy makes it 3/10 ; then}
+\KVerdict{未}
+\KRowEnd
+\KRow{ch16-080}{179}{15}{脚注1}{行内}{—}{記法}
+\KCite{De Morgan}
+\KFormI{\tfrac{1}{2} + \tfrac{1}{2} \mathbin{.} 3/10\KT{ or }13/20}
+\KAnchor{then the total probability is ½ + ½ . 3/10 or 13/20.”}
+\KVerdict{未}
+\KRemark{関係記号なし (or)}
+\KRowEnd
+\KRow{ch16-081}{179}{15}{脚注4}{行内}{—}{記法}
+\KCite{Boole}
+\KFormI{z/x\KT{ and }z/y \ldots  z/xy}
+\KAnchor{the mean strength of z/x and z/y is to be measured by z/xy.}
+\KVerdict{未}
+\KRemark{Boole の記法 (事象の条件付き確率)}
+\KRowEnd
+\KRow{ch16-082}{180}{15}{本文}{行内}{—}{式}
+\KCite{Boole}
+\KFormI{a/h_1 = \tfrac{1}{2}}
+\KAnchor{If, that is to say, a/h₁ = ½ and}
+\KVerdict{未 (他の著者の式: Boole の推論の前提 a/h₁ = ½。084 の反駁 10h/th\KU{}16\KU{}r084\KU{}fails はこの値に依らない; 前提に運ぶ定理なし)}
+\KRemark{第 5 回: Boole の推論の前提。084 の反駁 th\KU{}16\KU{}r084\KU{}fails はこの値に依らないので対応づけない}
+\KRowEnd
+\KRow{ch16-083}{180}{15}{本文}{行内}{—}{式}
+\KCite{Boole}
+\KFormI{a/h_2 = \tfrac{1}{2},}
+\KAnchor{and a/h₂ = ½, he concludes that}
+\KVerdict{未 (他の著者の式: Boole の推論の前提 a/h₂ = ½。084 の反駁 10h/th\KU{}16\KU{}r084\KU{}fails はこの値に依らない; 前提に運ぶ定理なし)}
+\KRemark{第 5 回: 同上}
+\KRowEnd
+\KRow{ch16-084}{180}{15}{本文}{行内}{—}{式}
+\KCite{Boole}
+\KFormI{a/h_1h_2 = \tfrac{1}{2}.}
+\KAnchor{he concludes that a/h₁h₂ = ½.}
+\KVerdict{未 (他の著者の式: Boole の結論 a/h₁h₂ = ½。反駁 10h/th\KU{}16\KU{}r084\KU{}fails (この例では ½ にならない)、この例の値 10h/th\KU{}16\KU{}r084 (a/h₁h₂k = 1))}
+\KRemark{第 5 回: 他の著者の式への ✎ は裁定待ちなので印刷どおり未。反駁 (10h/th\KU{}16\KU{}r084: 085–087 の例で a/h₁h₂k = 1、th\KU{}16\KU{}r084\KU{}fails: ½ にならない) は所見候補 F16.5}
+\KRowEnd
+\KRow{ch16-085}{180}{15}{本文}{行内}{—}{式}
+\KFormI{h_1 = A\KT{ is black and }B\KT{ is black or white},}
+\KAnchor{the following instance : h₁ = A is black and B is black or white,}
+\KVerdict{定 10h/boole\KU{}h₁}
+\KRemark{定義のみ（名付け）。記号の約束 (=)。10h では def boole\KU{}h₁ (色の命題は原子)}
+\KRowEnd
+\KRow{ch16-086}{180}{15}{本文}{行内}{—}{式}
+\KFormI{h_2 = B\KT{ is black and }A\KT{ is black or white},}
+\KAnchor{h₂ = B is black and A is black or white,}
+\KVerdict{定 10h/boole\KU{}h₂}
+\KRemark{定義のみ（名付け）。10h では def boole\KU{}h₂}
+\KRowEnd
+\KRow{ch16-087}{180}{15}{本文}{行内}{—}{式}
+\KFormI{a =\KT{ both }A\KT{ and }B\KT{ are black}.}
+\KAnchor{a = both A and B are black.}
+\KVerdict{定 10h/boole\KU{}a}
+\KRemark{定義のみ（名付け）。10h では def boole\KU{}a}
+\KRowEnd
+\KRow{ch16-088}{180}{15}{本文}{行内}{—}{記法}
+\KFormI{a/h_1h_2 ; h_1h_2}
+\KAnchor{Boole also concluded without valid reason that a/h₁h₂ increases, the greater the à priori improbability of the combination h₁h₂.}
+\KVerdict{未}
+\KRowEnd
+\KRow{ch16-089}{180}{16}{本文}{表示}{—}{記法}
+\KFormD{xy \div  (xy + (1 - x)(1 - y)).}
+\KPrint{built-up fraction in print}
+\KAnchor{The chance that this statement is true is}
+\KVerdict{未}
+\KRemark{分数 (関係記号なし)。教科書の証言結合式}
+\KRowEnd
+\KRow{ch16-090}{180}{16}{本文}{行内}{—}{記法}
+\KFormI{xy ; (1 - x)(1 - y)}
+\KAnchor{the chance that they both speak the truth is xy, and the chance that they both speak falsely is (1 − x)(1 − y).}
+\KVerdict{未}
+\KRowEnd
+\KRow{ch16-091}{181}{16}{本文}{行内}{—}{式}
+\KFormI{a/a_1h = x_1,}
+\KAnchor{and let a/a₁h = x₁, where h, our general data,}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r093 (前提 h091)}
+\KRowEnd
+\KRow{ch16-092}{181}{16}{本文}{行内}{—}{式}
+\KFormI{b/b_2h = x_2,}
+\KAnchor{Similarly let us write b/b₂h = x₂, where}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r093 (前提 h092)}
+\KRowEnd
+\KRow{ch16-093}{181}{16}{本文}{行内}{—}{式}
+\KFormI{ab/a_1b_2h = a/a_1h \mathbin{.} b/b_2h = x_1x_2.}
+\KAnchor{there is no collusion between them direct or indirect,}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r093 (連鎖を連言で; 本文の「unless」の条件 096・097 を前提に)}
+\KRemark{連鎖。形式化の境界: 「no collusion」(散文) だけでは出ず、096・097 の関係が要る (本文どおり)}
+\KRowEnd
+\KRow{ch16-094}{181}{16}{本文}{行内}{—}{式}
+\KFormI{ab/a_1b_2h = a/a_1bb_2h \mathbin{.} b/a_1b_2h,}
+\KAnchor{But ab/a₁b₂h = a/a₁bb₂h . b/a₁b₂h, and this is not equal to x₁x₂}
+\KVerdict{≈ 10h/th\KU{}16\KU{}r094 (前提 a₁bb₂h を b∧(a₁∧(b₂∧h)))}
+\KRowEnd
+\KRow{ch16-095}{181}{16}{本文}{行内}{—}{記法}
+\KFormI{\KT{this is not equal to }x_1x_2}
+\KAnchor{and this is not equal to x₁x₂ unless}
+\KVerdict{未}
+\KRemark{関係は語}
+\KRowEnd
+\KRow{ch16-096}{181}{16}{本文}{行内}{—}{式}
+\KFormI{a/a_1bb_2h = a/a_1h}
+\KAnchor{unless a/a₁bb₂h = a/a₁h and}
+\KVerdict{≈ 10h/th\KU{}16\KU{}r093 (前提 h096; 前提の順序 b a₁ b₂ h)}
+\KRowEnd
+\KRow{ch16-097}{181}{16}{本文}{行内}{—}{式}
+\KFormI{b/a_1b_2h = b/b_2h.}
+\KAnchor{and b/a₁b₂h = b/b₂h. It is not a sufficient condition}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r093 (前提 h097)}
+\KRowEnd
+\KRow{ch16-098}{181}{16}{本文}{行内}{—}{式}
+\KFormI{ab/a_1b_2h = 0.}
+\KAnchor{where the assertions of the two contradict one another, ab/a₁b₂h = 0.}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r098 (「contradict」を b = ā で; Cons 付き)}
+\KRemark{形式化の境界: 「the assertions of the two contradict one another」を b = ā の前提で}
+\KRowEnd
+\KRow{ch16-099}{181}{16}{本文}{行内}{—}{式}
+\KFormI{a \equiv  b,}
+\KAnchor{i.e. where a ≡ b, a/a₁bb₂h = 1 and not = a/a₁h.}
+\KVerdict{≈ 10h/th\KU{}16\KU{}r100 (前提 h099; ≡ を (a ≡ b)/a₁b₂h = 1 で)}
+\KRemark{≡}
+\KRowEnd
+\KRow{ch16-100}{181}{16}{本文}{行内}{—}{式}
+\KFormI{a/a_1bb_2h = 1}
+\KAnchor{a/a₁bb₂h = 1 and not = a/a₁h.}
+\KVerdict{≈ 10h/th\KU{}16\KU{}r100 (前提の順序 b a₁ b₂ h; Def. VIII、Cons 付き)}
+\KRowEnd
+\KRow{ch16-101}{181}{16}{本文}{行内}{—}{式}
+\KFormI{\KT{not }= a/a_1h.}
+\KAnchor{and not = a/a₁h.}
+\KVerdict{≈ 10h/th\KU{}16\KU{}r101 (a/a₁h = x₁ ≠ 1 のとき; 前提の順序同上)}
+\KRemark{「not =」(≠ の語形)}
+\KRowEnd
+\KRow{ch16-102}{181}{17}{本文}{行内}{—}{式}
+\KFormI{a_i =\KT{ “}X_i\KT{ asserts }a\KT{ in reply to the question},\KT{”}}
+\KAnchor{Let aᵢ = “ Xᵢ asserts a in reply to the question,” and}
+\KVerdict{定 10h/wit\KU{}a}
+\KRemark{定義のみ（名付け）。記号の約束。10h では def wit\KU{}a (原子 asserts i a)}
+\KRowEnd
+\KRow{ch16-103}{181}{17}{本文}{行内}{—}{式}
+\KFormI{m_i =\KT{ “}X_i\KT{ gives the correct answer to the question}.\KT{”}}
+\KAnchor{and mᵢ = “ Xᵢ gives the correct answer to the question.”}
+\KVerdict{定 10h/wit\KU{}m}
+\KRemark{定義のみ（名付け）。10h では def wit\KU{}m (原子 correct i)}
+\KRowEnd
+\KRow{ch16-104}{181}{17}{本文}{表示}{—}{式}
+\KFormD{m_1/a_1h = x_1\KT{ and }m_2/a_2h = x_2,}
+\KAnchor{Then}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r111 (前提 h104, i = 1), th\KU{}16\KU{}r116 (前提 h104, i = 2)}
+\KRemark{関係 2}
+\KRowEnd
+\KRow{ch16-105}{181}{17}{本文}{表示}{—}{式}
+\KFormD{m_1/a_1a_2h = m_1m_2/a_1a_2h = m_2/a_1a_2h ;}
+\KAnchor{We have, since the witnesses agree and since a follows from mᵢaᵢ and mᵢ follows from aaᵢ,}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r105 (連鎖を連言で; 前提 m₂/m₁a₁a₂h = 1, m₁/m₂a₁a₂h = 1)}
+\KRemark{連鎖。形式化の境界: 「since the witnesses agree」と 107 から前提側の推論で出る関係を前提に置く (KeynesI に前提側の置換が無い)}
+\KRowEnd
+\KRow{ch16-106}{181}{17}{本文}{表示}{—}{式}
+\KFormD{a/a_ih = m_i/a_ih ;}
+\KAnchor{a/aᵢh = mᵢ/aᵢh ;}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r106}
+\KRowEnd
+\KRow{ch16-107}{181}{17}{本文}{表示}{—}{式}
+\KFormD{a/a_im_ih = 1 ; m_i/aa_ih = 1.}
+\KAnchor{a/aᵢmᵢh = 1 ; mᵢ/aaᵢh = 1.}
+\KVerdict{≈ 10h/th\KU{}16\KU{}r106 (前提 h107a・h107m; 第 1 式の前提 aᵢmᵢh を mᵢ∧(aᵢ∧h))}
+\KRemark{関係 2。形式化の境界: 「a follows from mᵢaᵢ and mᵢ follows from aaᵢ」(散文) をこの 2 式の前提で}
+\KRowEnd
+\KRow{ch16-108}{182}{17}{本文}{行内}{—}{式}
+\KFormI{a_2/a_1ah = a_2/ah}
+\KAnchor{witnesses, a₂/a₁ah = a₂/ah and}
+\KVerdict{≈ 10h/th\KU{}16\KU{}r114 (前提 h108; 前提 a₁ah を a∧(a₁∧h))}
+\KRemark{形式化の境界: 「independent」(散文) をこの関係の前提で}
+\KRowEnd
+\KRow{ch16-109}{182}{17}{本文}{行内}{—}{式}
+\KFormI{a_2/a_1\bar{a}h = a_2/\bar{a}h ;}
+\KAnchor{and a₂/a₁āh = a₂/āh ; that is to say,}
+\KVerdict{≈ 10h/th\KU{}16\KU{}r114 (前提 h109; 前提 a₁āh を ā∧(a₁∧h))}
+\KRemark{形式化の境界: 同上}
+\KRowEnd
+\KRow{ch16-110}{182}{17}{本文}{表示}{—}{式}
+\KFormD{a/a_1a_2h = m_1/a_1a_2h = m_1a_2/a_1h \div  a_2/a_1h}
+\KPrint{built-up fraction in print}
+\KAnchor{The probability that, if the witnesses agree, their assertion is true is}
+\KVerdict{≈ 10h/th\KU{}16\KU{}r110 (連鎖を連言で; 前提 a₁a₂h を a₂∧(a₁∧h))}
+\KRemark{第 1 行 (連鎖、分数)}
+\KRowEnd
+\KRow{ch16-111}{182}{17}{本文}{表示}{—}{式}
+\KFormD{= (a_2/a_1m_1h \mathbin{.} m_1/a_1h) \div  (a_2a/a_1h + a_2\bar{a}/a_1h) = (a_2/a_1ah \mathbin{.} x_1) \div  (a_2/a_1ah \mathbin{.} x_1 + a_2/a_1\bar{a}h \mathbin{.} (1 - x_2)).}
+\KPrint{2 built-up fractions in print}
+\KPrint{denominator $(1 - x_2)$ as printed}
+\KAnchor{= a₂/a₁m₁h . m₁/a₁h}
+\KVerdict{✎ 10h/th\KU{}16\KU{}r111 (修正形: 分母の (1 − x₂) を (1 − x₁)), th\KU{}16\KU{}r111\KU{}printed\KU{}iff (印刷形は x₁ = x₂ のときに限る), th\KU{}16\KU{}r111\KU{}model (ℚ 上の数値例で 6/7 ≠ 9/11; KeynesI のモデルではない)}
+\KRemark{第 2 行 (連鎖、分数 2 つ)。分母の (1 − x₂) は印刷どおり。第 4 回: ā/a₁h = 1 − a/a₁h = 1 − x₁ なので分母は (1 − x₁) であるべき。直後の ch16-113 は (1 − x₁) の形から出る — 所見候補 F16.1}
+\KRowEnd
+\KRow{ch16-112}{182}{17}{本文}{行内}{—}{記法}
+\KRestate{ch16-089}
+\KFormI{x_1x_2 \div  (x_1x_2 + (1 - x_1)(1 - x_2)),}
+\KPrint{built-up fraction in print}
+\KAnchor{If this is to be equal to … we must have}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r113}
+\KRemark{分数 (「equal to」は語)}
+\KRowEnd
+\KRow{ch16-113}{182}{17}{本文}{表示}{—}{式}
+\KFormD{a_2/a_1ah \div  a_2/a_1\bar{a}h = x_2 \div  (1 - x_2).}
+\KPrint{built-up fraction in print}
+\KAnchor{we must have}
+\KVerdict{≈ 10h/th\KU{}16\KU{}r113 (修正形のもとで ↔; 前提の順序)}
+\KRemark{分数}
+\KRowEnd
+\KRow{ch16-114}{182}{17}{本文}{表示}{—}{式}
+\KFormD{a_2/a_1ah \div  a_2/a_1\bar{a}h = a_2/ah \div  a_2/\bar{a}h}
+\KPrint{built-up fraction in print}
+\KAnchor{Now … by the hypothesis of “ independence ”}
+\KVerdict{≈ 10h/th\KU{}16\KU{}r114 (前提の順序)}
+\KRemark{分数}
+\KRowEnd
+\KRow{ch16-115}{182}{17}{本文}{表示}{—}{式}
+\KFormD{= (aa_2/h \div  \bar{a}a_2/h) \mathbin{.} (\bar{a}/h \div  a/h) = (a/a_2h \div  \bar{a}/a_2h) \mathbin{.} (\bar{a}/h \div  a/h)}
+\KAnchor{= aa₂/h ÷ āa₂/h}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r115 (連鎖の各段を連言で; 除法の但し書き ≠ 0)}
+\KRemark{連鎖の 2 行目}
+\KRowEnd
+\KRow{ch16-116}{182}{17}{本文}{表示}{—}{式}
+\KFormD{= (x_2 \div  (1 - x_2)) \mathbin{.} (\bar{a}/h \div  a/h).}
+\KAnchor{= x₂/(1 − x₂) . ā/h ÷ a/h}
+\KVerdict{≈ 10h/th\KU{}16\KU{}r116 (直前の項との等式は ✓ 形、先頭 a₂/a₁ah ÷ a₂/a₁āh との等式は前提の順序違い)}
+\KRemark{3 行目}
+\KRowEnd
+\KRow{ch16-117}{182}{17}{本文}{行内}{—}{式}
+\KFormI{a/h = \bar{a}/h = \tfrac{1}{2}.}
+\KAnchor{the conventional formula,—that a/h = ā/h = ½.}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r117 (↔: a/h = ā/h = ½ のときに限る)}
+\KRemark{連鎖}
+\KRowEnd
+\KRow{ch16-118}{183}{18}{本文}{行内}{—}{記法}
+\KFormI{a/h_1h_2 \ldots  p}
+\KAnchor{Let a/h₁h₂, i.e. the à priori probability of a …, be represented by p.}
+\KVerdict{未}
+\KRemark{「be represented by」は語 → 記法}
+\KRowEnd
+\KRow{ch16-119}{183}{18}{本文}{行内}{—}{式}
+\KFormI{a/a_1h_1 = x_1}
+\KAnchor{Let a/a₁h₁ = x₁ and}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r121 (前提 h119)}
+\KRowEnd
+\KRow{ch16-120}{183}{18}{本文}{行内}{—}{式}
+\KFormI{a_1/ah_1 = x_2 ;}
+\KAnchor{and a₁/ah₁ = x₂ ; so that}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r121 (前提 h120), th\KU{}16\KU{}r125 (前提)}
+\KRowEnd
+\KRow{ch16-121}{183}{18}{本文}{行内}{—}{式}
+\KFormI{x_1 = (a/h_1 \div  a_1/h_1) \mathbin{.} x_2.}
+\KPrint{built-up fraction in print}
+\KAnchor{so that x₁ = a/h₁ ÷ a₁/h₁ . x₂. In}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r121 (除法の但し書き a₁/h₁ ≠ 0)}
+\KRemark{分数}
+\KRowEnd
+\KRow{ch16-122}{183}{18}{本文}{行内}{—}{式}
+\KFormI{a/h_1 \neq  a_1/h_1.}
+\KAnchor{In general a/h₁ ≠ a₁/h₁.}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r122 (前提 h122; 帰結 x₁ ≠ x₂)}
+\KRemark{形式化の境界: 「In general」は散文で、関係を前提に置く (それが起こるモデルは本ファイルに無い)}
+\KRowEnd
+\KRow{ch16-123}{183}{18}{本文}{行内}{—}{記法}
+\KFormI{a/a_1h_2h_2.}
+\KPrint{print reads $a/a_1h_2h_2$ (perhaps a misprint for $a/a_1h_1h_2$)}
+\KAnchor{We require a/a₁h₂h₂.}
+\KVerdict{未}
+\KRemark{印刷は a/a₁h₂h₂ (a/a₁h₁h₂ の誤植か; 次式の左辺は a/a₁h₁h₂) — 所見候補}
+\KRowEnd
+\KRow{ch16-124}{183}{18}{本文}{行内}{—}{式}
+\KFormI{a_1/\bar{a}h_1 = r,}
+\KAnchor{Let a₁/āh₁ = r, i.e. the probability,}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r126 (前提 h124)}
+\KRowEnd
+\KRow{ch16-125}{183}{18}{本文}{表示}{—}{式}
+\KFormD{a/a_1h_1h_2 = (a_1/ah_1h_2 \mathbin{.} a/h_1h_2) \div  a_1/h_1h_2 = x_2p \div  (a_1a/h_1h_2 + a_1\bar{a}/h_1h_2)}
+\KPrint{2 built-up fractions in print}
+\KAnchor{a/a₁h₁h₂ =}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r125 (連鎖を連言で; 除法の但し書き a₁/h₁h₂ ≠ 0)}
+\KRemark{第 1 行 (連鎖、分数 2 つ)}
+\KRowEnd
+\KRow{ch16-126}{183}{18}{本文}{表示}{—}{式}
+\KFormD{= x_2p \div  (x_2p + a_1/\bar{a}h_1h_2 \mathbin{.} (1 - p)) = x_2p \div  (x_2p + r(1 - p)) ;}
+\KAnchor{= x₂p ÷}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r126 (連鎖を連言で)}
+\KRemark{第 2 行}
+\KRowEnd
+\KRow{ch16-127}{183}{18}{本文}{行内}{—}{式}
+\KFormI{a_1/ah_1h_2 = a_1/ah_1}
+\KAnchor{for a₁/ah₁h₂ = a₁/ah₁ and}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r125・th\KU{}16\KU{}r126 (前提 h127)}
+\KRemark{形式化の境界: 「given certain knowledge concerning a, h₂ is irrelevant」(散文) をこの関係の前提で}
+\KRowEnd
+\KRow{ch16-128}{183}{18}{本文}{行内}{—}{式}
+\KFormI{a_1/\bar{a}h_1h_2 = a_1/\bar{a}h_1,}
+\KAnchor{and a₁/āh₁h₂ = a₁/āh₁, since, given certain knowledge concerning a, h₂ is irrelevant}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r126 (前提 h128)}
+\KRemark{形式化の境界: 同上}
+\KRowEnd
+\KRow{ch16-129}{184}{19}{本文}{表示}{—}{式}
+\KCite{Johnson}
+\KFormD{x/ah = x/h + a\surd (x/h \mathbin{.} \bar{x}/h) ;}
+\KPrint{the radical sign has a line over the whole of $x/h \mathbin{.} \bar{x}/h$ in print; the parentheses are the ledger's one-line notation}
+\KAnchor{where a is given by the equation}
+\KVerdict{✓ 10h/th\KU{}16\KU{}r129 (信用度 a を α と書き、0 < x/h < 1 で一意に定まる形 ∃!)}
+\KRemark{Johnson の信用度の定義 (根号は x/h . \KTbar{x}/h 全体にかかる)}
+\KRowEnd
+\KRow{ch16-130}{184}{19}{本文}{行内}{—}{記法}
+\KCite{Johnson}
+\KFormI{a\surd (x/h \mathbin{.} \bar{x}/h)}
+\KAnchor{so that a√(x/h . \KTbar{x}/h) measures the amount by which A’s assertion of x increases its probability.}
+\KVerdict{未}
+\KRowEnd
+\KRow{ch16-131}{184}{20}{脚注1}{行内}{—}{記法}
+\KCite{Craig}
+\KFormI{p_1 \ldots  p_n ; p_1p_2 \ldots  p_n ;}
+\KAnchor{if the credibilities of a set of witnesses are p₁ … pₙ, then if they are successive the resulting probability is the product p₁p₂ … pₙ ;}
+\KVerdict{未}
+\KRowEnd
+\KRow{ch16-132}{184}{20}{脚注1}{表示}{—}{記法}
+\KCite{Craig}
+\KFormD{1 - (1 - p_1)(1 - p_2) \ldots  (1 - p_n).}
+\KAnchor{if they are concurrent, it is :}
+\KVerdict{未}
+\KRemark{関係記号なし (表示行だが記法)}
+\KRowEnd
+\KRow{ch16-133}{184}{20}{脚注1}{行内}{—}{記法}
+\KCite{Craig}
+\KFormI{1 - p_1 ; p_2}
+\KAnchor{an amount of doubt represented by 1 − p₁ ; of this the second removes the fraction p₂, and so on.}
+\KVerdict{未}
+\KRowEnd
+\KRow{ch16-134}{185}{20}{本文}{行内}{—}{裸記号}
+\KCite{Macfarlane}
+\KFormI{p_1\KT{ and }p_2}
+\KAnchor{p₁ and p₂ being A’s and B’s respective probabilities of speaking the truth.”}
+\KVerdict{未}
+\KRemark{裸記号の並び (補則 1、数えない)}
+\KRowEnd
+\KRowsEnd
