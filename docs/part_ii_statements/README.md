@@ -175,8 +175,16 @@ question and was looked at again is entered in an `examined:` line
 with the cuts used and what was read; `page_check.md` lists these under
 `Places examined under enlargement`. There is one such place, the end of the
 equation tagged (iii.) in (57), where no stop is read after the index of
-`n_r` and the ledger row ends with a stop. The comparison was made by one
-reader.
+`n_r`. (The ledger row ended with a stop when the item was set; the ledger
+has since been corrected to the page.) What decides that reading is that no
+terminal of the letter `r` is left over, the gap between the mark and the
+letter, and the size of the mark; the height of the mark does not decide it.
+The comparison was made by one reader.
+
+One display is not set as the page arranges it: the last display of (57.3)
+is wider than the text block in one line, so `build.py` (table `WIDE`) sets
+its second list on a line of its own in `statements.tex`. The source and
+`statements.json` keep the display in one line.
 
 **With the ledger.** `tools/compare_ledger.py` brings the statements and the
 ledger transcriptions of the rows named by each item to one way of writing and
@@ -184,7 +192,10 @@ compares them symbol by symbol. `ledger_comparison.md` lists every difference,
 the rows that agree only in the ledger's way of writing (fractions written on
 one line, a long bar stated in words, a brace written as a list), the pieces
 of mathematics in the statements that no row accounts for, and the result for
-every row. The ledgers are only read. What the comparison can and cannot
+every row. Where the ledger marks the symbols that stand under a long bar, a
+row agrees only if the bar stands over the same symbols in the statement;
+where the ledger only adds that there is a bar, how far it reaches is not
+compared. The ledgers are only read. What the comparison can and cannot
 notice may be tried with `--trial`: each symbol of each compared row is in
 turn replaced, and then struck out, in a copy held in memory. A replaced
 symbol is always noticed. A symbol struck out is not noticed where the

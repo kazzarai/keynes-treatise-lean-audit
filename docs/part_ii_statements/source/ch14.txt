@@ -479,7 +479,7 @@ rows: ch14-102
 seen: img_all/folio_148.png; hires/folio_148.png crop (130,1100)-(1330,2300)
 check: agrees
 cite: by X., || X. || def-X || 148
-ledger: ch14-102 || The point between the second and third fractions is printed at the height of the fraction bars and is set here as a raised point. The ledger writes it on the line.
+ledger: ch14-102 || The point between the second and third fractions is printed at the height of the fraction bars and is set here as a raised point. The ledger transcribes it so.
 ---
 $\dfrac{a_1/bh}{a_2/bh}=\dfrac{b/a_1h}{b/a_2h}\cdot\dfrac{a_1/h}{a_2/h}$, provided $bh$, $a_1h$, and $a_2h$ are each consistent.
 
@@ -736,7 +736,7 @@ rows: ch14-152
 seen: img_all/folio_151.png; hires/folio_151.png crops (130,880)-(1330,1640), (350,1080)-(1150,1500) zoom 2
 check: agrees
 note: The page continues: `For $ab/h=\{ab\}ab/h$. By a symbolic convention, therefore, we may put $\{ab\}=1$.' (ledger rows ch14-153, ch14-154).
-ledger: ch14-152 || The point is printed at mid height, as in XVI.; the points of (43), in the lines above it, stand on the line. The ledger writes this point on the line.
+ledger: ch14-152 || The point is printed at mid height, as in XVI.; the points of (43), in the lines above it, stand on the line. The ledger transcribes this point so.
 ---
 \[ \{a^{h}b\}\cdot\{ab\}=\{a^{h}b\}. \]
 
@@ -866,7 +866,7 @@ section: 8
 rows: ch14-181 ch14-182
 seen: img_all/folio_153.png; hires/folio_153.png crop (130,560)-(1330,1250)
 check: agrees
-ledger: ch14-181 ch14-182 || The points between the fractions, before the square bracket and inside it are printed at the height of the fraction bars and are set here as raised points; the points inside the numerators and denominators stand on the line. The ledger writes all of them on the line.
+ledger: ch14-181 ch14-182 || The points between the fractions, before the square bracket and inside it are printed at the height of the fraction bars and are set here as raised points; the points inside the numerators and denominators stand on the line. The ledger writes all of them on the line: by its measurement of the page image the heights of the point before the third fraction and of the point inside the square bracket cannot be decided (they lie between the height of the bars and the line, close to the height of the full stops of the same lines), and the point before the square bracket stands on the line. The two readings differ here.
 ---
 \begin{multline*}
 \frac{x/habc\ldots}{x/h}=\frac{a/h\mathbin{.}b/h\mathbin{.}c/h\ldots}{abc\ldots/h}\cdot\frac{abc\ldots/xh}{a/xh\mathbin{.}b/xh\mathbin{.}c/xh\ldots}\\
@@ -901,7 +901,7 @@ seen: img_all/folio_153.png; hires/folio_153.png crop (130,1230)-(1330,2260)
 check: agrees
 cite: This follows at once from (46.2), || (46.2) || f-46.2 || 153
 note: After the citation the page continues: `since $x$ and $\bar{x}$ are exclusive and exhaustive alternatives. (It is assumed that $xh$, $\bar{x}h$, and $ah$, etc., are not inconsistent.)'
-ledger: ch14-188 || The point between the second and third fractions is printed at the height of the fraction bars and is set here as a raised point. The ledger writes it on the line.
+ledger: ch14-188 || The point between the second and third fractions is printed at the height of the fraction bars and is set here as a raised point. The ledger transcribes it so.
 ---
 \[ \frac{\{x/h\}^{n}x/habc\ldots}{\{\bar{x}/h\}^{n}\bar{x}/habc\ldots}=\frac{\{a^{xh}b^{xh}c^{xh}\ldots\}}{\{a^{\bar{x}h}b^{\bar{x}h}c^{\bar{x}h}\ldots\}}\cdot\frac{x/ah\mathbin{.}x/bh\mathbin{.}x/ch\ldots}{\bar{x}/ah\mathbin{.}\bar{x}/bh\mathbin{.}\bar{x}/ch\ldots}. \]
 

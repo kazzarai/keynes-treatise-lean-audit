@@ -17,6 +17,7 @@
                                                       英語の注の当たり方・飛ばした注の一覧を出す
   python3 -I -B tools/latex_part_ii.py --overrides    上書きの一覧 (行 ID・folio・頁のとおりの LaTeX・根拠の画像) を出す
   python3 -I -B tools/latex_part_ii.py --compare      頁の画像と全行を見比べた頁の、行ごとの結果と、長い横線の位置を出す
+  python3 -I -B tools/latex_part_ii.py --dots         転記に積の点のある行の全部 (行 ID・folio・頁での高さ・直したかどうか・見た枠)
   python3 -I -B tools/latex_part_ii.py --measure DIR  長い横線の左右の端を、DIR にある原寸の頁画像 (folio_NNN.png) から
                                                       測り直して表 RULE_POS と比べる (画像はリポジトリの外)
   python3 -I -B tools/latex_part_ii.py --provenance   出力に載る日本語の出どころの一覧を出す
@@ -46,14 +47,16 @@
  R6  ′ ″ ‴                    → ' '' '''。
  R7  バー: ā ȳ、字 + U+0304    → \\bar{a} \\bar{y} \\bar{h}。二重のバー (ā̄) は \\bar{\\bar{a}}。
      (X の上にバー)            → \\KBarOver{X} (= \\overline{X}; 注記の丸括弧は印刷の字ではないので組まない)。
-     X (上にバー)              → 掛かる範囲が転記に書かれていないので、規則では組めない。頁の画像で範囲を確かめた行は
-                                上書きの一覧 OVERRIDES で組む。確かめていない行は未変換。
+     X (上にバー)              → 横線の下の字の並びの直後に置く注記。横線の左の端は転記に書かれておらず (備考にある)、
+                                規則では組めない。頁の画像で範囲を確かめた行は上書きの一覧 OVERRIDES で組む。
+                                確かめていない行は未変換。
  R8  分数: X/Y (分数)          → \\KFrac{X}{Y} (= \\frac)。 X/Y (分数: 上 X 下 Y) → \\KFracUL{X}{Y}。
      P X/Y (分数の前に P)      → \\KFracPre{P}{X}{Y}。 ½ ¼ ⅖ ⅗ → \\tfrac{1}{2} … 。
      それ以外の / と ÷ は 1 行のまま (/ → /、÷ → \\div)。台帳は積み上げた分数を ÷ または / と丸括弧で
      1 行に書く。どの丸括弧が印刷の字で、どれが転記の便宜かは転記から決められないので、分数の形に戻さない。
  R9  関係・演算の記号         → = + < > はそのまま、− → -、≠ \\neq、≡ \\equiv、≤ \\leq、≥ \\geq、⩽ \\leqslant、
-                                ⩾ \\geqslant、≮ \\nless、⋛ \\gtreqless、∝ \\propto、⊃ \\supset、∴ \\therefore、
+                                ⩾ \\geqslant、≮ \\nless、⋚ \\lesseqgtr (上が <、下が > の活字)、⋛ \\gtreqless、
+                                ∝ \\propto、⊃ \\supset、∴ \\therefore、
                                 ± \\pm、∓ \\mp、÷ \\div、· \\cdot、⇒ \\Rightarrow、∫ \\int、√ \\surd (丸括弧はそのまま)、
                                 ∣ \\vert、… \\ldots、⋮ \\vdots。
  R10 積の点「 . 」            → 前が空白か行頭、後ろが空白か行末の . は \\mathbin{.}。それ以外の . は句点としてそのまま。
@@ -64,14 +67,18 @@
  上のどれにも当たらない字・注記 (日本語の注記など) を含む行は未変換。
 
 === 上書きの一覧 (式は頁の印刷を優先する) ===
- 台帳の転記が頁の印刷と違うと分かった行 (種類 differs) と、転記が「(上にバー)」とだけ書いて掛かる範囲を書いて
- いない行 (種類 scope) は、頁の画像のとおりに組む。表 OVERRIDES に、行 ID・folio・頁のとおりの LaTeX・根拠にした
- 画像 (原寸の頁画像の名前と切り抜きの枠)・一覧を作ったときの台帳の転記を持つ。上書きした行には、式の下に
- 「台帳の転記 (行 ID) はここが違う」という英語の注と、台帳の転記の欄そのものを載せる。台帳は直さない。
+ 規則では頁のとおりに組めない行を、頁の画像のとおりに組む。種類は 3 つ。
+   scope   … 転記が長い横線を「(上にバー)」と書く行 (範囲は備考にある)。横線の端を頁のとおりに組む。
+   layout  … 転記は頁と同じ字だが、1 行の書き方では分数の並びを読み分けられない行。頁のとおり積み上げた分数に組む。
+   differs … 台帳の転記が頁の印刷と違うと分かった行。台帳は直さず、ここで頁のとおりに組む (B82 で台帳を頁に合わせて
+             直したので、今は 0 行)。
+ 表 OVERRIDES に、行 ID・folio・頁のとおりの LaTeX・根拠にした画像 (原寸の頁画像の名前と切り抜きの枠)・一覧を
+ 作ったときの台帳の転記を持つ。上書きした行には、式の下に、頁の画像で見たことの英語の注と、台帳の転記の欄そのものを
+ 載せる。
  上書きした行の検査: (a) .tex の式が表の LaTeX と 1 字ずつ同じ、(b) 台帳の転記が一覧を作ったときのままである
- (変わっていたら止まる。台帳が直ったら上書きを外す)、(c) 上書きの LaTeX から上書きの分 (長いバー、不等号の
- 活字、細い空白) を取り除くと、台帳の転記を規則で変換したものと同じになる (free の行はこの突き合わせをしない。
- 転記に読み替えを当ててから比べる行は、表の edit に読み替えを書く)。
+ (変わっていたら止まる。上書きを見直す)、(c) 上書きの LaTeX から上書きの分 (長いバー、細い空白) を取り除くと、
+ 台帳の転記を規則で変換したものと同じになる (free の行はこの突き合わせをしない。転記に読み替えを当ててから比べる
+ 行は、表の edit に読み替えを書く)。
  長い横線 (否定の長いバー) は、頁で横線の下にある字だけを \\overline の中に入れる。始まりと終わりの位置 (原寸画像の
  画素) は表 RULE_POS に持ち、式に長いバーのある行がすべてこの表にあることを検査する。横線の下の字は転記と同じで
  位置だけがずれている行は、式を規則で組んだまま、表 PAGE_NOTES の英語の注を足す。
@@ -94,6 +101,7 @@
  引き金の語を含まない備考は機械では拾えない。✎ の行と「所見候補」と書かれた行の備考は人が全部読み、印刷の字の欠け・
  誤りを言う注は PRINT_NOTES に入れた。
 """
+import json
 import os
 import re
 import subprocess
@@ -106,8 +114,12 @@ LEDGER_DIR = os.path.join("docs", "全数台帳")
 COLLATION = os.path.join("docs", "COLLATION_INDEX_1921.md")
 OUT_DIR = os.path.join("docs", "latex_part_ii")
 CHAPTERS = list(range(10, 18))
-# この一覧を作った台帳の版 (git のタグ)。作り直すときに書き換える。--diff-tag LEDGER_TAG で一致を確かめられる。
-LEDGER_TAG = "v1.43"
+# この一覧を作った台帳の版 (git のタグ)。作り直すときに書き換える。--diff-tag LEDGER_TAG で違いを確かめられる。
+# LEDGER_AFTER は、そのタグのあとに台帳に入った直しで、まだタグの付いていないもの (無ければ空)。
+LEDGER_TAG = "v1.44"
+LEDGER_AFTER = ("B82・B82 r1・B82 r2 の直し (ch12・ch13・ch14・ch17 の転記・照合語・備考を頁の印刷に合わせた。"
+                "ch10・ch14・ch16 の 8 行の備考に、点の高さを画像で判じられないことを書いた)")
+LEDGER_VER = LEDGER_TAG + (" に " + LEDGER_AFTER + " を入れたもの" if LEDGER_AFTER else "")
 
 C_ID, C_FOLIO, C_SEC, C_POS, C_DISP, C_NUM = "行ID", "folio", "§", "位置", "種別", "番号"
 C_T, C_KIND, C_CITE, C_RE, C_LEAN, C_ANCHOR, C_NOTE = (
@@ -213,7 +225,8 @@ PRIME = {"′": "'", "″": "''", "‴": "'''"}
 GREEK = {"γ": "gamma", "δ": "delta", "ε": "epsilon", "η": "eta", "θ": "theta", "λ": "lambda", "μ": "mu",
          "ν": "nu", "ρ": "rho", "σ": "sigma", "τ": "tau", "υ": "upsilon", "φ": "phi", "ψ": "psi", "ω": "omega"}
 SYM = {"−": "-", "≠": "\\neq ", "≡": "\\equiv ", "≤": "\\leq ", "≥": "\\geq ", "⩽": "\\leqslant ",
-       "⩾": "\\geqslant ", "≮": "\\nless ", "⋛": "\\gtreqless ", "∝": "\\propto ", "⊃": "\\supset ",
+       "⩾": "\\geqslant ", "≮": "\\nless ", "⋚": "\\lesseqgtr ", "⋛": "\\gtreqless ", "∝": "\\propto ",
+       "⊃": "\\supset ",
        "∴": "\\therefore ", "±": "\\pm ", "∓": "\\mp ", "÷": "\\div ", "·": "\\cdot ", "⇒": "\\Rightarrow ",
        "∫": "\\int ", "√": "\\surd ", "∣": "\\vert ", "…": "\\ldots ", "⋮": "\\vdots ", "Σ": "\\sum ",
        "Π": "\\prod ", "½": "\\tfrac{1}{2}", "¼": "\\tfrac{1}{4}", "⅖": "\\tfrac{2}{5}", "⅗": "\\tfrac{3}{5}"}
@@ -433,7 +446,7 @@ def conv_linear(s, frags):
 # --------------------------------------------------------------------------------------
 INV_SYM = {
     "neq": "≠", "equiv": "≡", "leq": "≤", "geq": "≥", "leqslant": "⩽", "geqslant": "⩾", "nless": "≮",
-    "gtreqless": "⋛", "propto": "∝", "supset": "⊃", "therefore": "∴", "pm": "±", "mp": "∓", "div": "÷",
+    "lesseqgtr": "⋚", "gtreqless": "⋛", "propto": "∝", "supset": "⊃", "therefore": "∴", "pm": "±", "mp": "∓", "div": "÷",
     "cdot": "·", "Rightarrow": "⇒", "int": "∫", "surd": "√", "vert": "∣", "ldots": "…", "vdots": "⋮",
     "sum": "Σ", "prod": "Π", "log": "log",
     "gamma": "γ", "delta": "δ", "epsilon": "ε", "eta": "η", "theta": "θ", "lambda": "λ", "mu": "μ", "nu": "ν",
@@ -598,7 +611,7 @@ TEXT_UNI = {
     "≈": "\\ensuremath{\\approx}", "≠": "\\ensuremath{\\neq}", "≡": "\\ensuremath{\\equiv}",
     "≤": "\\ensuremath{\\leq}", "≥": "\\ensuremath{\\geq}", "≮": "\\ensuremath{\\nless}",
     "⊃": "\\ensuremath{\\supset}", "⊤": "\\ensuremath{\\top}", "⊥": "\\ensuremath{\\bot}",
-    "⋛": "\\ensuremath{\\gtreqless}", "⋮": "\\ensuremath{\\vdots}",
+    "⋚": "\\ensuremath{\\lesseqgtr}", "⋛": "\\ensuremath{\\gtreqless}", "⋮": "\\ensuremath{\\vdots}",
     "⩽": "\\ensuremath{\\leqslant}", "⩾": "\\ensuremath{\\geqslant}",
     "✎": "\\ding{46}", "✓": "\\ding{51}",
 }
@@ -693,19 +706,27 @@ PRINT_NOTES = [
     (r"分数の連鎖 \(行内、行末\)", lambda m: "chain of built-up fractions in print, in the line, at the line end"),
     (r"分数(?!(?:の形)?で印刷 \(÷)(?! \d つ)(?! \(?\d 段)(?! 1/c₂)(?! bz)(?!の連鎖 \(行内)(?:の形)?(?:で印刷)?",
      lambda m: "built-up fraction in print"),
-    (r"印刷は (a \+ b) の上に 1 本のバー", lambda m: "one bar over %s in print" % M(m.group(1))),
+    (r"長い横線は「\+ b」の上だけで、a には届かない。読みは (a \+ b) の全体の否定",
+     lambda m: "the long rule in print covers ``$+\\,b$'' only and does not reach $a$; "
+               "it is read as the negation of %s" % M(m.group(1))),
     (r"(?<![ʰ\w])(a) の上に二重バー", lambda m: "double bar over %s in print" % M(m.group(1))),
-    (r"(h̄₁h₂) 全体の上に 1 本のバー \(内側の (h₁) のバーと二重\)",
-     lambda m: "one bar over the whole of %s in print, doubling the inner bar of %s" % (M(m.group(1)), M(m.group(2)))),
+    (r"h₁ の上に短いバー。長い横線は h₁ の字の右 \(添字 1 の上\) から h₂ を越えて斜線の上まで。読みは (h" + BAR + "₁h₂) の全体の否定",
+     lambda m: "in print a short bar stands over $h_1$, and a long rule runs from just after the letter $h_1$ "
+               "(above its subscript 1) over $h_2$ to above the solidus; it is read as the negation of the whole "
+               "of %s" % M(m.group(1))),
     (r"^(a \+ ā) 全体の上にバー", lambda m: "bar over the whole of %s in print" % M(m.group(1))),
-    (r"波括弧内の第 2 項は (ā₁ā₂) の上にさらにバー \(二重バー\)",
-     lambda m: "second term in the braces: a further bar over %s (double bar) in print" % M(m.group(1))),
-    (r"印刷は e/ā₁ … \(上のバーは (ā₁ … ā_\{r−1\}) の上; 判読は原寸で確認\)",
-     lambda m: "the upper bar is over %s in print; reading checked at full size" % M(m.group(1))),
+    # folio 190 の長い横線の行 (上書きの一覧の scope の行)。備考から作るこの注は、上書きの一覧の注 (頁の画素で
+    # 測った範囲) と重なるので、その行の drop で落とす。英語の注は行ごとに 1 つにする。
+    (r"(ā₁ā₂|ā₁ … ā_\{r−1\}|ā … ā_\{r−1\}) の上にさらにバー \(二重バー\)",
+     lambda m: NOTE_FURTHER + "%s (double bar) in print" % M(m.group(1))),
+    (r"a₂ の項は (a₁) の a の上に短いバーが 2 本、上下に重なる \(二重バー; 長い横線ではない\)",
+     lambda m: "in the term with $a_2$, two short bars, one above the other, over the letter $a$ of %s in print "
+               "(a double bar, not a long rule)" % M(m.group(1))),
     (r"印刷の ā の添字 1 の欠けは ā₁ と読む", lambda m: "subscript 1 of $\\bar{a}$ missing in print"),
     (r"不等号の活字は「=」に斜線", lambda m: "type: $=$ with a stroke"),
     (r"^≠ の活字", lambda m: "type $\\neq$"),
-    (r"⋛ は = の上下に < > を重ねた活字", lambda m: "type: $<$ and $>$ stacked above and below $=$"),
+    (r"⋚ は = の上に <、下に > を重ねた活字",
+     lambda m: "type in print: $<$ above, $=$ in the middle, $>$ below ($\\lesseqgtr$)"),
     (r"活字は ≥ \(= の上に >\)", lambda m: "type: $>$ above $=$"),
     (r"活字は < に斜線", lambda m: "type: $<$ with a stroke"),
     (r"活字は > の下に =", lambda m: "type: $=$ below $>$"),
@@ -762,6 +783,11 @@ PRINT_NOTES = [
     (r"前件と後件の間に「then」の語が無い \(印刷どおり\)",
      lambda m: "no word ``then'' between antecedent and consequent, as printed"),
     (r"印刷は 2k²", lambda m: "print reads $2k^2$"),
+    # ch17-083 (folio 192): 頁では (p − a)/(1 − a) と次の分数の間に点が無い (上の行 ch17-082 にはある)。
+    # 頁の原寸画像 (img_all/hires/folio_192.png の 380 1340 900 1670 x3) で確かめた (B82 r1)。
+    (r"(\(p − a\)/\(1 − a\)) と次の分数の間に点は無い \(第 3 行 ch17-082 にはある\)",
+     lambda m: "no point between %s and the next fraction in print (the line above, ch17-082, has one)"
+               % M(m.group(1))),
     # --- 印刷の字の欠け・誤り・印刷の引用番号 (引き金の語が無い備考を含む。✎ の行と「所見候補」の行の備考を読んで入れた) ---
     (r"印刷に \(x/h\)ⁿ が無い", lambda m: "the factor $(x/h)^n$ is absent in print"),
     (r"A なしで印刷", lambda m: "printed without the factor $A$"),
@@ -793,6 +819,7 @@ PRINT_NOTES = [
                "the outer parentheses are the ledger's one-line notation" % M(m.group(1))),
 ]
 NOTE_GENERIC_FRACTION = "built-up fraction in print"
+NOTE_FURTHER = "a further bar over "
 # 引き金の語はあるが、印刷の形の注ではない (Lean の前提の補い方、判定の経緯、Gutenberg の転記、印刷形の反例の名前、
 # 「印刷どおり」と述べているだけ、など)。英語にしない。当たった断片は --report の「飛ばした注」に全部出す。
 NOTE_SKIP = re.compile(
@@ -840,10 +867,12 @@ def print_notes(row):
 
 
 # --------------------------------------------------------------------------------------
-# 上書きの一覧 (式は頁の印刷を優先する)。台帳は直さない。
+# 上書きの一覧 (規則では頁のとおりに組めない行を、頁の画像のとおりに組む)。
 #   folio  … 台帳の folio (検査で台帳と比べる)
-#   kind   … differs: 台帳の転記が頁と違う / scope: 転記が「(上にバー)」とだけ書いて範囲を書いていない
-#   tex    … 頁のとおりの LaTeX (\overline = 長いバー、\lesseqgtr = 上が <・下が > の活字)
+#   kind   … scope: 転記が長い横線を「(上にバー)」と書く行 (範囲は備考にある)。横線の端を頁のとおりに組む
+#            layout: 転記は頁と同じ字だが、1 行の書き方では分数の並びを読み分けられない行。積み上げた分数に組む
+#            differs: 台帳の転記が頁の印刷と違う行 (B82 で台帳を頁に合わせて直したので、今は 0 行)
+#   tex    … 頁のとおりの LaTeX (\overline = 長いバー)
 #   img    … 根拠にした画像 (1921 年版の頁の原寸画像。原典照合の画像の置き場からの相対の名前)
 #   box    … その画像で見た切り抜きの枠 "x0 y0 x1 y1" (原寸画像の画素) と拡大率
 #   ledger … この一覧を作ったときの台帳の転記の欄 (台帳が変わったら --check が止める)
@@ -851,137 +880,132 @@ def print_notes(row):
 #            scope の行は、まず転記から「 (上にバー)」を取る。そのあと edit を順に当てる (「前」は転記に
 #            ちょうど 1 箇所なければ止まる)。edit が無ければ転記そのまま。
 #            free が True の行は突き合わせない (分数を積み上げた形に組み直した行)
-#   note   … 式の脇に置く英語の注 (台帳の転記のどこが違うか)
-#   drop   … 台帳の備考から機械で作った英語の注のうち、頁と合わないので載せないもの (前方一致)
+#   note   … 式の脇に置く英語の注 (頁の画像で見た、横線の範囲・点の有無)
+#   drop   … 台帳の備考から機械で作った英語の注のうち、上の note と重なるので載せないもの (前方一致)。
+#            英語の注は、同じ事柄について行ごとに 1 つにする
 # 長い横線の組み方: 頁で横線の下にある字だけを \overline の中に入れる。folio 190 では、横線は最後の ā の字で
-# 終わり、その添字 (r−1、2) の上には掛からない行が多い (\overline{… \bar{a}}_{r-1})。ch17-049 だけは添字の上まで
-# 掛かる (\overline{… \bar{a}_{r-1}})。隣の字に数画素かかる・全体が数画素ずれている、は式に入れず注に書く。
-# 始まりと終わりの位置 (原寸画像の画素) は表 RULE_POS。
+# 終わる行が多い (\overline{… \bar{a}}_{r-1})。ch17-049 だけは添字の上まで掛かる (\overline{… \bar{a}_{r-1}})。
+# 横線が隣の字に数画素かかる (ch17-044・045 は添字 2 の左端に 2 画素・1 画素)・全体が数画素ずれている、は式に入れず
+# 注に書く。始まりと終わりの位置 (原寸画像の画素) は表 RULE_POS。
 # --------------------------------------------------------------------------------------
 F190 = "img_all/hires/folio_190.png"
 BAR_R = "\\overline{\\bar{a}_1 \\ldots  \\bar{a}}_{r-1}"
 BAR_R_FULL = "\\overline{\\bar{a}_1 \\ldots  \\bar{a}_{r-1}}"
 BAR_12 = "\\overline{\\bar{a}_1\\bar{a}}_2"
-NOTE_SCOPE = "the ledger marks an upper bar here without giving its extent; the extent is taken from the page image: "
 RUN_R = "the long rule runs from $\\bar{a}_1$ to the letter of the last $\\bar{a}$"
 RUN_12 = "the long rule runs from $\\bar{a}_1$ to the letter of $\\bar{a}_2$"
-NOTE_OMIT = ("long rule after $e/$ in print, from $\\bar{a}_1$ to the letter of the last $\\bar{a}$ "
-             "(the subscript $r-1$ is not under the rule); the ledger transcription omits this rule")
-NOTE_LEG = ("type in print: $<$ above, $=$ in the middle, $>$ below ($\\lesseqgtr$); "
-            "the ledger transcribes it with the sign that has $>$ above ($\\gtreqless$)")
-F136 = {"folio": "136", "kind": "differs", "img": "img_all/hires/folio_136.png", "box": "100 1780 1445 2330 x2",
-        "note": [NOTE_LEG]}
+NOT_R = " (the subscript $r-1$ and $a_r$ are not under the rule)"
 OVERRIDES = {
-    "ch12-018": {
-        "folio": "135", "kind": "differs", "img": "img_all/hires/folio_135.png", "box": "300 560 1200 900 x3",
-        "ledger": "(a + b ≡ āb̄)/h = 1",
-        "tex": "(a\\,\\overline{+\\,b} \\equiv \\bar{a}\\bar{b})/h = 1",
-        "note": ["the bar in print covers ``$+\\,b$'' only; the ledger reads it as the negation of $a + b$"],
-        "drop": ["one bar over $a + b$ in print"]},
-    "ch12-047": dict(F136, ledger="PQ ⋛ PR", tex="PQ \\lesseqgtr  PR"),
-    "ch12-048": dict(F136, ledger="Q ⋛ R", tex="Q \\lesseqgtr  R"),
-    "ch12-050": dict(F136, ledger="P + Q ⋛ P + R", tex="P + Q \\lesseqgtr  P + R"),
-    "ch12-051": dict(F136, ledger="Q ⋛ R", tex="Q \\lesseqgtr  R"),
-    "ch13-117": {
-        # B80 r2 の裁定: 頁では h₁ の上に短いバー、長い横線は h₁ の字の右 (添字 1 の上) から h₂ を越えて斜線の上まで。
-        "folio": "142", "kind": "differs", "img": "img_all/hires/folio_142.png", "box": "600 685 880 765 x6",
-        "ledger": "∴ (h" + BAR + "₁h₂ の上にバー)/h = 1",
-        "edit": [("(h" + BAR + "₁h₂ の上にバー)", "h" + BAR + "₁h₂")],
-        "tex": "\\therefore  \\bar{h}_1\\overline{h_2}/h = 1",
-        "note": ["in print a short bar stands over $h_1$, and a long rule runs from just after the letter $h_1$ "
-                 "(above its subscript 1) over $h_2$ to above the solidus; the ledger reads it as one bar over "
-                 "the whole of $\\bar{h}_1h_2$"],
-        "drop": ["one bar over the whole of"]},
     "ch14-227": {
-        "folio": "156", "kind": "differs", "img": "img_all/hires/folio_156.png", "box": "450 760 1050 1010 x4",
-        "ledger": "cᵣ/v = (cᵣ/ε . v/cᵣ) ÷ Σ_{r=1}^{r=n} cᵣ/ε . v/cᵣ,",
+        "folio": "156", "kind": "layout", "img": "img_all/hires/folio_156.png", "box": "450 760 1050 1010 x4",
+        "ledger": "cᵣ/v = (cᵣ/ε v/cᵣ) ÷ Σ_{r=1}^{r=n} cᵣ/ε . v/cᵣ,",
         "tex": "\\frac{c_r}{v} = \\frac{\\dfrac{c_r}{\\epsilon }\\;\\dfrac{v}{c_r}}"
                "{\\displaystyle \\sum _{r=1}^{r=n} \\dfrac{c_r}{\\epsilon } \\mathbin{.} \\dfrac{v}{c_r}},",
         "free": True, "drop": [NOTE_GENERIC_FRACTION],
         "note": ["set as on the page, with built-up fractions: no point between the two fractions of the numerator "
-                 "in print (the denominator has one); the ledger's one-line transcription writes `` . '' in both"]},
+                 "in print (the denominator has one)"]},
     "ch17-044": {
         "folio": "190", "kind": "scope", "img": F190, "box": "150 130 1445 480 x2",
         "ledger": "eā₁ā₂a₃/h = eā₁ā₂/a₃h . c₃ = c₃{e/a₃h − eā₁ā₂ (上にバー)/a₃h}",
         "tex": "e\\bar{a}_1\\bar{a}_2a_3/h = e\\bar{a}_1\\bar{a}_2/a_3h \\mathbin{.} c_3 = "
                "c_3\\{e/a_3h - e" + BAR_12 + "/a_3h\\}",
-        "note": [NOTE_SCOPE + RUN_12 + " (the subscript 2 is not under the rule)"]},
+        "drop": [NOTE_FURTHER],
+        "note": ["second term in the braces: " + RUN_12 + " (on the page image the rule ends at the left edge of "
+                 "the subscript 2, 2 pixels over it; $e$ is not under the rule)"]},
     "ch17-045": {
         "folio": "190", "kind": "scope", "img": F190, "box": "150 130 1445 480 x2",
-        "ledger": "= c₃p₃ − eā₁ā₂a₃ (上にバー)/h,",
+        "ledger": "= c₃p₃ − eā₁ā₂ (上にバー)a₃/h,",
         "tex": "= c_3p_3 - e" + BAR_12 + "a_3/h,",
-        "note": [NOTE_SCOPE + RUN_12 + " (the subscript 2 and $a_3$ are not under the rule)"]},
+        "drop": [NOTE_FURTHER],
+        "note": [RUN_12 + " (on the page image the rule ends at the left edge of the subscript 2, 1 pixel over it; "
+                 "$e$ and $a_3$ are not under the rule)"]},
     "ch17-046": {
-        # a₂ の項: a の字の上に短いバーが 2 本、上下に重なる (長い横線ではない)。ch12-020 と同じ二重のバーに組む。
+        # a₂ の項: a の字の上に短いバーが 2 本、上下に重なる (長い横線ではない)。転記は ā̄₁ (ch12-020 と同じ二重のバー)。
+        # その英語の注は備考から作る。ここの注は a₃ の項の長い横線だけ。
         "folio": "190", "kind": "scope", "img": F190, "box": "840 415 1100 500 x6",
-        "ledger": "∴ e/h = eā₁ā₂ā₃/h + c₁p₁ + c₂p₂ + c₃p₃ − eā₁a₂ (上にバー)/h − eā₁ā₂a₃ (上にバー)/h.",
-        "edit": [("eā₁a₂/h", "eā" + BAR + "₁a₂/h")],
+        "ledger": "∴ e/h = eā₁ā₂ā₃/h + c₁p₁ + c₂p₂ + c₃p₃ − eā" + BAR + "₁a₂/h − eā₁ā₂ (上にバー)a₃/h.",
         "tex": "\\therefore  e/h = e\\bar{a}_1\\bar{a}_2\\bar{a}_3/h + c_1p_1 + c_2p_2 + c_3p_3 - "
                "e\\bar{\\bar{a}}_1a_2/h - e" + BAR_12 + "a_3/h.",
-        "note": [NOTE_SCOPE + "in the term with $a_2$, two short bars, one above the other, over the letter $a$ of "
-                 "$a_1$ (a double bar, not a long rule); in the term with $a_3$, " + RUN_12 +
-                 " (the subscript 2 and $a_3$ are not under the rule)"]},
+        "drop": [NOTE_FURTHER],
+        "note": ["in the term with $a_3$, " + RUN_12 + " (the subscript 2, $e$ and $a_3$ are not under the rule)"]},
     "ch17-049": {
         "folio": "190", "kind": "scope", "img": F190, "box": "854 679 1188 764 x6",
         "ledger": "= eā₁ … āᵣ/h + cᵣ{e/aᵣh − eā₁ … ā_{r−1} (上にバー)/aᵣh}",
         "tex": "= e\\bar{a}_1 \\ldots  \\bar{a}_r/h + c_r\\{e/a_rh - e" + BAR_R_FULL + "/a_rh\\}",
-        "note": [NOTE_SCOPE + "the long bar is set over $\\bar{a}_1 \\ldots \\bar{a}_{r-1}$; the printed rule is "
-                 "longer here than in the other lines of this page: it begins above $e$ (the right three fifths "
-                 "of the letter lie under it), covers the subscript $r-1$, and ends just before the top of "
-                 "the solidus"]},
+        "drop": [NOTE_FURTHER],
+        "note": ["second term in the braces: the long bar is set over $\\bar{a}_1 \\ldots \\bar{a}_{r-1}$; the "
+                 "printed rule is longer here than in the other lines of this page: it begins above $e$ (the right "
+                 "three fifths of the letter lie under it), covers the subscript $r-1$, and ends just before the "
+                 "top of the solidus"]},
     "ch17-050": {
         "folio": "190", "kind": "scope", "img": F190, "box": "700 670 1300 820 x4",
-        "ledger": "= eā₁ … āᵣ/h + cᵣpᵣ − eā₁ … ā_{r−1}aᵣ (上にバー)/h,",
+        "ledger": "= eā₁ … āᵣ/h + cᵣpᵣ − eā₁ … ā_{r−1} (上にバー)aᵣ/h,",
         "tex": "= e\\bar{a}_1 \\ldots  \\bar{a}_r/h + c_rp_r - e" + BAR_R + "a_r/h,",
-        "note": [NOTE_SCOPE + RUN_R + " (the subscript $r-1$ and $a_r$ are not under the rule)"]},
+        "drop": [NOTE_FURTHER],
+        "note": [RUN_R + NOT_R]},
     "ch17-051": {
         "folio": "190", "kind": "scope", "img": F190, "box": "600 800 1400 910 x3",
-        "ledger": "∴ finally we have e/h = eā₁ … āₙ/h + Σ₁ⁿ cᵣpᵣ − Σ₂ⁿ eā … ā_{r−1}aᵣ (上にバー)/h.",
+        "ledger": "∴ finally we have e/h = eā₁ … āₙ/h + Σ₁ⁿ cᵣpᵣ − Σ₂ⁿ eā … ā_{r−1} (上にバー)aᵣ/h.",
         "tex": "\\therefore \\KT{ finally we have }e/h = e\\bar{a}_1 \\ldots  \\bar{a}_n/h + \\sum _1^n c_rp_r - "
                "\\sum _2^n e\\overline{\\bar{a} \\ldots  \\bar{a}}_{r-1}a_r/h.",
-        "note": [NOTE_SCOPE + "the long rule runs from the first $\\bar{a}$ to the letter of the last $\\bar{a}$ "
-                 "(the subscript $r-1$ and $a_r$ are not under the rule)"]},
+        "drop": [NOTE_FURTHER],
+        "note": ["the long rule runs from the first $\\bar{a}$ to the letter of the last $\\bar{a}$" + NOT_R]},
     "ch17-053": {
         "folio": "190", "kind": "scope", "img": F190, "box": "100 900 1445 1380 x2",
-        "ledger": "∴ e/h = Σ₁ⁿ cᵣpᵣ − Σ₂ⁿ eā₁ … ā_{r−1}aᵣ (上にバー)/h",
+        "ledger": "∴ e/h = Σ₁ⁿ cᵣpᵣ − Σ₂ⁿ eā₁ … ā_{r−1} (上にバー)aᵣ/h",
         "tex": "\\therefore  e/h = \\sum _1^n c_rp_r - \\sum _2^n e" + BAR_R + "a_r/h",
-        "note": [NOTE_SCOPE + RUN_R + " (the subscript $r-1$ and $a_r$ are not under the rule)"]},
+        "drop": [NOTE_FURTHER],
+        "note": [RUN_R + NOT_R]},
     "ch17-054": {
         "folio": "190", "kind": "scope", "img": F190, "box": "100 900 1445 1380 x2",
-        "ledger": "eā₁ … ā_{r−1}aᵣ (上にバー)/h = nᵣ ;",
+        "ledger": "eā₁ … ā_{r−1} (上にバー)aᵣ/h = nᵣ ;",
         "tex": "e" + BAR_R + "a_r/h = n_r ;",
-        "note": [NOTE_SCOPE + RUN_R + " (the subscript $r-1$ and $a_r$ are not under the rule)"]},
+        "drop": [NOTE_FURTHER],
+        "note": [RUN_R + NOT_R]},
     "ch17-057": {
         "folio": "190", "kind": "scope", "img": F190, "box": "100 1380 1445 1700 x2",
-        "ledger": "eā₁ … ā_{r−1}aᵣ (上にバー)/h = eā₁ … ā_{r−1} (上にバー)/aᵣh . cᵣ",
+        "ledger": "eā₁ … ā_{r−1} (上にバー)aᵣ/h = eā₁ … ā_{r−1} (上にバー)/aᵣh . cᵣ",
         "tex": "e" + BAR_R + "a_r/h = e" + BAR_R + "/a_rh \\mathbin{.} c_r",
-        "note": [NOTE_SCOPE + "on both sides " + RUN_R + " (the subscript $r-1$ is not under the rule); "
-                 "on the left side the printed rule begins a little to the left, above the right half of $e$"]},
+        "drop": [NOTE_FURTHER],
+        "note": ["on both sides " + RUN_R + NOT_R + "; on the left side the printed rule begins a little to the "
+                 "left, above the right half of $e$"]},
     "ch17-058": {
-        "folio": "190", "kind": "differs", "img": F190, "box": "100 1640 1445 2000 x2",
-        "ledger": "= cᵣ . e/ā₁ … ā_{r−1}aᵣh{1 − ā₁ … ā_{r−1}/aᵣh}",
+        "folio": "190", "kind": "scope", "img": F190, "box": "100 1640 1445 2000 x2",
+        "ledger": "= cᵣ . e/ā₁ … ā_{r−1} (上にバー)aᵣh{1 − ā₁ … ā_{r−1}/aᵣh}",
         "tex": "= c_r \\mathbin{.} e/" + BAR_R + "a_rh\\{1 - \\bar{a}_1 \\ldots  \\bar{a}_{r-1}/a_rh\\}",
-        "note": [NOTE_OMIT + " (its remark mentions it); the printed rule is set a little to the left here: it "
-                 "begins above the top of the solidus and ends above the middle of the short bar of the last "
-                 "$\\bar{a}$; no long rule inside the braces in print"]},
+        "drop": [NOTE_FURTHER],
+        "note": ["after $e/$, a long rule over $\\bar{a}_1$ to the last $\\bar{a}$; the printed rule is set a little "
+                 "to the left here: it begins above the top of the solidus and ends above the middle of the short "
+                 "bar of the last $\\bar{a}$" + NOT_R + "; no long rule inside the braces in print"]},
     "ch17-059": {
-        "folio": "190", "kind": "differs", "img": F190, "box": "100 1640 1445 2000 x2",
-        "ledger": "= cᵣ[1 − Π₁^{r−1}(1 − c₁) … (1 − c_{r−1})]e/ā₁ … ā_{r−1}aᵣh.",
+        "folio": "190", "kind": "scope", "img": F190, "box": "100 1640 1445 2000 x2",
+        "ledger": "= cᵣ[1 − Π₁^{r−1}(1 − c₁) … (1 − c_{r−1})]e/ā₁ … ā_{r−1} (上にバー)aᵣh.",
         "tex": "= c_r[1 - \\prod _1^{r-1}(1 - c_1) \\ldots  (1 - c_{r-1})]e/" + BAR_R + "a_rh.",
-        "note": [NOTE_OMIT]},
+        "drop": [NOTE_FURTHER],
+        "note": ["after $e/$, " + RUN_R + NOT_R]},
     "ch17-060": {
-        "folio": "190", "kind": "differs", "img": F190, "box": "100 1640 1445 2000 x2",
-        "ledger": "e/ā₁ … ā_{r−1}aᵣh = mᵣ,",
+        "folio": "190", "kind": "scope", "img": F190, "box": "100 1640 1445 2000 x2",
+        "ledger": "e/ā₁ … ā_{r−1} (上にバー)aᵣh = mᵣ,",
         "tex": "e/" + BAR_R + "a_rh = m_r,",
-        "note": [NOTE_OMIT]},
+        "drop": [NOTE_FURTHER],
+        "note": ["after $e/$, " + RUN_R + NOT_R]},
 }
 BAR_SCOPE_TAG = " (上にバー)"
-OVERRIDE_CS = {"overline", "lesseqgtr", "frac", "dfrac", "displaystyle"}
+# B82 で台帳を頁に合わせて直し、上書きの一覧から外した行 (行 ID, 頁の印刷)。README に、今の転記と並べて出す。
+UNOVERRIDDEN = [
+    ("ch12-018", "長い横線は「+ b」の上だけで、a には届かない"),
+    ("ch12-047", "活字は上が <、中が =、下が >"),
+    ("ch12-048", "同上"),
+    ("ch12-050", "同上"),
+    ("ch12-051", "同上"),
+    ("ch13-117", "h₁ の上に短いバー。長い横線は h₁ の字の右 (添字 1 の上) から h₂ を越えて斜線の上まで"),
+]
+OVERRIDE_CS = {"overline", "frac", "dfrac", "displaystyle"}
 
 
 def strip_override(tex):
-    """上書きの LaTeX から上書きの分を取り除く (長いバーは中身だけ残す、活字は台帳の字に、細い空白は消す)。"""
-    out = tex.replace("\\,", "").replace("\\;", "").replace("\\lesseqgtr", "\\gtreqless")
+    """上書きの LaTeX から上書きの分を取り除く (長いバーは中身だけ残す、細い空白は消す)。"""
+    out = tex.replace("\\,", "").replace("\\;", "")
     tag = "\\overline{"
     while tag in out:
         i = out.index(tag)
@@ -1010,8 +1034,9 @@ def override_base(rid):
 # 頁の画像と全行を見比べた頁の記録 (長いバーのある頁 135・142・143・144・190 と、ch14-227 のある 156)。
 #   first・last・n … その頁の台帳の行の範囲と行数 (検査で台帳と比べる。行が増減したら止まる)
 #   imgs           … 見た画像 (頁全体の画像と、原寸画像の切り抜きの枠)
-#   diff           … 頁と違った行 (すべて上書きの一覧にある)。ここに無い行は、転記が頁の印刷と同じ
-#   remark         … 違いではないが、見比べで気づいたこと
+#   diff           … 上書きの一覧にある行 (規則では頁のとおりに組めない行)。B82 で台帳を頁に合わせて直したので、
+#                    転記が頁の印刷と違う行 (種類 differs) は今は無い
+#   remark         … 見比べで気づいたこと
 # 見比べたもの: 字・添字・プライム・バー (1 字のバーと長いバー。長いバーは始まりと終わりの位置まで、表 RULE_POS)・
 #               関係の記号・積の点・括弧・句読点。
 # 見比べていないもの: 字体 (立体・斜体)、字の間隔、分数や根号を 1 行に書くための丸括弧 (台帳の決め)。
@@ -1021,8 +1046,13 @@ PAGE_COMPARE = {
         "first": "ch12-015", "last": "ch12-027", "n": 13,
         "imgs": ["img_all/folio_135.png", "img_all/hires/folio_135.png: 300 560 1200 900 x3; "
                  "300 780 1350 1060 x2; 130 1720 1350 1970 x2"],
-        "diff": ["ch12-018"],
-        "remark": {"ch12-018": "長い横線は「+ b」の上だけで、a には掛からない (位置は下の表)",
+        "diff": [],
+        "remark": {"ch12-016": "頁は「(a≡b)/h = 1,」。B82 r1 で転記の末尾に「,」を入れた (B80 の見比べは見落としていた)",
+                   "ch12-017": "頁は「x/ah = x/bh.」。B82 r1 で転記の末尾に「.」を入れた (同上)",
+                   "ch12-022": "頁は「a/h = 1,」。B82 r1 で転記の末尾に「,」を入れた (同上)",
+                   "ch12-023": "頁は「ah≡h.」。B82 r1 で転記の末尾に「.」を入れた (同上)",
+                   "ch12-018": "長い横線は「+ b」の上だけで、a には掛からない (位置は下の表)。B82 で転記・備考を"
+                               "頁に合わせて直したので、規則で組める",
                    "ch12-024": "記法の行。「;」は台帳の区切りで、頁では本文の中に ab/h・ab̄/h・a/h が順に出る",
                    "ch12-025": "記法の行。「;」は台帳の区切り",
                    "ch12-020": "a の上に短いバーが 2 本、上下に重なる (転記・備考のとおり)"}},
@@ -1031,10 +1061,10 @@ PAGE_COMPARE = {
         "imgs": ["img_all/folio_142.png", "img_all/hires/folio_142.png: 130 120 1445 560 x2; 130 560 1445 900 x2; "
                  "130 900 1445 1260 x2; 130 1250 1445 1700 x2; 130 1690 1445 2300 x2; 130 530 1445 900 x2; "
                  "600 685 880 765 x6"],
-        "diff": ["ch13-117"],
+        "diff": [],
         "remark": {"ch13-117": "h₁ の上に短いバー。長い横線は h₁ の字の右 (添字 1 の上) から始まり、h₂ を越えて斜線の上まで"
-                               "延びる。h̄₁h₂ の全体に掛かる 1 本のバーではない。台帳の備考「h̄₁h₂ 全体の上に 1 本のバー "
-                               "(内側の h₁ のバーと二重)」は頁と違う (位置は下の表)",
+                               "延びる。h̄₁h₂ の全体に掛かる 1 本のバーではない (位置は下の表)。B82 で転記・備考を頁に合わせて"
+                               "直したので、規則で組める",
                    "ch13-133": "1 つ目の ā のバーは活字が弧の形に見える。ā と読んだ (転記のとおり)"}},
     "143": {
         "first": "ch13-142", "last": "ch13-170", "n": 29,
@@ -1062,17 +1092,21 @@ PAGE_COMPARE = {
         "diff": ["ch17-044", "ch17-045", "ch17-046", "ch17-049", "ch17-050", "ch17-051", "ch17-053", "ch17-054",
                  "ch17-057", "ch17-058", "ch17-059", "ch17-060"],
         "remark": {"ch17-042": "末尾の項は ea₁a₂/h で、バーは無い (転記のとおり)",
-                   "ch17-044": "横線は ā₂ の字で終わり、添字 2 には掛からない",
-                   "ch17-045": "横線は ā₂ の字で終わり、添字 2 と a₃ には掛からない",
+                   "ch17-044": "横線は ā₂ の字で終わる。右端は添字 2 の左端に 2 画素かかる",
+                   "ch17-045": "横線は ā₂ の字で終わる。右端は添字 2 の左端に 1 画素かかる。a₃ には掛からない",
                    "ch17-046": "a₂ の項は、a₁ の a の字の上に短いバーが 2 本、上下に重なる (長い横線ではない)。a₃ の項の"
                                "横線は ā₂ の字で終わる",
-                   "ch17-049": "横線がこの頁のほかの行より長い (195 画素。ほかは 119〜129): e の右 3/5 の上から始まり、"
-                               "添字 r − 1 を越えて斜線の上端の手前まで。式は ā₁ … ā_{r−1} の上のバーに組み、e に掛かる"
-                               "ことは英語の注に書いた (裁定待ち)",
+                   # 長さは表 RULE_POS から道具が入れる (下の fill_rule_lengths)
+                   "ch17-049": "横線がこの頁のほかの行より長い (%(len049)d 画素。ほかは、ā₁ā₂ の上の %(n12)d 本が "
+                               "%(lo12)d〜%(hi12)d、ā₁ … ā_{r−1} の上の %(nr)d 本が %(lor)d〜%(hir)d): e の右 3/5 の"
+                               "上から始まり、添字 r − 1 を越えて斜線の上端の手前まで。式は ā₁ … ā_{r−1} の上のバーに"
+                               "組み、e に掛かることは英語の注に書いた (裁定待ち)",
                    "ch17-050": "横線は最後の ā の字で終わり、添字 r − 1 と aᵣ には掛からない",
                    "ch17-051": "Σ の後ろの 1 つ目の ā に添字 1 が無い (転記・判定の欄のとおり)。横線は最後の ā の字で終わる",
                    "ch17-053": "横線は最後の ā の字で終わり、添字 r − 1 と aᵣ には掛からない",
                    "ch17-054": "横線は最後の ā の字で終わり、添字 r − 1 と aᵣ には掛からない",
+                   "ch17-055": "式の末尾に終止符は無い。点に見えるのは nᵣ の添字 r の右肩の玉 (B81 の見比べで分かり、"
+                               "B82 で転記の末尾の「.」を取った。B80 の見比べは、転記のとおり終止符があると読んでいた)",
                    "ch17-057": "両辺とも横線は最後の ā の字で終わる。左辺の横線は e の右半分の上から始まる",
                    "ch17-058": "横線は全体が左に約 7 画素ずれている (斜線の上端の上から始まり、最後の ā の短いバーの中ほどで"
                                "終わる)。波括弧の中の ā₁ … ā_{r−1}/aᵣh には長いバーが無い",
@@ -1083,15 +1117,193 @@ PAGE_COMPARE = {
         "imgs": ["img_all/folio_156.png", "img_all/hires/folio_156.png: 100 150 1445 650 x2; 450 760 1050 1010 x4; "
                  "450 1100 1050 1340 x4"],
         "diff": ["ch14-227"],
-        "remark": {"ch14-228": "分子の 2 つの分数の間に点がある (転記のとおり)。ch14-227 の分子には無い",
+        "remark": {"ch14-221": "頁は「and denotes it by δ a/b.」で、記法の直後に文の終止符がある。B82 r2 で転記の末尾に"
+                               "「.」を入れた (r1 は、記法を名付ける行として比べていなかった。見た枠: "
+                               "img_all/hires/folio_156.png: 125 165 1335 290 x2)",
+                   "ch14-222": "頁は「Thus δ a/b = 0, where」。B82 r1 で転記の末尾に「,」を入れた (B80 の見比べは"
+                               "見落としていた)",
+                   "ch14-223": "頁は文の終わりの「… = b/ε . a/b.」。B82 r1 で転記の末尾に「.」を入れた (同上)。"
+                               "小さい字の分数の間の点は、高さを判じられない (下の「積の点の高さ」)",
+                   "ch14-227": "分子の 2 つの分数の間に点が無い (B82 で直した転記のとおり)。1 行の転記では分数の並びを"
+                               "読み分けられないので、頁のとおり積み上げた分数に組んだ",
+                   "ch14-228": "分子の 2 つの分数の間に点がある (転記のとおり)。ch14-227 の分子には無い",
                    "ch14-225": "丸括弧 (A/B) は台帳が分数を 1 行に書くための括弧"}},
 }
 # 長いバーを探して、頁全体の画像を粗く見た頁 (全行の見比べはしていない)。長いバーは上の 5 頁のほかに見つからなかった。
 # folio 184 の根号の上の横線 (ch16-129・ch16-130) は否定のバーではなく、台帳は丸括弧で書く (規則 R9)。
 PAGE_SCANNED = ["120", "121", "134", "139", "140", "141", "146", "150", "152", "153", "154", "157", "162", "182",
                 "183", "184", "188", "189", "192"]
-# 上書きの一覧にあるが、全行の見比べをした頁ではない行 (その行だけを原寸の切り抜きで確かめた)。
+# 全行の見比べをした頁ではないが、その行だけを原寸の切り抜きで確かめた行 (folio 136 の (iv. c) の活字。上が <、中が =、
+# 下が >。B82 で転記を ⋚ に直したので、規則で組める)。上書きの一覧の行が見比べた頁に無ければ、ここに要る。
 OVERRIDE_SINGLE = ["ch12-047", "ch12-048", "ch12-050", "ch12-051"]
+SINGLE_IMG = "img_all/hires/folio_136.png: 100 1780 1445 2330 x2"
+
+# --------------------------------------------------------------------------------------
+# B82 r1: 式の末尾の句読点と、積の点の高さ (裁定: どちらも台帳の転記に書く。決まりは docs/全数台帳/README.md。
+# 測った値と判じ方は docs/全数台帳/ch14.md の章頭の B82 r1 の記録)。
+#   PUNCT_FIXED … 全行を見比べた 6 頁で、式の末尾の句読点が頁と違っていて、転記に入れた行 (行 ID → 頁の句読点)
+#   PUNCT_IMGS  … 末尾の句読点を比べたときに見た枠 (folio → 原寸画像の枠)
+#   DOT_RAISED  … 転記の積の点を「·」に直した行 (行 ID → (「·」の数, 頁でのその点の場所))
+#   DOT_KEPT    … もとから「·」で、頁でも中ほどの高さと確かめた行 (行 ID → 「·」の数)
+#   DOT_OPEN    … 高さを判じられず、直していない行 (行 ID → 測った値)
+#   DOT_ABSENT  … 転記に点があったが頁に点が無く、取った行 (行 ID → 場所)
+# 検査 (dot_punct_check): PUNCT_FIXED の行は見比べた頁にあって、今の転記がその句読点で終わる。「·」のある行は
+# DOT_RAISED・DOT_KEPT の行だけで、数も合う。DOT_OPEN・DOT_ABSENT の行に「·」は無い。
+# --------------------------------------------------------------------------------------
+PUNCT_FIXED = {"ch12-016": ",", "ch12-017": ".", "ch12-022": ",", "ch12-023": ".", "ch14-221": ".", "ch14-222": ",",
+               "ch14-223": "."}
+PUNCT_FIXED_R2 = ["ch14-221"]       # このうち r2 で入れた行 (r1 は比べていなかった)
+# 全行を見比べた 6 頁の行のうち、末尾の句読点の決まりの対象にしていない行 (B82 r2 で頁を見て、理由を付けた)。
+# 行 ID → (なぜ対象にしないか, 頁でその記法の後ろにあるもの, 見た枠)。6 頁の、式でない行 (記法・裸記号) は、
+# PUNCT_FIXED の ch14-221 とこの表の行で全部 (dot_punct_check が確かめる)。
+PUNCT_SKIP = {
+    "ch12-015": ("裸の記号の行 (字 P だけ)。式ではない",
+                 "頁は「relation of probability P between a as conclusion」で、P の後ろに句読点は無い",
+                 "folio_135.png: 125 545 1335 615 x2"),
+    "ch12-024": ("本文の中に離れて出る 3 つの記法を、台帳の区切り「;」でつないだ行。1 つの式ではない",
+                 "頁は「relations ab/h and ab̄/h as being the probable relation a/h ; and the product」で、最後の a/h の"
+                 "後ろに文の「;」がある (転記に入れていない)",
+                 "folio_135.png: 125 1655 1335 1830 x2"),
+    "ch12-025": ("同上 (3 つの記法を「;」でつないだ行)",
+                 "頁は「relations a/bh and b/h as being the probable relation ab/h. That」で、最後の ab/h の後ろに文の"
+                 "終止符がある (転記に入れていない)",
+                 "folio_135.png: 125 1655 1335 1830 x2"),
+    "ch13-121": ("裸の記号の行 (⊃ だけ)。式ではない",
+                 "頁は「where ‘ ⊃ ’ symbolises ‘ implies.’」で、記号は引用符の中にあり、後ろに句読点は無い",
+                 "folio_142.png: 125 845 1335 915 x2"),
+    "ch14-007": ("本文の中の 2 つの形を、台帳の区切り「;」でつないだ行。1 つの式ではない",
+                 "頁は「in the form a/h + (b/h − ab/h), or in the form b/h + (a/h − ab/h).」で、1 つ目の後ろに「,」、"
+                 "2 つ目の後ろに文の終止符がある (転記に入れていない)",
+                 "folio_144.png: 125 1335 1335 1500 x2"),
+    "ch14-008": ("本文の中の 2 つの記法を、台帳の区切り「;」でつないだ行 (頁では「is equal to」の語でつながる)。"
+                 "1 つの式ではない",
+                 "頁は「the probability (b/h − ab/h) is equal to āb/h, as appears」で、āb/h の後ろに文の「,」がある "
+                 "(転記に入れていない)",
+                 "folio_144.png: 125 1335 1335 1500 x2"),
+}
+DOT_OPEN_REMARK = "点の高さは画像で判じられない"      # 判じられない行の台帳の備考に書く文 (B82 r2 の裁定)
+PUNCT_IMGS = {
+    "135": "130 700 1340 1070; 130 1660 1340 1980",
+    "142": "130 150 1340 900; 130 880 1340 1630; 130 1610 1340 2300",
+    "143": "130 150 1340 900; 130 880 1340 1630; 130 1610 1340 2300",
+    "144": "130 880 1340 1520; 130 1500 1340 2300",
+    "156": "130 150 1340 760; 130 740 1340 1400",
+    "190": "130 150 1340 900; 130 880 1340 1640; 130 1560 1340 2300; 780 1280 920 1350 x6; 960 1930 1100 2010 x6",
+}
+DOT_RAISED = {
+    "ch14-093": (1, "2 つの波括弧の間の点 (等号の中心と同じ高さ。同じ行の並び線の点より 9.5 画素高い)"),
+    "ch14-102": (1, "2 つの分数の間の点 (横線の中心から −1.5 画素)"),
+    "ch14-152": (1, "2 つの波括弧の間の点 (下端が並び線より 3 画素高い。同じ行の終止符より高い)"),
+    "ch14-185": (3, "行頭・角括弧の前・角括弧の中の点 (横線の中心から −0.5・−0.5・0.0 画素)"),
+    "ch14-188": (1, "2 つ目と 3 つ目の分数の間の点 (横線の中心から −2.0 画素。行末の終止符は +4.5)"),
+    "ch14-198": (2, "角括弧の中の分数の間の点 2 つ (横線の中心から 0.0・−2.5 画素)"),
+    "ch14-199": (1, "2 つ目の角括弧の中の点 (横線の中心から +0.75 画素)"),
+    "ch14-200": (1, "角括弧の中の点 (横線の中心から −1.0 画素)"),
+    "ch17-082": (1, "(p − a)/(1 − a) と次の分数の間の点 (左右の横線の中心から +0.5・−1.5 画素)"),
+}
+DOT_KEPT = {"ch14-131": 1, "ch14-132": 1, "ch14-187": 4, "ch14-190": 2}
+DOT_OPEN = {
+    "ch10-035": "横線の中心から +2.0〜+2.5 画素。行末の終止符より 2.5 画素高いだけ",
+    "ch14-181": "3 つ目の分数の前の点。横線の中心から +2.0 画素。番号「(47).」の終止符と 1 画素の差",
+    "ch14-182": "角括弧の中の点。横線の中心から +0.75 画素だが、行末の終止符と 2 画素の差 (行頭の点は +5.0 で、並び線の上)",
+    "ch14-223": "小さい字の分数。横線の中心から +2.25・+2.75 画素。行末の終止符と 1〜1.5 画素の差",
+    "ch14-227": "分母の点。横線の中心から +2.5 画素",
+    "ch14-228": "分子の点は横線の中心から +1.75 画素、分母の点は +1.5 と 0.0 で、1 つの高さにまとまらない",
+    "ch16-115": "横線の中心から +1.0・+0.75 画素だが、次の行 ch16-116 の終止符が同じ高さ",
+    "ch16-116": "横線の中心から +1.0〜+1.5 画素。行末の終止符が点と同じ高さ (0.5 画素の差)",
+}
+DOT_ABSENT = {"ch17-083": "(p − a)/(1 − a) と次の大きな分数の間 (img_all/hires/folio_192.png: 380 1340 900 1670 x3)"}
+MID_DOT = "·"
+BASE_DOT = re.compile(r"(?:^| )\.(?= |$)")       # 前が行頭か空白、後ろが空白か行末の「.」(並び線の上の積の点)
+
+
+def dot_rows(data):
+    """転記に積の点のある行。[(行 ID, folio, 並び線の点の数, 「·」の数)]"""
+    out = []
+    for ch in CHAPTERS:
+        for r in data[ch]["rows"]:
+            nb, nm = len(BASE_DOT.findall(r[C_T])), r[C_T].count(MID_DOT)
+            if nb or nm:
+                out.append((r[C_ID], r[C_FOLIO], nb, nm))
+    return out
+
+
+def dot_table(data):
+    """積の点のある行の全部の一覧。[(行 ID, folio, 「.」の数, 「·」の数, 頁での高さ, 直したかどうか)]"""
+    out = []
+    for rid, folio, nb, nm in dot_rows(data):
+        rest = ("。ほかの %d 個は並び線の上" % nb) if nb else ""
+        if rid in DOT_RAISED:
+            height, fixed = "中ほど (%d 個)%s" % (nm, rest), "直した (「.」→「·」 %d 個)" % DOT_RAISED[rid][0]
+        elif rid in DOT_KEPT:
+            height, fixed = "中ほど (%d 個)%s" % (nm, rest), "直していない (もとから「·」)"
+        elif rid in DOT_OPEN:
+            height, fixed = "判じられない (どの点かは上の表)", "直していない (「.」のまま。備考に書いた)"
+        else:
+            height, fixed = "並び線の上", "直していない (「.」のまま)"
+        out.append((rid, folio, nb, nm, height, fixed))
+    return out
+
+
+def cmd_dots():
+    """--dots: 積の点のある行の全部の一覧を、見た枠 (図鑑の座標表のその行の帯) つきで出す。"""
+    data, _ = load()
+    dot_punct_check(data)
+    band = {}
+    for ch in CHAPTERS:
+        try:
+            for c in json.loads(read_text("docs/atlas/ch%d/coords.json" % ch)):
+                band[c["id"]] = "folio_%03d.png: %d %d %d %d" % (c["folio"], c["x0"], c["y0"], c["x1"], c["y1"])
+        except (OSError, ValueError, KeyError):
+            pass
+    tab = dot_table(data)
+    print("行 ID | folio | 転記の「.」 | 転記の「·」 | 頁での高さ | 直したかどうか | 見た枠 (img_all/hires/)")
+    for rid, folio, nb, nm, height, fixed in tab:
+        print("%s | %s | %d | %d | %s | %s | %s" % (rid, folio, nb, nm, height, fixed, band.get(rid, "—")))
+    print("dot_rows=%d raised_rows=%d kept_rows=%d open_rows=%d baseline_rows=%d fixed_rows=%d absent_rows=%d" % (
+        len(tab), len(DOT_RAISED), len(DOT_KEPT), len(DOT_OPEN),
+        sum(1 for t in tab if t[4] == "並び線の上"), sum(1 for t in tab if t[5].startswith("直した")), len(DOT_ABSENT)))
+    print("punct: fixed_rows=%d (%s) skipped_rows=%d (%s) compared_folios=%d" % (
+        len(PUNCT_FIXED), " ".join(PUNCT_FIXED), len(PUNCT_SKIP), " ".join(PUNCT_SKIP), len(PAGE_COMPARE)))
+    return 0
+
+
+def dot_punct_check(data):
+    """表 PUNCT_FIXED・DOT_* が台帳と合わなければ止まる。"""
+    row = {r[C_ID]: r for ch in CHAPTERS for r in data[ch]["rows"]}
+    if sorted(PUNCT_IMGS) != sorted(PAGE_COMPARE):
+        raise SystemExit("末尾の句読点を比べた頁の表が、見比べた頁の表と違う")
+    for rid, p in PUNCT_FIXED.items():
+        if rid not in row or row[rid][C_FOLIO] not in PAGE_COMPARE or not row[rid][C_T].endswith(p):
+            raise SystemExit("末尾の句読点を入れた行の表が台帳と合わない: " + rid)
+        if rid not in PAGE_COMPARE[row[rid][C_FOLIO]]["remark"]:
+            raise SystemExit("末尾の句読点を入れた行に、見比べの記録の「気づいたこと」が無い: " + rid)
+    want = {rid: n for rid, (n, _) in DOT_RAISED.items()}
+    want.update(DOT_KEPT)
+    if len(want) != len(DOT_RAISED) + len(DOT_KEPT):
+        raise SystemExit("積の点の表: 同じ行が「直した行」と「もとからの行」の両方にある")
+    got = {rid: nm for rid, _, _, nm in dot_rows(data) if nm}
+    if got != want:
+        raise SystemExit("転記に「·」のある行が、積の点の表と違う: " + " ".join(
+            sorted(rid for rid in set(got) | set(want) if got.get(rid) != want.get(rid))))
+    non_formula = sorted(r[C_ID] for ch in CHAPTERS for r in data[ch]["rows"]
+                         if r[C_FOLIO] in PAGE_COMPARE and r[C_KIND] != "式")
+    if non_formula != sorted(list(PUNCT_SKIP) + [x for x in PUNCT_FIXED_R2]):
+        raise SystemExit("見比べた頁の、式でない行が、末尾の句読点の表 (PUNCT_SKIP・PUNCT_FIXED_R2) と合わない")
+    if any(rid not in PUNCT_FIXED for rid in PUNCT_FIXED_R2):
+        raise SystemExit("PUNCT_FIXED_R2 の行が PUNCT_FIXED に無い")
+    has = {rid for rid, _, _, _ in dot_rows(data)}
+    for rid in DOT_OPEN:
+        if rid not in has or rid in want:
+            raise SystemExit("高さを判じられない行の表が台帳と合わない: " + rid)
+        if DOT_OPEN_REMARK not in row[rid][C_NOTE]:
+            raise SystemExit("高さを判じられない行の備考に「%s」が無い: %s" % (DOT_OPEN_REMARK, rid))
+    for rid, r in row.items():
+        if DOT_OPEN_REMARK in r[C_NOTE] and rid not in DOT_OPEN:
+            raise SystemExit("備考に「%s」とある行が、高さを判じられない行の表に無い: %s" % (DOT_OPEN_REMARK, rid))
+    for rid in DOT_ABSENT:
+        if rid not in row or rid in has:
+            raise SystemExit("頁に点が無い行の表が台帳と合わない (転記に点が残っている): " + rid)
 
 # --------------------------------------------------------------------------------------
 # 頁の画像から足す英語の注 (式は台帳の転記を規則で組んだまま。上書きの一覧には入れない)。
@@ -1135,11 +1347,11 @@ RULE_POS = [
     {"id": "ch17-044", "n": 1, "folio": "190", "y": 305, "x0": 973, "x1": 1022, "box": "903 285 1092 370 x6",
      "under": "ā₁ (字と添字 966–999、短いバー 971–985)・ā₂ の字 (999–1019)",
      "start": "ā₁ の短いバーの左端から 2 画素右。e (951–964) には掛からない",
-     "end": "ā₂ の字の右端から 3 画素右。添字 2 (1021〜) には掛からない"},
+     "end": "ā₂ の字の右端から 3 画素右。添字 2 (1021〜) の左端に 2 画素かかる"},
     {"id": "ch17-045", "n": 1, "folio": "190", "y": 371, "x0": 650, "x1": 703, "box": "580 351 773 436 x6",
      "under": "ā₁ (字と添字 649–682)・ā₂ の字 (682–702)",
      "start": "ā₁ の左端から 1 画素右。e (634–646) には掛からない",
-     "end": "ā₂ の字の右端から 1 画素右。添字 2 (703–716) には掛からない"},
+     "end": "ā₂ の字の右端から 1 画素右。添字 2 (703–716) の左端に 1 画素かかる"},
     {"id": "ch17-046", "n": 1, "folio": "190", "y": 440, "x0": 1066, "x1": 1116, "box": "996 420 1186 505 x6",
      "under": "ā₁ (1066–1085)・添字 1 (1087–1099)・ā₂ の字 (1101–1119)",
      "start": "ā₁ の左端。e (1051–1063) には掛からない",
@@ -1186,6 +1398,23 @@ RULE_POS = [
      "start": "ā₁ の左端から 2 画素右。斜線 (565–576) には掛からない",
      "end": "最後の ā の字の右端。添字 r − 1 (706〜) には掛からない"},
 ]
+
+
+def fill_rule_lengths():
+    """folio 190 の見比べの記録 (ch17-049) に、横線の長さを表 RULE_POS から入れる (数を手で書かない)。"""
+    ln = lambda rp: rp["x1"] - rp["x0"] + 1
+    f190 = [rp for rp in RULE_POS if rp["folio"] == "190"]
+    l049 = [ln(rp) for rp in f190 if rp["id"] == "ch17-049"]
+    l12 = [ln(rp) for rp in f190 if rp["id"] in ("ch17-044", "ch17-045", "ch17-046")]
+    lr = [ln(rp) for rp in f190 if rp["id"] not in ("ch17-044", "ch17-045", "ch17-046", "ch17-049")]
+    if len(l049) != 1 or not l12 or not lr or max(l12 + lr) >= l049[0]:
+        raise SystemExit("長い横線の表から folio 190 の長さを入れられない")
+    rem = PAGE_COMPARE["190"]["remark"]
+    rem["ch17-049"] = rem["ch17-049"] % {"len049": l049[0], "n12": len(l12), "lo12": min(l12), "hi12": max(l12),
+                                         "nr": len(lr), "lor": min(lr), "hir": max(lr)}
+
+
+fill_rule_lengths()
 
 
 # --------------------------------------------------------------------------------------
@@ -1284,7 +1513,7 @@ L = {
     "legend_items": [
         "基準にした版: J. M. Keynes, \\textit{A Treatise on Probability}, Macmillan, 1921 (初版)。"
         "この一覧の式は、全数台帳 (docs/全数台帳/ch10.md〜ch17.md) の「転記 (印刷どおり)」の欄を、"
-        "道具 tools/latex\\_part\\_ii.py の規則で LaTeX に直したものである。台帳の転記が頁の印刷と違うと分かった行は、"
+        "道具 tools/latex\\_part\\_ii.py の規則で LaTeX に直したものである。規則では頁のとおりに組めない行は、"
         "頁の画像のとおりに組んだ (下の「上書きした行」)。訳書の文・図・頁は入れていない。",
         "頁は 1921 年版に印刷された頁番号 (folio) で示す。",
         "行 ID の読み方: chNN-KKK は、第 NN 章の台帳の KKK 番目の行。",
@@ -1293,10 +1522,10 @@ L = {
         "台帳の転記は式を 1 行に書く。積み上げた分数は「$\\div$」または「/」と丸括弧で 1 行に書かれており、"
         "この一覧もそのとおりに組む (転記に「(分数)」の注記がある箇所だけ分数の形に組む)。"
         "字体 (立体・斜体) の別は転記に無いので、英字 1 字はすべて数式の斜体で組む。",
-        "上書きした行: 台帳の転記が頁の印刷と違う行と、転記が「(上にバー)」とだけ書いて掛かる範囲を書いていない行は、"
-        "1921 年版の頁の画像で確かめて、頁のとおりに組んだ (式は頁の印刷を優先する)。その行には、式の下に、"
-        "根拠にした画像 (原寸の頁画像の名前と切り抜きの枠)、台帳の転記のどこが違うかの英語の注、台帳の転記の欄を載せる。"
-        "台帳そのものは直していない。上書きした行のうち ch14-227 は、頁のとおり積み上げた分数の形に組んだ。",
+        "上書きした行: 転記が長い横線を「(上にバー)」と書く行 (範囲は備考にある) と、1 行の転記では分数の並びを"
+        "読み分けられない行 (ch14-227) は、1921 年版の頁の画像で確かめて、頁のとおりに組んだ。その行には、式の下に、"
+        "根拠にした画像 (原寸の頁画像の名前と切り抜きの枠)、頁の画像で見たことの英語の注、台帳の転記の欄を載せる。"
+        "頁との見比べで頁の印刷と違うと分かった転記は、台帳を頁に合わせて直してある (台帳の章頭の B82 の記録)。",
         "往復の検査は台帳の転記との一致しか見ない。転記そのものの欠けは、頁との見比べでしか見つからない。"
         "全行を頁の画像と見比べた頁は folio %(compared)s である (行ごとの結果と、長い横線の始まり・終わりの位置は "
         "README.md)。長い横線は、頁で横線の下にある字だけを横線の下に組んだ。",
@@ -1322,7 +1551,9 @@ L = {
     "unconv_none": "未変換の行は無い。",
     "ov_head": "上書きした行の一覧",
     "ov_none": "上書きした行は無い。",
-    "ovkind": {"differs": "台帳の転記が頁と違う", "scope": "台帳の転記にバーの掛かる範囲が無い"},
+    "ovkind": {"scope": "転記は長い横線を「(上にバー)」と書く。横線の端を頁のとおりに組んだ",
+               "layout": "転記は頁と同じ字。分数を頁のとおり積み上げて組んだ",
+               "differs": "台帳の転記が頁と違う"},
     "override": "上書き",
     "ov_text": "頁の画像のとおりに組んだ。",
     "ov_img": "根拠の画像",
@@ -1531,6 +1762,8 @@ def build_chapter(ch, d, coll):
     return "\n".join(out) + "\n", st, report
 
 
+# \KLine (判定・定理名、備考、照合語などの行) は右を揃えない (\raggedright)。定理名や式の断片のように途中で折れない
+# 英字の並びが行末に来ても、行の幅からはみ出さないようにするため (B82。この機械に TeX が無く、組版では確かめていない)。
 PREAMBLE = r"""% 道具 tools/latex_part_ii.py が作る。手で直さない。
 % 組版: xelatex main.tex または lualatex main.tex (目次のため 2 回)。
 \documentclass[autodetect-engine,dvipdfmx-if-dvi,ja=standard,a4paper,10pt]{bxjsarticle}
@@ -1574,7 +1807,7 @@ PREAMBLE = r"""% 道具 tools/latex_part_ii.py が作る。手で直さない。
 \newcommand{\KRowsEnd}{}
 \newcommand{\KRow}[7]{\par\addvspace{2.2ex plus 0.6ex}\noindent
   \textbf{#1}\quad %%L:row_folio%% #2\quad \S\,#3\quad #4 / #5\quad %%L:row_num%% #6\quad [#7]\par\nobreak}
-\newcommand{\KLine}[2]{\par\nobreak{\small\noindent\hangindent=2em\hangafter=1\relax\textbf{#1}\hspace{0.6em}#2\par}}
+\newcommand{\KLine}[2]{\par\nobreak{\small\raggedright\noindent\hangindent=2em\hangafter=1\relax\textbf{#1}\hspace{0.6em}#2\par}}
 \newcommand{\KRestate}[1]{\KLine{%%L:restate%%}{#1}}
 \newcommand{\KCite}[1]{\KLine{%%L:cite%%}{#1}}
 \newcommand{\KFormBox}[1]{\par\nobreak\vspace{0.6ex}\noindent\hspace{2em}%
@@ -1629,7 +1862,7 @@ def build_main(stats, unconv_all, over_all):
     compared = "・".join(sorted(PAGE_COMPARE))
     for item in L["legend_items"]:
         out.append("\\item " + item % {"total": total, "conv": conv, "over": over, "unconv": unconv,
-                                       "tag": LEDGER_TAG, "compared": compared})
+                                       "tag": LEDGER_VER, "compared": compared})
     out.append("\\end{enumerate}")
     out.append("\\subsection{%s}" % L["ov_head"])
     if not over_all:
@@ -1681,7 +1914,7 @@ def compare_rows(data):
         if not OVERRIDES[rid].get("free") and not override_base_ok(rid):
             raise SystemExit("上書きの LaTeX から上書きの分を取り除いても、台帳の転記の変換と同じにならない: " + rid)
     for rid in OVERRIDE_SINGLE:
-        if rid not in OVERRIDES or order[rid] in PAGE_COMPARE:
+        if rid not in order or order[rid] in PAGE_COMPARE:
             raise SystemExit("単独で確かめた行の一覧が合わない: " + rid)
     for folio in PAGE_SCANNED:
         if folio in PAGE_COMPARE or folio not in by_folio:
@@ -1700,6 +1933,7 @@ def compare_rows(data):
         seen_rule.add((rp["id"], rp["n"]))
         if not re.fullmatch(r"\d+ \d+ \d+ \d+ x\d", rp["box"]):
             raise SystemExit("長い横線の表の枠の形: " + rp["id"])
+    dot_punct_check(data)
     return out
 
 
@@ -1722,7 +1956,9 @@ def rule_pos_mismatch(data):
     return sorted(rid for rid in set(want) | set(got) if want.get(rid) != got.get(rid))
 
 
-RESULT_JA = {"same": "頁と同じ", "differs": "頁と違う → 上書き", "scope": "バーの範囲が転記に無い → 上書き"}
+RESULT_JA = {"same": "頁と同じ", "differs": "頁と違う → 上書き",
+             "scope": "頁と同じ (長い横線の端を頁のとおりに組むため上書き)",
+             "layout": "頁と同じ (分数を積み上げて組むため上書き)"}
 
 
 def md_cell(s):
@@ -1741,8 +1977,8 @@ def build_readme(data, stats, reports):
          "- この道具が確かめるのは静的な検査まで: 波括弧の対応、制御綴りが定義済みの表にあること、上付き・下付きの重なり、"
          "本文の字が `\\newunicodechar` の表にあること。TeX エンジンでの組版は、この道具では確かめていない。",
          "- 作り直し: `python3 -I -B tools/latex_part_ii.py --write`、検査: `--check`、ほかに `--report` `--overrides` "
-         "`--compare` `--measure DIR` `--rules` `--provenance` `--sample SEED` `--diff-tag TAG`。",
-         "- 台帳の版 (タグ): %s。" % LEDGER_TAG, "",
+         "`--compare` `--dots` `--measure DIR` `--rules` `--provenance` `--sample SEED` `--diff-tag TAG`。",
+         "- 台帳の版 (タグ): %s。" % LEDGER_VER, "",
          "## 行数", "",
          "| 章 | 台帳の行 | 規則で組んだ行 | 上書きした行 | 未変換の行 |", "| --- | ---: | ---: | ---: | ---: |"]
     for ch in CHAPTERS:
@@ -1752,28 +1988,45 @@ def build_readme(data, stats, reports):
     o += ["", "未変換の行は、台帳の種別が 参考 の行 (語による言明の要約など。式として組まない) だけである。"
           if all(key == "ref" for ch in CHAPTERS for _, key, _, _ in reports[ch]["unconv"])
           else "未変換の行は main.tex の「未変換の行の一覧」にある。", "",
-          "## 上書きの一覧 (式は頁の印刷を優先する)", "",
-          "台帳の転記が頁の印刷と違う行 (differs) と、転記が「(上にバー)」とだけ書いて掛かる範囲を書いていない行 (scope) を、"
-          "頁の画像のとおりに組んだ。台帳は直していない。根拠の画像は、1921 年版の頁を描画した原寸の画像 "
+          "## 上書きの一覧 (規則では頁のとおりに組めない行)", "",
+          "転記が長い横線を「(上にバー)」と書く行 (scope。範囲は台帳の備考にある) と、1 行の転記では分数の並びを"
+          "読み分けられない行 (layout) を、頁の画像のとおりに組んだ。台帳の転記が頁の印刷と違う行 (differs) は、"
+          "B82 で台帳を頁に合わせて直したので、今は無い。根拠の画像は、1921 年版の頁を描画した原寸の画像 "
           "(リポジトリの外の、原典照合の画像の置き場) の名前と、切り抜きの枠 (x0 y0 x1 y1、原寸画像の画素) と拡大率。", "",
           "| 行 ID | folio | 種類 | 頁のとおりの LaTeX | 根拠の画像と枠 | 台帳の転記 |", "| --- | --- | --- | --- | --- | --- |"]
     for rid, ov in OVERRIDES.items():
         o.append("| %s | %s | %s | `%s` | %s: %s | %s |" % (
             rid, ov["folio"], ov["kind"], md_cell(ov["tex"]), ov["img"], ov["box"], md_cell(ov["ledger"])))
     n_free = sum(1 for ov in OVERRIDES.values() if ov.get("free"))
-    o += ["", "上書きした %d 行のうち %d 行は、上書きの LaTeX から上書きの分 (長いバー・不等号の活字・細い空白) を取り除くと、"
+    o += ["", "上書きした %d 行のうち %d 行は、上書きの LaTeX から上書きの分 (長いバー・細い空白) を取り除くと、"
           "台帳の転記を規則で変換したものと同じになることを道具が確かめる。残りの %d 行 (%s) は分数を積み上げた形に"
           "組み直したので、この突き合わせをしていない。" % (
               len(OVERRIDES), len(OVERRIDES) - n_free, n_free,
               "・".join(r for r, ov in OVERRIDES.items() if ov.get("free"))),
-          "この突き合わせで、台帳の転記に読み替えを当ててから比べる行は次のとおり "
-          "(scope の行の「 (上にバー)」を取ることのほかに当てる読み替え)。", ""]
+          "この突き合わせで、scope の行は台帳の転記から「 (上にバー)」を取ってから比べる。"
+          + ("そのほかに読み替えを当ててから比べる行は次のとおり。" if any(ov.get("edit") for ov in OVERRIDES.values())
+             else "そのほかの読み替えを当てる行は無い。"), ""]
     for rid, ov in OVERRIDES.items():
         for old, new in ov.get("edit", []):
             o.append("- %s: 「%s」 → 「%s」" % (rid, old, new))
+    if any(ov.get("edit") for ov in OVERRIDES.values()):
+        o.append("")
+    o += ["### 台帳を頁に合わせて直し、上書きから外した行 (B82)", "",
+          "B80・B81 の見比べで、台帳の転記・備考が頁の印刷と違うと分かった行は、B82 で台帳を直した。直した転記は規則で"
+          "頁のとおりに組めるので、次の行は上書きの一覧から外した (頁の画像の名前と枠は、台帳の各章の章頭の B82 の記録)。", "",
+          "| 行 ID | folio | 頁の印刷 | 今の転記 |", "| --- | --- | --- | --- |"]
+    rows_now = {r[C_ID]: r for ch in CHAPTERS for r in data[ch]["rows"]}
+    for rid, what in UNOVERRIDDEN:
+        if rid in OVERRIDES:
+            raise SystemExit("上書きから外した行の表の行が、上書きの一覧にある: " + rid)
+        o.append("| %s | %s | %s | %s |" % (rid, rows_now[rid][C_FOLIO], md_cell(what), md_cell(rows_now[rid][C_T])))
+    o += ["", "同じ B82 で、上書きの一覧に残した行の転記も頁に合わせて直した: ch14-227 (分子の点を取った)、ch17-045・046・050・"
+          "051・053・054・057 (「 (上にバー)」を横線の下の字の並びの直後に置き直した。046 の a₂ の項は二重のバー ā̄₁ に)、"
+          "ch17-058・059・060 (e/ のあとの長い横線を転記に入れた)。ch17-055 は末尾の終止符を取った (上書きの一覧の行ではない)。"]
     o += ["",
           "長い横線は、頁で横線の下にある字だけを `\\overline` の中に入れて組む。folio 190 の横線は、ch17-049 を除いて、"
-          "最後の ā の字で終わり、その添字 (r−1、2) の上には掛からないので、`\\overline{… \\bar{a}}_{r-1}` の形に組んだ。"
+          "最後の ā の字で終わるので、`\\overline{… \\bar{a}}_{r-1}` の形に組んだ (添字 r−1 には掛からない。ch17-044・045 は、"
+          "横線の右端が添字 2 の左端に 2 画素・1 画素かかる)。"
           "横線が隣の字に数画素かかる・全体が数画素ずれている、は式に入れず、英語の注に書いた。", "",
           "## 頁の画像との見比べの記録", "",
           "往復の検査は台帳の転記との一致しか見ない。転記そのものの欠けは、頁との見比べでしか見つからない。",
@@ -1783,13 +2036,77 @@ def build_readme(data, stats, reports):
     for folio, rows in compare_rows(data):
         pc = PAGE_COMPARE[folio]
         n_diff = sum(1 for _, res, _ in rows if res != "same")
-        o += ["### folio %s (%s〜%s、%d 行: 頁と同じ %d、上書き %d)" % (
-            folio, pc["first"], pc["last"], pc["n"], pc["n"] - n_diff, n_diff), "",
+        o += ["### folio %s (%s〜%s、%d 行: 転記が頁と違う行 %d、頁のとおりに組むため上書きした行 %d)" % (
+            folio, pc["first"], pc["last"], pc["n"], sum(1 for _, res, _ in rows if res == "differs"), n_diff), "",
             "見た画像: " + "; ".join(pc["imgs"]), "",
             "| 行 ID | 結果 | 気づいたこと |", "| --- | --- | --- |"]
         for rid, res, rem in rows:
             o.append("| %s | %s | %s |" % (rid, RESULT_JA[res], md_cell(rem)))
         o.append("")
+    folio_of = {r[C_ID]: r[C_FOLIO] for ch in CHAPTERS for r in data[ch]["rows"]}
+    dots = dot_rows(data)
+    n_cmp_rows = sum(pc["n"] for pc in PAGE_COMPARE.values())
+    o += ["### 式の末尾の句読点 (B82 r1・r2)", "",
+          "式の末尾の句読点 (「,」「.」「;」) は、台帳の転記に入れる (決まりは `docs/全数台帳/README.md`)。"
+          "上の %d 頁 (folio %s) の %d 行のうち、式の行の全部 (%d 行) と、記法を名付ける行 %s について、末尾の句読点を"
+          "頁と比べた (式の行は B82 r1、%s は B82 r2)。頁と違っていた %d 行 (%s) の転記に、頁の句読点を入れた "
+          "(上の表の「気づいたこと」)。比べたほかの行の末尾は転記のとおりだった。"
+          "この %d 頁の残りの %d 行 (式でない行) は、頁で見たうえで、決まりの対象にしていない (下の 2 つ目の表)。" % (
+              len(PAGE_COMPARE), "・".join(sorted(PAGE_COMPARE)), n_cmp_rows, n_cmp_rows - len(PUNCT_SKIP)
+              - len(PUNCT_FIXED_R2), "・".join(PUNCT_FIXED_R2), "・".join(PUNCT_FIXED_R2), len(PUNCT_FIXED),
+              "・".join("%s「%s」" % (rid, p) for rid, p in PUNCT_FIXED.items()), len(PAGE_COMPARE), len(PUNCT_SKIP)),
+          "**末尾の句読点を頁と比べたのは、この %d 頁だけである。** ほかの頁の行の末尾の句読点は、頁と比べていない。"
+          % len(PAGE_COMPARE), "",
+          "| folio | 見た枠 (img_all/hires/folio_NNN.png) |", "| --- | --- |"]
+    for folio in sorted(PUNCT_IMGS):
+        o.append("| %s | %s |" % (folio, PUNCT_IMGS[folio]))
+    o += ["",
+          "決まりの対象にしていない %d 行 (B82 r2 で頁を見た。「;」でつないだ行の、最後の記法の後ろの句読点を転記に"
+          "入れるかどうかは、決まりが無く裁定待ち):" % len(PUNCT_SKIP), "",
+          "| 行 ID | folio | なぜ対象にしないか | 頁でその後ろにあるもの | 見た枠 (img_all/hires/) |",
+          "| --- | --- | --- | --- | --- |"]
+    for rid, (why, page, box) in PUNCT_SKIP.items():
+        o.append("| %s | %s | %s | %s | %s |" % (rid, folio_of[rid], md_cell(why), md_cell(page), box))
+    o += ["",
+          "### 積の点の高さ (B82 r1)", "",
+          "積の点は、頁の高さで書き分ける (決まりは `docs/全数台帳/README.md`): 頁で中ほどの高さ (組み上げた分数の横線の"
+          "高さ、または字の並び線よりはっきり上) に打った点は、転記で「·」、LaTeX で `\\cdot`。並び線の上に打った点は、"
+          "転記で「 . 」、LaTeX で `\\mathbin{.}`。",
+          "B82 r1 で、第 II 部の台帳の転記に積の点のある行を全部、原寸の頁画像 (img_all/hires/folio_NNN.png) で点を "
+          "1 つずつ測って見た (測った値と判じ方は `docs/全数台帳/ch14.md` の章頭の B82 r1 の記録。見た枠は、図鑑の座標表 "
+          "`docs/atlas/chNN/coords.json` のその行の帯)。今の台帳で転記に積の点のある行は %d 行 (folio %s〜%s) で、"
+          "そのうち「·」のある行は %d 行。" % (
+              len(dots), min(f for _, f, _, _ in dots), max(f for _, f, _, _ in dots),
+              sum(1 for _, _, _, nm in dots if nm)), "",
+          "| 行 ID | folio | 頁の点 | 転記 |", "| --- | --- | --- | --- |"]
+    for rid, (n, what) in DOT_RAISED.items():
+        o.append("| %s | %s | %s | 「·」に直した (%d 個) |" % (rid, folio_of[rid], md_cell(what), n))
+    for rid, n in DOT_KEPT.items():
+        o.append("| %s | %s | 中ほどの高さ (頁で確かめた) | もとから「·」(%d 個) |" % (rid, folio_of[rid], n))
+    for rid, what in DOT_OPEN.items():
+        o.append("| %s | %s | 判じられない: %s | 直していない (「.」のまま) |" % (rid, folio_of[rid], md_cell(what)))
+    for rid, what in DOT_ABSENT.items():
+        o.append("| %s | %s | 頁に点が無い: %s | 「 . 」を取った |" % (rid, folio_of[rid], md_cell(what)))
+    o += ["",
+          "表に無い行の点は、頁で並び線の上にあり、転記は「.」のままである (行 ID は下の「積の点のある行の全部」)。"
+          "判じられない行は、点が横線の高さと並び線の間にあるか、同じ行・隣の行の終止符と同じ高さにあって、"
+          "どちらとも言えなかった行で、転記は変えず、台帳の備考に「%s」と書いた (B82 r2 の裁定)。" % DOT_OPEN_REMARK, "",
+          "#### 積の点のある行の全部 (%d 行)" % len(dots), "",
+          "今の台帳で転記に積の点のある行の全部。道具の `--dots` が同じ一覧を、見た枠 (図鑑の座標表の、その行の帯) つきで"
+          "出す。「頁での高さ」は、中ほど (「·」)・並び線の上 (「.」)・判じられない、の 3 つ。章ごとの行数: %s。" % (
+              "、".join("ch%d %d 行" % (ch, sum(1 for rid, _, _, _ in dots if rid.startswith("ch%d-" % ch)))
+                        for ch in CHAPTERS)), "",
+          "| 行 ID | folio | 転記の「.」 | 転記の「·」 | 頁での高さ | 直したかどうか |",
+          "| --- | --- | ---: | ---: | --- | --- |"]
+    tab = dot_table(data)
+    for rid, folio, nb, nm, height, fixed in tab:
+        o.append("| %s | %s | %d | %d | %s | %s |" % (rid, folio, nb, nm, height, fixed))
+    o += ["",
+          "頁での高さごとの行数: %s。直した行は %d 行。" % (
+              "、".join("%s %d 行" % (k, sum(1 for t in tab if t[4].startswith(k)))
+                        for k in ("中ほど", "並び線の上", "判じられない")),
+              sum(1 for t in tab if t[5].startswith("直した"))),
+          "%s は、頁に点が無く、転記の「 . 」を取ったので、この一覧に無い。" % "・".join(DOT_ABSENT), ""]
     o += ["### 長い横線の始まりと終わりの位置 (folio 135・142・143・144・190)", "",
           "長い横線 (否定の長いバー) %d 本について、横線の左右の端と、その下の字の左右の端を、原寸の頁画像 "
           "(img_all/hires/folio_NNN.png、幅 1445 画素) の画素で測った。横線の端は、横に 30 画素以上続く黒の連なりを"
@@ -1807,7 +2124,8 @@ def build_readme(data, stats, reports):
             rp["x1"] - rp["x0"] + 1, md_cell(rp["under"]), md_cell(rp["start"]), md_cell(rp["end"]),
             rp["folio"], rp["box"]))
     o += ["",
-          "横線の位置が、台帳の転記・備考の書き方 (全体の上に 1 本のバー) と違った行は ch13-117 で、上書きの一覧に入れた。"
+          "ch13-117 は、横線が h₁ の字の右 (添字 1 の上) から斜線の上まで延びる (B82 で台帳の転記・備考をこの位置に合わせて"
+          "直したので、規則で組める)。"
           "ch17-049 は横線が e の右 3/5 の上から始まる (式は ā₁ … ā_{r−1} の上のバーに組み、注に書いた)。"
           "ch17-057 の左辺は横線が e の右半分の上から始まる。ch13-144・ch17-058 は、横線の全体が左に約 7 画素ずれている。",
           "測り直し: `python3 -I -B tools/latex_part_ii.py --measure <原寸画像の置き場>` (画像はリポジトリの外にあるので、"
@@ -1821,7 +2139,9 @@ def build_readme(data, stats, reports):
             o.append("| %s | %s | %s | %s: %s |" % (rid, pn["folio"], md_cell(x), pn["img"], pn["box"]))
     o += ["",
           "### その行だけを確かめた行", "",
-          "%s は、行のある箇所だけを原寸の切り抜きで確かめた (その頁の全行の見比べはしていない)。" % "・".join(OVERRIDE_SINGLE), "",
+          "%s は、行のある箇所だけを原寸の切り抜きで確かめた (その頁の全行の見比べはしていない)。4 か所とも、活字は"
+          "上が <、中が =、下が > で、B82 で直した転記 (⋚) のとおり。見た画像: %s。" % (
+              "・".join(OVERRIDE_SINGLE), SINGLE_IMG), "",
           "### 長いバーを探して粗く見た頁", "",
           "転記にバーのある行をもつ残りの頁 (folio %s) は、頁全体の画像で長いバーの有無だけを見た (全行の見比べはしていない)。"
           "長いバーは、上の folio 135・142・143・144・190 のほかには見つからなかった。folio 184 の根号の上の横線 "
@@ -2261,9 +2581,8 @@ def cmd_report():
 def cmd_overrides():
     data, coll, files, stats, reports = build_all()
     compare_rows(data)
-    print("上書きの一覧: %d 行 (differs %d、scope %d)" % (
-        len(OVERRIDES), sum(1 for ov in OVERRIDES.values() if ov["kind"] == "differs"),
-        sum(1 for ov in OVERRIDES.values() if ov["kind"] == "scope")))
+    print("上書きの一覧: %d 行 (%s)" % (len(OVERRIDES), "、".join(
+        "%s %d" % (k, sum(1 for ov in OVERRIDES.values() if ov["kind"] == k)) for k in ("scope", "layout", "differs"))))
     for rid, ov in OVERRIDES.items():
         print("%s | folio %s | %s%s" % (rid, ov["folio"], ov["kind"], " | free (突き合わせなし)" if ov.get("free") else ""))
         print("    台帳の転記: " + ov["ledger"])
@@ -2279,8 +2598,8 @@ def cmd_compare():
     for folio, rows in compare_rows(data):
         pc = PAGE_COMPARE[folio]
         n_diff = sum(1 for _, res, _ in rows if res != "same")
-        print("## folio %s: %s〜%s %d 行 (頁と同じ %d、上書き %d)" % (
-            folio, pc["first"], pc["last"], pc["n"], pc["n"] - n_diff, n_diff))
+        print("## folio %s: %s〜%s %d 行 (転記が頁と違う行 %d、頁のとおりに組むため上書きした行 %d)" % (
+            folio, pc["first"], pc["last"], pc["n"], sum(1 for _, res, _ in rows if res == "differs"), n_diff))
         print("   見た画像: " + "; ".join(pc["imgs"]))
         for rid, res, rem in rows:
             print("   %s  %s%s" % (rid, RESULT_JA[res], ("  — " + rem) if rem else ""))
@@ -2348,7 +2667,7 @@ def cmd_provenance():
         # 数字は両側とも 0 に均してから、表 L の文言を取り除く
         rest = re.sub(r"\d+", "0", ln)
         for s in sorted(fixed, key=len, reverse=True):
-            s2 = re.sub(r"%\((total|conv|over|unconv)\)d", "0", s).replace("%(tag)s", LEDGER_TAG).replace(
+            s2 = re.sub(r"%\((total|conv|over|unconv)\)d", "0", s).replace("%(tag)s", LEDGER_VER).replace(
                 "%(compared)s", "・".join(sorted(PAGE_COMPARE))).replace("%s", "")
             for piece in (s2, s.split("%s")[0], s.split("%(")[0]):
                 piece = re.sub(r"\d+", "0", piece)
@@ -2501,6 +2820,8 @@ def main():
         return cmd_overrides()
     if a == ["--compare"]:
         return cmd_compare()
+    if a == ["--dots"]:
+        return cmd_dots()
     if a == ["--rules"]:
         doc = __doc__
         print(doc[doc.index("=== 対象の行の決め方"):].rstrip())

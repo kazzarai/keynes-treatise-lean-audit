@@ -99,6 +99,7 @@
 \newunicodechar{≮}{\ensuremath{\nless}}
 \newunicodechar{⊃}{\ensuremath{\supset}}
 \newunicodechar{⊤}{\ensuremath{\top}}
+\newunicodechar{⋚}{\ensuremath{\lesseqgtr}}
 \newunicodechar{⋛}{\ensuremath{\gtreqless}}
 \newunicodechar{★}{\ensuremath{\bigstar}}
 \newunicodechar{✎}{\ding{46}}
@@ -153,7 +154,7 @@
 \newcommand{\KRowsEnd}{}
 \newcommand{\KRow}[7]{\par\addvspace{2.2ex plus 0.6ex}\noindent
   \textbf{#1}\quad folio #2\quad \S\,#3\quad #4 / #5\quad 番号 #6\quad [#7]\par\nobreak}
-\newcommand{\KLine}[2]{\par\nobreak{\small\noindent\hangindent=2em\hangafter=1\relax\textbf{#1}\hspace{0.6em}#2\par}}
+\newcommand{\KLine}[2]{\par\nobreak{\small\raggedright\noindent\hangindent=2em\hangafter=1\relax\textbf{#1}\hspace{0.6em}#2\par}}
 \newcommand{\KRestate}[1]{\KLine{再掲}{#1}}
 \newcommand{\KCite}[1]{\KLine{引用元}{#1}}
 \newcommand{\KFormBox}[1]{\par\nobreak\vspace{0.6ex}\noindent\hspace{2em}%
@@ -169,8 +170,9 @@
 \KWhy{collision}{往復で区別できない書き方がある}
 \newcommand{\KUnconv}[2]{\KLine{未変換}{\csname KWH:#1\endcsname}\KLine{転記の欄}{#2}}
 \newcommand{\KOvKind}[2]{\expandafter\newcommand\csname KOV:#1\endcsname{#2}}
+\KOvKind{scope}{転記は長い横線を「(上にバー)」と書く。横線の端を頁のとおりに組んだ}
+\KOvKind{layout}{転記は頁と同じ字。分数を頁のとおり積み上げて組んだ}
 \KOvKind{differs}{台帳の転記が頁と違う}
-\KOvKind{scope}{台帳の転記にバーの掛かる範囲が無い}
 \newcommand{\KOverride}[5]{\KLine{上書き}{#1 (\csname KOV:#5\endcsname): 頁の画像のとおりに組んだ。 根拠の画像 #3 (folio #2), 枠 #4}}
 \newcommand{\KLedgerT}[1]{\KLine{台帳の転記}{#1}}
 \newcommand{\KPrint}[1]{\par\nobreak\noindent\hspace{2em}{\small [#1]\par}}
@@ -190,30 +192,24 @@
 \maketitle
 \section{凡例}
 \begin{enumerate}
-\item 基準にした版: J. M. Keynes, \textit{A Treatise on Probability}, Macmillan, 1921 (初版)。この一覧の式は、全数台帳 (docs/全数台帳/ch10.md〜ch17.md) の「転記 (印刷どおり)」の欄を、道具 tools/latex\_part\_ii.py の規則で LaTeX に直したものである。台帳の転記が頁の印刷と違うと分かった行は、頁の画像のとおりに組んだ (下の「上書きした行」)。訳書の文・図・頁は入れていない。
+\item 基準にした版: J. M. Keynes, \textit{A Treatise on Probability}, Macmillan, 1921 (初版)。この一覧の式は、全数台帳 (docs/全数台帳/ch10.md〜ch17.md) の「転記 (印刷どおり)」の欄を、道具 tools/latex\_part\_ii.py の規則で LaTeX に直したものである。規則では頁のとおりに組めない行は、頁の画像のとおりに組んだ (下の「上書きした行」)。訳書の文・図・頁は入れていない。
 \item 頁は 1921 年版に印刷された頁番号 (folio) で示す。
 \item 行 ID の読み方: chNN-KKK は、第 NN 章の台帳の KKK 番目の行。
 \item 式は印刷どおりに組む。台帳が印刷の誤りとして \ding{46} を付けた行も、式は印刷のままである。直した形は、その行の判定・備考と、その行の下に引いた COLLATION の行に書かれている。
 \item 台帳の転記は式を 1 行に書く。積み上げた分数は「$\div$」または「/」と丸括弧で 1 行に書かれており、この一覧もそのとおりに組む (転記に「(分数)」の注記がある箇所だけ分数の形に組む)。字体 (立体・斜体) の別は転記に無いので、英字 1 字はすべて数式の斜体で組む。
-\item 上書きした行: 台帳の転記が頁の印刷と違う行と、転記が「(上にバー)」とだけ書いて掛かる範囲を書いていない行は、1921 年版の頁の画像で確かめて、頁のとおりに組んだ (式は頁の印刷を優先する)。その行には、式の下に、根拠にした画像 (原寸の頁画像の名前と切り抜きの枠)、台帳の転記のどこが違うかの英語の注、台帳の転記の欄を載せる。台帳そのものは直していない。上書きした行のうち ch14-227 は、頁のとおり積み上げた分数の形に組んだ。
+\item 上書きした行: 転記が長い横線を「(上にバー)」と書く行 (範囲は備考にある) と、1 行の転記では分数の並びを読み分けられない行 (ch14-227) は、1921 年版の頁の画像で確かめて、頁のとおりに組んだ。その行には、式の下に、根拠にした画像 (原寸の頁画像の名前と切り抜きの枠)、頁の画像で見たことの英語の注、台帳の転記の欄を載せる。頁との見比べで頁の印刷と違うと分かった転記は、台帳を頁に合わせて直してある (台帳の章頭の B82 の記録)。
 \item 往復の検査は台帳の転記との一致しか見ない。転記そのものの欠けは、頁との見比べでしか見つからない。全行を頁の画像と見比べた頁は folio 135・142・143・144・156・190 である (行ごとの結果と、長い横線の始まり・終わりの位置は README.md)。長い横線は、頁で横線の下にある字だけを横線の下に組んだ。
 \item 角括弧の英語の注 [\,\ldots\ in print] は、台帳の備考・判定の欄にある印刷の形・判読・欠け・印刷の引用番号についての注を、道具の表で短い英語にしたものである。もとの日本語の注は備考の欄にそのまま載っている。
 \item 判定の記号 (台帳の式の行): \ding{51} 印刷形、$\approx$ 同値形、\ding{46} 修正形、定 定義対応、未。記法・裸記号・参考の行には判定の記号が無い。判定・定理名と備考は、台帳の欄を 1 字も変えずに載せる。
 \item 載せる行: 台帳の「式/記法」の欄が 式・記法・裸記号 の行を組む。裸記号の行は台帳の集計で数えない行だが、印刷にある記号の転記なので載せる。参考 の行は式として組まず、転記の欄をそのまま載せて未変換に数える。
-\item 未変換の行: 変換の規則に当てはまらない行は推定で組まず、転記の欄をそのまま載せる。全 985 行のうち、規則で組んだ行 960、上書きした行 19、未変換 6 (下の一覧)。
-\item この一覧は、台帳の版 (タグ) v1.43 から作った。
+\item 未変換の行: 変換の規則に当てはまらない行は推定で組まず、転記の欄をそのまま載せる。全 985 行のうち、規則で組んだ行 966、上書きした行 13、未変換 6 (下の一覧)。
+\item この一覧は、台帳の版 (タグ) v1.44 に B82・B82 r1・B82 r2 の直し (ch12・ch13・ch14・ch17 の転記・照合語・備考を頁の印刷に合わせた。ch10・ch14・ch16 の 8 行の備考に、点の高さを画像で判じられないことを書いた) を入れたもの から作った。
 \item 章ごとの考察は、docs/COLLATION\_INDEX\_1921.md の行と、台帳の章頭の記録からの抜き書きである (1 字も変えない。文の途中から抜いたものがある)。文ごとに出どころを付ける。抜き書きの中の本数は、その記録の回の時点の数である (回は出どころに示す)。今の本数は各章の「集計」の表にある。
 \item COLLATION の行別の表のうち、分類が E で注記が空の行 (印刷と Lean が同じ形で、注記に書くことが無い行) は、章ごとの考察に引かない。分類が E でも注記のある行と、E 以外の分類の行は考察に引く。\ding{46} の行の下には、その番号の行別の表の行を、分類によらず全部引く。
 \item 組版は XeLaTeX または LuaLaTeX。PDF は別の環境で組む (この道具がするのは .tex の静的な検査まで)。この .tex は道具が作る。手で直さない。
 \end{enumerate}
 \subsection{上書きした行の一覧}
-\KOverrideItem{ch12-018}{135}{differs}
-\KOverrideItem{ch12-047}{136}{differs}
-\KOverrideItem{ch12-048}{136}{differs}
-\KOverrideItem{ch12-050}{136}{differs}
-\KOverrideItem{ch12-051}{136}{differs}
-\KOverrideItem{ch13-117}{142}{differs}
-\KOverrideItem{ch14-227}{156}{differs}
+\KOverrideItem{ch14-227}{156}{layout}
 \KOverrideItem{ch17-044}{190}{scope}
 \KOverrideItem{ch17-045}{190}{scope}
 \KOverrideItem{ch17-046}{190}{scope}
@@ -223,9 +219,9 @@
 \KOverrideItem{ch17-053}{190}{scope}
 \KOverrideItem{ch17-054}{190}{scope}
 \KOverrideItem{ch17-057}{190}{scope}
-\KOverrideItem{ch17-058}{190}{differs}
-\KOverrideItem{ch17-059}{190}{differs}
-\KOverrideItem{ch17-060}{190}{differs}
+\KOverrideItem{ch17-058}{190}{scope}
+\KOverrideItem{ch17-059}{190}{scope}
+\KOverrideItem{ch17-060}{190}{scope}
 \subsection{未変換の行の一覧}
 \KUnconvItem{ch14-087}{147}{ref}
 \KUnconvItem{ch14-089}{147}{ref}

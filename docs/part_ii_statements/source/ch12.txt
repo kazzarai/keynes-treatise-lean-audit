@@ -159,7 +159,7 @@ section: 5
 rows: ch12-018 ch12-019 ch12-020 ch12-021 ch12-022 ch12-023
 seen: img_all/folio_135.png; hires/folio_135.png crop (560,810)-(960,960) zoom 3
 check: agrees
-ledger: ch12-018 || In the first line the bar is printed over `$+\,b$' only (it does not reach the $a$). The ledger transcribes the line as $(a+b\equiv\bar{a}\bar{b})/h=1$ and reads the bar as one bar over $a+b$.
+ledger: ch12-018 || In the first line the bar is printed over `$+\,b$' only (it does not reach the $a$). The ledger transcribes the bar so, and records as its reading the negation of the whole of $a+b$.
 ---
 \begin{gather*}
 (a\,\overline{+\,b}\equiv\bar{a}\bar{b})/h=1\\
@@ -274,7 +274,7 @@ leadrows: ch12-032
 seen: img_all/folio_136.png; hires/folio_136.png crop (330,2050)-(800,2190) zoom 3
 check: agrees
 lead: (iv.) If $\mathrm{P}$, $\mathrm{Q}$, $\mathrm{R}$ are relations of probability such that the products $\mathrm{PQ}$, $\mathrm{PR}$ and the sums $\mathrm{P}+\mathrm{Q}$, $\mathrm{P}+\mathrm{R}$ exist, then :
-ledger: ch12-047 ch12-048 ch12-050 ch12-051 || The stacked sign is printed with $<$ above, $=$ in the middle and $>$ below. The ledger writes it with the glyph that has $>$ above.
+note: The stacked sign is printed with $<$ above, $=$ in the middle and $>$ below.
 ---
 If $\mathrm{PQ}\lesseqgtr\mathrm{PR}$, then $\mathrm{Q}\lesseqgtr\mathrm{R}$ unless $\mathrm{P}=0$. If $\mathrm{P}+\mathrm{Q}\lesseqgtr\mathrm{P}+\mathrm{R}$, then $\mathrm{Q}\lesseqgtr\mathrm{R}$ and conversely.
 

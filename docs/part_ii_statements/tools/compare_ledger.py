@@ -63,6 +63,8 @@ OPERATORS = set("=<>/+:{}") | {MINUS, "\u2261", "\u221d", "\u2283", "\u2234", "\
 L_FORMULA, L_NOTATION = "\u5f0f", "\u8a18\u6cd5"
 L_SYMBOLS, L_REFERENCE = "\u88f8\u8a18\u53f7", "\u53c2\u8003"
 L_BAR, L_FRACTION = "\u4e0a\u306b\u30d0\u30fc", "\u5206\u6570"
+# `(X <the words: bar over>)': the ledger encloses the symbols X that stand under a long bar
+BAR_OVER = re.compile(r"\(([^()]*?) \u306e" + L_BAR + r"\)")
 CLASS_NAME = {L_FORMULA: "formula", L_NOTATION: "notation", L_SYMBOLS: "symbols", L_REFERENCE: "reference"}
 JAPANESE = re.compile("[\u3040-\u30ff\u3400-\u9fff]")
 ANNOTATION = re.compile(r"\s*\(([^()]*[\u3040-\u30ff\u3400-\u9fff][^()]*)\)")
@@ -284,6 +286,9 @@ def ledger_groups(t):
 def ledger_form(text):
     """Ledger transcription -> (string in the common way of writing, set of notes)."""
     notes = set()
+    if BAR_OVER.search(text):
+        notes.add("bar marked")
+        text = BAR_OVER.sub(lambda m: OV_OPEN + m.group(1) + OV_CLOSE, text)
     for m in ANNOTATION.finditer(text):
         notes.add("bar" if L_BAR in m.group(1) else "fraction" if L_FRACTION in m.group(1) else "words")
     t = ANNOTATION.sub("", text)
@@ -306,13 +311,15 @@ def skeleton(chars):
     return "".join(sk), idx
 
 
-def fragment_regex(tokens, relax):
+def fragment_regex(tokens, relax, bars=False):
+    """bars: the row marks the symbols under a long bar, so the ends of the bar are compared too."""
     parts = []
     for ch, _mode, tag in tokens:
         if tag == "F":
             parts.append({FR_OPEN: r"\(*", FR_CLOSE: r"\)*", FR_BAR: r"\)*[" + FR_BAR + r"/]\(*"}[ch])
         elif tag == "O":
-            continue
+            if bars:
+                parts.append(re.escape(ch))
         elif tag == "N":
             parts.append("" if "mark" in relax else re.escape(ch))
         elif ch == "\u00b7" and "dot" in relax:
@@ -335,6 +342,7 @@ def precise(toks, a0, b0, row):
     hi = b0
     while hi + 1 < len(toks) and toks[hi + 1][0] in DROP:
         hi += 1
+    bars = OV_OPEN in row
     for relax in RELAX:
         r = row
         if "dot" in relax:
@@ -345,7 +353,7 @@ def precise(toks, a0, b0, row):
             r = r.replace(MARK, "")
         for a in range(lo, a0 + 1):                 # widest first
             for b in range(hi, b0 - 1, -1):
-                if re.fullmatch(fragment_regex(toks[a:b + 1], relax), r):
+                if re.fullmatch(fragment_regex(toks[a:b + 1], relax, bars), r):
                     return relax, a, b
     return None, a0, b0
 
@@ -410,12 +418,21 @@ def compare_item(it, rows):
                 res["notes"].append("the ledger adds in words that this is a fraction")
             if "words" in notes:
                 res["notes"].append("the ledger adds a remark in words")
-            if "O" in tags and "bar" in notes:
+            bar_ends = False
+            if relax is None and "bar marked" in notes and "O" in tags:
+                # the same symbols, but the long bar does not stand over the same ones?
+                relax, a2, b2 = precise(toks, a0, b0, form.replace(OV_OPEN, "").replace(OV_CLOSE, ""))
+                bar_ends = relax is not None
+            if "O" in tags and "bar marked" in notes:
+                res["notes"].append("long bar; the ledger marks the symbols under it, and these are compared")
+            elif "O" in tags and "bar" in notes:
                 res["notes"].append("long bar, stated in words in the ledger")
             elif "O" in tags:
                 res["diff"].append("the statement has a long bar that the ledger transcription does not show")
-            elif "bar" in notes:
+            elif "bar" in notes or "bar marked" in notes:
                 res["diff"].append("the ledger notes a long bar that the statement does not have")
+            if bar_ends:
+                res["diff"].append("the long bar does not stand over the same symbols on the two sides")
             if relax is None:
                 res["diff"].append("brackets or marks differ")
             else:
@@ -499,7 +516,10 @@ Both sides are brought to one way of writing before they are compared.
   three places `\u27e6`, `\u00f7`, `\u27e7` and nowhere else. At those places a printed round bracket
   cannot be told from one added by the ledger: the printed ones are required, more are allowed.
 * A long bar over several letters is `\u27ea..\u27eb` on the side of the statement. The ledger states such
-  a bar in words after the formula; where it does, the row is counted as agreeing.
+  a bar in words, in one of two ways. Where it encloses the symbols under the bar in round brackets
+  together with the words, the bar is `\u27ea..\u27eb` on the side of the ledger as well, and a row agrees
+  only if the bar stands over the same symbols. Where it adds the words after the symbols, how far the
+  bar reaches is not compared, and the row is counted as agreeing.
 * A brace printed over several lines is `{a,b,c}` on both sides.
 * A foot-note mark is `\u2020`. A passage left out of a statement is `\u00a6`; no row can lie across it.
 * The tags `Def.`, `(i.)`, `(ii.)`, `(iii.)` printed at the right of a display are not compared.
@@ -595,7 +615,11 @@ def trial():
             text = r[li.TEXT]
             skip = set()
             for m in ANNOTATION.finditer(text):
+                bm = BAR_OVER.fullmatch(m.group(0).strip())
                 skip.update(range(m.start(), m.end()))
+                if bm:
+                    inner = m.start() + m.group(0).index("(") + 1
+                    skip.difference_update(range(inner, inner + len(bm.group(1))))
             for p, c in enumerate(text):
                 if c.isspace() or p in skip:
                     continue
