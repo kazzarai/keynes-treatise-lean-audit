@@ -6,8 +6,8 @@
 \KSum{n}{16}
 \KSum{b}{2}
 \KSum{r}{0}
-\KSum{conv}{69}
-\KSum{over}{5}
+\KSum{conv}{74}
+\KSum{over}{0}
 \KSum{unconv}{0}
 \KSum{ok}{40}
 \KSum{eq}{9}
@@ -115,25 +115,23 @@
 \KRemark{公理 (i.) は語で書かれ関係記号なし; 「一意」は Lean では関数 PrI であることで表す。裸記号 (補則 1、数えない)}
 \KRowEnd
 \KRow{ch12-016}{135}{5}{本文}{行内}{(ii.)}{式}
-\KFormI{(a\equiv b)/h = 1}
+\KFormI{(a\equiv b)/h = 1,}
 \KAnchor{(ii.) If (a≡b)/h = 1, and x is}
 \KVerdict{✓ 10i/th\KU{}12\KU{}r017 (前件 (a≡b)/h = 1 を印刷どおり前提 hcert に; 公理 (i) の但し書き Cons h・Cons (iand a h) 付き); 旧 (≈): P2,3a,3b,3c/ax\KU{}ii (前件 KEq = b/ah = 1 ∧ a/bh = 1、Def. VIII の代入)}
 \KRemark{等値の公理 前件。B62: ≈ → ✓ (10i/th\KU{}12\KU{}r017 の前提が印刷の (a≡b)/h = 1 そのもの; 旧 ax\KU{}ii の前件は Def. VIII を代入した KEq)}
 \KRowEnd
 \KRow{ch12-017}{135}{5}{本文}{行内}{(ii.)}{式}
-\KFormI{x/ah = x/bh}
+\KFormI{x/ah = x/bh.}
 \KAnchor{x is a proposition, x/ah = x/bh}
 \KVerdict{✓ 10i/th\KU{}12\KU{}r017 (後件; 修復版の枠では Def. X と (12) から導く定理、公理ではない); 旧: P2,3a,3b,3c/ax\KU{}ii (後件)}
 \KRemark{後件}
 \KRowEnd
 \KRow{ch12-018}{135}{5}{本文}{表示}{(iii.)}{式}
-\KFormD{(a\,\overline{+\,b} \equiv \bar{a}\bar{b})/h = 1}
-\KOverride{ch12-018}{135}{img\KU{}all/hires/folio\KU{}135.png}{300 560 1200 900 x3}{differs}
-\KPrint{the bar in print covers ``$+\,b$'' only; the ledger reads it as the negation of $a + b$}
-\KLedgerT{(a + b ≡ ā\KTbar{b})/h = 1}
+\KFormD{(a \KBarOver{+ b} \equiv  \bar{a}\bar{b})/h = 1}
+\KPrint{the long rule in print covers ``$+\,b$'' only and does not reach $a$; it is read as the negation of $a + b$}
 \KAnchor{(iii.)}
 \KVerdict{≈ 6c/ax\KU{}iii\KU{}taut (図式の代入: Taut f の f に印刷の式を入れる; Cons h 付き)}
-\KRemark{第 1 行。印刷は a + b の上に 1 本のバー (De Morgan)}
+\KRemark{第 1 行。長い横線は「+ b」の上だけで、a には届かない。読みは a + b の全体の否定 (De Morgan)}
 \KRowEnd
 \KRow{ch12-019}{135}{5}{本文}{表示}{(iii.)}{式}
 \KFormD{(aa\equiv a)/h = 1}
@@ -155,13 +153,13 @@
 \KRemark{第 4 行}
 \KRowEnd
 \KRow{ch12-022}{135}{5}{本文}{行内}{(iii.)}{式}
-\KFormI{a/h = 1}
+\KFormI{a/h = 1,}
 \KAnchor{If a/h = 1, ah≡h.}
 \KVerdict{✓ 10a/th\KU{}12\KU{}iii\KU{}last (前提 a/h = 1; 公理 (i) の但し書き Cons h 付き)}
 \KRemark{前件}
 \KRowEnd
 \KRow{ch12-023}{135}{5}{本文}{行内}{(iii.)}{式}
-\KFormI{ah\equiv h}
+\KFormI{ah\equiv h.}
 \KAnchor{If a/h = 1, ah≡h. That is to say}
 \KVerdict{≈ 10a/th\KU{}12\KU{}iii\KU{}last (後件 ah≡h を前提 h の下の等値 (ah≡h)/h = 1 として書く; Def. VIII 後の「equivalence is relative to a premiss h」)}
 \KRemark{後件。≡ は関係記号として数える}
@@ -300,41 +298,29 @@
 \KRowEnd
 \KRow{ch12-047}{136}{6}{本文}{行内}{(iv. c)}{式}
 \KFormI{PQ \lesseqgtr  PR}
-\KOverride{ch12-047}{136}{img\KU{}all/hires/folio\KU{}136.png}{100 1780 1445 2330 x2}{differs}
-\KPrint{type in print: $<$ above, $=$ in the middle, $>$ below ($\lesseqgtr$); the ledger transcribes it with the sign that has $>$ above ($\gtreqless$)}
-\KLedgerT{PQ ⋛ PR}
-\KPrint{type: $<$ and $>$ stacked above and below $=$}
-\KAnchor{(iv. c) If PQ ⋛ PR, then}
+\KPrint{type in print: $<$ above, $=$ in the middle, $>$ below ($\lesseqgtr$)}
+\KAnchor{(iv. c) If PQ ⋚ PR, then}
 \KVerdict{✓ 10a/th\KU{}12\KU{}ivc\KU{}mul\KU{}lt, th\KU{}12\KU{}ivc\KU{}mul\KU{}eq, th\KU{}12\KU{}ivc\KU{}mul\KU{}gt (⋛ を < = > の 3 本に; 前提)}
-\KRemark{⋛ は = の上下に < > を重ねた活字}
+\KRemark{⋚ は = の上に <、下に > を重ねた活字}
 \KRowEnd
 \KRow{ch12-048}{136}{6}{本文}{行内}{(iv. c)}{式}
 \KFormI{Q \lesseqgtr  R}
-\KOverride{ch12-048}{136}{img\KU{}all/hires/folio\KU{}136.png}{100 1780 1445 2330 x2}{differs}
-\KPrint{type in print: $<$ above, $=$ in the middle, $>$ below ($\lesseqgtr$); the ledger transcribes it with the sign that has $>$ above ($\gtreqless$)}
-\KLedgerT{Q ⋛ R}
-\KAnchor{then Q ⋛ R unless P = 0.}
+\KAnchor{then Q ⋚ R unless P = 0.}
 \KVerdict{✓ 10a/th\KU{}12\KU{}ivc\KU{}mul\KU{}lt, th\KU{}12\KU{}ivc\KU{}mul\KU{}eq, th\KU{}12\KU{}ivc\KU{}mul\KU{}gt (結論)}
 \KRowEnd
 \KRow{ch12-049}{136}{6}{本文}{行内}{(iv. c)}{式}
 \KFormI{P = 0.}
-\KAnchor{Q ⋛ R unless P = 0.}
+\KAnchor{Q ⋚ R unless P = 0.}
 \KVerdict{✓ 10a/th\KU{}12\KU{}ivc\KU{}mul\KU{}lt, th\KU{}12\KU{}ivc\KU{}mul\KU{}eq, th\KU{}12\KU{}ivc\KU{}mul\KU{}gt (但し書きを前提 P ≠ 0 に)}
 \KRowEnd
 \KRow{ch12-050}{136}{6}{本文}{行内}{(iv. c)}{式}
 \KFormI{P + Q \lesseqgtr  P + R}
-\KOverride{ch12-050}{136}{img\KU{}all/hires/folio\KU{}136.png}{100 1780 1445 2330 x2}{differs}
-\KPrint{type in print: $<$ above, $=$ in the middle, $>$ below ($\lesseqgtr$); the ledger transcribes it with the sign that has $>$ above ($\gtreqless$)}
-\KLedgerT{P + Q ⋛ P + R}
-\KAnchor{If P + Q ⋛ P + R,}
+\KAnchor{If P + Q ⋚ P + R,}
 \KVerdict{✓ 10a/th\KU{}12\KU{}ivc\KU{}add\KU{}lt, th\KU{}12\KU{}ivc\KU{}add\KU{}eq, th\KU{}12\KU{}ivc\KU{}add\KU{}gt (⋛ を 3 本に; conversely を ↔ に)}
 \KRowEnd
 \KRow{ch12-051}{136}{6}{本文}{行内}{(iv. c)}{式}
 \KFormI{Q \lesseqgtr  R}
-\KOverride{ch12-051}{136}{img\KU{}all/hires/folio\KU{}136.png}{100 1780 1445 2330 x2}{differs}
-\KPrint{type in print: $<$ above, $=$ in the middle, $>$ below ($\lesseqgtr$); the ledger transcribes it with the sign that has $>$ above ($\gtreqless$)}
-\KLedgerT{Q ⋛ R}
-\KAnchor{then Q ⋛ R and conversely.}
+\KAnchor{then Q ⋚ R and conversely.}
 \KVerdict{✓ 10a/th\KU{}12\KU{}ivc\KU{}add\KU{}lt, th\KU{}12\KU{}ivc\KU{}add\KU{}eq, th\KU{}12\KU{}ivc\KU{}add\KU{}gt (↔ の右辺)}
 \KRowEnd
 \KRow{ch12-052}{137}{6}{本文}{行内}{—}{記法}

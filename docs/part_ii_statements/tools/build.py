@@ -346,6 +346,8 @@ def check_items(items, errors):
     for it in items:
         w = it["id"]
         check_tex(it["statement"], f"{w} statement", errors)
+        if set_wide(it) != it["statement"]:
+            check_tex(set_wide(it), f"{w} statement as set in two lines", errors)
         check_tex(it["label"], f"{w} label", errors)
         if it["lead"]:
             check_tex(it["lead"], f"{w} lead", errors)
@@ -474,7 +476,35 @@ reads or judges the print otherwise, and notes on what was transcribed.
 """
 
 
+# Displays that are wider than the text block when they are set in one line.  The source
+# keeps such a display in one line, as the page has it (the comparison with the ledger
+# reads the source); in statements.tex it is set in two lines, broken at the place given
+# here: (item, the text at which the display is broken, the same text with the break).
+WIDE = [
+    ("f-57.3", r"\right.\text{ and the least of }\left\{", r"\right.\\" + "\n" + r"\text{and the least of }\left\{"),
+]
+
+
+def set_wide(it):
+    """The statement of an item as it goes to statements.tex."""
+    s = it["statement"]
+    for iid, at, broken in WIDE:
+        if iid != it["id"]:
+            continue
+        if s.count(at) != 1:
+            raise SystemExit(f"{iid}: the place where the wide display is broken occurs {s.count(at)} times")
+        p = s.index(at)
+        a, b = s.rfind("\\[", 0, p), s.find("\\]", p)
+        if a < 0 or b < 0 or "\\]" in s[a:p]:
+            raise SystemExit(f"{iid}: the wide display is not a \\[ ... \\] display")
+        body = s[a + 2:b].strip().replace(at, broken)
+        s = s[:a] + "\\begin{gather*}\n" + body + "\n\\end{gather*}" + s[b + 2:]
+    return s
+
+
 def make_tex(items):
+    if {iid for iid, _a, _b in WIDE} - {it["id"] for it in items}:
+        raise SystemExit("WIDE names an item that is not in the sources")
     out = [TEX_HEAD]
     for it in items:
         out.append(f"%% BEGIN {it['id']}")
@@ -484,7 +514,7 @@ def make_tex(items):
         if it["lead"]:
             out.append(f"\\klead{{{it['lead']}}}")
         out.append(f"\\klabel{{{it['label']}}}")
-        out.append(it["statement"])
+        out.append(set_wide(it))
         for f in it["footnote"]:
             out.append(f"\\kfootnote{{{f['mark']}}}{{{f['text']}}}")
         cited = distinct(c["target_name"] for c in it["cite"])
