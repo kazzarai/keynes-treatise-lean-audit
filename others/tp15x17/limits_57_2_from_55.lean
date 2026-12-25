@@ -23,7 +23,14 @@ interval_from_ch15_55.lean にある。本ファイルはその n 個版であ�
       e/h = Σ₁ⁿ cᵣpᵣ − Σ₂ⁿ nᵣ (iii.)."
       **(57) の与件は eā₁ … āₙ/h = 0 (台帳 ch17-052) で、前提は h である。(56) の与件
       e/ā₁ā₂h = 0 (folio 188、台帳 ch17-013) は前提が ā₁ā₂h で、形が違う。** (56) の形からは
-      Def. X で (57) の形が出る (exh_57_of_56)。逆向きは ā₁…āₙ/h ≠ 0 のときに限る。
+      Def. X で (57) の形が出る (exh_57_of_56)。逆向きは、ā₁…āₙ/h ≠ 0 のとき Def. X から出る
+      (limits_57_2_addenda.lean の exh_56_of_57_i・exh_56_of_57_s。B86。どちらも phase16a の側に
+      置いた定理)。ā₁…āₙ/h = 0 のときは、phase16a の側 (公理 13 本を場に写した構造) で、ā₁…āₙh が
+      整合でない (同 premiss_not_cons_of_zero; 定義 VI の印刷の向き `pos_src` を使う。本ファイルが
+      import する phase10l は、その向きの公理 cons_of_pos_src を写していないので、phase10l の側では
+      この結論は出していない)。ā₁…āₙ/h = 0 のとき、Def. X は e/ā₁…āₙh の値を定めない。
+      そのとき (56) の形が成り立たない構造があるかどうかは示していない (limits_57_2_sharp.lean の
+      モデルでは約定の 0 で成り立つ)。
   (D) folio 191 (57.2): "From equation (i.) it follows that e/h ⩾ c₁p₁ and e/h ⩽ 1 − c₁(1 − p₁) ; and
       from equation (ii.) that e/h ⩽ Σ₁ⁿ cᵣpᵣ ; ∴ e/h lies between the greatest of {c₁p₁, ⋮, cₙpₙ}
       and the least of {Σ₁ⁿ cᵣpᵣ, 1 − c₁(1 − p₁), ⋮, 1 − cₙ(1 − pₙ)}."
@@ -107,6 +114,15 @@ interval_from_ch15_55.lean にある。本ファイルはその n 個版であ�
     eq_one, eq_iii, eqs57, letters_57, exh_57_of_56, post_57_6_at_57_5 (等式だけの定理) とモデル。
   これは「この証明が落ちる」ことの記録である。Def. X を外した 11 本から (56.1) が導けないことの
   証明は phase16a の model_56_1_fails にある。
+  (B86 の追記) 同じ構造で (57) の形の与件のもとで (57.2) が偽になること (e/h = 1/2 > Σcᵣpᵣ = 8/21)
+  は limits_57_2_addenda.lean の lim57_2_needs_def_X。範囲の 0 の側については、phase16a の側
+  (公理 13 本を場に写した構造) で、外して (57.2) が偽になる構造は無い: 13 本から範囲の 0 の側を
+  除いた 12 本から、整合な前提の上の 0 ⩽ x/h が補完律と範囲の 1 の側から出て (同 range_lo_of_cons)、
+  その 12 本を満たすどの構造でも (57.2) が成り立つ (同 lim57_2_of_data_noLo; 構造の上の定理)。
+  本ファイルが import する phase10l の公理は 13 本のうちの 8 本 (def_XI_i・def_VIII_i・
+  def_VIII_i_src・cons_of_pos_src・cons_iff_taut を写していない) で、phase10l の側では同じことを
+  定理にしていない。上の「`axiom ax_range_lo_i` を除いた写し」は、本ファイルの証明が落ちる記録に
+  とどまる。
 
 ## 実行方法
   bash tools/check_all.sh others/tp15x17/limits_57_2_arith.lean \

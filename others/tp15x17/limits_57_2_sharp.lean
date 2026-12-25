@@ -54,14 +54,25 @@ limits_55_sharp.lean のものをそのまま使う。新しい公理は置か�
   | 下限が実現する | lower_end_realized | lower_end_realized57 | 同じ (与件を満たす構造があれば実現する) |
   | 下限、ā₁…āₙh 整合 | lower_cons_iff | lower_realized57_cons_iff | 同じ (下限 < 1 − cᵣ(1 − pᵣ)) |
   | 上限 Σcᵣpᵣ が出る | 同上 | 同上 | 同じ |
-  | 上限 Σcᵣpᵣ が実現する | realized_iff (u に和を入れる)、upper_end_realized | sum_realized57_iff | 同じ (和 ⩽ 1 − cᵣ(1 − pᵣ)) |
-  | 上限 Σcᵣpᵣ、ā₁…āₙh 整合 | sum_cons_iff、upper_end_cons_iff | sum_realized57_cons_iff | 同じ (和 < 1 − cᵣ(1 − pᵣ)) |
+  | 上限 Σcᵣpᵣ が実現する | realized_iff (u に和を入れる) | sum_realized57_iff | 同じ (和 ⩽ 1 − cᵣ(1 − pᵣ)) |
+  | 上限 Σcᵣpᵣ、ā₁…āₙh 整合 | sum_cons_iff | sum_realized57_cons_iff | 同じ (和 < 1 − cᵣ(1 − pᵣ)) |
   | 上限 1 − cᵣ(1 − pᵣ) が出る | 同上 | 同上 | 同じ |
-  | 上限 1 − cᵣ(1 − pᵣ) が実現する | realized_iff (u にその値を入れる)、upper_end_realized | upper_r_realized57_iff | 同じ (その値が限界のなか) |
+  | 上限 1 − cᵣ(1 − pᵣ) が実現する | realized_iff (u にその値を入れる) | upper_r_realized57_iff | 同じ (その値が限界のなか) |
   | 上限 1 − cᵣ(1 − pᵣ)、ā₁…āₙh 整合 | strict_of_cons_absent | strict_of_cons_nb、upper_r_never_cons | 同じ (届かない) |
+  | 上端 (上限のうち最小のもの U) が実現する | upper_end_realized | upper_end_realized57 (limits_57_2_addenda.lean) | 同じ (与件を満たす構造があれば実現する) |
+  | 上端 U、ā₁…āₙh 整合 | upper_cons_iff、upper_end_cons_iff | upper_end_realized57_cons_iff (limits_57_2_addenda.lean) | 同じ (和 < 1 − cᵣ(1 − pᵣ)) |
   | 起こる値の全体 | realized_iff | realized57_iff | n = 2 で一致 (realized57_two_iff_realized56) |
   | 与件を満たす構造がある条件 | model_exists_iff (TwoConds) | model_exists57_iff | 同じ形: 二つずつの組 r, s の条件だけ |
   n ⩾ 3 でも、三つ以上の原因にまたがる新しい条件は現れない (model_exists57_iff)。
+  (B86 の直し。上の表の「上端」の 2 行について) 前の版は upper_end_realized を「上限 Σcᵣpᵣ が実現する」
+  「上限 1 − cᵣ(1 − pᵣ) が実現する」の行に、upper_end_cons_iff を「上限 Σcᵣpᵣ、ā₁…āₙh 整合」の行に
+  並べ、sum_realized57_iff・upper_r_realized57_iff・sum_realized57_cons_iff と「同じ」としていた。
+  upper_end_realized・upper_end_cons_iff は e/h = U (三つの上限のうち最小のもの) についての文で、
+  e/h = Σcᵣpᵣ、e/h = 1 − cᵣ(1 − pᵣ) についての n 個版の 3 本とは文が違う。U についての n 個版は
+  本ファイルに無かったので、limits_57_2_addenda.lean に置いた。そこでは U を、upper_end_realized57 では
+  「上限の候補のひとつで、どの上限よりも大きくない値」、upper_end_realized57_cons_iff では「上限の
+  候補のひとつで、和よりも大きくない値」として述べる。n = 2 では GT12.U が後者に当たる
+  (upper_two_is_least)。
 
 ## (57) の形の与件のもとでの上限 1 − cᵣ(1 − pᵣ)
   e/h = 1 − cᵣ(1 − pᵣ) となる構造では ā₁…āₙ/h = 0 で、ā₁…āₙh は整合でない (nb_zero_of_upper;
