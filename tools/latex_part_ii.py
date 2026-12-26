@@ -116,9 +116,9 @@ OUT_DIR = os.path.join("docs", "latex_part_ii")
 CHAPTERS = list(range(10, 18))
 # この一覧を作った台帳の版 (git のタグ)。作り直すときに書き換える。--diff-tag LEDGER_TAG で違いを確かめられる。
 # LEDGER_AFTER は、そのタグのあとに台帳に入った直しで、まだタグの付いていないもの (無ければ空)。
-LEDGER_TAG = "v1.44"
-LEDGER_AFTER = ("B82・B82 r1・B82 r2 の直し (ch12・ch13・ch14・ch17 の転記・照合語・備考を頁の印刷に合わせた。"
-                "ch10・ch14・ch16 の 8 行の備考に、点の高さを画像で判じられないことを書いた)")
+LEDGER_TAG = "v1.47"
+LEDGER_AFTER = ("B87 の直し (ch13-117 の判定を修正形に改め、備考を書き足した。ch10・ch12・ch13・ch15・ch17 の"
+                "備考・判定の欄と章頭の記録の語を言い換えた。転記の欄は変えていない)")
 LEDGER_VER = LEDGER_TAG + (" に " + LEDGER_AFTER + " を入れたもの" if LEDGER_AFTER else "")
 
 C_ID, C_FOLIO, C_SEC, C_POS, C_DISP, C_NUM = "行ID", "folio", "§", "位置", "種別", "番号"
@@ -710,10 +710,16 @@ PRINT_NOTES = [
      lambda m: "the long rule in print covers ``$+\\,b$'' only and does not reach $a$; "
                "it is read as the negation of %s" % M(m.group(1))),
     (r"(?<![ʰ\w])(a) の上に二重バー", lambda m: "double bar over %s in print" % M(m.group(1))),
-    (r"h₁ の上に短いバー。長い横線は h₁ の字の右 \(添字 1 の上\) から h₂ を越えて斜線の上まで。読みは (h" + BAR + "₁h₂) の全体の否定",
+    # ch13-117 (folio 142): B87 で判定を ✎ に改めた (修正形: 横線を h̄₁h₂ の全体に)。備考は、頁の横線の位置、
+    # 字面どおりの形 (h̄₁ と h̄₂ の連言)、導出が与える形 (h̄₁h₂ の全体の否定) の順に書いてある。
+    (r"h₁ の上に短いバー。長い横線は h₁ の字の右 \(添字 1 の上\) から h₂ を越えて斜線の上まで。字面どおりに読めば "
+     r"(h" + BAR + "₁) と (h" + BAR + r"₂) の連言 \((h" + BAR + "₁h" + BAR + r"₂/h = 1)\)。導出 \(前行の "
+     r"(h" + BAR + r"₁h₂/h = 0) から \(1\.3\)\) が与えるのは (h" + BAR + "₁h₂) の全体の否定",
      lambda m: "in print a short bar stands over $h_1$, and a long rule runs from just after the letter $h_1$ "
-               "(above its subscript 1) over $h_2$ to above the solidus; it is read as the negation of the whole "
-               "of %s" % M(m.group(1))),
+               "(above its subscript 1) over $h_2$ to above the solidus; read as printed, the line is "
+               "%s, the conjunction of %s and %s; the derivation (from %s in the line before, by (1.3)) gives "
+               "the negation of the whole of %s, which is the corrected form of the verdict"
+               % (M(m.group(3)), M(m.group(1)), M(m.group(2)), M(m.group(4)), M(m.group(5)))),
     (r"^(a \+ ā) 全体の上にバー", lambda m: "bar over the whole of %s in print" % M(m.group(1))),
     # folio 190 の長い横線の行 (上書きの一覧の scope の行)。備考から作るこの注は、上書きの一覧の注 (頁の画素で
     # 測った範囲) と重なるので、その行の drop で落とす。英語の注は行ごとに 1 つにする。
@@ -1773,7 +1779,7 @@ PREAMBLE = r"""% 道具 tools/latex_part_ii.py が作る。手で直さない。
 \setcounter{secnumdepth}{0}
 \setlength{\emergencystretch}{3em}
 % --- 本文の中の、ASCII でも和文でもない字 ---
-\newcommand{\KTbar}[1]{\ensuremath{\bar{\mathrm{#1}}}}
+\newcommand{\KTbar}[1]{\ensuremath{\bar{\mbox{#1}}}}
 \newcommand{\KU}{\_\allowbreak}
 %%UNICHARS%%
 % --- 式の中の語 (前後で行を折れる) と、注記つきの形 ---
