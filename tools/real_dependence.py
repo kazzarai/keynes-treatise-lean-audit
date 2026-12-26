@@ -275,7 +275,7 @@ ABBREV = {
     "8a": "phase8a", "8b": "phase8b", "8c": "phase8c", "8d": "phase8d", "9x": "phase9x",
     "10a": "phase10a", "10b": "phase10b", "10c": "phase10c", "10d": "phase10d", "10e": "phase10e",
     "10f": "phase10f", "10g": "phase10g", "10h": "phase10h",
-    "10i": "phase10i", "10j": "phase10j", "10k": "phase10k", "10l": "phase10l",
+    "10i": "phase10i", "10j": "phase10j", "10k": "phase10k", "10l": "phase10l", "10m": "phase10m",
     "12b": "phase12b_underdetermination",
     "16a": "phase16a_boole_challenge", "phase16a_boole_challenge": "phase16a_boole_challenge",
 }

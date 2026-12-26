@@ -11,7 +11,7 @@
 - A formula line that stays **not yet** carries its reason in the Lean column, in the form `未 (<class>: <reason>)`, and the class is one of five (since B51; a bare `未` is not allowed): **他の著者の式** (another author's formula, quoted or criticised by Keynes; a theorem refuting it, if any, is named; ✎ is not used, since ✎ is reserved for Keynes's own printed errors); **Keynes が却下** (a rule or a simplified form that Keynes himself rejects as invalid, or says does not follow); **境界: 外から公理が要る** (boundary: the line becomes a theorem only if an axiom Keynes does not state is added, e.g. an application of the Principle of Indifference such as φ(x)/h = φ(y)/h, or a probability value assigned in an example; the contrast is `phase12b_underdetermination/underdetermined`, where the axioms leave a/h undetermined); **近似・実測値** (an equation printed as approximate, or a value from a table of measurements); **一般の証明なし** (no proof of the general form: only numerical checks, finite-model values, or steps inside a proof). (日本語: 未の 5 分類 — 他の著者の式・Keynes が却下・境界: 外から公理が要る・近似・実測値・一般の証明なし。) Stage [4] also checks this: a formula row whose Lean column is a bare `未`, or whose `未 (…)` does not start with one of the five classes followed by a non-empty reason, is reported as `MISSING <row ID> → (…)`, and the gate line carries `mi=… bare=0 unclassified=0`.
 
 ## Totals
-Formula lines **1,175**; notations 731; items 698 (numbered 202). Lines whose relation appears in a theorem statement (✓+≈+✎, proved): 954 (✓ 620 / ≈ 289 / ✎ 45); lines that depend on a named external axiom (外): 15; lines whose Lean counterpart is a definition or a named premise (定): 164; lines in Lean in all (✓+≈+✎+外+定): **1,133 / 1,175**; not yet 42 (by part: I 17; II 9; III 10; IV 5; V 1). Items covered by at least one theorem (✓/≈/✎ only; 外 and 定 are not counted): 498 / 698; numbered items 188 / 202. By part (items covered / items): I 52/102, II 328/358, III 48/62, IV 20/35, V 50/141. Part II (Chapters X–XVII) has 825 formula lines: ✓ 502 / ≈ 241 / ✎ 31 / 定 42 / not yet 9.
+Formula lines **1,175**; notations 731; items 698 (numbered 202). Lines whose relation appears in a theorem statement (✓+≈+✎, proved): 954 (✓ 619 / ≈ 289 / ✎ 46); lines that depend on a named external axiom (外): 15; lines whose Lean counterpart is a definition or a named premise (定): 164; lines in Lean in all (✓+≈+✎+外+定): **1,133 / 1,175**; not yet 42 (by part: I 17; II 9; III 10; IV 5; V 1). Items covered by at least one theorem (✓/≈/✎ only; 外 and 定 are not counted): 498 / 698; numbered items 188 / 202. By part (items covered / items): I 52/102, II 328/358, III 48/62, IV 20/35, V 50/141. Part II (Chapters X–XVII) has 825 formula lines: ✓ 501 / ≈ 241 / ✎ 32 / 定 42 / not yet 9.
 
 The per-chapter figures below are the counts of the ledger rows (`chNN.md`, formula rows by Lean status) and agree with each chapter's own 集計 table; `summary.csv` is recomputed from the same rows for every chapter by `tools/atlas/gen_summary.py` (all columns but the title and 'numbered'; 外 and 定 are its last two columns), and its 'numbered' column is not uniform across parts (some chapters count numbered lines, some numbered items) — the table below is the one to cite. The Totals paragraph and the table (the **all** row included) are written by `tools/atlas/gen_readme_totals.py` from the same ledger rows, never typed; gate [9] runs it with `--check`. "In Lean" counts ✓+≈+✎+外+定, as the atlas index does; the first three alone are the lines proved.
 
@@ -30,7 +30,7 @@ The per-chapter figures below are the counts of the ledger rows (`chNN.md`, form
 | II | 10 | Introductory | 29 | 26 | 22 | 5/9 | 21 / 4 / 0 / 0 / 4 / 0 | 29 | 13 |
 | II | 11 | The Theory of Groups | 30 | 30 | 29 | 0/0 | 25 / 4 / 0 / 0 / 1 / 0 | 30 | 2 |
 | II | 12 | The Definitions and Axioms of Inference and Probability | 56 | 30 | 23 | 16/21 | 40 / 9 / 0 / 0 / 5 / 2 | 54 | 16 |
-| II | 13 | The Fundamental Theorems of Necessary Inference | 169 | 36 | 36 | 34/34 | 91 / 78 / 0 / 0 / 0 / 0 | 169 | 0 |
+| II | 13 | The Fundamental Theorems of Necessary Inference | 169 | 36 | 36 | 34/34 | 90 / 78 / 1 / 0 / 0 / 0 | 169 | 0 |
 | II | 14 | The Fundamental Theorems of Probable Inference | 188 | 70 | 66 | 55/55 | 125 / 50 / 6 / 0 / 6 / 1 | 187 | 37 |
 | II | 15 | Numerical Measurement and Approximation of Probabilities | 62 | 23 | 23 | 10/10 | 49 / 8 / 5 / 0 / 0 / 0 | 62 | 6 |
 | II | 16 | Observations on the Theorems of Chapter XIV | 89 | 89 | 76 | 0/0 | 59 / 16 / 1 / 0 / 7 / 6 | 83 | 41 |
@@ -52,18 +52,18 @@ The per-chapter figures below are the counts of the ledger rows (`chNN.md`, form
 | V | 32 | The Inductive Use of Statistical Frequencies | 26 | 26 | 10 | 0/0 | 5 / 5 / 0 / 0 / 16 / 0 | 26 | 7 |
 | V | 33 | Outline of a Constructive Theory | 18 | 18 | 2 | 0/0 | 1 / 0 / 1 / 3 / 13 / 0 | 18 | 79 |
 | III | N3 | Notes on Part III | 20 | 10 | 10 | 9/9 | 20 / 0 / 0 / 0 / 0 / 0 | 20 | 2 |
-| **all** | | | **1,175** | **698** | **498** | **188/202** | **620 / 289 / 45 / 15 / 164 / 42** | **1,133** | **731** |
+| **all** | | | **1,175** | **698** | **498** | **188/202** | **619 / 289 / 46 / 15 / 164 / 42** | **1,133** | **731** |
 
 ## ℝ 依存 A〜E の本数 (第II部)
 
-`tools/real_dependence.py` が `phases/keynes_part_ii_*.lean` の theorem・lemma・example 1,688 本を分類した値 (洗い出しのみ、判定ではない)。複数に当たるときは C > D > E > A′ > B > A (A′ = 順序付き環、比較可能性は不要)。台帳 ch12–ch17 の各行の「ℝ 依存」列は、その行の Lean 欄が指す定理・公理の class_trans (呼び先と公理の使用まで辿った最強値) で、定義のみ・境界の記録・数えない行・未対応は「—」 (ただし Lean 欄が「未」でも、括弧の中に定理名を挙げた行にはその定理の値が付く: 今は 8 行。`real_dependence.md` の「括弧の中の定理名から拾った台帳の行」)。定義と内訳は `real_dependence.md`・`real_dependence.csv`。
+`tools/real_dependence.py` が `phases/keynes_part_ii_*.lean` の theorem・lemma・example 1,731 本を分類した値 (洗い出しのみ、判定ではない)。複数に当たるときは C > D > E > A′ > B > A (A′ = 順序付き環、比較可能性は不要)。台帳 ch12–ch17 の各行の「ℝ 依存」列は、その行の Lean 欄が指す定理・公理の class_trans (呼び先と公理の使用まで辿った最強値) で、定義のみ・境界の記録・数えない行・未対応は「—」 (ただし Lean 欄が「未」でも、括弧の中に定理名を挙げた行にはその定理の値が付く: 今は 8 行。`real_dependence.md` の「括弧の中の定理名から拾った台帳の行」)。定義と内訳は `real_dependence.md`・`real_dependence.csv`。
 
 表の数字は `python3 -I tools/real_dependence.py --write-ledger --write-readme` の出力を写したもの (手で直さない)。
 
 | 単位 | A 順序のみ | A′ 順序付き環 | B 加法・乗法 | C 線形順序 | D 体の構造 | E 数値 | — | 計 |
 |---|---|---|---|---|---|---|---|---|
-| 定理・例 (第II部 43 ファイル、class: 字面のみ) | 555 | 17 | 165 | 621 | 171 | 159 | — | 1,688 |
-| 定理・例 (同、class_trans: 呼び先・公理まで) | 248 | 19 | 157 | 940 | 196 | 128 | — | 1,688 |
+| 定理・例 (第II部 44 ファイル、class: 字面のみ) | 578 | 17 | 166 | 627 | 176 | 167 | — | 1,731 |
+| 定理・例 (同、class_trans: 呼び先・公理まで) | 263 | 19 | 158 | 949 | 207 | 135 | — | 1,731 |
 | 台帳の行 (ch12–ch17、class_trans) | 44 | 5 | 84 | 494 | 107 | 23 | 150 | 907 |
 
 ✎ 行は反例 (数値モデル) の E を含むため強めに出る。

@@ -100,7 +100,7 @@
 \KFormI{q < r,}
 \KAnchor{(vii.) If q and r are any finite integers and q < r, there exists}
 \KVerdict{✓ 10e/ax\KU{}vii\KU{}i (公理の文; q, r を自然数で、関係の存在を Cons h 付きで); 10e/th\KU{}15\KU{}vii\KU{}le (q<r 形と (iii.) から 4/ax\KU{}mae・7g/ax\KU{}vii の p ≤ n 形); 10e/th\KU{}15\KU{}vii\KU{}int\KU{}reading\KU{}fails (整数で字義どおり読むと範囲と衝突)}
-\KRemark{公理 (vii.) (Lean は p ≤ n で q = r も含める)。外延担体では 7i\KU{}model/ext\KU{}forced により値が結論の真理値 0・1 に固定され (vii.) の 0<q<r は満たせない (4/Naive.collapse); 本行は内包担体 KeynesI 上}
+\KRemark{公理 (vii.) (Lean は p ≤ n で q = r も含める)。命題を真偽で同一視する形式化では 7i\KU{}model/ext\KU{}forced により値が結論の真理値 0・1 に固定され (vii.) の 0<q<r は満たせない (4/Naive.collapse); 本行は命題を真偽で同一視しない形式化 (KeynesI) の上}
 \KRowEnd
 \KRow{ch15-013}{159}{2}{本文}{行内}{(vii.)}{記法}
 \KFormI{\KFrac{q}{r}}
@@ -124,13 +124,13 @@
 \KFormI{a/f + b/h = (m + n)/mn.}
 \KAnchor{a/f + b/h = (m + n)/mn.}
 \KVerdict{✓ 10e/th\KU{}15\KU{}50 (結論; 和は ℝ の和。関係としての存在は 10e/th\KU{}15\KU{}50\KU{}exists)}
-\KRemark{後件。外延担体では 7i\KU{}model/ext\KU{}forced により値が結論の真理値 0・1 に固定され (vii.) の 0<q<r は満たせない (4/Naive.collapse); 本行は内包担体 KeynesI 上}
+\KRemark{後件。命題を真偽で同一視する形式化では 7i\KU{}model/ext\KU{}forced により値が結論の真理値 0・1 に固定され (vii.) の 0<q<r は満たせない (4/Naive.collapse); 本行は命題を真偽で同一視しない形式化 (KeynesI) の上}
 \KRowEnd
 \KRow{ch15-017}{159}{3}{本文}{行内}{(50)}{式}
 \KFormI{1/mn = P,}
 \KAnchor{Let the probability 1/mn = P, which exists by (vii.),}
 \KVerdict{✓ 10e/th\KU{}15\KU{}50\KU{}r017 (P を ∃ で; 1 < mn のとき (vii.) の q = 1, r = mn)}
-\KRemark{外延担体では 7i\KU{}model/ext\KU{}forced により値が結論の真理値 0・1 に固定され (vii.) の 0<q<r は満たせない (4/Naive.collapse); 本行は内包担体 KeynesI 上}
+\KRemark{命題を真偽で同一視する形式化では 7i\KU{}model/ext\KU{}forced により値が結論の真理値 0・1 に固定され (vii.) の 0<q<r は満たせない (4/Naive.collapse); 本行は命題を真偽で同一視しない形式化 (KeynesI) の上}
 \KRowEnd
 \KRow{ch15-018}{159}{3}{本文}{表示}{(50)}{式}
 \KFormD{n \mathbin{.} P = 1/m = a/f}
@@ -183,14 +183,14 @@
 \KFormD{a_1/h_1 = a_2/h_2 = \ldots  = a_{q}/h_{q} = \ldots  = a_{r}/h_{r},}
 \KAnchor{such that}
 \KVerdict{✓ 10e/th\KU{}15\KU{}r027 (前提 h026; 連鎖を ∀ s < r で、添字 0 から); 10e/th\KU{}15\KU{}r027\KU{}nec (結論; (vii.) の 1/r を r 個)}
-\KRemark{連鎖。外延担体では 7i\KU{}model/ext\KU{}forced により値が結論の真理値 0・1 に固定され (vii.) の 0<q<r は満たせない (4/Naive.collapse); 本行は内包担体 KeynesI 上}
+\KRemark{連鎖。命題を真偽で同一視する形式化では 7i\KU{}model/ext\KU{}forced により値が結論の真理値 0・1 に固定され (vii.) の 0<q<r は満たせない (4/Naive.collapse); 本行は命題を真偽で同一視しない形式化 (KeynesI) の上}
 \KRowEnd
 \KRow{ch15-027}{160}{4}{本文}{表示}{—}{式}
 \KFormD{a/h = \sum _1^{q} a_{s}/h_{s},\KT{ and }\sum _1^{r} a_{s}/h_{s} = 1.}
 \KPrint{$q$ above and $1$ below the first $\Sigma$, $r$ above and $1$ below the second, in print}
 \KAnchor{a/h = Σ a\KU{}s/h\KU{}s, and}
 \KVerdict{✓ 10e/th\KU{}15\KU{}r027 (前提 h027a・h027b; Σ は Finset.range、添字 0 から); 10e/th\KU{}15\KU{}r027\KU{}nec (結論)}
-\KRemark{関係 2 (Σ の上下に q, 1 と r, 1)。外延担体では 7i\KU{}model/ext\KU{}forced により値が結論の真理値 0・1 に固定され (vii.) の 0<q<r は満たせない (4/Naive.collapse); 本行は内包担体 KeynesI 上}
+\KRemark{関係 2 (Σ の上下に q, 1 と r, 1)。命題を真偽で同一視する形式化では 7i\KU{}model/ext\KU{}forced により値が結論の真理値 0・1 に固定され (vii.) の 0<q<r は満たせない (4/Naive.collapse); 本行は命題を真偽で同一視しない形式化 (KeynesI) の上}
 \KRowEnd
 \KRow{ch15-028}{160}{4}{本文}{行内}{—}{式}
 \KFormI{a/h = q_1/r_1}

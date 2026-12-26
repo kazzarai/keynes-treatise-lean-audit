@@ -27,6 +27,7 @@ class は宣言の字面に現れる語だけで決める。`class_trans` は、
 | keynes_part_ii_phase10j | 43 | 43 | ○ | 12 | 1 | 5 | 21 | 4 | 0 |
 | keynes_part_ii_phase10k | 102 | 102 | ○ | 41 | 0 | 14 | 31 | 16 | 0 |
 | keynes_part_ii_phase10l | 119 | 119 | ○ | 44 | 0 | 8 | 26 | 7 | 34 |
+| keynes_part_ii_phase10m | 43 | 43 | ○ | 23 | 0 | 1 | 6 | 5 | 8 |
 | keynes_part_ii_phase12b_underdetermination | 38 | 38 | ○ | 23 | 2 | 1 | 3 | 5 | 4 |
 | keynes_part_ii_phase16a_boole_challenge | 78 | 78 | ○ | 28 | 2 | 6 | 29 | 6 | 7 |
 | keynes_part_ii_phase2 | 7 | 7 | ○ | 2 | 0 | 0 | 5 | 0 | 0 |
@@ -58,7 +59,7 @@ class は宣言の字面に現れる語だけで決める。`class_trans` は、
 | keynes_part_ii_phase8d | 10 | 10 | ○ | 3 | 0 | 0 | 1 | 0 | 6 |
 | keynes_part_ii_phase9x | 80 | 80 | ○ | 6 | 0 | 6 | 35 | 17 | 16 |
 | keynes_part_ii_pilot | 2 | 2 | ○ | 0 | 0 | 0 | 2 | 0 | 0 |
-| **第II部合計** | **1688** | **1688** | ○ | **555** | **17** | **165** | **621** | **171** | **159** |
+| **第II部合計** | **1731** | **1731** | ○ | **578** | **17** | **166** | **627** | **176** | **167** |
 
 (grep 本数 = 各ファイルの `grep -c '^theorem\|^lemma\|^example'`)
 
@@ -66,8 +67,8 @@ class は宣言の字面に現れる語だけで決める。`class_trans` は、
 
 | | A | A′ | B | C | D | E | 計 |
 |---|---|---|---|---|---|---|---|
-| 直接 (class) | 555 | 17 | 165 | 621 | 171 | 159 | 1688 |
-| 呼び先と公理の使用まで (class_trans) | 248 | 19 | 157 | 940 | 196 | 128 | 1688 |
+| 直接 (class) | 578 | 17 | 166 | 627 | 176 | 167 | 1731 |
+| 呼び先と公理の使用まで (class_trans) | 263 | 19 | 158 | 949 | 207 | 135 | 1731 |
 
 ✎ 行は反例 (数値モデル) の E を含むため強めに出る。
 
@@ -148,7 +149,7 @@ Lean 欄が公理を指す行 (定理も併記する行は、定理を含めた�
 
 ## Π への移植の見積り
 
-Π への移植で比較可能性を作り直す要作業は、C 940 本 (class_trans、呼び先と公理まで辿った値) を上限とする。下の「比較可能性を直接使う定理」は、`le_total`・`lt_trichotomy`・`le_or_lt`・`le_or_gt` と、同じ働きの `lt_or_le`・`lt_or_ge`・`lt_or_gt_of_ne` を本文で直接使う定理で、比較可能性が本質的に要る箇所の下限の参考値である (`linarith` 等は比較可能性を暗に使うだけで数えない。`lt_or_eq_of_le`・`eq_or_lt_of_le` は半順序でも成り立つので数えない)。
+Π への移植で比較可能性を作り直す要作業は、C 949 本 (class_trans、呼び先と公理まで辿った値) を上限とする。下の「比較可能性を直接使う定理」は、`le_total`・`lt_trichotomy`・`le_or_lt`・`le_or_gt` と、同じ働きの `lt_or_le`・`lt_or_ge`・`lt_or_gt_of_ne` を本文で直接使う定理で、比較可能性が本質的に要る箇所の下限の参考値である (`linarith` 等は比較可能性を暗に使うだけで数えない。`lt_or_eq_of_le`・`eq_or_lt_of_le` は半順序でも成り立つので数えない)。
 
 ### 比較可能性を直接使う定理 (6 本)
 
@@ -171,10 +172,10 @@ Lean 欄が公理を指す行 (定理も併記する行は、定理を含めた�
 | `Finset\.sum_nonneg / Finset\.sum_pos / Finset\.sum_eq_zero_iff_of_nonneg` | B/A′ | A′ | 和と順序の両方 (非負・正) | 6 |
 | `mul_eq_zero / mul_ne_zero / pow_ne_zero / pow_eq_zero_iff / eq_zero_or_eq_zero_of_mul_eq_zero` | B/D | D | 零因子が無いこと (整域の性質)。環では成り立たない | 85 |
 | `mul_left_cancel₀ / mul_right_cancel₀` | B/D | D | 0 でない元での簡約 (逆元か整域が要る) | 24 |
-| `eq_div_iff / eq_div_of_mul_eq / div_eq_iff` | A/D | D | 除算を含む (旧版は語に当たらず A になっていた) | 41 |
+| `eq_div_iff / eq_div_of_mul_eq / div_eq_iff` | A/D | D | 除算を含む (旧版は語に当たらず A になっていた) | 42 |
 | `sq_abs` | B/C | C | 絶対値を含む | 11 |
-| `exact_mod_cast / norm_cast / push_cast` | A/E | E | ℕ → ℝ の型変換 (旧版は語に当たらず A になっていた) | 50 |
-| `one_mul / zero_add / zero_mul / eq_sub_of_add_eq / linear_combination` | A/B | B | 加法・乗法 (旧版は語に当たらず A になっていた) | 137 |
+| `exact_mod_cast / norm_cast / push_cast` | A/E | E | ℕ → ℝ の型変換 (旧版は語に当たらず A になっていた) | 55 |
+| `one_mul / zero_add / zero_mul / eq_sub_of_add_eq / linear_combination` | A/B | B | 加法・乗法 (旧版は語に当たらず A になっていた) | 138 |
 
 ## 括弧の中の定理名から拾った台帳の行
 
@@ -215,7 +216,7 @@ Lean 欄が公理を指す行 (定理も併記する行は、定理を含めた�
 
 ## クラス C の定理 (Π への移植で比較可能性が要る箇所)
 
-621 本 (class が C のもの)。ファイル別に定理名を並べる。
+627 本 (class が C のもの)。ファイル別に定理名を並べる。
 
 - **keynes_part_ii_phase10a** (11): `th_13_1_i`・`taut_neg_zero`・`conj_neg_cert_zero`・`th_12_i_short`・`th_12_iii_last`・`th_12_ivb_mul_lt`・`th_12_ivb_add_gt`・`nec_12_6_unbracketed`・`nec_12_6_rebracketed`・`th_12_6_sum_exists`・`th_12_7_sub`
 - **keynes_part_ii_phase10b** (36): `th_13_1_i`・`taut_neg_zero`・`conj_neg_cert_zero`・`eq_of_cert_iff`・`conj_le_left_i`・`le_of_taut`・`prem_drop_cert`・`self_cert`・`conj_cert`・`th_13_1_r002`・`th_13_1_r005`・`th_13_1_1`・`th_13_1_1_r010`・`th_13_1_1_r011`・`th_13_1_2`・`th_13_1_3`・`th_13_1_3_r017`・`th_13_1_3_r018`・`th_13_1_4`・`th_13_5_r027`・`th_13_5_r029`・`th_13_5_r031`・`th_13_5_r032`・`th_13_6_r039`・`th_13_7_r043`・`th_13_7_r046`・`th_13_7_r047`・`th_13_9_r059`・`th_13_12_r078`・`th_13_13_r089`・`th_13_15_r106`・`th_13_16_2_r124`・`th_13_r129`・`th_13_20_r145`・`th_13_21_r157`・`th_13_23_r170`
@@ -229,6 +230,7 @@ Lean 欄が公理を指す行 (定理も併記する行は、定理を含めた�
 - **keynes_part_ii_phase10j** (21): `th_13_1_i`・`taut_neg_zero`・`conj_neg_cert_zero`・`conj_le_left_i`・`eq_of_cert_iff`・`le_of_taut`・`prem_drop_cert`・`self_cert`・`th_13_r025`・`th_13_r026`・`th_13_r041`・`th_13_r050`・`th_13_r057`・`th_13_r092`・`th_13_r093`・`th_13_r114`・`th_13_r123`・`th_13_r132`・`th_13_r142`・`th_13_r148`・`th_13_r166`
 - **keynes_part_ii_phase10k** (31): `th_13_1_i`・`taut_neg_zero`・`conj_neg_cert_zero`・`th_12_i_short`・`th_24_i`・`pr_not`・`conj_le_left`・`th_8_i`・`th_9_i`・`zero_of_disj_zero`・`disj_zero`・`pr_split`・`not_cons_falsum`・`self_cert_src`・`falsum_zero`・`conj_disjL_zero`・`th_25_i`・`th_14_r010`・`th_14_r014`・`th_14_r016`・`th_14_r036`・`th_14_r048`・`th_14_r052`・`th_14_r054`・`th_14_r069`・`th_14_r081`・`th_14_r133`・`th_14_r137`・`coefL_joint`・`prod_d_xh`・`cum_point`
 - **keynes_part_ii_phase10l** (26): `th_13_1_i`・`taut_neg_zero`・`conj_neg_cert_zero`・`eq_of_cert_iff`・`conj_le_left_i`・`conj_lower_i`・`th_15_r041`・`quad_i`・`th_15_r044`・`th_15_r045`・`th_15_r049`・`decomp57`・`term57_i`・`th_17_r056`・`nterm_bounds`・`bound57_lo`・`bound57_hi`・`th_17_r064`・`th_17_r066`・`term57_4_i`・`th_17_r076`・`th_17_r078`・`th_17_r092`・`boole58_old_degenerate`・`boole58_old_inconsistent`・`model_ax_range_lo_i`
+- **keynes_part_ii_phase10m** (6): `th_13_1_i`・`cert_of_conj_cert_left`・`cert_of_conj_cert_right`・`th_13_16_r117_printed_imp`・`th_13_16_r117_printed_fails`・`model_ax_range_lo_i`
 - **keynes_part_ii_phase12b_underdetermination** (3): `prw_eq_one_iff`・`not_determined`・`every_interior_value`
 - **keynes_part_ii_phase16a_boole_challenge** (29): `th_13_1_i`・`taut_neg_zero`・`conj_neg_cert_zero`・`th_12_i_short`・`th_24_i`・`th_17_56_raw_i`・`th_17_56_l004_i`・`th_17_56_l004_cited`・`th_17_56_l016_i`・`th_17_56_l016_cited`・`th_17_56_l017_i`・`th_17_56_l017_cited`・`th_17_56_l019_cited`・`th_17_56_l022_i`・`th_17_56_l024_cited`・`th_17_56_l025_i`・`th_17_56_l025_cited`・`th_17_56_l026_i`・`th_17_56_l027_i`・`th_17_56_l027_cited`・`th_17_56_1_cited`・`th_17_56_1_i`・`th_17_56_2_cited`・`th_17_56_3_i`・`th_17_56_4_cited`・`th_17_56_5_cited`・`prw_eq_one_iff`・`wt₄_pos`・`model_56_1_fails`
 - **keynes_part_ii_phase2** (5): `th_24`・`th_24_1`・`th_13_1`・`th_13_19`・`th_13_20`

@@ -27,6 +27,8 @@
 (56.5)	16a	KeynesI.th_17_56_l036_i	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.th_17_56_5_i	定理	726	証明	内	ch17-034、ch17-037
 (56.5)	16a	KeynesI.th_17_56_l035_i	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.th_17_56_l036_i	定理	702	証明	内	ch17-036
 (56.5)	16a	KeynesI.th_17_56_l036_cited	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.th_17_56_l036_i	定理	702	証明	内	ch17-036
+(57.6)	10l	KeynesI.th_17_r074	others/tp15x17/limits_57_2_from_55	others/tp15x17/limits_57_2_from_55.lean	TP15x17.Lim57.From55.post_57_6_at_57_5	定理	363	証明	外	
+(57.6)	10l	KeynesI.th_17_r074	others/tp15x17/limits_57_2_from_55	others/tp15x17/limits_57_2_from_55.lean	TP15x17.Lim57.From55.post_57_6_limits	定理	344	証明	外	
 (57.6)	10l	KeynesI.th_17_r073	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.th_17_r074	定理	688	証明	内	ch17-074
 (58.3)	7h	Keynes.th_17_58_closed	7h	phases/keynes_part_ii_phase7h.lean	Keynes.th_17_58_1_src	定理	349	証明	外	ch17-087、ch17-088
 (58.3)	7h	Keynes.th_17_58_closed	7h	phases/keynes_part_ii_phase7h.lean	Keynes.th_17_58_2_src	定理	379	証明	外	ch17-090、ch17-092
@@ -87,8 +89,20 @@ Ax. (i.)	10e	KeynesI.Cons	others/tp15x17/interval_from_ch15_55	others/tp15x17/in
 Ax. (i.)	10e	KeynesI.Cons	others/tp15x17/interval_from_ch15_55	others/tp15x17/interval_from_ch15_55.lean	TP15x17.From55.split_second	定理	154	証明	外	
 Ax. (i.)	10e	KeynesI.Cons	others/tp15x17/interval_from_ch15_55	others/tp15x17/interval_from_ch15_55.lean	TP15x17.From55.split_third	定理	147	証明	外	
 Ax. (i.)	10e	KeynesI.Cons	others/tp15x17/interval_from_ch15_55	others/tp15x17/interval_from_ch15_55.lean	TP15x17.From55.swap23	定理	138	証明	外	
+Ax. (i.)	10l	KeynesI.Cons	others/tp15x17/limits_57_2_from_55	others/tp15x17/limits_57_2_from_55.lean	TP15x17.Lim57.From55.diff_57_5_range	定理	265	証明	外	
+Ax. (i.)	10l	KeynesI.Cons	others/tp15x17/limits_57_2_from_55	others/tp15x17/limits_57_2_from_55.lean	TP15x17.Lim57.From55.eq_57_5_iff	定理	249	証明	外	
+Ax. (i.)	10l	KeynesI.Cons	others/tp15x17/limits_57_2_from_55	others/tp15x17/limits_57_2_from_55.lean	TP15x17.Lim57.From55.eq_57_5_of_exclusive	定理	315	証明	外	
+Ax. (i.)	10l	KeynesI.Cons	others/tp15x17/limits_57_2_from_55	others/tp15x17/limits_57_2_from_55.lean	TP15x17.Lim57.From55.eq_iii	定理	162	証明	外	
+Ax. (i.)	10l	KeynesI.Cons	others/tp15x17/limits_57_2_from_55	others/tp15x17/limits_57_2_from_55.lean	TP15x17.Lim57.From55.eq_one	定理	150	証明	外	
+Ax. (i.)	10l	KeynesI.Cons	others/tp15x17/limits_57_2_from_55	others/tp15x17/limits_57_2_from_55.lean	TP15x17.Lim57.From55.eqs57	定理	172	証明	外	
+Ax. (i.)	10l	KeynesI.Cons	others/tp15x17/limits_57_2_from_55	others/tp15x17/limits_57_2_from_55.lean	TP15x17.Lim57.From55.interval_56_1_from_57_2	定理	223	証明	外	
+Ax. (i.)	10l	KeynesI.Cons	others/tp15x17/limits_57_2_from_55	others/tp15x17/limits_57_2_from_55.lean	TP15x17.Lim57.From55.letters_57	定理	202	証明	外	
+Ax. (i.)	10l	KeynesI.Cons	others/tp15x17/limits_57_2_from_55	others/tp15x17/limits_57_2_from_55.lean	TP15x17.Lim57.From55.limits_57_2_from_55	定理	193	証明	外	
+Ax. (i.)	10l	KeynesI.Cons	others/tp15x17/limits_57_2_from_55	others/tp15x17/limits_57_2_from_55.lean	TP15x17.Lim57.From55.not_nb_le_sum	定理	275	証明	外	
+Ax. (i.)	10l	KeynesI.Cons	others/tp15x17/limits_57_2_from_55	others/tp15x17/limits_57_2_from_55.lean	TP15x17.Lim57.From55.post_57_6_limits	定理	344	証明	外	
 Ax. (i.)	16a	KeynesI.Cons	others/tp15x17/statement_check_16a	others/tp15x17/statement_check_16a.lean	TP15x17.Check16a.interval_56_1	定理	20	証明	外	
 Ax. (i.)	16a	KeynesI.Cons	others/tp15x17/statement_check_16a_from55	others/tp15x17/statement_check_16a_from55.lean	TP15x17.From55.Check16a.interval_56_1_from_55	定理	21	証明	外	
+Ax. (i.)	16a	KeynesI.Cons	others/tp15x17/statement_check_16a_from57_2	others/tp15x17/statement_check_16a_from57_2.lean	TP15x17.Lim57.Check16a.interval_56_1_from_57_2	定理	29	証明	外	
 Ax. (i.)	10e	KeynesI.Cons	others/tp15x17/variants_56_2_to_56_5	others/tp15x17/variants_56_2_to_56_5.lean	TP15x17.From55.Var.eq_56_2_iff	定理	165	証明	外	
 Ax. (i.)	10e	KeynesI.Cons	others/tp15x17/variants_56_2_to_56_5	others/tp15x17/variants_56_2_to_56_5.lean	TP15x17.From55.Var.eq_56_5_iff	定理	317	証明	外	
 Ax. (i.)	10e	KeynesI.Cons	others/tp15x17/variants_56_2_to_56_5	others/tp15x17/variants_56_2_to_56_5.lean	TP15x17.From55.Var.eq_56_5_iff_mu	定理	291	証明	外	
@@ -813,6 +827,20 @@ Ax. (i.)	10l	KeynesI.Cons	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.th_17_
 Ax. (i.)	10l	KeynesI.Cons	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.th_17_r071	定理	666	証明	外	ch17-071
 Ax. (i.)	10l	KeynesI.Cons	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.th_17_r076	定理	758	証明	外	ch17-076
 Ax. (i.)	10l	KeynesI.Cons	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.true_conj	定理	126	証明	外	
+Ax. (i.)	10m	KeynesI.Cons	10m	phases/keynes_part_ii_phase10m.lean	KeynesI.ax_iii_taut	公理	95	言明	外	
+Ax. (i.)	10m	KeynesI.Cons	10m	phases/keynes_part_ii_phase10m.lean	KeynesI.cons_iff_taut	公理	103	言明	外	
+Ax. (i.)	10m	KeynesI.Cons	10m	phases/keynes_part_ii_phase10m.lean	KeynesI.cons_of_pos	公理	102	言明	外	
+Ax. (i.)	10m	KeynesI.Cons	10m	phases/keynes_part_ii_phase10m.lean	KeynesI.cons_of_pos_src	公理	100	言明	外	
+Ax. (i.)	10m	KeynesI.Cons	10m	phases/keynes_part_ii_phase10m.lean	KeynesI.cons_true	公理	98	言明	外	
+Ax. (i.)	10m	KeynesI.Cons	10m	phases/keynes_part_ii_phase10m.lean	KeynesI.def_VIII_i	公理	58	言明	外	
+Ax. (i.)	10m	KeynesI.Cons	10m	phases/keynes_part_ii_phase10m.lean	KeynesI.itrue_certain	定理	108	証明	外	
+Ax. (i.)	10m	KeynesI.Cons	10m	phases/keynes_part_ii_phase10m.lean	KeynesI.keynesOps	定義	569	証明	外	
+Ax. (i.)	10m	KeynesI.Cons	10m	phases/keynes_part_ii_phase10m.lean	KeynesI.th_13_16_r117_printed_fails	定理	167	証明	外	ch13-117
+Ax. (i.)	10m	KeynesI.Cons	10m	phases/keynes_part_ii_phase10m.lean	KeynesI.th_13_16_r117_printed_imp	定理	151	証明	外	ch13-117
+Ax. (i.)	10m	KeynesI.Cons	10m	phases/keynes_part_ii_phase10m.lean	KeynesI.th_13_16_r117_printed_ne	定理	160	証明	外	
+Ax. (i.)	10m	KeynesI.Cons	10m	phases/keynes_part_ii_phase10m.lean	KeynesI.th_13_16_r117_printed_of_sys	定理	607	言明	外	
+Ax. (i.)	10m	KeynesI.Cons	10m	phases/keynes_part_ii_phase10m.lean	KeynesI.th_13_1_i	定理	121	証明	外	
+Ax. (i.)	10m	KeynesI.Cons	10m	phases/keynes_part_ii_phase10m.lean	KeynesI.true_conj	定理	111	証明	外	
 Ax. (i.)	16a	KeynesI.Cons	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.ax_iii_taut	公理	183	言明	外	
 Ax. (i.)	16a	KeynesI.Cons	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.conj_neg_cert_zero	定理	219	証明	外	
 Ax. (i.)	16a	KeynesI.Cons	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.cons_iff_taut	公理	190	言明	外	
@@ -1181,8 +1209,26 @@ Def. I	10e	KeynesI.PrI	others/tp15x17/interval_from_ch15_55	others/tp15x17/inter
 Def. I	10e	KeynesI.PrI	others/tp15x17/interval_from_ch15_55	others/tp15x17/interval_from_ch15_55.lean	TP15x17.From55.split_third	定理	147	証明	外	
 Def. I	10e	KeynesI.PrI	others/tp15x17/interval_from_ch15_55	others/tp15x17/interval_from_ch15_55.lean	TP15x17.From55.swap23	定理	138	言明	外	
 Def. I	16a	KeynesI.PrI	others/tp15x17/limits_55_sharp	others/tp15x17/limits_55_sharp.lean	TP15x17.Sharp.conds_of_dataI	定理	1234	証明	外	
+Def. I	16a	KeynesI.PrI	others/tp15x17/limits_57_2_addenda	others/tp15x17/limits_57_2_addenda.lean	TP15x17.Lim57.Addenda.exh_56_of_57_i	定理	526	証明	外	
+Def. I	10l	KeynesI.PrI	others/tp15x17/limits_57_2_from_55	others/tp15x17/limits_57_2_from_55.lean	TP15x17.Lim57.From55.diff_57_5_range	定理	265	証明	外	
+Def. I	10l	KeynesI.PrI	others/tp15x17/limits_57_2_from_55	others/tp15x17/limits_57_2_from_55.lean	TP15x17.Lim57.From55.eq_57_5_iff	定理	249	証明	外	
+Def. I	10l	KeynesI.PrI	others/tp15x17/limits_57_2_from_55	others/tp15x17/limits_57_2_from_55.lean	TP15x17.Lim57.From55.eq_57_5_of_exclusive	定理	315	証明	外	
+Def. I	10l	KeynesI.PrI	others/tp15x17/limits_57_2_from_55	others/tp15x17/limits_57_2_from_55.lean	TP15x17.Lim57.From55.eq_i	定理	143	証明	外	
+Def. I	10l	KeynesI.PrI	others/tp15x17/limits_57_2_from_55	others/tp15x17/limits_57_2_from_55.lean	TP15x17.Lim57.From55.eq_iii	定理	162	証明	外	
+Def. I	10l	KeynesI.PrI	others/tp15x17/limits_57_2_from_55	others/tp15x17/limits_57_2_from_55.lean	TP15x17.Lim57.From55.eq_one	定理	150	証明	外	
+Def. I	10l	KeynesI.PrI	others/tp15x17/limits_57_2_from_55	others/tp15x17/limits_57_2_from_55.lean	TP15x17.Lim57.From55.eqs57	定理	172	証明	外	
+Def. I	10l	KeynesI.PrI	others/tp15x17/limits_57_2_from_55	others/tp15x17/limits_57_2_from_55.lean	TP15x17.Lim57.From55.exh_57_of_56	定理	214	証明	外	
+Def. I	10l	KeynesI.PrI	others/tp15x17/limits_57_2_from_55	others/tp15x17/limits_57_2_from_55.lean	TP15x17.Lim57.From55.interval_56_1_from_57_2	定理	223	証明	外	
+Def. I	10l	KeynesI.PrI	others/tp15x17/limits_57_2_from_55	others/tp15x17/limits_57_2_from_55.lean	TP15x17.Lim57.From55.letters_57	定理	202	証明	外	
+Def. I	10l	KeynesI.PrI	others/tp15x17/limits_57_2_from_55	others/tp15x17/limits_57_2_from_55.lean	TP15x17.Lim57.From55.limits_57_2_from_55	定理	193	証明	外	
+Def. I	10l	KeynesI.PrI	others/tp15x17/limits_57_2_from_55	others/tp15x17/limits_57_2_from_55.lean	TP15x17.Lim57.From55.not_nb_le_sum	定理	275	証明	外	
+Def. I	10l	KeynesI.PrI	others/tp15x17/limits_57_2_from_55	others/tp15x17/limits_57_2_from_55.lean	TP15x17.Lim57.From55.post_57_6_at_57_5	定理	363	証明	外	
+Def. I	10l	KeynesI.PrI	others/tp15x17/limits_57_2_from_55	others/tp15x17/limits_57_2_from_55.lean	TP15x17.Lim57.From55.post_57_6_limits	定理	344	証明	外	
+Def. I	10l	KeynesI.PrI	others/tp15x17/limits_57_2_from_55	others/tp15x17/limits_57_2_from_55.lean	TP15x17.Lim57.From55.range57	定理	182	証明	外	
+Def. I	10l	KeynesI.PrI	others/tp15x17/limits_57_2_from_55	others/tp15x17/limits_57_2_from_55.lean	TP15x17.Lim57.From55.sum_least_of_small	定理	332	証明	外	
 Def. I	16a	KeynesI.PrI	others/tp15x17/statement_check_16a	others/tp15x17/statement_check_16a.lean	TP15x17.Check16a.interval_56_1	定理	20	証明	外	
 Def. I	16a	KeynesI.PrI	others/tp15x17/statement_check_16a_from55	others/tp15x17/statement_check_16a_from55.lean	TP15x17.From55.Check16a.interval_56_1_from_55	定理	21	証明	外	
+Def. I	16a	KeynesI.PrI	others/tp15x17/statement_check_16a_from57_2	others/tp15x17/statement_check_16a_from57_2.lean	TP15x17.Lim57.Check16a.interval_56_1_from_57_2	定理	29	証明	外	
 Def. I	10e	KeynesI.PrI	others/tp15x17/variants_56_2_to_56_5	others/tp15x17/variants_56_2_to_56_5.lean	TP15x17.From55.Var.eq_56_2_iff	定理	165	証明	外	
 Def. I	10e	KeynesI.PrI	others/tp15x17/variants_56_2_to_56_5	others/tp15x17/variants_56_2_to_56_5.lean	TP15x17.From55.Var.eq_56_5_iff	定理	317	証明	外	
 Def. I	10e	KeynesI.PrI	others/tp15x17/variants_56_2_to_56_5	others/tp15x17/variants_56_2_to_56_5.lean	TP15x17.From55.Var.eq_56_5_iff_mu	定理	291	証明	外	
@@ -2333,6 +2379,26 @@ Def. I	10l	KeynesI.PrI	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.th_17_r08
 Def. I	10l	KeynesI.PrI	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.th_17_r092	定理	848	証明	外	ch17-090、ch17-092
 Def. I	10l	KeynesI.PrI	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.true_conj	定理	126	証明	外	
 Def. I	10l	KeynesI.PrI	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.y_ratio58	定理	810	証明	外	
+Def. I	10m	KeynesI.PrI	10m	phases/keynes_part_ii_phase10m.lean	KeynesI.ax_iii_taut	公理	95	言明	外	
+Def. I	10m	KeynesI.PrI	10m	phases/keynes_part_ii_phase10m.lean	KeynesI.ax_range_hi_i	公理	55	言明	外	
+Def. I	10m	KeynesI.PrI	10m	phases/keynes_part_ii_phase10m.lean	KeynesI.ax_range_lo_i	公理	54	言明	外	
+Def. I	10m	KeynesI.PrI	10m	phases/keynes_part_ii_phase10m.lean	KeynesI.cert_of_conj_cert_left	定理	127	証明	外	
+Def. I	10m	KeynesI.PrI	10m	phases/keynes_part_ii_phase10m.lean	KeynesI.cert_of_conj_cert_right	定理	134	証明	外	
+Def. I	10m	KeynesI.PrI	10m	phases/keynes_part_ii_phase10m.lean	KeynesI.cons_of_pos	公理	102	言明	外	
+Def. I	10m	KeynesI.PrI	10m	phases/keynes_part_ii_phase10m.lean	KeynesI.cons_of_pos_src	公理	100	言明	外	
+Def. I	10m	KeynesI.PrI	10m	phases/keynes_part_ii_phase10m.lean	KeynesI.def_IX_i	公理	47	言明	外	
+Def. I	10m	KeynesI.PrI	10m	phases/keynes_part_ii_phase10m.lean	KeynesI.def_VIII_i	公理	58	言明	外	
+Def. I	10m	KeynesI.PrI	10m	phases/keynes_part_ii_phase10m.lean	KeynesI.def_VIII_i_src	公理	62	言明	外	
+Def. I	10m	KeynesI.PrI	10m	phases/keynes_part_ii_phase10m.lean	KeynesI.def_X_left_i	公理	49	言明	外	
+Def. I	10m	KeynesI.PrI	10m	phases/keynes_part_ii_phase10m.lean	KeynesI.def_X_right_i	公理	51	言明	外	
+Def. I	10m	KeynesI.PrI	10m	phases/keynes_part_ii_phase10m.lean	KeynesI.itrue_certain	定理	108	言明	外	
+Def. I	10m	KeynesI.PrI	10m	phases/keynes_part_ii_phase10m.lean	KeynesI.keynesOps	定義	569	証明	外	
+Def. I	10m	KeynesI.PrI	10m	phases/keynes_part_ii_phase10m.lean	KeynesI.th_13_16_r117_printed_fails	定理	167	証明	外	ch13-117
+Def. I	10m	KeynesI.PrI	10m	phases/keynes_part_ii_phase10m.lean	KeynesI.th_13_16_r117_printed_imp	定理	151	証明	外	ch13-117
+Def. I	10m	KeynesI.PrI	10m	phases/keynes_part_ii_phase10m.lean	KeynesI.th_13_16_r117_printed_ne	定理	160	証明	外	
+Def. I	10m	KeynesI.PrI	10m	phases/keynes_part_ii_phase10m.lean	KeynesI.th_13_16_r117_printed_of_sys	定理	607	言明	外	
+Def. I	10m	KeynesI.PrI	10m	phases/keynes_part_ii_phase10m.lean	KeynesI.th_13_1_i	定理	121	証明	外	
+Def. I	10m	KeynesI.PrI	10m	phases/keynes_part_ii_phase10m.lean	KeynesI.true_conj	定理	111	証明	外	
 Def. I	16a	KeynesI.PrI	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.ax_iii_taut	公理	183	言明	外	
 Def. I	16a	KeynesI.PrI	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.ax_range_hi_i	公理	142	言明	外	
 Def. I	16a	KeynesI.PrI	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.ax_range_lo_i	公理	141	言明	外	
@@ -2740,8 +2806,10 @@ Def. VII	10g	KeynesX.groupOf	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.th_
 Def. VII	10g	KeynesX.th_10_VII	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.th_10_VII_not	定理	228	証明	内	ch10-011
 Def. VII	10g	KeynesX.groupOf	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.th_10_VII_true	定理	219	言明	内	ch10-011
 Def. XI	16a	KeynesI.NoX.SysNoX.def_XI	others/tp15x17/limits_55_sharp	others/tp15x17/limits_55_sharp.lean	TP15x17.Sharp.sys_of_sysK	定理	1178	証明	外	
+Def. XI	16a	KeynesI.NoX.SysNoX.def_XI	others/tp15x17/limits_57_2_addenda	others/tp15x17/limits_57_2_addenda.lean	TP15x17.Lim57.Addenda.sysNoLo_of_sysK	定理	239	証明	外	
 Def. XI	19a	KeynesP19a.def_XI_i	19a	phases/keynes_part_i_phase19a.lean	KeynesP19a.inverse_of_ne	定理	286	証明	外	
 Def. XI	10d	KeynesI.def_XI_i	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.keynesSys	定理	1619	証明	外	
+Def. XI	10m	KeynesI.def_XI_i	10m	phases/keynes_part_ii_phase10m.lean	KeynesI.keynesSys	定理	585	証明	外	
 Def. XI	16a	KeynesI.def_XI_i	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.th_14_38_full_i	定理	281	証明	外	
 Def. XI	3a	Keynes.def_XI	3a	phases/keynes_part_ii_phase3a.lean	Keynes.th_14_38_b	定理	196	証明	外	
 Def. XI	3c	Keynes.def_XI	3c	phases/keynes_part_ii_phase3c.lean	Keynes.th_14_38_full	定理	216	証明	外	ch14-102、ch25-001、ch25-002、ch25-003、ch25-004、ch25-005、ch25-006、ch25-007
