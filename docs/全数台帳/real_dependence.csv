@@ -1009,6 +1009,49 @@ keynes_part_ii_phase10l.lean,model_neg078_general,E,norm_num×6,1576,D
 keynes_part_ii_phase10l.lean,model_neg081_general,E,norm_num×6,1586,D
 keynes_part_ii_phase10l.lean,boole58_satisfiable,E,norm_num×4,1599,C
 keynes_part_ii_phase10l.lean,model_old_neg078_fails,E,norm_num×3,1609,E
+keynes_part_ii_phase10m.lean,itrue_certain,A,,108,A
+keynes_part_ii_phase10m.lean,true_conj,B,ring mul_*,111,B
+keynes_part_ii_phase10m.lean,th_13_1_i,C,linarith,121,C
+keynes_part_ii_phase10m.lean,cert_of_conj_cert_left,C,linarith,127,C
+keynes_part_ii_phase10m.lean,cert_of_conj_cert_right,C,linarith 順序付き環の補題,134,C
+keynes_part_ii_phase10m.lean,th_13_16_r117_printed_imp,C,linarith,151,C
+keynes_part_ii_phase10m.lean,th_13_16_r117_printed_ne,A,,160,C
+keynes_part_ii_phase10m.lean,th_13_16_r117_printed_fails,C,linarith norm_num×2 mul_*,167,C
+keynes_part_ii_phase10m.lean,pr_of_card_zero,A,,260,A
+keynes_part_ii_phase10m.lean,pr_of_card_ne_zero,A,,263,A
+keynes_part_ii_phase10m.lean,cons_iff_card,A,,267,A
+keynes_part_ii_phase10m.lean,pr_eq_one_iff,D,div_* 型変換×2,271,D
+keynes_part_ii_phase10m.lean,card_ne_zero_of_pr_eq_one,A,,283,A
+keynes_part_ii_phase10m.lean,card_ne_zero_of_inter,A,,288,A
+keynes_part_ii_phase10m.lean,subset_miff_iff,A,,294,A
+keynes_part_ii_phase10m.lean,model_def_IX_i,E,型変換 add_*×2,313,E
+keynes_part_ii_phase10m.lean,model_def_X_left_i,D,field_simp 型変換×2,330,D
+keynes_part_ii_phase10m.lean,model_def_X_right_i,A,,351,D
+keynes_part_ii_phase10m.lean,model_def_XI_i,D,eq_div_*,357,D
+keynes_part_ii_phase10m.lean,model_ax_range_lo_i,C,positivity le_refl,360,C
+keynes_part_ii_phase10m.lean,model_ax_range_hi_i,D,div_* 型変換×2 順序付き環の補題(除算),366,D
+keynes_part_ii_phase10m.lean,model_def_VIII_i,A,,373,D
+keynes_part_ii_phase10m.lean,model_def_VIII_i_src,A,,381,D
+keynes_part_ii_phase10m.lean,finOps_interp,A,,413,A
+keynes_part_ii_phase10m.lean,mem_finInterp,A,,423,A
+keynes_part_ii_phase10m.lean,model_ax_iii_taut,A,,438,D
+keynes_part_ii_phase10m.lean,model_cons_true,A,,445,A
+keynes_part_ii_phase10m.lean,model_cons_of_pos_src,D,div_* 型変換×2 順序付き環の補題(除算),447,D
+keynes_part_ii_phase10m.lean,model_cons_of_pos,A,,457,A
+keynes_part_ii_phase10m.lean,model_cons_iff_taut,A,,468,A
+keynes_part_ii_phase10m.lean,finSys,A,,479,C
+keynes_part_ii_phase10m.lean,pr_eq,A,,502,A
+keynes_part_ii_phase10m.lean,consH2,A,,515,A
+keynes_part_ii_phase10m.lean,vH1H2,E,norm_num×2,518,E
+keynes_part_ii_phase10m.lean,vPrev,E,norm_num×2,522,E
+keynes_part_ii_phase10m.lean,vCor,E,norm_num×2,526,E
+keynes_part_ii_phase10m.lean,vNext,E,norm_num×2,530,E
+keynes_part_ii_phase10m.lean,vPrinted,E,norm_num×2,534,E
+keynes_part_ii_phase10m.lean,model_13_16_r117,E,norm_num,540,E
+keynes_part_ii_phase10m.lean,not_13_16_r117_printed,E,norm_num,552,C
+keynes_part_ii_phase10m.lean,keynesOps_interp,A,,572,A
+keynes_part_ii_phase10m.lean,keynesSys,A,,585,D
+keynes_part_ii_phase10m.lean,th_13_16_r117_printed_of_sys,A,,607,D
 keynes_part_ii_phase12b_underdetermination.lean,mu_nonneg,A′,順序付き環の補題,144,A′
 keynes_part_ii_phase12b_underdetermination.lean,mu_pos,A′,順序付き環の補題,148,A′
 keynes_part_ii_phase12b_underdetermination.lean,prw_of_empty,A,,151,A

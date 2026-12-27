@@ -58,6 +58,7 @@ Ax. (i.)	項目の宣言	写し	記号	10i	phases/keynes_part_ii_phase10i.lean	K
 Ax. (i.)	項目の宣言	写し	記号	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.Cons	52			
 Ax. (i.)	項目の宣言	写し	記号	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.Cons	56			
 Ax. (i.)	項目の宣言	写し	記号	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.Cons	73			
+Ax. (i.)	項目の宣言	写し	記号	10m	phases/keynes_part_ii_phase10m.lean	KeynesI.Cons	45			
 Ax. (i.)	項目の宣言	写し	記号	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.Cons	132			
 Ax. (i.)	項目の宣言	写し	記号	9a	phases/keynes_part_iii_phase9a.lean	KeynesI.Cons	89			
 Ax. (i.)	項目の宣言	写し	記号	9c	phases/keynes_part_iii_phase9c.lean	KeynesI.Cons	90			
@@ -131,6 +132,7 @@ Def. I	項目の宣言	写し	記号	10i	phases/keynes_part_ii_phase10i.lean	Key
 Def. I	項目の宣言	写し	記号	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.PrI	49			
 Def. I	項目の宣言	写し	記号	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.PrI	53			
 Def. I	項目の宣言	写し	記号	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.PrI	70			
+Def. I	項目の宣言	写し	記号	10m	phases/keynes_part_ii_phase10m.lean	KeynesI.PrI	42			
 Def. I	項目の宣言	写し	記号	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.PrI	129			
 Def. I	項目の宣言	写し	記号	6c_skeleton	phases/keynes_part_ii_phase6c_skeleton.lean	KeynesI.PrI	50			
 Def. I	項目の宣言	写し	記号	9x	phases/keynes_part_ii_phase9x.lean	KeynesI.PrI	88			
@@ -198,6 +200,7 @@ Def. XI	項目の宣言	写し	公理	10c	phases/keynes_part_ii_phase10c.lean	Ke
 Def. XI	項目の宣言	写し	公理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.def_XI_i	80			
 Def. XI	項目の宣言	写し	公理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.def_XI_i	72			
 Def. XI	項目の宣言	写し	公理	10h	phases/keynes_part_ii_phase10h.lean	KeynesI.def_XI_i	61			
+Def. XI	項目の宣言	写し	公理	10m	phases/keynes_part_ii_phase10m.lean	KeynesI.def_XI_i	53			
 Def. XI	項目の宣言	写し	公理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.def_XI_i	140			
 Def. XI	項目の宣言	名前+同名	公理	13a	phases/keynes_part_i_phase13a_irrelevance.lean	KeynesIrr.def_XI_i	75			
 Def. XI	項目の宣言	名前+同名	構造体の欄	13a	phases/keynes_part_i_phase13a_irrelevance.lean	KeynesIrr_model.Sys.def_XI_i	575			
@@ -205,6 +208,7 @@ Def. XI	項目の宣言	名前+同名	公理	19a	phases/keynes_part_i_phase19a.l
 Def. XI	項目の宣言	名前+同名	公理	10a	phases/keynes_part_ii_phase10a.lean	KeynesXII.def_XI_i	85			
 Def. XI	項目の宣言	名前+同名	構造体の欄	10d	phases/keynes_part_ii_phase10d.lean	KeynesI_model.Sys.def_XI_i	1277			
 Def. XI	項目の宣言	名前+同名	構造体の欄	10l	phases/keynes_part_ii_phase10l.lean	KeynesI_model.Sys.def_XI_i	994			
+Def. XI	項目の宣言	名前+同名	構造体の欄	10m	phases/keynes_part_ii_phase10m.lean	KeynesI_model.Sys.def_XI_i	223			
 Def. XI	項目の宣言	名前+同名	構造体の欄	6c_model	phases/keynes_part_ii_phase6c_model.lean	KeynesI_model.Sys.def_XI_i	91			
 Def. XI	項目の宣言	名前+同名	公理	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.def_XI_i	70			
 Def. XI	項目の宣言	名前+同名	構造体の欄	12b	phases/keynes_part_ii_phase12b_underdetermination.lean	KeynesI_underdet.Sys.def_XI_i	99			
@@ -219,6 +223,7 @@ Def. XI	除いた	モデルの検算	定理	13a	phases/keynes_part_i_phase13a_ir
 Def. XI	除いた	docstring+モデルの検算	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI_model.model_def_XI_i	1437		モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない	モデルの上の検算
 Def. XI	除いた	docstring	定義	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.Independent	240		第 X 章 folio 120 の一覧の番号 XI (Independence)。第 XII 章の番号では XIII で、定義 XI (除法) ではない	別の番号
 Def. XI	除いた	モデルの検算	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI_model.model_def_XI_i	1164		モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない	モデルの上の検算
+Def. XI	除いた	モデルの検算	定理	10m	phases/keynes_part_ii_phase10m.lean	KeynesI_model.model_def_XI_i	357		モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない	モデルの上の検算
 Def. XI	除いた	docstring+モデルの検算	定理	12b	phases/keynes_part_ii_phase12b_underdetermination.lean	KeynesI_underdet.model_def_XI_i	254		モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない	モデルの上の検算
 Def. XI	除いた	モデルの検算	定理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.NoX.model_def_XI	886		モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない	モデルの上の検算
 Def. XI	除いた	docstring+モデルの検算	定理	6c_model	phases/keynes_part_ii_phase6c_model.lean	KeynesI_model.model_def_XI_i	229		モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない	モデルの上の検算

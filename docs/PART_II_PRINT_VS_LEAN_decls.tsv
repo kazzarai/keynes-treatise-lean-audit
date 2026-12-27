@@ -1,0 +1,1459 @@
+項目	扱い	拾い方	種類	略号	ファイル	完全名	行	台帳の行	除いた区分	除いた理由
+Def. I	項目の宣言	同名	記号	12a	phases/keynes_part_i_phase12a_order.lean	KeynesOrderIII.PrI	132			
+Def. I	項目の宣言	同名	記号	13a	phases/keynes_part_i_phase13a_irrelevance.lean	KeynesIrr.PrI	64			
+Def. I	項目の宣言	同名	記号	13b	phases/keynes_part_i_phase13b_weight_lines.lean	KeynesWeightVIlines.PrI	78			
+Def. I	項目の宣言	同名	記号	15a	phases/keynes_part_i_phase15a_ch05_ch08.lean	KeynesP15a.PrI	385			
+Def. I	項目の宣言	同名	記号	17	phases/keynes_part_i_phase17_closing.lean	KeynesClosing.PrI	55			
+Def. I	項目の宣言	同名	記号	19a	phases/keynes_part_i_phase19a.lean	KeynesP19a.PrI	63			
+Def. I	項目の宣言	同名	記号	8dp	phases/keynes_part_i_phase8dp.lean	KeynesWeightVIp.PrI	144			
+Def. I	項目の宣言	同名	記号	10a	phases/keynes_part_ii_phase10a.lean	KeynesXII.PrI	72			
+Def. I	項目の宣言	写し	記号	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.PrI	45			
+Def. I	項目の宣言	写し	記号	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.PrI	52			
+Def. I	項目の宣言	写し	記号	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.PrI	69			
+Def. I	項目の宣言	写し	記号	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.PrI	61			
+Def. I	項目の宣言	同名	記号	10f	phases/keynes_part_ii_phase10f.lean	KeynesXI.PrI	60			
+Def. I	項目の宣言	同名	記号	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.PrI	57			
+Def. I	項目の宣言	写し	記号	10h	phases/keynes_part_ii_phase10h.lean	KeynesI.PrI	50			
+Def. I	項目の宣言	写し	記号	10i	phases/keynes_part_ii_phase10i.lean	KeynesI.PrI	62			
+Def. I	項目の宣言	写し	記号	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.PrI	49			
+Def. I	項目の宣言	写し	記号	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.PrI	53			
+Def. I	項目の宣言	写し	記号	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.PrI	70			
+Def. I	項目の宣言	写し	記号	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.PrI	129			
+Def. I	項目の宣言	同名	記号	4	phases/keynes_part_ii_phase4.lean	Keynes.Intensional.PrI	212			
+Def. I	項目の宣言	台帳	記号	6c	phases/keynes_part_ii_phase6c.lean	KeynesI.PrI	105	ch11-026、ch12-005		
+Def. I	項目の宣言	同名	記号	6c_inconsistency	phases/keynes_part_ii_phase6c_inconsistency.lean	KeynesI_old.PrI	56			
+Def. I	項目の宣言	写し	記号	6c_skeleton	phases/keynes_part_ii_phase6c_skeleton.lean	KeynesI.PrI	50			
+Def. I	項目の宣言	同名	記号	7g	phases/keynes_part_ii_phase7g.lean	Keynes.Intensional.PrI	339			
+Def. I	項目の宣言	写し	記号	9x	phases/keynes_part_ii_phase9x.lean	KeynesI.PrI	88			
+Def. I	項目の宣言	同名	記号	18	phases/keynes_part_iii_phase18_notation.lean	KeynesIII.PrI	49			
+Def. I	項目の宣言	写し	記号	9a	phases/keynes_part_iii_phase9a.lean	KeynesI.PrI	84			
+Def. I	項目の宣言	同名	記号	9b	phases/keynes_part_iii_phase9b.lean	KeynesIII.PrI	90			
+Def. I	項目の宣言	写し	記号	9c	phases/keynes_part_iii_phase9c.lean	KeynesI.PrI	87			
+Def. I	項目の宣言	同名	記号	19b	phases/keynes_part_iv_phase19b.lean	KeynesP19b.PrI	47			
+Def. I	項目の宣言	同名	記号	14a	phases/keynes_part_v_phase14a_bernoulli_premises.lean	KeynesXXIX.PrI	96			
+Def. I	項目の宣言	同名	記号	15c	phases/keynes_part_v_phase15c_lexis_constructive.lean	KeynesXXXc.PrI	563			
+Def. I	項目の宣言	同名	記号	16b	phases/keynes_part_v_phase16b_poisson_succession.lean	KeynesXXIXc.PrI	129			
+Def. I	項目の宣言	同名	記号	16c	phases/keynes_part_v_phase16c_tchebycheff.lean	KeynesXXIXd.PrI	157			
+Def. II	項目の宣言	台帳	定義	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.Certain	156	ch10-008、ch12-006		
+Def. II	項目の宣言	台帳	定理	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.th_10_II	159	ch10-008		
+Def. II	項目の宣言	台帳	定理	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.th_10_III_compl	189	ch10-008、ch10-009		
+Def. II	項目の宣言	台帳	定理	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.th_10_II_conj	170	ch10-008		
+Def. II	項目の宣言	台帳	定理	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.th_10_II_true	164	ch10-008		
+Def. II	項目の宣言	docstring+台帳の記録+同名	定義	P2	phases/keynes_part_ii_phase2.lean	Keynes.Certain	48			
+Def. II	項目の宣言	台帳の記録+同名	定義	3a	phases/keynes_part_ii_phase3a.lean	Keynes.Certain	47			
+Def. II	項目の宣言	台帳の記録+同名	定義	3b	phases/keynes_part_ii_phase3b.lean	Keynes.Certain	48			
+Def. II	項目の宣言	台帳の記録+同名	定義	3c	phases/keynes_part_ii_phase3c.lean	Keynes.Certain	45			
+Def. III	項目の宣言	台帳	定義	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.Impossible	181	ch10-009、ch12-007		
+Def. III	項目の宣言	台帳	定理	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.th_10_III	184	ch10-009		
+Def. III	項目の宣言	台帳	定理	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.th_10_III_compl	189	ch10-008、ch10-009		
+Def. III	項目の宣言	台帳	定理	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.th_10_III_false	198	ch10-009		
+Def. III	項目の宣言	台帳	定理	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.th_10_III_inconsistent	203	ch10-009		
+Def. III	項目の宣言	docstring+台帳の記録+同名	定義	P2	phases/keynes_part_ii_phase2.lean	Keynes.Impossible	51			
+Def. III	項目の宣言	台帳の記録+同名	定義	3a	phases/keynes_part_ii_phase3a.lean	Keynes.Impossible	48			
+Def. III	項目の宣言	台帳の記録+同名	定義	3b	phases/keynes_part_ii_phase3b.lean	Keynes.Impossible	49			
+Def. III	項目の宣言	台帳の記録+同名	定義	3c	phases/keynes_part_ii_phase3c.lean	Keynes.Impossible	46			
+Def. IV	項目の宣言	台帳	定義	10i	phases/keynes_part_ii_phase10i.lean	KeynesI.NonCertain	400	ch12-008		
+Def. IV	項目の宣言	台帳	定理	10i	phases/keynes_part_ii_phase10i.lean	KeynesI.th_12_r008	408	ch12-008		
+Def. IV	項目の宣言	台帳	定義	P2	phases/keynes_part_ii_phase2.lean	Keynes.NonCertain	54	ch12-008		
+Def. IV	項目の宣言	台帳	定理	P2	phases/keynes_part_ii_phase2.lean	Keynes.th_13_2	191	ch12-008		
+Def. IV	項目の宣言	写し	定義	3a	phases/keynes_part_ii_phase3a.lean	Keynes.NonCertain	49			
+Def. IV	項目の宣言	写し	定義	3b	phases/keynes_part_ii_phase3b.lean	Keynes.NonCertain	50			
+Def. IV	項目の宣言	写し	定義	3c	phases/keynes_part_ii_phase3c.lean	Keynes.NonCertain	47			
+Def. V	項目の宣言	台帳	定義	10i	phases/keynes_part_ii_phase10i.lean	KeynesI.NonImpossible	404	ch12-009		
+Def. V	項目の宣言	台帳	定理	10i	phases/keynes_part_ii_phase10i.lean	KeynesI.th_12_r009	417	ch12-009		
+Def. V	項目の宣言	台帳	定義	P2	phases/keynes_part_ii_phase2.lean	Keynes.NonImpossible	57	ch12-009		
+Def. V	項目の宣言	台帳	定理	P2	phases/keynes_part_ii_phase2.lean	Keynes.th_13_3	197	ch12-009		
+Def. V	項目の宣言	写し	定義	3a	phases/keynes_part_ii_phase3a.lean	Keynes.NonImpossible	50			
+Def. V	項目の宣言	写し	定義	3b	phases/keynes_part_ii_phase3b.lean	Keynes.NonImpossible	51			
+Def. V	項目の宣言	写し	定義	3c	phases/keynes_part_ii_phase3c.lean	Keynes.NonImpossible	48			
+Def. VI	項目の宣言	同名	公理	13a	phases/keynes_part_i_phase13a_irrelevance.lean	KeynesIrr.cons_of_pos	121			
+Def. VI	項目の宣言	同名	公理	13a	phases/keynes_part_i_phase13a_irrelevance.lean	KeynesIrr.cons_of_pos_src	120			
+Def. VI	項目の宣言	同名	公理	15a	phases/keynes_part_i_phase15a_ch05_ch08.lean	KeynesP15a.cons_of_pos	429			
+Def. VI	項目の宣言	docstring+同名	公理	19a	phases/keynes_part_i_phase19a.lean	KeynesP19a.cons_of_pos	113			
+Def. VI	項目の宣言	docstring+同名	公理	19a	phases/keynes_part_i_phase19a.lean	KeynesP19a.cons_of_pos_src	111			
+Def. VI	項目の宣言	同名	公理	10a	phases/keynes_part_ii_phase10a.lean	KeynesXII.cons_of_pos	137			
+Def. VI	項目の宣言	同名	公理	10a	phases/keynes_part_ii_phase10a.lean	KeynesXII.cons_of_pos_src	136			
+Def. VI	項目の宣言	docstring+同名	公理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.cons_of_pos	105			
+Def. VI	項目の宣言	写し	公理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.cons_of_pos_src	103			
+Def. VI	項目の宣言	同名	公理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.cons_of_pos	106			
+Def. VI	項目の宣言	写し	公理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.cons_of_pos_src	105			
+Def. VI	項目の宣言	同名	公理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.cons_of_pos	129			
+Def. VI	項目の宣言	写し	公理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.cons_of_pos_src	127			
+Def. VI	項目の宣言	docstring+同名	公理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.cons_of_pos	121			
+Def. VI	項目の宣言	写し	公理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.cons_of_pos_src	119			
+Def. VI	項目の宣言	同名	公理	10f	phases/keynes_part_ii_phase10f.lean	KeynesXI.cons_of_pos	117			
+Def. VI	項目の宣言	同名	公理	10f	phases/keynes_part_ii_phase10f.lean	KeynesXI.cons_of_pos_src	114			
+Def. VI	項目の宣言	同名	公理	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.cons_of_pos	122			
+Def. VI	項目の宣言	同名	公理	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.cons_of_pos_src	121			
+Def. VI	項目の宣言	docstring+同名	公理	10h	phases/keynes_part_ii_phase10h.lean	KeynesI.cons_of_pos	110			
+Def. VI	項目の宣言	写し	公理	10h	phases/keynes_part_ii_phase10h.lean	KeynesI.cons_of_pos_src	108			
+Def. VI	項目の宣言	docstring+同名	公理	10i	phases/keynes_part_ii_phase10i.lean	KeynesI.cons_of_pos	115			
+Def. VI	項目の宣言	写し	公理	10i	phases/keynes_part_ii_phase10i.lean	KeynesI.cons_of_pos_src	113			
+Def. VI	項目の宣言	docstring+同名	公理	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.cons_of_pos	99			
+Def. VI	項目の宣言	写し	公理	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.cons_of_pos_src	97			
+Def. VI	項目の宣言	docstring+同名	公理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.cons_of_pos	103			
+Def. VI	項目の宣言	写し	公理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.cons_of_pos_src	101			
+Def. VI	項目の宣言	docstring+同名	公理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.cons_of_pos	119			
+Def. VI	項目の宣言	同名	公理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.cons_of_pos	189			
+Def. VI	項目の宣言	写し	公理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.cons_of_pos_src	187			
+Def. VI	項目の宣言	docstring+同名	定義	P2	phases/keynes_part_ii_phase2.lean	Keynes.Inconsistent	62			
+Def. VI	項目の宣言	同名	定義	3a	phases/keynes_part_ii_phase3a.lean	Keynes.Inconsistent	51			
+Def. VI	項目の宣言	同名	定義	3b	phases/keynes_part_ii_phase3b.lean	Keynes.Inconsistent	52			
+Def. VI	項目の宣言	同名	定義	3c	phases/keynes_part_ii_phase3c.lean	Keynes.Inconsistent	49			
+Def. VI	項目の宣言	同名	公理	6c	phases/keynes_part_ii_phase6c.lean	KeynesI.cons_of_pos	206			
+Def. VI	項目の宣言	台帳	公理	6c	phases/keynes_part_ii_phase6c.lean	KeynesI.cons_of_pos_src	199	ch10-010、ch12-010		
+Def. VI	項目の宣言	docstring+同名	公理	9a	phases/keynes_part_iii_phase9a.lean	KeynesI.cons_of_pos	147			
+Def. VI	項目の宣言	写し	公理	9a	phases/keynes_part_iii_phase9a.lean	KeynesI.cons_of_pos_src	142			
+Def. VI	項目の宣言	docstring+同名	公理	9b	phases/keynes_part_iii_phase9b.lean	KeynesIII.cons_of_pos	147			
+Def. VI	項目の宣言	docstring+同名	公理	9c	phases/keynes_part_iii_phase9c.lean	KeynesI.cons_of_pos	139			
+Def. VI	項目の宣言	docstring+同名	公理	19b	phases/keynes_part_iv_phase19b.lean	KeynesP19b.cons_of_pos_src	59			
+Def. VI	項目の宣言	同名	公理	14a	phases/keynes_part_v_phase14a_bernoulli_premises.lean	KeynesXXIX.cons_of_pos	161			
+Def. VI	項目の宣言	同名	公理	14a	phases/keynes_part_v_phase14a_bernoulli_premises.lean	KeynesXXIX.cons_of_pos_src	160			
+Def. VI	項目の宣言	同名	公理	16b	phases/keynes_part_v_phase16b_poisson_succession.lean	KeynesXXIXc.cons_of_pos	194			
+Def. VI	項目の宣言	同名	公理	16b	phases/keynes_part_v_phase16b_poisson_succession.lean	KeynesXXIXc.cons_of_pos_src	193			
+Def. VI	項目の宣言	同名	公理	16c	phases/keynes_part_v_phase16c_tchebycheff.lean	KeynesXXIXd.cons_of_pos	222			
+Def. VI	項目の宣言	同名	公理	16c	phases/keynes_part_v_phase16c_tchebycheff.lean	KeynesXXIXd.cons_of_pos_src	221			
+Def. VI	除いた	台帳の記録	定義	13a	phases/keynes_part_i_phase13a_irrelevance.lean	KeynesIrr.Irrelevant	224		別の番号	定義 XIV (第 X 章 folio 120 の一覧では XII、Irrelevance) の def。台帳の章頭の同じ文にこの番号と並んで出るので拾われる
+Def. VI	除いた	台帳の記録	定義	19a	phases/keynes_part_i_phase19a.lean	KeynesP19a.Irrelevant	192		別の番号	定義 XIV (第 X 章 folio 120 の一覧では XII、Irrelevance) の def。台帳の章頭の同じ文にこの番号と並んで出るので拾われる
+Def. VI	除いた	台帳の記録	定義	10a	phases/keynes_part_ii_phase10a.lean	KeynesXII.Irrelevant	471	ch12-073	別の番号	定義 XIV (第 X 章 folio 120 の一覧では XII、Irrelevance) の def。台帳の章頭の同じ文にこの番号と並んで出るので拾われる
+Def. VI	除いた	台帳の記録	定義	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.Irrelevant	246	ch10-021	別の番号	定義 XIV (第 X 章 folio 120 の一覧では XII、Irrelevance) の def。台帳の章頭の同じ文にこの番号と並んで出るので拾われる
+Def. VI	除いた	台帳の記録	定義	P2	phases/keynes_part_ii_phase2.lean	Keynes.Irrelevant	143	ch04-052、ch04-053、ch04-058、ch10-022、ch10-030、ch10-031、ch12-074	別の番号	定義 XIV (第 X 章 folio 120 の一覧では XII、Irrelevance) の def。台帳の章頭の同じ文にこの番号と並んで出るので拾われる
+Def. VI	除いた	台帳の記録	定義	3a	phases/keynes_part_ii_phase3a.lean	Keynes.Irrelevant	90		別の番号	定義 XIV (第 X 章 folio 120 の一覧では XII、Irrelevance) の def。台帳の章頭の同じ文にこの番号と並んで出るので拾われる
+Def. VI	除いた	台帳の記録	定義	3b	phases/keynes_part_ii_phase3b.lean	Keynes.Irrelevant	79		別の番号	定義 XIV (第 X 章 folio 120 の一覧では XII、Irrelevance) の def。台帳の章頭の同じ文にこの番号と並んで出るので拾われる
+Def. VI	除いた	台帳の記録	定義	3c	phases/keynes_part_ii_phase3c.lean	Keynes.Irrelevant	76		別の番号	定義 XIV (第 X 章 folio 120 の一覧では XII、Irrelevance) の def。台帳の章頭の同じ文にこの番号と並んで出るので拾われる
+Def. VI	除いた	台帳の記録	定義	14a	phases/keynes_part_v_phase14a_bernoulli_premises.lean	KeynesXXIX.Irrelevant	248		別の番号	定義 XIV (第 X 章 folio 120 の一覧では XII、Irrelevance) の def。台帳の章頭の同じ文にこの番号と並んで出るので拾われる
+Def. VII	項目の宣言	台帳の記録+同名	定義	10f	phases/keynes_part_ii_phase10f.lean	KeynesXI.groupOf	167	ch11-001		
+Def. VII	項目の宣言	台帳	定義	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.groupOf	212	ch10-011、ch12-011		
+Def. VII	項目の宣言	台帳	定理	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.th_10_VII	215	ch10-011		
+Def. VII	項目の宣言	台帳	定理	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.th_10_VII_conj	223	ch10-011		
+Def. VII	項目の宣言	台帳	定理	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.th_10_VII_not	228	ch10-011		
+Def. VII	項目の宣言	台帳	定理	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.th_10_VII_true	219	ch10-011		
+Def. VII	項目の宣言	docstring+同名	定義	P2	phases/keynes_part_ii_phase2.lean	Keynes.InGroup	66			
+Def. VII	項目の宣言	同名	定義	3a	phases/keynes_part_ii_phase3a.lean	Keynes.InGroup	52			
+Def. VII	項目の宣言	同名	定義	3b	phases/keynes_part_ii_phase3b.lean	Keynes.InGroup	53			
+Def. VII	項目の宣言	同名	定義	3c	phases/keynes_part_ii_phase3c.lean	Keynes.InGroup	50			
+Def. VIII	項目の宣言	名前+docstring+同名	公理	13a	phases/keynes_part_i_phase13a_irrelevance.lean	KeynesIrr.def_VIII_i	80			
+Def. VIII	項目の宣言	名前+docstring+同名	公理	13a	phases/keynes_part_i_phase13a_irrelevance.lean	KeynesIrr.def_VIII_i_src	84			
+Def. VIII	項目の宣言	名前+同名	構造体の欄	13a	phases/keynes_part_i_phase13a_irrelevance.lean	KeynesIrr_model.Sys.def_VIII_i	578			
+Def. VIII	項目の宣言	名前+同名	構造体の欄	13a	phases/keynes_part_i_phase13a_irrelevance.lean	KeynesIrr_model.Sys.def_VIII_i_src	580			
+Def. VIII	項目の宣言	名前+docstring+同名	公理	10a	phases/keynes_part_ii_phase10a.lean	KeynesXII.def_VIII_i	90			
+Def. VIII	項目の宣言	名前+docstring+同名	公理	10a	phases/keynes_part_ii_phase10a.lean	KeynesXII.def_VIII_i_src	94			
+Def. VIII	項目の宣言	名前+docstring+同名	公理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.def_VIII_i	61			
+Def. VIII	項目の宣言	写し	公理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.def_VIII_i_src	65			
+Def. VIII	項目の宣言	名前+同名	公理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.def_VIII_i	67			
+Def. VIII	項目の宣言	写し	公理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.def_VIII_i_src	69			
+Def. VIII	項目の宣言	名前+docstring+同名	公理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.def_VIII_i	85			
+Def. VIII	項目の宣言	写し	公理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.def_VIII_i_src	89			
+Def. VIII	項目の宣言	名前+同名	構造体の欄	10d	phases/keynes_part_ii_phase10d.lean	KeynesI_model.Sys.def_VIII_i	1280			
+Def. VIII	項目の宣言	名前+同名	構造体の欄	10d	phases/keynes_part_ii_phase10d.lean	KeynesI_model.Sys.def_VIII_i_src	1282			
+Def. VIII	項目の宣言	名前+docstring+同名	公理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.def_VIII_i	77			
+Def. VIII	項目の宣言	写し	公理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.def_VIII_i_src	81			
+Def. VIII	項目の宣言	名前+docstring+同名	公理	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.def_VIII_i	75			
+Def. VIII	項目の宣言	名前+docstring+同名	公理	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.def_VIII_i_src	79			
+Def. VIII	項目の宣言	名前+docstring+同名	公理	10h	phases/keynes_part_ii_phase10h.lean	KeynesI.def_VIII_i	66			
+Def. VIII	項目の宣言	写し	公理	10h	phases/keynes_part_ii_phase10h.lean	KeynesI.def_VIII_i_src	70			
+Def. VIII	項目の宣言	名前+同名	構造体の欄	10l	phases/keynes_part_ii_phase10l.lean	KeynesI_model.Sys.def_VIII_i	997			
+Def. VIII	項目の宣言	名前+同名	構造体の欄	10l	phases/keynes_part_ii_phase10l.lean	KeynesI_model.Sys.def_VIII_i_src	999			
+Def. VIII	項目の宣言	名前+同名	構造体の欄	12b	phases/keynes_part_ii_phase12b_underdetermination.lean	KeynesI_underdet.Sys.def_VIII_i	102			
+Def. VIII	項目の宣言	名前+同名	構造体の欄	12b	phases/keynes_part_ii_phase12b_underdetermination.lean	KeynesI_underdet.Sys.def_VIII_i_src	104			
+Def. VIII	項目の宣言	名前	構造体の欄	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.NoX.SysNoX.def_VIII	765			
+Def. VIII	項目の宣言	名前	構造体の欄	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.NoX.SysNoX.def_VIII_src	767			
+Def. VIII	項目の宣言	名前+docstring+同名	公理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.def_VIII_i	145			
+Def. VIII	項目の宣言	写し	公理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.def_VIII_i_src	149			
+Def. VIII	項目の宣言	docstring+同名	定義	P2	phases/keynes_part_ii_phase2.lean	Keynes.KEq	70			
+Def. VIII	項目の宣言	同名	定義	3a	phases/keynes_part_ii_phase3a.lean	Keynes.KEq	53			
+Def. VIII	項目の宣言	同名	定義	3b	phases/keynes_part_ii_phase3b.lean	Keynes.KEq	54			
+Def. VIII	項目の宣言	同名	定義	3c	phases/keynes_part_ii_phase3c.lean	Keynes.KEq	51			
+Def. VIII	項目の宣言	名前+docstring+同名	公理	6c	phases/keynes_part_ii_phase6c.lean	KeynesI.def_VIII_i	131			
+Def. VIII	項目の宣言	台帳	公理	6c	phases/keynes_part_ii_phase6c.lean	KeynesI.def_VIII_i_src	137	ch10-012、ch10-013、ch10-014、ch12-012、ch12-013、ch12-014		
+Def. VIII	項目の宣言	名前+同名	公理	6c_inconsistency	phases/keynes_part_ii_phase6c_inconsistency.lean	KeynesI_old.def_VIII_i	66			
+Def. VIII	項目の宣言	名前+同名	構造体の欄	6c_model	phases/keynes_part_ii_phase6c_model.lean	KeynesI_model.Sys.def_VIII_i	94			
+Def. VIII	項目の宣言	名前+同名	構造体の欄	6c_model	phases/keynes_part_ii_phase6c_model.lean	KeynesI_model.Sys.def_VIII_i_src	96			
+Def. VIII	項目の宣言	名前	構造体の欄	6c_necessity	phases/keynes_part_ii_phase6c_necessity.lean	KeynesI_necessity.SysB.def_VIII_i_bicond	693			
+Def. VIII	項目の宣言	名前+同名	構造体の欄	6c_necessity	phases/keynes_part_ii_phase6c_necessity.lean	KeynesI_necessity.SysC.def_VIII_i	588			
+Def. VIII	項目の宣言	名前+同名	構造体の欄	6c_necessity	phases/keynes_part_ii_phase6c_necessity.lean	KeynesI_necessity.Sys₀.def_VIII_i_src	136			
+Def. VIII	項目の宣言	名前+同名	構造体の欄	9b	phases/keynes_part_iii_phase9b.lean	KeynesIII.AxiomCheck.OldSys.def_VIII_i	1006			
+Def. VIII	項目の宣言	名前+docstring+同名	公理	14a	phases/keynes_part_v_phase14a_bernoulli_premises.lean	KeynesXXIX.def_VIII_i	114			
+Def. VIII	項目の宣言	名前+docstring+同名	公理	14a	phases/keynes_part_v_phase14a_bernoulli_premises.lean	KeynesXXIX.def_VIII_i_src	118			
+Def. VIII	項目の宣言	名前+同名	構造体の欄	14a	phases/keynes_part_v_phase14a_bernoulli_premises.lean	KeynesXXIX_model.Sys.def_VIII_i	778			
+Def. VIII	項目の宣言	名前+同名	構造体の欄	14a	phases/keynes_part_v_phase14a_bernoulli_premises.lean	KeynesXXIX_model.Sys.def_VIII_i_src	780			
+Def. VIII	項目の宣言	名前+docstring+同名	公理	16b	phases/keynes_part_v_phase16b_poisson_succession.lean	KeynesXXIXc.def_VIII_i	147			
+Def. VIII	項目の宣言	名前+docstring+同名	公理	16b	phases/keynes_part_v_phase16b_poisson_succession.lean	KeynesXXIXc.def_VIII_i_src	151			
+Def. VIII	項目の宣言	名前+同名	構造体の欄	16b	phases/keynes_part_v_phase16b_poisson_succession.lean	KeynesXXIXc_model.Sys.def_VIII_i	1204			
+Def. VIII	項目の宣言	名前+同名	構造体の欄	16b	phases/keynes_part_v_phase16b_poisson_succession.lean	KeynesXXIXc_model.Sys.def_VIII_i_src	1206			
+Def. VIII	項目の宣言	名前+docstring+同名	公理	16c	phases/keynes_part_v_phase16c_tchebycheff.lean	KeynesXXIXd.def_VIII_i	175			
+Def. VIII	項目の宣言	名前+docstring+同名	公理	16c	phases/keynes_part_v_phase16c_tchebycheff.lean	KeynesXXIXd.def_VIII_i_src	179			
+Def. VIII	除いた	モデルの検算	定理	others/tp15x17/limits_55_sharp	others/tp15x17/limits_55_sharp.lean	TP15x17.Sharp.m_def_VIII	753		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. VIII	除いた	モデルの検算	定理	others/tp15x17/limits_55_sharp	others/tp15x17/limits_55_sharp.lean	TP15x17.Sharp.m_def_VIII_src	768		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. VIII	除いた	モデルの検算	定理	13a	phases/keynes_part_i_phase13a_irrelevance.lean	KeynesIrr_model.model_def_VIII_i	733		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. VIII	除いた	モデルの検算	定理	13a	phases/keynes_part_i_phase13a_irrelevance.lean	KeynesIrr_model.model_def_VIII_i_src	742		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. VIII	除いた	docstring+モデルの検算	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI_model.model_def_VIII_i	1456		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. VIII	除いた	docstring+モデルの検算	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI_model.model_def_VIII_i_src	1465		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. VIII	除いた	docstring	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI_model.subset_miff_iff	1370		モデルの上の定理	モデルの上の補題。世界の集合の包含についての同値で、確率の関数もこの番号の宣言も使っていない
+Def. VIII	除いた	台帳の記録	定理	10i	phases/keynes_part_ii_phase10i.lean	KeynesI.th_12_r017	430	ch12-016、ch12-017	別の番号	公理 (ii.) の行 (ch12-016・017) の定理。台帳 ch12 の章頭の同じ文にこの番号と並んで出るので拾われる
+Def. VIII	除いた	モデルの検算	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI_model.model_def_VIII_i	1180		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. VIII	除いた	モデルの検算	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI_model.model_def_VIII_i_src	1188		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. VIII	除いた	docstring	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI_model.subset_miff_iff	1101		モデルの上の定理	モデルの上の補題。世界の集合の包含についての同値で、確率の関数もこの番号の宣言も使っていない
+Def. VIII	除いた	docstring+モデルの検算	定理	12b	phases/keynes_part_ii_phase12b_underdetermination.lean	KeynesI_underdet.model_def_VIII_i	277		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. VIII	除いた	docstring+モデルの検算	定理	12b	phases/keynes_part_ii_phase12b_underdetermination.lean	KeynesI_underdet.model_def_VIII_i_src	287		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. VIII	除いた	docstring	定理	12b	phases/keynes_part_ii_phase12b_underdetermination.lean	KeynesI_underdet.subset_miff_iff	191		モデルの上の定理	モデルの上の補題。世界の集合の包含についての同値で、確率の関数もこの番号の宣言も使っていない
+Def. VIII	除いた	モデルの検算	定理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.NoX.model_def_VIII	906		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. VIII	除いた	モデルの検算	定理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.NoX.model_def_VIII_src	915		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. VIII	除いた	台帳の記録	公理	P2	phases/keynes_part_ii_phase2.lean	Keynes.ax_ii	80	ch12-016、ch12-017	別の番号	公理 (ii.) の宣言。台帳 ch12 の章頭の同じ文にこの番号と並んで出るので拾われる
+Def. VIII	除いた	台帳の記録	公理	3a	phases/keynes_part_ii_phase3a.lean	Keynes.ax_ii	57	ch12-016、ch12-017	別の番号	公理 (ii.) の宣言。台帳 ch12 の章頭の同じ文にこの番号と並んで出るので拾われる
+Def. VIII	除いた	台帳の記録	公理	3b	phases/keynes_part_ii_phase3b.lean	Keynes.ax_ii	56	ch12-016、ch12-017	別の番号	公理 (ii.) の宣言。台帳 ch12 の章頭の同じ文にこの番号と並んで出るので拾われる
+Def. VIII	除いた	台帳の記録	公理	3c	phases/keynes_part_ii_phase3c.lean	Keynes.ax_ii	53	ch12-016、ch12-017	別の番号	公理 (ii.) の宣言。台帳 ch12 の章頭の同じ文にこの番号と並んで出るので拾われる
+Def. VIII	除いた	docstring+モデルの検算	定理	6c_model	phases/keynes_part_ii_phase6c_model.lean	KeynesI_model.model_def_VIII_i	248		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. VIII	除いた	docstring+モデルの検算	定理	6c_model	phases/keynes_part_ii_phase6c_model.lean	KeynesI_model.model_def_VIII_i_src	257		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. VIII	除いた	docstring	定理	6c_model	phases/keynes_part_ii_phase6c_model.lean	KeynesI_model.subset_miff_iff	162		モデルの上の定理	モデルの上の補題。世界の集合の包含についての同値で、確率の関数もこの番号の宣言も使っていない
+Def. VIII	除いた	docstring+モデルの検算	定理	6c_necessity	phases/keynes_part_ii_phase6c_necessity.lean	KeynesI_necessity.model_def_VIII_back_fails	534		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. VIII	除いた	docstring+モデルの検算	定理	6c_necessity	phases/keynes_part_ii_phase6c_necessity.lean	KeynesI_necessity.model_def_VIII_i	610		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. VIII	除いた	docstring+モデルの検算	定理	6c_necessity	phases/keynes_part_ii_phase6c_necessity.lean	KeynesI_necessity.model_def_VIII_i_src	403		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. VIII	除いた	docstring	定理	6c_necessity	phases/keynes_part_ii_phase6c_necessity.lean	KeynesI_necessity.not_def_VIII_back	543		モデルの上の定理	この番号の文 (またはその逆向き) がある公理の組から出ないことを、モデルを挙げて示す定理。この番号の公理・定義の宣言を仮定として使っていない
+Def. VIII	除いた	docstring	定理	6c_necessity	phases/keynes_part_ii_phase6c_necessity.lean	KeynesI_necessity.subset_miff_iff	300		モデルの上の定理	モデルの上の補題。世界の集合の包含についての同値で、確率の関数もこの番号の宣言も使っていない
+Def. VIII	除いた	docstring	定義	7i_model	phases/keynes_part_ii_phase7i_model.lean	KeynesExtModel.KEqM	145		モデルの上の定理	モデルの確率 PrM でこの番号の文を書いた def (モデルの中の読み)。この番号の宣言を使っていない
+Def. VIII	除いた	docstring+モデルの検算	定理	9b	phases/keynes_part_iii_phase9b.lean	KeynesIII.AxiomCheck.FinModel.model_def_VIII_i	1278		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. VIII	除いた	docstring	定理	9b	phases/keynes_part_iii_phase9b.lean	KeynesIII.AxiomCheck.FinModel.subset_miff_iff	1183		モデルの上の定理	モデルの上の補題。世界の集合の包含についての同値で、確率の関数もこの番号の宣言も使っていない
+Def. VIII	除いた	docstring	定理	9c	phases/keynes_part_iii_phase9c.lean	KeynesI.finPr_VIII	1258		モデルの上の定理	モデルの上の定理。有限のモデル (数え上げの確率) の中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. VIII	除いた	docstring+モデルの検算	定理	14a	phases/keynes_part_v_phase14a_bernoulli_premises.lean	KeynesXXIX_model.model_def_VIII_i	985		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. VIII	除いた	docstring+モデルの検算	定理	14a	phases/keynes_part_v_phase14a_bernoulli_premises.lean	KeynesXXIX_model.model_def_VIII_i_src	995		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. VIII	除いた	docstring	定理	14a	phases/keynes_part_v_phase14a_bernoulli_premises.lean	KeynesXXIX_model.subset_miff_iff	901		モデルの上の定理	モデルの上の補題。世界の集合の包含についての同値で、確率の関数もこの番号の宣言も使っていない
+Def. VIII	除いた	docstring+モデルの検算	定理	16b	phases/keynes_part_v_phase16b_poisson_succession.lean	KeynesXXIXc_model.cmodel_def_VIII_i	1406		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. VIII	除いた	docstring+モデルの検算	定理	16b	phases/keynes_part_v_phase16b_poisson_succession.lean	KeynesXXIXc_model.cmodel_def_VIII_i_src	1414		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. VIII	除いた	docstring	定理	16b	phases/keynes_part_v_phase16b_poisson_succession.lean	KeynesXXIXc_model.csubset_miff_iff	1282		モデルの上の定理	モデルの上の補題。世界の集合の包含についての同値で、確率の関数もこの番号の宣言も使っていない
+Ax. (i.)	項目の宣言	同名	記号	13a	phases/keynes_part_i_phase13a_irrelevance.lean	KeynesIrr.Cons	67			
+Ax. (i.)	項目の宣言	同名	記号	15a	phases/keynes_part_i_phase15a_ch05_ch08.lean	KeynesP15a.Cons	388			
+Ax. (i.)	項目の宣言	同名	記号	19a	phases/keynes_part_i_phase19a.lean	KeynesP19a.Cons	66			
+Ax. (i.)	項目の宣言	同名	記号	10a	phases/keynes_part_ii_phase10a.lean	KeynesXII.Cons	75			
+Ax. (i.)	項目の宣言	写し	記号	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.Cons	48			
+Ax. (i.)	項目の宣言	写し	記号	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.Cons	55			
+Ax. (i.)	項目の宣言	写し	記号	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.Cons	72			
+Ax. (i.)	項目の宣言	写し	記号	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.Cons	64			
+Ax. (i.)	項目の宣言	同名	記号	10f	phases/keynes_part_ii_phase10f.lean	KeynesXI.Cons	65			
+Ax. (i.)	項目の宣言	同名	記号	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.Cons	60			
+Ax. (i.)	項目の宣言	写し	記号	10h	phases/keynes_part_ii_phase10h.lean	KeynesI.Cons	53			
+Ax. (i.)	項目の宣言	写し	記号	10i	phases/keynes_part_ii_phase10i.lean	KeynesI.Cons	65			
+Ax. (i.)	項目の宣言	写し	記号	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.Cons	52			
+Ax. (i.)	項目の宣言	写し	記号	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.Cons	56			
+Ax. (i.)	項目の宣言	写し	記号	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.Cons	73			
+Ax. (i.)	項目の宣言	写し	記号	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.Cons	132			
+Ax. (i.)	項目の宣言	台帳	記号	6c	phases/keynes_part_ii_phase6c.lean	KeynesI.Cons	111	ch12-015		
+Ax. (i.)	項目の宣言	写し	記号	9a	phases/keynes_part_iii_phase9a.lean	KeynesI.Cons	89			
+Ax. (i.)	項目の宣言	同名	記号	9b	phases/keynes_part_iii_phase9b.lean	KeynesIII.Cons	95			
+Ax. (i.)	項目の宣言	写し	記号	9c	phases/keynes_part_iii_phase9c.lean	KeynesI.Cons	90			
+Ax. (i.)	項目の宣言	同名	記号	19b	phases/keynes_part_iv_phase19b.lean	KeynesP19b.Cons	50			
+Ax. (i.)	項目の宣言	同名	記号	14a	phases/keynes_part_v_phase14a_bernoulli_premises.lean	KeynesXXIX.Cons	99			
+Ax. (i.)	項目の宣言	同名	記号	16b	phases/keynes_part_v_phase16b_poisson_succession.lean	KeynesXXIXc.Cons	132			
+Ax. (i.)	項目の宣言	同名	記号	16c	phases/keynes_part_v_phase16c_tchebycheff.lean	KeynesXXIXd.Cons	160			
+Ax. (i.)	除いた	台帳の記録	定理	10i	phases/keynes_part_ii_phase10i.lean	KeynesI.th_12_r017	430	ch12-016、ch12-017	別の番号	公理 (ii.) の宣言。台帳 ch12 の章頭の同じ文に「公理 (i) の但し書き Cons h・Cons (iand a h) を足す」とあるので拾われる (但し書きを使う側で、公理 (i.) の宣言ではない)
+Ax. (i.)	除いた	台帳の記録	公理	P2	phases/keynes_part_ii_phase2.lean	Keynes.ax_ii	80	ch12-016、ch12-017	別の番号	公理 (ii.) の宣言。台帳 ch12 の章頭の同じ文に「公理 (i) の但し書き Cons h・Cons (iand a h) を足す」とあるので拾われる (但し書きを使う側で、公理 (i.) の宣言ではない)
+Ax. (i.)	除いた	台帳の記録	公理	3a	phases/keynes_part_ii_phase3a.lean	Keynes.ax_ii	57	ch12-016、ch12-017	別の番号	公理 (ii.) の宣言。台帳 ch12 の章頭の同じ文に「公理 (i) の但し書き Cons h・Cons (iand a h) を足す」とあるので拾われる (但し書きを使う側で、公理 (i.) の宣言ではない)
+Ax. (i.)	除いた	台帳の記録	公理	3b	phases/keynes_part_ii_phase3b.lean	Keynes.ax_ii	56	ch12-016、ch12-017	別の番号	公理 (ii.) の宣言。台帳 ch12 の章頭の同じ文に「公理 (i) の但し書き Cons h・Cons (iand a h) を足す」とあるので拾われる (但し書きを使う側で、公理 (i.) の宣言ではない)
+Ax. (i.)	除いた	台帳の記録	公理	3c	phases/keynes_part_ii_phase3c.lean	Keynes.ax_ii	53	ch12-016、ch12-017	別の番号	公理 (ii.) の宣言。台帳 ch12 の章頭の同じ文に「公理 (i) の但し書き Cons h・Cons (iand a h) を足す」とあるので拾われる (但し書きを使う側で、公理 (i.) の宣言ではない)
+Ax. (ii.)	項目の宣言	台帳	定理	10i	phases/keynes_part_ii_phase10i.lean	KeynesI.th_12_r017	430	ch12-016、ch12-017		
+Ax. (ii.)	項目の宣言	台帳	公理	P2	phases/keynes_part_ii_phase2.lean	Keynes.ax_ii	80	ch12-016、ch12-017		
+Ax. (ii.)	項目の宣言	台帳	公理	3a	phases/keynes_part_ii_phase3a.lean	Keynes.ax_ii	57	ch12-016、ch12-017		
+Ax. (ii.)	項目の宣言	台帳	公理	3b	phases/keynes_part_ii_phase3b.lean	Keynes.ax_ii	56	ch12-016、ch12-017		
+Ax. (ii.)	項目の宣言	台帳	公理	3c	phases/keynes_part_ii_phase3c.lean	Keynes.ax_ii	53	ch12-016、ch12-017		
+Ax. (ii.)	除いた	docstring+モデルの検算	定理	12b	phases/keynes_part_ii_phase12b_underdetermination.lean	KeynesI_underdet.model_ax_ii	420		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Ax. (ii.)	除いた	モデルの検算	定理	7i_model	phases/keynes_part_ii_phase7i_model.lean	KeynesExtModel.m_ax_ii	149		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Ax. (iii.)	項目の宣言	名前+同名	公理	13a	phases/keynes_part_i_phase13a_irrelevance.lean	KeynesIrr.ax_iii_taut	116			
+Ax. (iii.)	項目の宣言	名前+同名	構造体の欄	13a	phases/keynes_part_i_phase13a_irrelevance.lean	KeynesIrr_model.Sys.ax_iii_taut	582			
+Ax. (iii.)	項目の宣言	名前+同名	公理	15a	phases/keynes_part_i_phase15a_ch05_ch08.lean	KeynesP15a.ax_iii_taut	426			
+Ax. (iii.)	項目の宣言	名前+docstring+同名	公理	19a	phases/keynes_part_i_phase19a.lean	KeynesP19a.ax_iii_taut	107			
+Ax. (iii.)	項目の宣言	名前+docstring+同名	公理	10a	phases/keynes_part_ii_phase10a.lean	KeynesXII.ax_iii_taut	130			
+Ax. (iii.)	項目の宣言	台帳	定理	10a	phases/keynes_part_ii_phase10a.lean	KeynesXII.th_12_iii_last	220	ch12-022、ch12-023		
+Ax. (iii.)	項目の宣言	写し	公理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.ax_iii_taut	98			
+Ax. (iii.)	項目の宣言	写し	公理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.ax_iii_taut	101			
+Ax. (iii.)	項目の宣言	写し	公理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.ax_iii_taut	123			
+Ax. (iii.)	項目の宣言	名前+同名	構造体の欄	10d	phases/keynes_part_ii_phase10d.lean	KeynesI_model.Sys.ax_iii_taut	1284			
+Ax. (iii.)	項目の宣言	写し	公理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.ax_iii_taut	114			
+Ax. (iii.)	項目の宣言	名前+docstring+同名	公理	10f	phases/keynes_part_ii_phase10f.lean	KeynesXI.ax_iii_taut	110			
+Ax. (iii.)	項目の宣言	名前+docstring+同名	公理	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.ax_iii_taut	115			
+Ax. (iii.)	項目の宣言	写し	公理	10h	phases/keynes_part_ii_phase10h.lean	KeynesI.ax_iii_taut	103			
+Ax. (iii.)	項目の宣言	写し	公理	10i	phases/keynes_part_ii_phase10i.lean	KeynesI.ax_iii_taut	109			
+Ax. (iii.)	項目の宣言	写し	公理	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.ax_iii_taut	93			
+Ax. (iii.)	項目の宣言	写し	公理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.ax_iii_taut	97			
+Ax. (iii.)	項目の宣言	写し	公理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.ax_iii_taut	114			
+Ax. (iii.)	項目の宣言	名前+同名	構造体の欄	10l	phases/keynes_part_ii_phase10l.lean	KeynesI_model.Sys.ax_iii_taut	1001			
+Ax. (iii.)	項目の宣言	名前+同名	構造体の欄	12b	phases/keynes_part_ii_phase12b_underdetermination.lean	KeynesI_underdet.Sys.ax_iii_taut	106			
+Ax. (iii.)	項目の宣言	写し	公理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.ax_iii_taut	183			
+Ax. (iii.)	項目の宣言	名前+docstring+同名	公理	P2	phases/keynes_part_ii_phase2.lean	Keynes.ax_iii_op	85			
+Ax. (iii.)	項目の宣言	名前+docstring+同名	公理	P2	phases/keynes_part_ii_phase2.lean	Keynes.ax_iii_true	89			
+Ax. (iii.)	項目の宣言	名前+同名	公理	3a	phases/keynes_part_ii_phase3a.lean	Keynes.ax_iii_op	58			
+Ax. (iii.)	項目の宣言	名前+同名	公理	3a	phases/keynes_part_ii_phase3a.lean	Keynes.ax_iii_true	59			
+Ax. (iii.)	項目の宣言	名前+同名	公理	3b	phases/keynes_part_ii_phase3b.lean	Keynes.ax_iii_op	57			
+Ax. (iii.)	項目の宣言	名前+同名	公理	3b	phases/keynes_part_ii_phase3b.lean	Keynes.ax_iii_true	58			
+Ax. (iii.)	項目の宣言	名前+同名	公理	3c	phases/keynes_part_ii_phase3c.lean	Keynes.ax_iii_op	54			
+Ax. (iii.)	項目の宣言	名前+同名	公理	3c	phases/keynes_part_ii_phase3c.lean	Keynes.ax_iii_true	55			
+Ax. (iii.)	項目の宣言	名前+同名	公理	3d	phases/keynes_part_ii_phase3d.lean	Keynes.ax_iii_op	37			
+Ax. (iii.)	項目の宣言	名前+同名	公理	3d	phases/keynes_part_ii_phase3d.lean	Keynes.ax_iii_true	38			
+Ax. (iii.)	項目の宣言	名前+同名	公理	4	phases/keynes_part_ii_phase4.lean	Keynes.ax_iii_op	74			
+Ax. (iii.)	項目の宣言	名前+同名	公理	4	phases/keynes_part_ii_phase4.lean	Keynes.ax_iii_true	75			
+Ax. (iii.)	項目の宣言	名前+同名	公理	5	phases/keynes_part_ii_phase5.lean	Keynes.ax_iii_op	61			
+Ax. (iii.)	項目の宣言	名前+同名	公理	5	phases/keynes_part_ii_phase5.lean	Keynes.ax_iii_true	62			
+Ax. (iii.)	項目の宣言	名前+docstring+同名	公理	6a	phases/keynes_part_ii_phase6a.lean	Keynes.ax_iii_ev	70			
+Ax. (iii.)	項目の宣言	名前+同名	公理	6a	phases/keynes_part_ii_phase6a.lean	Keynes.ax_iii_op	61			
+Ax. (iii.)	項目の宣言	名前+同名	公理	6a	phases/keynes_part_ii_phase6a.lean	Keynes.ax_iii_true	62			
+Ax. (iii.)	項目の宣言	名前+同名	公理	6b	phases/keynes_part_ii_phase6b.lean	Keynes.ax_iii_ev	58			
+Ax. (iii.)	項目の宣言	名前+同名	公理	6b	phases/keynes_part_ii_phase6b.lean	Keynes.ax_iii_op	56			
+Ax. (iii.)	項目の宣言	名前+同名	公理	6b	phases/keynes_part_ii_phase6b.lean	Keynes.ax_iii_true	57			
+Ax. (iii.)	項目の宣言	台帳	公理	6c	phases/keynes_part_ii_phase6c.lean	KeynesI.ax_iii_taut	181	ch12-018、ch12-019、ch12-020、ch12-021		
+Ax. (iii.)	項目の宣言	名前+同名	公理	6c_inconsistency	phases/keynes_part_ii_phase6c_inconsistency.lean	KeynesI_old.ax_iii_taut	99			
+Ax. (iii.)	項目の宣言	名前+同名	構造体の欄	6c_model	phases/keynes_part_ii_phase6c_model.lean	KeynesI_model.Sys.ax_iii_taut	98			
+Ax. (iii.)	項目の宣言	名前+同名	構造体の欄	6c_necessity	phases/keynes_part_ii_phase6c_necessity.lean	KeynesI_necessity.SysB.ax_iii_taut_cons	695			
+Ax. (iii.)	項目の宣言	名前+同名	構造体の欄	6c_necessity	phases/keynes_part_ii_phase6c_necessity.lean	KeynesI_necessity.SysC.ax_iii_taut_cons	590			
+Ax. (iii.)	項目の宣言	名前+同名	構造体の欄	6c_necessity	phases/keynes_part_ii_phase6c_necessity.lean	KeynesI_necessity.Sys₀.ax_iii_taut	138			
+Ax. (iii.)	項目の宣言	名前+docstring	公理	6c_skeleton	phases/keynes_part_ii_phase6c_skeleton.lean	KeynesI.ax_iii_pedantic	81			
+Ax. (iii.)	項目の宣言	名前+同名	公理	7a	phases/keynes_part_ii_phase7a.lean	Keynes.ax_iii_op	35			
+Ax. (iii.)	項目の宣言	名前+同名	公理	7a	phases/keynes_part_ii_phase7a.lean	Keynes.ax_iii_true	36			
+Ax. (iii.)	項目の宣言	名前+同名	公理	7b	phases/keynes_part_ii_phase7b.lean	Keynes.ax_iii_op	56			
+Ax. (iii.)	項目の宣言	名前+同名	公理	7b	phases/keynes_part_ii_phase7b.lean	Keynes.ax_iii_true	57			
+Ax. (iii.)	項目の宣言	名前+同名	公理	7c	phases/keynes_part_ii_phase7c.lean	Keynes.ax_iii_op	50			
+Ax. (iii.)	項目の宣言	名前+同名	公理	7c	phases/keynes_part_ii_phase7c.lean	Keynes.ax_iii_true	51			
+Ax. (iii.)	項目の宣言	名前+同名	公理	7e	phases/keynes_part_ii_phase7e.lean	Keynes.ax_iii_op	38			
+Ax. (iii.)	項目の宣言	名前+同名	公理	7g	phases/keynes_part_ii_phase7g.lean	Keynes.ax_iii_op	44			
+Ax. (iii.)	項目の宣言	名前+同名	公理	7g	phases/keynes_part_ii_phase7g.lean	Keynes.ax_iii_true	45			
+Ax. (iii.)	項目の宣言	名前+同名	公理	7h	phases/keynes_part_ii_phase7h.lean	Keynes.ax_iii_op	49			
+Ax. (iii.)	項目の宣言	名前+同名	公理	7h	phases/keynes_part_ii_phase7h.lean	Keynes.ax_iii_true	50			
+Ax. (iii.)	項目の宣言	名前+同名	公理	7i	phases/keynes_part_ii_phase7i.lean	Keynes.ax_iii_op	57			
+Ax. (iii.)	項目の宣言	名前+同名	公理	7i	phases/keynes_part_ii_phase7i.lean	Keynes.ax_iii_true	58			
+Ax. (iii.)	項目の宣言	名前+docstring+同名	公理	pilot	phases/keynes_part_ii_pilot.lean	Keynes.ax_iii_op	113			
+Ax. (iii.)	項目の宣言	写し	公理	9a	phases/keynes_part_iii_phase9a.lean	KeynesI.ax_iii_taut	136			
+Ax. (iii.)	項目の宣言	名前+同名	構造体の欄	9b	phases/keynes_part_iii_phase9b.lean	KeynesIII.AxiomCheck.OldSys.ax_iii_all	1008			
+Ax. (iii.)	項目の宣言	名前+同名	構造体の欄	9b	phases/keynes_part_iii_phase9b.lean	KeynesIII.AxiomCheck.Sys.ax_iii_all	1025			
+Ax. (iii.)	項目の宣言	名前+同名	構造体の欄	9b	phases/keynes_part_iii_phase9b.lean	KeynesIII.AxiomCheck.Sys.ax_iii_taut	1022			
+Ax. (iii.)	項目の宣言	名前+docstring	公理	9b	phases/keynes_part_iii_phase9b.lean	KeynesIII.ax_iii_all	168			
+Ax. (iii.)	項目の宣言	名前+docstring+同名	公理	9b	phases/keynes_part_iii_phase9b.lean	KeynesIII.ax_iii_taut	142			
+Ax. (iii.)	項目の宣言	名前+同名	構造体の欄	9c	phases/keynes_part_iii_phase9c.lean	KeynesI.Sys.ax_iii_taut	1339			
+Ax. (iii.)	項目の宣言	写し	公理	9c	phases/keynes_part_iii_phase9c.lean	KeynesI.ax_iii_taut	134			
+Ax. (iii.)	項目の宣言	名前+docstring+同名	公理	14a	phases/keynes_part_v_phase14a_bernoulli_premises.lean	KeynesXXIX.ax_iii_taut	154			
+Ax. (iii.)	項目の宣言	名前+同名	構造体の欄	14a	phases/keynes_part_v_phase14a_bernoulli_premises.lean	KeynesXXIX_model.Sys.ax_iii_taut	782			
+Ax. (iii.)	項目の宣言	名前+docstring+同名	公理	16b	phases/keynes_part_v_phase16b_poisson_succession.lean	KeynesXXIXc.ax_iii_taut	187			
+Ax. (iii.)	項目の宣言	名前+同名	構造体の欄	16b	phases/keynes_part_v_phase16b_poisson_succession.lean	KeynesXXIXc_model.Sys.ax_iii_taut	1208			
+Ax. (iii.)	項目の宣言	名前+docstring+同名	公理	16c	phases/keynes_part_v_phase16c_tchebycheff.lean	KeynesXXIXd.ax_iii_taut	215			
+Ax. (iii.)	除いた	docstring	帰納型	others/tp12/axiom_iii_comm_assoc	others/tp12/axiom_iii_comm_assoc.lean	TP12.CommAssoc.Pr4	57		番号の文でない	公理 (iii.) の印刷の 4 本を、積・和・否定をもつ構造の等式として書いた構造体 (others/tp12 の検討)。確率の関数の上の公理 (iii.) の宣言ではない
+Ax. (iii.)	除いた	モデルの検算	定理	13a	phases/keynes_part_i_phase13a_irrelevance.lean	KeynesIrr_model.model_ax_iii_taut	805		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Ax. (iii.)	除いた	docstring+モデルの検算	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI_model.model_ax_iii_taut	1525		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Ax. (iii.)	除いた	モデルの検算	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI_model.model_ax_iii_taut	1245		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Ax. (iii.)	除いた	docstring+モデルの検算	定理	12b	phases/keynes_part_ii_phase12b_underdetermination.lean	KeynesI_underdet.model_ax_iii_taut	354		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Ax. (iii.)	除いた	docstring+モデルの検算	定理	6c_model	phases/keynes_part_ii_phase6c_model.lean	KeynesI_model.model_ax_iii_taut	316		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Ax. (iii.)	除いた	docstring+モデルの検算	定理	6c_necessity	phases/keynes_part_ii_phase6c_necessity.lean	KeynesI_necessity.model_ax_iii_taut	487		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Ax. (iii.)	除いた	モデルの検算	定理	7i_model	phases/keynes_part_ii_phase7i_model.lean	KeynesExtModel.m_ax_iii_ev	206		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Ax. (iii.)	除いた	モデルの検算	定理	7i_model	phases/keynes_part_ii_phase7i_model.lean	KeynesExtModel.m_ax_iii_op	87		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Ax. (iii.)	除いた	モデルの検算	定理	7i_model	phases/keynes_part_ii_phase7i_model.lean	KeynesExtModel.m_ax_iii_true	92		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Ax. (iii.)	除いた	モデルの検算	定理	9b	phases/keynes_part_iii_phase9b.lean	KeynesIII.AxiomCheck.FinModel.model_ax_iii_all	1370		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Ax. (iii.)	除いた	docstring+モデルの検算	定理	9b	phases/keynes_part_iii_phase9b.lean	KeynesIII.AxiomCheck.FinModel.model_ax_iii_taut	1338		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Ax. (iii.)	除いた	docstring	定理	9c	phases/keynes_part_iii_phase9c.lean	KeynesI.finPr_taut	1248		モデルの上の定理	モデルの上の定理。有限のモデル (数え上げの確率) の中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Ax. (iii.)	除いた	docstring+モデルの検算	定理	14a	phases/keynes_part_v_phase14a_bernoulli_premises.lean	KeynesXXIX_model.model_ax_iii_taut	1062		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. IX	項目の宣言	名前+同名	公理	13a	phases/keynes_part_i_phase13a_irrelevance.lean	KeynesIrr.def_IX_i	69			
+Def. IX	項目の宣言	名前+同名	構造体の欄	13a	phases/keynes_part_i_phase13a_irrelevance.lean	KeynesIrr_model.Sys.def_IX_i	572			
+Def. IX	項目の宣言	名前+docstring+同名	公理	13b	phases/keynes_part_i_phase13b_weight_lines.lean	KeynesWeightVIlines.def_IX_i	81			
+Def. IX	項目の宣言	名前+同名	公理	15a	phases/keynes_part_i_phase15a_ch05_ch08.lean	KeynesP15a.def_IX_i	390			
+Def. IX	項目の宣言	名前+同名	公理	19a	phases/keynes_part_i_phase19a.lean	KeynesP19a.def_IX_i	68			
+Def. IX	項目の宣言	名前+docstring+同名	公理	8dp	phases/keynes_part_i_phase8dp.lean	KeynesWeightVIp.def_IX_i	147			
+Def. IX	項目の宣言	名前+同名	公理	10a	phases/keynes_part_ii_phase10a.lean	KeynesXII.def_IX_i	79			
+Def. IX	項目の宣言	写し	公理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.def_IX_i	50			
+Def. IX	項目の宣言	写し	公理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.def_IX_i	57			
+Def. IX	項目の宣言	写し	公理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.def_IX_i	74			
+Def. IX	項目の宣言	名前+同名	構造体の欄	10d	phases/keynes_part_ii_phase10d.lean	KeynesI_model.Sys.def_IX_i	1274			
+Def. IX	項目の宣言	写し	公理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.def_IX_i	66			
+Def. IX	項目の宣言	名前+同名	公理	10f	phases/keynes_part_ii_phase10f.lean	KeynesXI.def_IX_i	67			
+Def. IX	項目の宣言	名前+同名	公理	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.def_IX_i	64			
+Def. IX	項目の宣言	写し	公理	10h	phases/keynes_part_ii_phase10h.lean	KeynesI.def_IX_i	55			
+Def. IX	項目の宣言	写し	公理	10i	phases/keynes_part_ii_phase10i.lean	KeynesI.def_IX_i	68			
+Def. IX	項目の宣言	写し	公理	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.def_IX_i	54			
+Def. IX	項目の宣言	写し	公理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.def_IX_i	58			
+Def. IX	項目の宣言	写し	公理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.def_IX_i	75			
+Def. IX	項目の宣言	名前+同名	構造体の欄	10l	phases/keynes_part_ii_phase10l.lean	KeynesI_model.Sys.def_IX_i	991			
+Def. IX	項目の宣言	名前+同名	構造体の欄	12b	phases/keynes_part_ii_phase12b_underdetermination.lean	KeynesI_underdet.Sys.def_IX_i	96			
+Def. IX	項目の宣言	名前	構造体の欄	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.NoX.SysNoX.def_IX	761			
+Def. IX	項目の宣言	写し	公理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.def_IX_i	134			
+Def. IX	項目の宣言	台帳	公理	P2	phases/keynes_part_ii_phase2.lean	Keynes.def_IX	117	ch10-015、ch12-026		
+Def. IX	項目の宣言	台帳	公理	3a	phases/keynes_part_ii_phase3a.lean	Keynes.def_IX	69	ch10-015、ch12-026		
+Def. IX	項目の宣言	台帳	公理	3b	phases/keynes_part_ii_phase3b.lean	Keynes.def_IX	66	ch10-015、ch12-026		
+Def. IX	項目の宣言	台帳	公理	3c	phases/keynes_part_ii_phase3c.lean	Keynes.def_IX	63	ch10-015、ch12-026		
+Def. IX	項目の宣言	写し	公理	3d	phases/keynes_part_ii_phase3d.lean	Keynes.def_IX	40			
+Def. IX	項目の宣言	写し	公理	4	phases/keynes_part_ii_phase4.lean	Keynes.def_IX	77			
+Def. IX	項目の宣言	台帳	公理	5	phases/keynes_part_ii_phase5.lean	Keynes.def_IX	64	ch12-026		
+Def. IX	項目の宣言	台帳	公理	6a	phases/keynes_part_ii_phase6a.lean	Keynes.def_IX	72	ch10-015、ch12-026		
+Def. IX	項目の宣言	台帳	公理	6b	phases/keynes_part_ii_phase6b.lean	Keynes.def_IX	60	ch10-015、ch12-026		
+Def. IX	項目の宣言	台帳	公理	6c	phases/keynes_part_ii_phase6c.lean	KeynesI.def_IX_i	115	ch10-015、ch12-026		
+Def. IX	項目の宣言	名前+同名	公理	6c_inconsistency	phases/keynes_part_ii_phase6c_inconsistency.lean	KeynesI_old.def_IX_i	58			
+Def. IX	項目の宣言	名前+同名	構造体の欄	6c_model	phases/keynes_part_ii_phase6c_model.lean	KeynesI_model.Sys.def_IX_i	88			
+Def. IX	項目の宣言	名前+同名	構造体の欄	6c_necessity	phases/keynes_part_ii_phase6c_necessity.lean	KeynesI_necessity.SysB.def_IX_i	688			
+Def. IX	項目の宣言	名前+同名	構造体の欄	6c_necessity	phases/keynes_part_ii_phase6c_necessity.lean	KeynesI_necessity.Sys₀.def_IX_i	131			
+Def. IX	項目の宣言	写し	公理	6c_skeleton	phases/keynes_part_ii_phase6c_skeleton.lean	KeynesI.def_IX_i	54			
+Def. IX	項目の宣言	台帳	公理	7a	phases/keynes_part_ii_phase7a.lean	Keynes.def_IX	38	ch12-026		
+Def. IX	項目の宣言	台帳	公理	7b	phases/keynes_part_ii_phase7b.lean	Keynes.def_IX	59	ch12-026		
+Def. IX	項目の宣言	台帳	公理	7c	phases/keynes_part_ii_phase7c.lean	Keynes.def_IX	53	ch12-026		
+Def. IX	項目の宣言	台帳	公理	7g	phases/keynes_part_ii_phase7g.lean	Keynes.def_IX	46	ch10-015、ch12-026		
+Def. IX	項目の宣言	台帳	公理	7h	phases/keynes_part_ii_phase7h.lean	Keynes.def_IX	51	ch12-026		
+Def. IX	項目の宣言	台帳	公理	7i	phases/keynes_part_ii_phase7i.lean	Keynes.def_IX	59	ch10-015、ch12-026		
+Def. IX	項目の宣言	写し	公理	9x	phases/keynes_part_ii_phase9x.lean	KeynesI.def_IX_i	90			
+Def. IX	項目の宣言	台帳	公理	pilot	phases/keynes_part_ii_pilot.lean	Keynes.def_IX	64	ch12-026		
+Def. IX	項目の宣言	写し	公理	9a	phases/keynes_part_iii_phase9a.lean	KeynesI.def_IX_i	93			
+Def. IX	項目の宣言	名前+同名	構造体の欄	9b	phases/keynes_part_iii_phase9b.lean	KeynesIII.AxiomCheck.OldSys.def_IX_i	1001			
+Def. IX	項目の宣言	名前+同名	構造体の欄	9b	phases/keynes_part_iii_phase9b.lean	KeynesIII.AxiomCheck.Sys.def_IX_i	1017			
+Def. IX	項目の宣言	名前+同名	公理	9b	phases/keynes_part_iii_phase9b.lean	KeynesIII.def_IX_i	99			
+Def. IX	項目の宣言	名前+同名	構造体の欄	9c	phases/keynes_part_iii_phase9c.lean	KeynesI.Sys.def_IX_i	1334			
+Def. IX	項目の宣言	写し	公理	9c	phases/keynes_part_iii_phase9c.lean	KeynesI.def_IX_i	92			
+Def. IX	項目の宣言	名前+同名	公理	14a	phases/keynes_part_v_phase14a_bernoulli_premises.lean	KeynesXXIX.def_IX_i	103			
+Def. IX	項目の宣言	名前+同名	構造体の欄	14a	phases/keynes_part_v_phase14a_bernoulli_premises.lean	KeynesXXIX_model.Sys.def_IX_i	772			
+Def. IX	項目の宣言	名前+同名	公理	16b	phases/keynes_part_v_phase16b_poisson_succession.lean	KeynesXXIXc.def_IX_i	136			
+Def. IX	項目の宣言	名前+同名	構造体の欄	16b	phases/keynes_part_v_phase16b_poisson_succession.lean	KeynesXXIXc_model.Sys.def_IX_i	1198			
+Def. IX	項目の宣言	名前+同名	公理	16c	phases/keynes_part_v_phase16c_tchebycheff.lean	KeynesXXIXd.def_IX_i	164			
+Def. IX	除いた	モデルの検算	定理	others/tp15x17/limits_55_sharp	others/tp15x17/limits_55_sharp.lean	TP15x17.Sharp.m_def_IX	689		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. IX	除いた	モデルの検算	定理	13a	phases/keynes_part_i_phase13a_irrelevance.lean	KeynesIrr_model.model_def_IX_i	673		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. IX	除いた	docstring+モデルの検算	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI_model.model_def_IX_i	1390		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. IX	除いた	モデルの検算	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI_model.model_def_IX_i	1120		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. IX	除いた	docstring+モデルの検算	定理	12b	phases/keynes_part_ii_phase12b_underdetermination.lean	KeynesI_underdet.model_def_IX_i	211		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. IX	除いた	モデルの検算	定理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.NoX.model_def_IX	873		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. IX	除いた	docstring+モデルの検算	定理	6c_model	phases/keynes_part_ii_phase6c_model.lean	KeynesI_model.model_def_IX_i	182		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. IX	除いた	docstring+モデルの検算	定理	6c_necessity	phases/keynes_part_ii_phase6c_necessity.lean	KeynesI_necessity.model_def_IX_i	325		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. IX	除いた	モデルの検算	定理	7i_model	phases/keynes_part_ii_phase7i_model.lean	KeynesExtModel.m_def_IX	96		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. IX	除いた	モデルの検算	定理	9b	phases/keynes_part_iii_phase9b.lean	KeynesIII.AxiomCheck.FinModel.model_def_IX_i	1215		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. IX	除いた	docstring	定理	9c	phases/keynes_part_iii_phase9c.lean	KeynesI.finPr_IX	1180		モデルの上の定理	モデルの上の定理。有限のモデル (数え上げの確率) の中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. IX	除いた	docstring+モデルの検算	定理	14a	phases/keynes_part_v_phase14a_bernoulli_premises.lean	KeynesXXIX_model.model_def_IX_i	919		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. IX	除いた	docstring+モデルの検算	定理	16b	phases/keynes_part_v_phase16b_poisson_succession.lean	KeynesXXIXc_model.cmodel_def_IX_i	1360		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. X	項目の宣言	名前+同名	公理	13a	phases/keynes_part_i_phase13a_irrelevance.lean	KeynesIrr.def_X_left_i	71			
+Def. X	項目の宣言	名前+同名	公理	13a	phases/keynes_part_i_phase13a_irrelevance.lean	KeynesIrr.def_X_right_i	73			
+Def. X	項目の宣言	名前+同名	構造体の欄	13a	phases/keynes_part_i_phase13a_irrelevance.lean	KeynesIrr_model.Sys.def_X_left_i	573			
+Def. X	項目の宣言	名前+同名	構造体の欄	13a	phases/keynes_part_i_phase13a_irrelevance.lean	KeynesIrr_model.Sys.def_X_right_i	574			
+Def. X	項目の宣言	名前+docstring+同名	公理	13b	phases/keynes_part_i_phase13b_weight_lines.lean	KeynesWeightVIlines.def_X_left_i	84			
+Def. X	項目の宣言	名前+docstring+同名	公理	13b	phases/keynes_part_i_phase13b_weight_lines.lean	KeynesWeightVIlines.def_X_right_i	87			
+Def. X	項目の宣言	名前+同名	公理	15a	phases/keynes_part_i_phase15a_ch05_ch08.lean	KeynesP15a.def_X_left_i	392			
+Def. X	項目の宣言	名前+同名	公理	15a	phases/keynes_part_i_phase15a_ch05_ch08.lean	KeynesP15a.def_X_right_i	394			
+Def. X	項目の宣言	名前+同名	公理	19a	phases/keynes_part_i_phase19a.lean	KeynesP19a.def_X_left_i	70			
+Def. X	項目の宣言	名前+同名	公理	19a	phases/keynes_part_i_phase19a.lean	KeynesP19a.def_X_right_i	72			
+Def. X	項目の宣言	名前+docstring+同名	公理	8dp	phases/keynes_part_i_phase8dp.lean	KeynesWeightVIp.def_X_left_i	150			
+Def. X	項目の宣言	名前+docstring+同名	公理	8dp	phases/keynes_part_i_phase8dp.lean	KeynesWeightVIp.def_X_right_i	153			
+Def. X	項目の宣言	名前+同名	公理	10a	phases/keynes_part_ii_phase10a.lean	KeynesXII.def_X_left_i	81			
+Def. X	項目の宣言	名前+同名	公理	10a	phases/keynes_part_ii_phase10a.lean	KeynesXII.def_X_right_i	83			
+Def. X	項目の宣言	写し	公理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.def_X_left_i	52			
+Def. X	項目の宣言	写し	公理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.def_X_right_i	54			
+Def. X	項目の宣言	写し	公理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.def_X_left_i	59			
+Def. X	項目の宣言	写し	公理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.def_X_right_i	61			
+Def. X	項目の宣言	写し	公理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.def_X_left_i	76			
+Def. X	項目の宣言	写し	公理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.def_X_right_i	78			
+Def. X	項目の宣言	名前+同名	構造体の欄	10d	phases/keynes_part_ii_phase10d.lean	KeynesI_model.Sys.def_X_left_i	1275			
+Def. X	項目の宣言	名前+同名	構造体の欄	10d	phases/keynes_part_ii_phase10d.lean	KeynesI_model.Sys.def_X_right_i	1276			
+Def. X	項目の宣言	写し	公理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.def_X_left_i	68			
+Def. X	項目の宣言	写し	公理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.def_X_right_i	70			
+Def. X	項目の宣言	名前+同名	公理	10f	phases/keynes_part_ii_phase10f.lean	KeynesXI.def_X_left_i	69			
+Def. X	項目の宣言	名前+同名	公理	10f	phases/keynes_part_ii_phase10f.lean	KeynesXI.def_X_right_i	71			
+Def. X	項目の宣言	名前+同名	公理	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.def_X_left_i	66			
+Def. X	項目の宣言	名前+同名	公理	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.def_X_right_i	68			
+Def. X	項目の宣言	写し	公理	10h	phases/keynes_part_ii_phase10h.lean	KeynesI.def_X_left_i	57			
+Def. X	項目の宣言	写し	公理	10h	phases/keynes_part_ii_phase10h.lean	KeynesI.def_X_right_i	59			
+Def. X	項目の宣言	写し	公理	10i	phases/keynes_part_ii_phase10i.lean	KeynesI.def_X_left_i	71			
+Def. X	項目の宣言	写し	公理	10i	phases/keynes_part_ii_phase10i.lean	KeynesI.def_X_right_i	74			
+Def. X	項目の宣言	写し	公理	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.def_X_left_i	56			
+Def. X	項目の宣言	写し	公理	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.def_X_right_i	58			
+Def. X	項目の宣言	写し	公理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.def_X_left_i	60			
+Def. X	項目の宣言	写し	公理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.def_X_right_i	62			
+Def. X	項目の宣言	写し	公理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.def_X_left_i	77			
+Def. X	項目の宣言	写し	公理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.def_X_right_i	79			
+Def. X	項目の宣言	名前+同名	構造体の欄	10l	phases/keynes_part_ii_phase10l.lean	KeynesI_model.Sys.def_X_left_i	992			
+Def. X	項目の宣言	名前+同名	構造体の欄	10l	phases/keynes_part_ii_phase10l.lean	KeynesI_model.Sys.def_X_right_i	993			
+Def. X	項目の宣言	名前+同名	構造体の欄	12b	phases/keynes_part_ii_phase12b_underdetermination.lean	KeynesI_underdet.Sys.def_X_left_i	97			
+Def. X	項目の宣言	名前+同名	構造体の欄	12b	phases/keynes_part_ii_phase12b_underdetermination.lean	KeynesI_underdet.Sys.def_X_right_i	98			
+Def. X	項目の宣言	写し	公理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.def_X_left_i	136			
+Def. X	項目の宣言	写し	公理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.def_X_right_i	138			
+Def. X	項目の宣言	台帳	公理	P2	phases/keynes_part_ii_phase2.lean	Keynes.def_X_left	121	ch08-025、ch12-027		
+Def. X	項目の宣言	台帳	公理	P2	phases/keynes_part_ii_phase2.lean	Keynes.def_X_right	125	ch12-027		
+Def. X	項目の宣言	台帳	公理	3a	phases/keynes_part_ii_phase3a.lean	Keynes.def_X_left	72	ch12-027		
+Def. X	項目の宣言	台帳	公理	3a	phases/keynes_part_ii_phase3a.lean	Keynes.def_X_right	75	ch12-027		
+Def. X	項目の宣言	台帳	公理	3b	phases/keynes_part_ii_phase3b.lean	Keynes.def_X_left	68	ch12-027		
+Def. X	項目の宣言	台帳	公理	3b	phases/keynes_part_ii_phase3b.lean	Keynes.def_X_right	70	ch12-027		
+Def. X	項目の宣言	台帳	公理	3c	phases/keynes_part_ii_phase3c.lean	Keynes.def_X_left	65	ch12-027		
+Def. X	項目の宣言	台帳	公理	3c	phases/keynes_part_ii_phase3c.lean	Keynes.def_X_right	67	ch12-027		
+Def. X	項目の宣言	写し	公理	3d	phases/keynes_part_ii_phase3d.lean	Keynes.def_X_left	42			
+Def. X	項目の宣言	写し	公理	3d	phases/keynes_part_ii_phase3d.lean	Keynes.def_X_right	44			
+Def. X	項目の宣言	台帳	公理	5	phases/keynes_part_ii_phase5.lean	Keynes.def_X_left	66	ch12-027		
+Def. X	項目の宣言	台帳	公理	5	phases/keynes_part_ii_phase5.lean	Keynes.def_X_right	68	ch12-027		
+Def. X	項目の宣言	台帳	公理	6a	phases/keynes_part_ii_phase6a.lean	Keynes.def_X_left	74	ch12-027		
+Def. X	項目の宣言	台帳	公理	6a	phases/keynes_part_ii_phase6a.lean	Keynes.def_X_right	76	ch12-027		
+Def. X	項目の宣言	台帳	公理	6b	phases/keynes_part_ii_phase6b.lean	Keynes.def_X_left	62	ch12-027		
+Def. X	項目の宣言	台帳	公理	6b	phases/keynes_part_ii_phase6b.lean	Keynes.def_X_right	64	ch12-027		
+Def. X	項目の宣言	台帳	公理	6c	phases/keynes_part_ii_phase6c.lean	KeynesI.def_X_left_i	117	ch10-017、ch12-027		
+Def. X	項目の宣言	台帳	公理	6c	phases/keynes_part_ii_phase6c.lean	KeynesI.def_X_right_i	119	ch10-017、ch12-027		
+Def. X	項目の宣言	名前+同名	公理	6c_inconsistency	phases/keynes_part_ii_phase6c_inconsistency.lean	KeynesI_old.def_X_left_i	60			
+Def. X	項目の宣言	名前+同名	公理	6c_inconsistency	phases/keynes_part_ii_phase6c_inconsistency.lean	KeynesI_old.def_X_right_i	62			
+Def. X	項目の宣言	名前+同名	構造体の欄	6c_model	phases/keynes_part_ii_phase6c_model.lean	KeynesI_model.Sys.def_X_left_i	89			
+Def. X	項目の宣言	名前+同名	構造体の欄	6c_model	phases/keynes_part_ii_phase6c_model.lean	KeynesI_model.Sys.def_X_right_i	90			
+Def. X	項目の宣言	名前+同名	構造体の欄	6c_necessity	phases/keynes_part_ii_phase6c_necessity.lean	KeynesI_necessity.SysB.def_X_left_i	689			
+Def. X	項目の宣言	名前+同名	構造体の欄	6c_necessity	phases/keynes_part_ii_phase6c_necessity.lean	KeynesI_necessity.SysB.def_X_right_i	690			
+Def. X	項目の宣言	名前+同名	構造体の欄	6c_necessity	phases/keynes_part_ii_phase6c_necessity.lean	KeynesI_necessity.Sys₀.def_X_left_i	132			
+Def. X	項目の宣言	名前+同名	構造体の欄	6c_necessity	phases/keynes_part_ii_phase6c_necessity.lean	KeynesI_necessity.Sys₀.def_X_right_i	133			
+Def. X	項目の宣言	写し	公理	6c_skeleton	phases/keynes_part_ii_phase6c_skeleton.lean	KeynesI.def_X_left_i	56			
+Def. X	項目の宣言	写し	公理	6c_skeleton	phases/keynes_part_ii_phase6c_skeleton.lean	KeynesI.def_X_right_i	58			
+Def. X	項目の宣言	台帳	公理	7a	phases/keynes_part_ii_phase7a.lean	Keynes.def_X_left	40	ch12-027		
+Def. X	項目の宣言	台帳	公理	7b	phases/keynes_part_ii_phase7b.lean	Keynes.def_X_left	61	ch12-027		
+Def. X	項目の宣言	台帳	公理	7b	phases/keynes_part_ii_phase7b.lean	Keynes.def_X_right	63	ch12-027		
+Def. X	項目の宣言	台帳	公理	7c	phases/keynes_part_ii_phase7c.lean	Keynes.def_X_left	55	ch12-027		
+Def. X	項目の宣言	台帳	公理	7d	phases/keynes_part_ii_phase7d.lean	Keynes.def_X_left	58	ch12-027		
+Def. X	項目の宣言	台帳	公理	7d	phases/keynes_part_ii_phase7d.lean	Keynes.def_X_right	60	ch12-027		
+Def. X	項目の宣言	台帳	公理	7g	phases/keynes_part_ii_phase7g.lean	Keynes.def_X_left	47	ch12-027		
+Def. X	項目の宣言	台帳	公理	7g	phases/keynes_part_ii_phase7g.lean	Keynes.def_X_right	48	ch12-027		
+Def. X	項目の宣言	台帳	公理	7h	phases/keynes_part_ii_phase7h.lean	Keynes.def_X_left	52	ch12-027		
+Def. X	項目の宣言	台帳	公理	7h	phases/keynes_part_ii_phase7h.lean	Keynes.def_X_right	53	ch12-027		
+Def. X	項目の宣言	台帳	公理	7i	phases/keynes_part_ii_phase7i.lean	Keynes.def_X_left	61	ch12-027		
+Def. X	項目の宣言	台帳	公理	7i	phases/keynes_part_ii_phase7i.lean	Keynes.def_X_right	63	ch12-027		
+Def. X	項目の宣言	写し	公理	9x	phases/keynes_part_ii_phase9x.lean	KeynesI.def_X_left_i	92			
+Def. X	項目の宣言	写し	公理	9x	phases/keynes_part_ii_phase9x.lean	KeynesI.def_X_right_i	94			
+Def. X	項目の宣言	台帳	公理	pilot	phases/keynes_part_ii_pilot.lean	Keynes.def_X_left	70	ch12-027		
+Def. X	項目の宣言	台帳	公理	pilot	phases/keynes_part_ii_pilot.lean	Keynes.def_X_right	76	ch12-027		
+Def. X	項目の宣言	写し	公理	9a	phases/keynes_part_iii_phase9a.lean	KeynesI.def_X_left_i	95			
+Def. X	項目の宣言	写し	公理	9a	phases/keynes_part_iii_phase9a.lean	KeynesI.def_X_right_i	97			
+Def. X	項目の宣言	名前+同名	構造体の欄	9b	phases/keynes_part_iii_phase9b.lean	KeynesIII.AxiomCheck.OldSys.def_X_left_i	1002			
+Def. X	項目の宣言	名前+同名	構造体の欄	9b	phases/keynes_part_iii_phase9b.lean	KeynesIII.AxiomCheck.OldSys.def_X_right_i	1003			
+Def. X	項目の宣言	名前+同名	構造体の欄	9b	phases/keynes_part_iii_phase9b.lean	KeynesIII.AxiomCheck.Sys.def_X_left_i	1018			
+Def. X	項目の宣言	名前+同名	構造体の欄	9b	phases/keynes_part_iii_phase9b.lean	KeynesIII.AxiomCheck.Sys.def_X_right_i	1019			
+Def. X	項目の宣言	名前+同名	公理	9b	phases/keynes_part_iii_phase9b.lean	KeynesIII.def_X_left_i	101			
+Def. X	項目の宣言	名前+同名	公理	9b	phases/keynes_part_iii_phase9b.lean	KeynesIII.def_X_right_i	103			
+Def. X	項目の宣言	名前+同名	構造体の欄	9c	phases/keynes_part_iii_phase9c.lean	KeynesI.Sys.def_X_left_i	1335			
+Def. X	項目の宣言	名前+同名	構造体の欄	9c	phases/keynes_part_iii_phase9c.lean	KeynesI.Sys.def_X_right_i	1336			
+Def. X	項目の宣言	写し	公理	9c	phases/keynes_part_iii_phase9c.lean	KeynesI.def_X_left_i	94			
+Def. X	項目の宣言	写し	公理	9c	phases/keynes_part_iii_phase9c.lean	KeynesI.def_X_right_i	96			
+Def. X	項目の宣言	名前+同名	公理	19b	phases/keynes_part_iv_phase19b.lean	KeynesP19b.def_X_left_i	52			
+Def. X	項目の宣言	名前+同名	公理	19b	phases/keynes_part_iv_phase19b.lean	KeynesP19b.def_X_right_i	54			
+Def. X	項目の宣言	名前+同名	公理	14a	phases/keynes_part_v_phase14a_bernoulli_premises.lean	KeynesXXIX.def_X_left_i	105			
+Def. X	項目の宣言	名前+同名	公理	14a	phases/keynes_part_v_phase14a_bernoulli_premises.lean	KeynesXXIX.def_X_right_i	107			
+Def. X	項目の宣言	名前+同名	構造体の欄	14a	phases/keynes_part_v_phase14a_bernoulli_premises.lean	KeynesXXIX_model.Sys.def_X_left_i	773			
+Def. X	項目の宣言	名前+同名	構造体の欄	14a	phases/keynes_part_v_phase14a_bernoulli_premises.lean	KeynesXXIX_model.Sys.def_X_right_i	774			
+Def. X	項目の宣言	名前+同名	公理	16b	phases/keynes_part_v_phase16b_poisson_succession.lean	KeynesXXIXc.def_X_left_i	138			
+Def. X	項目の宣言	名前+同名	公理	16b	phases/keynes_part_v_phase16b_poisson_succession.lean	KeynesXXIXc.def_X_right_i	140			
+Def. X	項目の宣言	名前+同名	構造体の欄	16b	phases/keynes_part_v_phase16b_poisson_succession.lean	KeynesXXIXc_model.Sys.def_X_left_i	1199			
+Def. X	項目の宣言	名前+同名	構造体の欄	16b	phases/keynes_part_v_phase16b_poisson_succession.lean	KeynesXXIXc_model.Sys.def_X_right_i	1200			
+Def. X	項目の宣言	名前+同名	公理	16c	phases/keynes_part_v_phase16c_tchebycheff.lean	KeynesXXIXd.def_X_left_i	166			
+Def. X	項目の宣言	名前+同名	公理	16c	phases/keynes_part_v_phase16c_tchebycheff.lean	KeynesXXIXd.def_X_right_i	168			
+Def. X	除いた	モデルの検算	定理	others/tp15x17/limits_55_sharp	others/tp15x17/limits_55_sharp.lean	TP15x17.Sharp.m_def_X_left	696		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. X	除いた	モデルの検算	定理	others/tp15x17/limits_55_sharp	others/tp15x17/limits_55_sharp.lean	TP15x17.Sharp.m_def_X_right	708		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. X	除いた	docstring	定理	others/tp15x17/limits_55_sharp	others/tp15x17/limits_55_sharp.lean	TP15x17.Sharp.stmt56_1_needs_def_X	1230		モデルの上の定理	この番号の文 (またはその逆向き) がある公理の組から出ないことを、モデルを挙げて示す定理。この番号の公理・定義の宣言を仮定として使っていない
+Def. X	除いた	モデルの検算	定理	13a	phases/keynes_part_i_phase13a_irrelevance.lean	KeynesIrr_model.model_def_X_left_i	687		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. X	除いた	モデルの検算	定理	13a	phases/keynes_part_i_phase13a_irrelevance.lean	KeynesIrr_model.model_def_X_right_i	707		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. X	除いた	docstring+モデルの検算	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI_model.model_def_X_left_i	1408		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. X	除いた	docstring+モデルの検算	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI_model.model_def_X_right_i	1430		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. X	除いた	モデルの検算	定理	10f	phases/keynes_part_ii_phase10f.lean	KeynesXI.NecModel.m_def_X	573		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. X	除いた	台帳の記録	定理	10i	phases/keynes_part_ii_phase10i.lean	KeynesI.th_12_r017	430	ch12-016、ch12-017	別の番号	公理 (ii.) の行 (ch12-016・017) の定理。台帳 ch12 の章頭の同じ文にこの番号と並んで出るので拾われる
+Def. X	除いた	モデルの検算	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI_model.model_def_X_left_i	1137		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. X	除いた	モデルの検算	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI_model.model_def_X_right_i	1158		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. X	除いた	docstring+モデルの検算	定理	12b	phases/keynes_part_ii_phase12b_underdetermination.lean	KeynesI_underdet.model_def_X_left_i	226		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. X	除いた	docstring+モデルの検算	定理	12b	phases/keynes_part_ii_phase12b_underdetermination.lean	KeynesI_underdet.model_def_X_right_i	247		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. X	除いた	モデルの検算	定理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.NoX.model_def_X_left_fails	1125		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. X	除いた	台帳の記録	公理	P2	phases/keynes_part_ii_phase2.lean	Keynes.ax_ii	80	ch12-016、ch12-017	別の番号	公理 (ii.) の宣言。台帳 ch12 の章頭の同じ文にこの番号と並んで出るので拾われる
+Def. X	除いた	台帳の記録	公理	3a	phases/keynes_part_ii_phase3a.lean	Keynes.ax_ii	57	ch12-016、ch12-017	別の番号	公理 (ii.) の宣言。台帳 ch12 の章頭の同じ文にこの番号と並んで出るので拾われる
+Def. X	除いた	台帳の記録	公理	3b	phases/keynes_part_ii_phase3b.lean	Keynes.ax_ii	56	ch12-016、ch12-017	別の番号	公理 (ii.) の宣言。台帳 ch12 の章頭の同じ文にこの番号と並んで出るので拾われる
+Def. X	除いた	台帳の記録	公理	3c	phases/keynes_part_ii_phase3c.lean	Keynes.ax_ii	53	ch12-016、ch12-017	別の番号	公理 (ii.) の宣言。台帳 ch12 の章頭の同じ文にこの番号と並んで出るので拾われる
+Def. X	除いた	docstring+モデルの検算	定理	6c_model	phases/keynes_part_ii_phase6c_model.lean	KeynesI_model.model_def_X_left_i	200		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. X	除いた	docstring+モデルの検算	定理	6c_model	phases/keynes_part_ii_phase6c_model.lean	KeynesI_model.model_def_X_right_i	222		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. X	除いた	docstring+モデルの検算	定理	6c_necessity	phases/keynes_part_ii_phase6c_necessity.lean	KeynesI_necessity.model_def_X_left_i	344		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. X	除いた	docstring+モデルの検算	定理	6c_necessity	phases/keynes_part_ii_phase6c_necessity.lean	KeynesI_necessity.model_def_X_right_i	375		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. X	除いた	docstring	定理	7i	phases/keynes_part_ii_phase7i.lean	Erratum35Countermodel.model_satisfies_X_instances	803		モデルの上の定理	モデルの上の定理。反例のモデルがこの番号の文の当該の場合を満たすことを確かめる定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. X	除いた	モデルの検算	定理	7i_model	phases/keynes_part_ii_phase7i_model.lean	KeynesExtModel.m_def_X_left	102		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. X	除いた	モデルの検算	定理	7i_model	phases/keynes_part_ii_phase7i_model.lean	KeynesExtModel.m_def_X_right	108		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. X	除いた	モデルの検算	定理	9b	phases/keynes_part_iii_phase9b.lean	KeynesIII.AxiomCheck.FinModel.model_def_X_left_i	1233		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. X	除いた	モデルの検算	定理	9b	phases/keynes_part_iii_phase9b.lean	KeynesIII.AxiomCheck.FinModel.model_def_X_right_i	1255		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. X	除いた	docstring	定理	9b	phases/keynes_part_iii_phase9b.lean	KeynesIII.Erratum19_17Countermodel.corrected_form_holds	590		モデルの上の定理	モデルの上の定理。反例のモデルがこの番号の文の当該の場合を満たすことを確かめる定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. X	除いた	docstring	定理	9c	phases/keynes_part_iii_phase9c.lean	KeynesI.finPr_X_left	1192		モデルの上の定理	モデルの上の定理。有限のモデル (数え上げの確率) の中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. X	除いた	docstring	定理	9c	phases/keynes_part_iii_phase9c.lean	KeynesI.finPr_X_right	1216		モデルの上の定理	モデルの上の定理。有限のモデル (数え上げの確率) の中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. X	除いた	docstring+モデルの検算	定理	14a	phases/keynes_part_v_phase14a_bernoulli_premises.lean	KeynesXXIX_model.model_def_X_left_i	934		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. X	除いた	docstring+モデルの検算	定理	14a	phases/keynes_part_v_phase14a_bernoulli_premises.lean	KeynesXXIX_model.model_def_X_right_i	955		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. X	除いた	docstring+モデルの検算	定理	16b	phases/keynes_part_v_phase16b_poisson_succession.lean	KeynesXXIXc_model.cmodel_def_X_left_i	1372		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. X	除いた	docstring+モデルの検算	定理	16b	phases/keynes_part_v_phase16b_poisson_succession.lean	KeynesXXIXc_model.cmodel_def_X_right_i	1386		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. XI	項目の宣言	名前+同名	公理	13a	phases/keynes_part_i_phase13a_irrelevance.lean	KeynesIrr.def_XI_i	75			
+Def. XI	項目の宣言	名前+同名	構造体の欄	13a	phases/keynes_part_i_phase13a_irrelevance.lean	KeynesIrr_model.Sys.def_XI_i	575			
+Def. XI	項目の宣言	名前+同名	公理	19a	phases/keynes_part_i_phase19a.lean	KeynesP19a.def_XI_i	74			
+Def. XI	項目の宣言	名前+同名	公理	10a	phases/keynes_part_ii_phase10a.lean	KeynesXII.def_XI_i	85			
+Def. XI	項目の宣言	写し	公理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.def_XI_i	56			
+Def. XI	項目の宣言	写し	公理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.def_XI_i	63			
+Def. XI	項目の宣言	写し	公理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.def_XI_i	80			
+Def. XI	項目の宣言	名前+同名	構造体の欄	10d	phases/keynes_part_ii_phase10d.lean	KeynesI_model.Sys.def_XI_i	1277			
+Def. XI	項目の宣言	写し	公理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.def_XI_i	72			
+Def. XI	項目の宣言	名前+同名	公理	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.def_XI_i	70			
+Def. XI	項目の宣言	写し	公理	10h	phases/keynes_part_ii_phase10h.lean	KeynesI.def_XI_i	61			
+Def. XI	項目の宣言	名前+同名	構造体の欄	10l	phases/keynes_part_ii_phase10l.lean	KeynesI_model.Sys.def_XI_i	994			
+Def. XI	項目の宣言	名前+同名	構造体の欄	12b	phases/keynes_part_ii_phase12b_underdetermination.lean	KeynesI_underdet.Sys.def_XI_i	99			
+Def. XI	項目の宣言	名前	構造体の欄	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.NoX.SysNoX.def_XI	762			
+Def. XI	項目の宣言	写し	公理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.def_XI_i	140			
+Def. XI	項目の宣言	台帳	公理	P2	phases/keynes_part_ii_phase2.lean	Keynes.def_XI	129	ch12-028、ch12-029		
+Def. XI	項目の宣言	台帳	公理	3a	phases/keynes_part_ii_phase3a.lean	Keynes.def_XI	78	ch12-028、ch12-029		
+Def. XI	項目の宣言	台帳	公理	3b	phases/keynes_part_ii_phase3b.lean	Keynes.def_XI	72	ch12-028、ch12-029		
+Def. XI	項目の宣言	台帳	公理	3c	phases/keynes_part_ii_phase3c.lean	Keynes.def_XI	69	ch12-028、ch12-029		
+Def. XI	項目の宣言	台帳	公理	3d	phases/keynes_part_ii_phase3d.lean	Keynes.def_XI	46	ch12-028、ch12-029		
+Def. XI	項目の宣言	台帳	公理	5	phases/keynes_part_ii_phase5.lean	Keynes.def_XI	70	ch12-028、ch12-029		
+Def. XI	項目の宣言	台帳	公理	6a	phases/keynes_part_ii_phase6a.lean	Keynes.def_XI	78	ch12-028、ch12-029		
+Def. XI	項目の宣言	台帳	公理	6b	phases/keynes_part_ii_phase6b.lean	Keynes.def_XI	66	ch12-028、ch12-029		
+Def. XI	項目の宣言	台帳	公理	6c	phases/keynes_part_ii_phase6c.lean	KeynesI.def_XI_i	121	ch12-028、ch12-029		
+Def. XI	項目の宣言	名前+同名	構造体の欄	6c_model	phases/keynes_part_ii_phase6c_model.lean	KeynesI_model.Sys.def_XI_i	91			
+Def. XI	項目の宣言	台帳	公理	7b	phases/keynes_part_ii_phase7b.lean	Keynes.def_XI	65	ch12-028、ch12-029		
+Def. XI	項目の宣言	台帳	公理	pilot	phases/keynes_part_ii_pilot.lean	Keynes.def_XI	84	ch12-028、ch12-029		
+Def. XI	項目の宣言	名前+同名	公理	19b	phases/keynes_part_iv_phase19b.lean	KeynesP19b.def_XI_i	56			
+Def. XI	項目の宣言	名前+同名	公理	14a	phases/keynes_part_v_phase14a_bernoulli_premises.lean	KeynesXXIX.def_XI_i	109			
+Def. XI	項目の宣言	名前+同名	構造体の欄	14a	phases/keynes_part_v_phase14a_bernoulli_premises.lean	KeynesXXIX_model.Sys.def_XI_i	775			
+Def. XI	項目の宣言	名前+同名	公理	16b	phases/keynes_part_v_phase16b_poisson_succession.lean	KeynesXXIXc.def_XI_i	142			
+Def. XI	項目の宣言	名前+同名	構造体の欄	16b	phases/keynes_part_v_phase16b_poisson_succession.lean	KeynesXXIXc_model.Sys.def_XI_i	1201			
+Def. XI	項目の宣言	名前+同名	公理	16c	phases/keynes_part_v_phase16c_tchebycheff.lean	KeynesXXIXd.def_XI_i	170			
+Def. XI	除いた	モデルの検算	定理	13a	phases/keynes_part_i_phase13a_irrelevance.lean	KeynesIrr_model.model_def_XI_i	713		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. XI	除いた	docstring+モデルの検算	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI_model.model_def_XI_i	1437		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. XI	除いた	docstring	定義	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.Independent	240		別の番号	第 X 章 folio 120 の一覧の番号 XI (Independence)。第 XII 章の番号では XIII で、定義 XI (除法) ではない
+Def. XI	除いた	モデルの検算	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI_model.model_def_XI_i	1164		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. XI	除いた	docstring+モデルの検算	定理	12b	phases/keynes_part_ii_phase12b_underdetermination.lean	KeynesI_underdet.model_def_XI_i	254		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. XI	除いた	モデルの検算	定理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.NoX.model_def_XI	886		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. XI	除いた	docstring+モデルの検算	定理	6c_model	phases/keynes_part_ii_phase6c_model.lean	KeynesI_model.model_def_XI_i	229		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. XI	除いた	モデルの検算	定理	7i_model	phases/keynes_part_ii_phase7i_model.lean	KeynesExtModel.m_def_XI	173		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. XI	除いた	docstring+モデルの検算	定理	14a	phases/keynes_part_v_phase14a_bernoulli_premises.lean	KeynesXXIX_model.model_def_XI_i	962		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. XII	項目の宣言	台帳	定理	10i	phases/keynes_part_ii_phase10i.lean	KeynesI.th_12_r031	442	ch12-030、ch12-031		
+Def. XII	項目の宣言	台帳	公理	P2	phases/keynes_part_ii_phase2.lean	Keynes.def_XII	133	ch12-030、ch12-031		
+Def. XII	項目の宣言	台帳	公理	3a	phases/keynes_part_ii_phase3a.lean	Keynes.def_XII	81	ch12-030、ch12-031		
+Def. XII	項目の宣言	台帳	公理	3b	phases/keynes_part_ii_phase3b.lean	Keynes.def_XII	74	ch12-030、ch12-031		
+Def. XII	項目の宣言	台帳	公理	3c	phases/keynes_part_ii_phase3c.lean	Keynes.def_XII	71	ch12-030、ch12-031		
+Def. XII	項目の宣言	台帳	公理	pilot	phases/keynes_part_ii_pilot.lean	Keynes.def_XII	92	ch12-030、ch12-031		
+Def. XII	除いた	docstring	定義	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.Irrelevant	246	ch10-021	別の番号	第 X 章 folio 120 の一覧の番号 XII (Irrelevance)。第 XII 章の番号では XIV で、定義 XII (減法) ではない
+Def. XII	除いた	docstring	定理	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.th_10_XII	250	ch10-021	別の番号	第 X 章 folio 120 の一覧の番号 XII (Irrelevance)。第 XII 章の番号では XIV で、定義 XII (減法) ではない
+Def. XII	除いた	docstring	定理	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.th_10_XII_indep	270	ch10-021	別の番号	第 X 章 folio 120 の一覧の番号 XII (Irrelevance)。第 XII 章の番号では XIV で、定義 XII (減法) ではない
+Def. XII	除いた	docstring	定理	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.th_10_XII_symm	258	ch10-021	別の番号	第 X 章 folio 120 の一覧の番号 XII (Irrelevance)。第 XII 章の番号では XIV で、定義 XII (減法) ではない
+Def. XII	除いた	モデルの検算	定理	7i_model	phases/keynes_part_ii_phase7i_model.lean	KeynesExtModel.m_def_XII	177		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Ax. (iv. a)	項目の宣言	台帳	定理	10i	phases/keynes_part_ii_phase10i.lean	KeynesI.th_12_r034	448	ch12-034		
+Ax. (iv. a)	項目の宣言	台帳	定理	10i	phases/keynes_part_ii_phase10i.lean	KeynesI.th_12_r036	453	ch12-036		
+Ax. (iv. a)	項目の宣言	台帳	公理	P2	phases/keynes_part_ii_phase2.lean	Keynes.ax_iva_add	95	ch12-036		
+Ax. (iv. a)	項目の宣言	台帳	公理	P2	phases/keynes_part_ii_phase2.lean	Keynes.ax_iva_mul	94	ch12-034		
+Ax. (iv. a)	項目の宣言	台帳	公理	3a	phases/keynes_part_ii_phase3a.lean	Keynes.ax_iva_add	61	ch12-036		
+Ax. (iv. a)	項目の宣言	台帳	公理	3a	phases/keynes_part_ii_phase3a.lean	Keynes.ax_iva_mul	60	ch12-034		
+Ax. (iv. a)	項目の宣言	台帳	公理	3b	phases/keynes_part_ii_phase3b.lean	Keynes.ax_iva_add	60	ch12-036		
+Ax. (iv. a)	項目の宣言	台帳	公理	3b	phases/keynes_part_ii_phase3b.lean	Keynes.ax_iva_mul	59	ch12-034		
+Ax. (iv. a)	項目の宣言	台帳	公理	3c	phases/keynes_part_ii_phase3c.lean	Keynes.ax_iva_add	57	ch12-036		
+Ax. (iv. a)	項目の宣言	台帳	公理	3c	phases/keynes_part_ii_phase3c.lean	Keynes.ax_iva_mul	56	ch12-034		
+Ax. (iv. a)	除いた	台帳の記録	公理	P2	phases/keynes_part_ii_phase2.lean	Keynes.def_XII	133	ch12-030、ch12-031	別の番号	定義 XII の公理。台帳 ch12 の章頭の同じ文に Def. XII と Ax. (iv. a) が並ぶので拾われる
+Ax. (iv. a)	除いた	台帳の記録	公理	3a	phases/keynes_part_ii_phase3a.lean	Keynes.def_XII	81	ch12-030、ch12-031	別の番号	定義 XII の公理。台帳 ch12 の章頭の同じ文に Def. XII と Ax. (iv. a) が並ぶので拾われる
+Ax. (iv. a)	除いた	台帳の記録	公理	3b	phases/keynes_part_ii_phase3b.lean	Keynes.def_XII	74	ch12-030、ch12-031	別の番号	定義 XII の公理。台帳 ch12 の章頭の同じ文に Def. XII と Ax. (iv. a) が並ぶので拾われる
+Ax. (iv. a)	除いた	台帳の記録	公理	3c	phases/keynes_part_ii_phase3c.lean	Keynes.def_XII	71	ch12-030、ch12-031	別の番号	定義 XII の公理。台帳 ch12 の章頭の同じ文に Def. XII と Ax. (iv. a) が並ぶので拾われる
+Ax. (iv. a)	除いた	モデルの検算	定理	7i_model	phases/keynes_part_ii_phase7i_model.lean	KeynesExtModel.m_ax_iva_add	158		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Ax. (iv. a)	除いた	モデルの検算	定理	7i_model	phases/keynes_part_ii_phase7i_model.lean	KeynesExtModel.m_ax_iva_mul	155		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Ax. (iv. a)	除いた	台帳の記録	公理	pilot	phases/keynes_part_ii_pilot.lean	Keynes.def_XII	92	ch12-030、ch12-031	別の番号	定義 XII の公理。台帳 ch12 の章頭の同じ文に Def. XII と Ax. (iv. a) が並ぶので拾われる
+Ax. (iv. b)	項目の宣言	名前	公理	12a	phases/keynes_part_i_phase12a_order.lean	KeynesOrderIII.ax_ivb_add_eq	231			
+Ax. (iv. b)	項目の宣言	名前	公理	12a	phases/keynes_part_i_phase12a_order.lean	KeynesOrderIII.ax_ivb_add_gt	227			
+Ax. (iv. b)	項目の宣言	名前	公理	12a	phases/keynes_part_i_phase12a_order.lean	KeynesOrderIII.ax_ivb_mul_eq	229			
+Ax. (iv. b)	項目の宣言	名前	公理	12a	phases/keynes_part_i_phase12a_order.lean	KeynesOrderIII.ax_ivb_mul_lt	225			
+Ax. (iv. b)	項目の宣言	台帳	定理	10a	phases/keynes_part_ii_phase10a.lean	KeynesXII.th_12_ivb_add_eq	286	ch12-045、ch12-046		
+Ax. (iv. b)	項目の宣言	台帳	定理	10a	phases/keynes_part_ii_phase10a.lean	KeynesXII.th_12_ivb_add_gt	263	ch12-040、ch12-041		
+Ax. (iv. b)	項目の宣言	台帳	定理	10a	phases/keynes_part_ii_phase10a.lean	KeynesXII.th_12_ivb_add_gt_unless	270	ch12-041		
+Ax. (iv. b)	項目の宣言	台帳	定理	10a	phases/keynes_part_ii_phase10a.lean	KeynesXII.th_12_ivb_mul_eq	278	ch12-042、ch12-043、ch12-044		
+Ax. (iv. b)	項目の宣言	台帳	定理	10a	phases/keynes_part_ii_phase10a.lean	KeynesXII.th_12_ivb_mul_lt	243	ch12-037、ch12-038、ch12-039		
+Ax. (iv. b)	項目の宣言	台帳	定理	10a	phases/keynes_part_ii_phase10a.lean	KeynesXII.th_12_ivb_mul_lt_unless	252	ch12-037、ch12-038、ch12-039		
+Ax. (iv. b)	項目の宣言	台帳	公理	P2	phases/keynes_part_ii_phase2.lean	Keynes.ax_ivb	100	ch12-040		
+Ax. (iv. b)	項目の宣言	台帳	公理	3a	phases/keynes_part_ii_phase3a.lean	Keynes.ax_ivb	62	ch12-040		
+Ax. (iv. b)	項目の宣言	台帳	公理	3b	phases/keynes_part_ii_phase3b.lean	Keynes.ax_ivb	61	ch12-040		
+Ax. (iv. b)	項目の宣言	台帳	公理	3c	phases/keynes_part_ii_phase3c.lean	Keynes.ax_ivb	58	ch12-040		
+Ax. (iv. b)	除いた	台帳の記録	定義	13a	phases/keynes_part_i_phase13a_irrelevance.lean	KeynesIrr.Irrelevant	224		別の番号	定義 XIV (第 X 章 folio 120 の一覧では XII、Irrelevance) の def。台帳の章頭の同じ文にこの番号と並んで出るので拾われる
+Ax. (iv. b)	除いた	台帳の記録	定義	19a	phases/keynes_part_i_phase19a.lean	KeynesP19a.Irrelevant	192		別の番号	定義 XIV (第 X 章 folio 120 の一覧では XII、Irrelevance) の def。台帳の章頭の同じ文にこの番号と並んで出るので拾われる
+Ax. (iv. b)	除いた	台帳の記録	定義	10a	phases/keynes_part_ii_phase10a.lean	KeynesXII.Irrelevant	471	ch12-073	別の番号	定義 XIV (第 X 章 folio 120 の一覧では XII、Irrelevance) の def。台帳の章頭の同じ文にこの番号と並んで出るので拾われる
+Ax. (iv. b)	除いた	台帳の記録	定義	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.Irrelevant	246	ch10-021	別の番号	定義 XIV (第 X 章 folio 120 の一覧では XII、Irrelevance) の def。台帳の章頭の同じ文にこの番号と並んで出るので拾われる
+Ax. (iv. b)	除いた	台帳の記録	定義	P2	phases/keynes_part_ii_phase2.lean	Keynes.Irrelevant	143	ch04-052、ch04-053、ch04-058、ch10-022、ch10-030、ch10-031、ch12-074	別の番号	定義 XIV (第 X 章 folio 120 の一覧では XII、Irrelevance) の def。台帳の章頭の同じ文にこの番号と並んで出るので拾われる
+Ax. (iv. b)	除いた	台帳の記録	定義	3a	phases/keynes_part_ii_phase3a.lean	Keynes.Irrelevant	90		別の番号	定義 XIV (第 X 章 folio 120 の一覧では XII、Irrelevance) の def。台帳の章頭の同じ文にこの番号と並んで出るので拾われる
+Ax. (iv. b)	除いた	台帳の記録	定義	3b	phases/keynes_part_ii_phase3b.lean	Keynes.Irrelevant	79		別の番号	定義 XIV (第 X 章 folio 120 の一覧では XII、Irrelevance) の def。台帳の章頭の同じ文にこの番号と並んで出るので拾われる
+Ax. (iv. b)	除いた	台帳の記録	定義	3c	phases/keynes_part_ii_phase3c.lean	Keynes.Irrelevant	76		別の番号	定義 XIV (第 X 章 folio 120 の一覧では XII、Irrelevance) の def。台帳の章頭の同じ文にこの番号と並んで出るので拾われる
+Ax. (iv. b)	除いた	モデルの検算	定理	7i_model	phases/keynes_part_ii_phase7i_model.lean	KeynesExtModel.m_ax_ivb	161		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Ax. (iv. b)	除いた	台帳の記録	定義	14a	phases/keynes_part_v_phase14a_bernoulli_premises.lean	KeynesXXIX.Irrelevant	248		別の番号	定義 XIV (第 X 章 folio 120 の一覧では XII、Irrelevance) の def。台帳の章頭の同じ文にこの番号と並んで出るので拾われる
+Ax. (iv. c)	項目の宣言	名前	公理	12a	phases/keynes_part_i_phase12a_order.lean	KeynesOrderIII.ax_ivc_add	236			
+Ax. (iv. c)	項目の宣言	名前	公理	12a	phases/keynes_part_i_phase12a_order.lean	KeynesOrderIII.ax_ivc_mul	233			
+Ax. (iv. c)	項目の宣言	台帳	定理	10a	phases/keynes_part_ii_phase10a.lean	KeynesXII.th_12_ivc_add_eq	319	ch12-050、ch12-051		
+Ax. (iv. c)	項目の宣言	台帳	定理	10a	phases/keynes_part_ii_phase10a.lean	KeynesXII.th_12_ivc_add_gt	324	ch12-050、ch12-051		
+Ax. (iv. c)	項目の宣言	台帳	定理	10a	phases/keynes_part_ii_phase10a.lean	KeynesXII.th_12_ivc_add_lt	314	ch12-050、ch12-051		
+Ax. (iv. c)	項目の宣言	台帳	定理	10a	phases/keynes_part_ii_phase10a.lean	KeynesXII.th_12_ivc_mul_eq	300	ch12-047、ch12-048、ch12-049		
+Ax. (iv. c)	項目の宣言	台帳	定理	10a	phases/keynes_part_ii_phase10a.lean	KeynesXII.th_12_ivc_mul_gt	306	ch12-047、ch12-048、ch12-049		
+Ax. (iv. c)	項目の宣言	台帳	定理	10a	phases/keynes_part_ii_phase10a.lean	KeynesXII.th_12_ivc_mul_lt	293	ch12-047、ch12-048、ch12-049		
+Ax. (iv. c)	項目の宣言	名前+同名	公理	P2	phases/keynes_part_ii_phase2.lean	Keynes.ax_ivc	104			
+Ax. (iv. c)	項目の宣言	名前+同名	公理	3a	phases/keynes_part_ii_phase3a.lean	Keynes.ax_ivc	63			
+Ax. (iv. c)	項目の宣言	名前+同名	公理	3b	phases/keynes_part_ii_phase3b.lean	Keynes.ax_ivc	62			
+Ax. (iv. c)	項目の宣言	名前+同名	公理	3c	phases/keynes_part_ii_phase3c.lean	Keynes.ax_ivc	59			
+Ax. (iv. c)	除いた	モデルの検算	定理	7i_model	phases/keynes_part_ii_phase7i_model.lean	KeynesExtModel.m_ax_ivc	164		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Ax. (v.)	項目の宣言	台帳	定理	10a	phases/keynes_part_ii_phase10a.lean	KeynesXII.th_12_v	384	ch12-061、ch12-062		
+Ax. (v.)	項目の宣言	台帳	定理	10a	phases/keynes_part_ii_phase10a.lean	KeynesXII.th_12_v_1	362	ch12-061		
+Ax. (v.)	項目の宣言	台帳	定理	10a	phases/keynes_part_ii_phase10a.lean	KeynesXII.th_12_v_2	370	ch12-061、ch12-062		
+Ax. (v.)	項目の宣言	台帳	定理	10a	phases/keynes_part_ii_phase10a.lean	KeynesXII.th_12_v_3	377	ch12-062		
+Ax. (v.)	項目の宣言	名前+docstring+同名	公理	P2	phases/keynes_part_ii_phase2.lean	Keynes.ax_v	109			
+Ax. (v.)	項目の宣言	名前+同名	公理	3a	phases/keynes_part_ii_phase3a.lean	Keynes.ax_v	64			
+Ax. (v.)	項目の宣言	名前+同名	公理	3b	phases/keynes_part_ii_phase3b.lean	Keynes.ax_v	63			
+Ax. (v.)	項目の宣言	名前+同名	公理	3c	phases/keynes_part_ii_phase3c.lean	Keynes.ax_v	60			
+Ax. (v.)	除いた	モデルの検算	定理	7i_model	phases/keynes_part_ii_phase7i_model.lean	KeynesExtModel.m_ax_v	167		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Ax. (vi.)	項目の宣言	台帳	定理	10a	phases/keynes_part_ii_phase10a.lean	KeynesXII.th_12_vi	397	ch12-064		
+Ax. (vi.)	項目の宣言	台帳	公理	P2	phases/keynes_part_ii_phase2.lean	Keynes.ax_vi	112	ch12-064		
+Ax. (vi.)	項目の宣言	台帳	公理	3a	phases/keynes_part_ii_phase3a.lean	Keynes.ax_vi	65	ch12-064		
+Ax. (vi.)	項目の宣言	台帳	公理	3b	phases/keynes_part_ii_phase3b.lean	Keynes.ax_vi	64	ch12-064		
+Ax. (vi.)	項目の宣言	台帳	公理	3c	phases/keynes_part_ii_phase3c.lean	Keynes.ax_vi	61	ch12-064		
+Ax. (vi.)	除いた	名前	公理	13b	phases/keynes_part_i_phase13b_weight_lines.lean	KeynesWeightVIlines.ax_vi_compl_i	131		別の番号	第 VI 章 (推論の重み) の公理。名前の vi は章の番号で、第 XII 章の公理 (vi.) ではない
+Ax. (vi.)	除いた	名前	公理	13b	phases/keynes_part_i_phase13b_weight_lines.lean	KeynesWeightVIlines.ax_vi_equiv_i	134		別の番号	第 VI 章 (推論の重み) の公理。名前の vi は章の番号で、第 XII 章の公理 (vi.) ではない
+Ax. (vi.)	除いた	名前	公理	13b	phases/keynes_part_i_phase13b_weight_lines.lean	KeynesWeightVIlines.ax_vi_mono_i	124		別の番号	第 VI 章 (推論の重み) の公理。名前の vi は章の番号で、第 XII 章の公理 (vi.) ではない
+Ax. (vi.)	除いた	名前	公理	8dp	phases/keynes_part_i_phase8dp.lean	KeynesWeightVIp.ax_vi_compl_i	197	ch06-017、ch06-026	別の番号	第 VI 章 (推論の重み) の公理。名前の vi は章の番号で、第 XII 章の公理 (vi.) ではない
+Ax. (vi.)	除いた	名前	公理	8dp	phases/keynes_part_i_phase8dp.lean	KeynesWeightVIp.ax_vi_equiv_i	200	ch06-021、ch06-022、ch06-023	別の番号	第 VI 章 (推論の重み) の公理。名前の vi は章の番号で、第 XII 章の公理 (vi.) ではない
+Ax. (vi.)	除いた	名前	公理	8dp	phases/keynes_part_i_phase8dp.lean	KeynesWeightVIp.ax_vi_mono_i	190		別の番号	第 VI 章 (推論の重み) の公理。名前の vi は章の番号で、第 XII 章の公理 (vi.) ではない
+Ax. (vi.)	除いた	モデルの検算	定理	7i_model	phases/keynes_part_ii_phase7i_model.lean	KeynesExtModel.m_ax_vi	170		モデルの上の検算	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Ax. (vi.)	除いた	モデルの検算	定理	7i_model	phases/keynes_part_ii_phase7i_model.lean	KeynesExtModel.m_ax_vi_compl	217		モデルの上の検算	モデルの上の検算で、文は第 VI 章 (推論の重み) の公理のもの (名前の vi は章の番号で、第 XII 章の公理 (vi.) ではない)
+Ax. (vi.)	除いた	モデルの検算	定理	7i_model	phases/keynes_part_ii_phase7i_model.lean	KeynesExtModel.m_ax_vi_equiv	220		モデルの上の検算	モデルの上の検算で、文は第 VI 章 (推論の重み) の公理のもの (名前の vi は章の番号で、第 XII 章の公理 (vi.) ではない)
+Ax. (vi.)	除いた	モデルの検算	定理	7i_model	phases/keynes_part_ii_phase7i_model.lean	KeynesExtModel.m_ax_vi_mono	214		モデルの上の検算	モデルの上の検算で、文は第 VI 章 (推論の重み) の公理のもの (名前の vi は章の番号で、第 XII 章の公理 (vi.) ではない)
+Ax. (vi.)	除いた	名前	公理	8d	phases/keynes_part_ii_phase8d.lean	KeynesWeightVI.ax_vi_compl	62	ch06-017、ch06-026	別の番号	第 VI 章 (推論の重み) の公理。名前の vi は章の番号で、第 XII 章の公理 (vi.) ではない
+Ax. (vi.)	除いた	名前	公理	8d	phases/keynes_part_ii_phase8d.lean	KeynesWeightVI.ax_vi_equiv	67	ch06-021、ch06-022、ch06-023	別の番号	第 VI 章 (推論の重み) の公理。名前の vi は章の番号で、第 XII 章の公理 (vi.) ではない
+Ax. (vi.)	除いた	名前	公理	8d	phases/keynes_part_ii_phase8d.lean	KeynesWeightVI.ax_vi_mono	53		別の番号	第 VI 章 (推論の重み) の公理。名前の vi は章の番号で、第 XII 章の公理 (vi.) ではない
+Def. XIII	項目の宣言	docstring+同名	定義	10a	phases/keynes_part_ii_phase10a.lean	KeynesXII.Independent	466			
+Def. XIII	項目の宣言	docstring+同名	定義	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.Independent	886			
+Def. XIII	項目の宣言	同名	定義	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.Independent	240			
+Def. XIII	項目の宣言	docstring+判定欄+台帳の記録+同名	定義	10i	phases/keynes_part_ii_phase10i.lean	KeynesI.Independent	461			
+Def. XIII	項目の宣言	docstring	定理	10i	phases/keynes_part_ii_phase10i.lean	KeynesI.independent_intro	475			
+Def. XIII	項目の宣言	台帳	定理	10i	phases/keynes_part_ii_phase10i.lean	KeynesI.th_10_r018	487	ch10-018		
+Def. XIII	項目の宣言	台帳	定理	10i	phases/keynes_part_ii_phase10i.lean	KeynesI.th_10_r019	493	ch10-019		
+Def. XIII	項目の宣言	台帳	定理	10i	phases/keynes_part_ii_phase10i.lean	KeynesI.th_12_r070	465	ch12-070		
+Def. XIII	項目の宣言	台帳	定理	10i	phases/keynes_part_ii_phase10i.lean	KeynesI.th_12_r071	470	ch12-071		
+Def. XIII	項目の宣言	docstring+同名	定義	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.Independent	841	ch14-097		
+Def. XIII	項目の宣言	台帳	定義	P2	phases/keynes_part_ii_phase2.lean	Keynes.Independent	139	ch10-020、ch10-032、ch10-033、ch12-072、ch14-079、ch14-094、ch16-001		
+Def. XIII	項目の宣言	台帳	定義	3a	phases/keynes_part_ii_phase3a.lean	Keynes.Independent	87	ch10-018、ch10-019、ch12-070、ch12-071、ch14-097		
+Def. XIII	項目の宣言	台帳	定理	3a	phases/keynes_part_ii_phase3a.lean	Keynes.th_14_36	173	ch10-018、ch10-019、ch10-034、ch12-070、ch12-071、ch14-095、ch14-097、ch16-002		
+Def. XIII	項目の宣言	写し	定義	3b	phases/keynes_part_ii_phase3b.lean	Keynes.Independent	77			
+Def. XIII	項目の宣言	写し	定理	3b	phases/keynes_part_ii_phase3b.lean	Keynes.th_14_36	94	ch10-034、ch14-095、ch16-002		
+Def. XIII	項目の宣言	写し	定義	3c	phases/keynes_part_ii_phase3c.lean	Keynes.Independent	74			
+Def. XIII	項目の宣言	写し	定理	3c	phases/keynes_part_ii_phase3c.lean	Keynes.th_14_36	82	ch10-034、ch14-095、ch16-002		
+Def. XIII	項目の宣言	写し	定義	pilot	phases/keynes_part_ii_pilot.lean	Keynes.Independent	99			
+Def. XIII	項目の宣言	docstring+同名	定義	14a	phases/keynes_part_v_phase14a_bernoulli_premises.lean	KeynesXXIX.Independent	244			
+Def. XIII	除いた	判定欄+台帳の記録	定理	10i	phases/keynes_part_ii_phase10i.lean	KeynesI.th_14_36_i	481		別の番号	論理式 (36) の定理。行の Lean 欄の括弧の中に、前提として使う定理として書かれているので拾われる
+Def. XIV	項目の宣言	台帳の記録+同名	定義	13a	phases/keynes_part_i_phase13a_irrelevance.lean	KeynesIrr.Irrelevant	224			
+Def. XIV	項目の宣言	台帳の記録+同名	定義	19a	phases/keynes_part_i_phase19a.lean	KeynesP19a.Irrelevant	192			
+Def. XIV	項目の宣言	台帳	定義	10a	phases/keynes_part_ii_phase10a.lean	KeynesXII.Irrelevant	471	ch12-073		
+Def. XIV	項目の宣言	docstring	定理	10a	phases/keynes_part_ii_phase10a.lean	KeynesXII.th_12_XIV_indep	488			
+Def. XIV	項目の宣言	docstring+同名	定理	10a	phases/keynes_part_ii_phase10a.lean	KeynesXII.th_12_XIV_symm	476			
+Def. XIV	項目の宣言	台帳	定義	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.Irrelevant	246	ch10-021		
+Def. XIV	項目の宣言	台帳	定理	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.th_10_XII	250	ch10-021		
+Def. XIV	項目の宣言	台帳	定理	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.th_10_XII_indep	270	ch10-021		
+Def. XIV	項目の宣言	台帳	定理	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.th_10_XII_symm	258	ch10-021		
+Def. XIV	項目の宣言	台帳	定義	P2	phases/keynes_part_ii_phase2.lean	Keynes.Irrelevant	143	ch04-052、ch04-053、ch04-058、ch10-022、ch10-030、ch10-031、ch12-074		
+Def. XIV	項目の宣言	写し	定義	3a	phases/keynes_part_ii_phase3a.lean	Keynes.Irrelevant	90			
+Def. XIV	項目の宣言	写し	定義	3b	phases/keynes_part_ii_phase3b.lean	Keynes.Irrelevant	79			
+Def. XIV	項目の宣言	写し	定義	3c	phases/keynes_part_ii_phase3c.lean	Keynes.Irrelevant	76			
+Def. XIV	項目の宣言	docstring+台帳の記録+同名	定義	14a	phases/keynes_part_v_phase14a_bernoulli_premises.lean	KeynesXXIX.Irrelevant	248			
+Def. XIV	項目の宣言	docstring+同名	定理	14a	phases/keynes_part_v_phase14a_bernoulli_premises.lean	KeynesXXIX.th_12_XIV_symm	251			
+(1)	項目の宣言	同名	定理	13a	phases/keynes_part_i_phase13a_irrelevance.lean	KeynesIrr.th_13_1_i	140			
+(1)	項目の宣言	同名	定理	15a	phases/keynes_part_i_phase15a_ch05_ch08.lean	KeynesP15a.th_13_1_i	444			
+(1)	項目の宣言	同名	定理	19a	phases/keynes_part_i_phase19a.lean	KeynesP19a.th_13_1_i	130			
+(1)	項目の宣言	同名	定理	10a	phases/keynes_part_ii_phase10a.lean	KeynesXII.th_13_1_i	156			
+(1)	項目の宣言	写し	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_1_i	124			
+(1)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_1_r002	347	ch13-002		
+(1)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_1_r003	354	ch13-003		
+(1)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_1_r004	360	ch13-004		
+(1)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_1_r005	368	ch13-005		
+(1)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_1_r006	381	ch13-006		
+(1)	項目の宣言	写し	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_13_1_i	125			
+(1)	項目の宣言	写し	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.th_13_1_i	148			
+(1)	項目の宣言	写し	定理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.th_13_1_i	148			
+(1)	項目の宣言	同名	定理	10f	phases/keynes_part_ii_phase10f.lean	KeynesXI.th_13_1_i	134			
+(1)	項目の宣言	同名	定理	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.th_13_1_i	141			
+(1)	項目の宣言	写し	定理	10h	phases/keynes_part_ii_phase10h.lean	KeynesI.th_13_1_i	129			
+(1)	項目の宣言	写し	定理	10i	phases/keynes_part_ii_phase10i.lean	KeynesI.th_13_1_i	132			
+(1)	項目の宣言	写し	定理	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_1_i	120			
+(1)	項目の宣言	写し	定理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_13_1_i	123			
+(1)	項目の宣言	写し	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.th_13_1_i	136			
+(1)	項目の宣言	写し	定理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.th_13_1_i	208			
+(1)	項目の宣言	台帳	定理	P2	phases/keynes_part_ii_phase2.lean	Keynes.th_13_1	180	ch13-001		
+(1)	項目の宣言	写し	定理	3a	phases/keynes_part_ii_phase3a.lean	Keynes.th_13_1	110			
+(1)	項目の宣言	写し	定理	4	phases/keynes_part_ii_phase4.lean	Keynes.th_13_1	97			
+(1)	項目の宣言	写し	定理	6a	phases/keynes_part_ii_phase6a.lean	Keynes.th_13_1	86			
+(1)	項目の宣言	写し	定理	6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_13_1	74			
+(1)	項目の宣言	台帳	定理	6c	phases/keynes_part_ii_phase6c.lean	KeynesI.th_13_1_i	241	ch13-001		
+(1)	項目の宣言	同名	定理	6c_inconsistency	phases/keynes_part_ii_phase6c_inconsistency.lean	KeynesI_old.th_13_1_i	121			
+(1)	項目の宣言	写し	定理	7a	phases/keynes_part_ii_phase7a.lean	Keynes.th_13_1	45			
+(1)	項目の宣言	写し	定理	7b	phases/keynes_part_ii_phase7b.lean	Keynes.th_13_1	70			
+(1)	項目の宣言	写し	定理	7c	phases/keynes_part_ii_phase7c.lean	Keynes.th_13_1	62			
+(1)	項目の宣言	写し	定理	7g	phases/keynes_part_ii_phase7g.lean	Keynes.th_13_1	54			
+(1)	項目の宣言	写し	定理	7h	phases/keynes_part_ii_phase7h.lean	Keynes.th_13_1	57			
+(1)	項目の宣言	写し	定理	7i	phases/keynes_part_ii_phase7i.lean	Keynes.th_13_1	134			
+(1)	項目の宣言	写し	定理	9a	phases/keynes_part_iii_phase9a.lean	KeynesI.th_13_1_i	167			
+(1)	項目の宣言	同名	定理	9b	phases/keynes_part_iii_phase9b.lean	KeynesIII.th_13_1_i	195			
+(1)	項目の宣言	写し	定理	9c	phases/keynes_part_iii_phase9c.lean	KeynesI.th_13_1_i	155			
+(1)	項目の宣言	同名	定理	14a	phases/keynes_part_v_phase14a_bernoulli_premises.lean	KeynesXXIX.th_13_1_i	180			
+(1)	項目の宣言	同名	定理	16b	phases/keynes_part_v_phase16b_poisson_succession.lean	KeynesXXIXc.th_13_1_i	213			
+(1)	項目の宣言	同名	定理	16c	phases/keynes_part_v_phase16c_tchebycheff.lean	KeynesXXIXd.th_13_1_i	241			
+(1.1)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_1_1	390	ch13-007、ch13-008		
+(1.1)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_1_1_r009	395	ch13-009		
+(1.1)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_1_1_r010	399	ch13-010		
+(1.1)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_1_1_r011	407	ch13-011		
+(1.2)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_1_2	413	ch13-012、ch13-013		
+(1.3)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_1_3	418	ch13-014、ch13-015		
+(1.3)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_1_3_r016	423	ch13-016		
+(1.3)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_1_3_r017	427	ch13-017		
+(1.3)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_1_3_r018	434	ch13-018		
+(1.4)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_1_4	440	ch13-019、ch13-020		
+(2)	項目の宣言	台帳	定理	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r021	226	ch13-021		
+(2)	項目の宣言	名前	定理	P2	phases/keynes_part_ii_phase2.lean	Keynes.th_13_2	191	ch12-008		
+(2)	項目の宣言	台帳	定理	7i	phases/keynes_part_ii_phase7i.lean	Keynes.th_13_2_src	190	ch13-021		
+(3)	項目の宣言	台帳	定理	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r022	230	ch13-022		
+(3)	項目の宣言	名前	定理	P2	phases/keynes_part_ii_phase2.lean	Keynes.th_13_3	197	ch12-009		
+(3)	項目の宣言	台帳	定理	7i	phases/keynes_part_ii_phase7i.lean	Keynes.th_13_3_src	194	ch13-022		
+(4)	項目の宣言	台帳	定理	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r023	237	ch13-023		
+(4)	項目の宣言	台帳	定理	6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_13_4	115	ch06-003、ch13-023		
+(5)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_5_r027	449	ch13-027		
+(5)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_5_r028	456	ch13-028		
+(5)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_5_r029	462	ch13-029		
+(5)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_5_r031	469	ch13-030、ch13-031		
+(5)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_5_r032	475	ch13-032		
+(5)	項目の宣言	台帳	定理	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r025	246	ch13-024、ch13-025		
+(5)	項目の宣言	台帳	定理	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r026	252	ch13-024、ch13-026		
+(5)	項目の宣言	台帳	定理	6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_13_5	119	ch13-024、ch13-025、ch13-026		
+(6)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_6_r036	480	ch13-036		
+(6)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_6_r037	484	ch13-037		
+(6)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_6_r038	493	ch13-038		
+(6)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_6_r039	499	ch13-039		
+(6)	項目の宣言	台帳	定理	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r033	258	ch13-033、ch13-034、ch13-035		
+(6)	項目の宣言	台帳	定理	6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_13_6	126	ch13-033、ch13-034、ch13-035		
+(7)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_7_r043	507	ch13-043		
+(7)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_7_r044	516	ch13-044		
+(7)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_7_r045	523	ch13-045		
+(7)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_7_r046	527	ch13-046		
+(7)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_7_r047	534	ch13-047		
+(7)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_7_r048	540	ch13-048		
+(7)	項目の宣言	台帳	定理	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r041	263	ch13-040、ch13-041		
+(7)	項目の宣言	台帳	定理	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r042	272	ch13-040、ch13-042		
+(7)	項目の宣言	台帳	定理	6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_13_7	131	ch13-040、ch13-041、ch13-042		
+(7)	項目の宣言	写し	定理	7i	phases/keynes_part_ii_phase7i.lean	Keynes.th_13_7	171			
+(8)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_8_r052	547	ch13-052		
+(8)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_8_r053	553	ch13-053		
+(8)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_8_r054	558	ch13-054		
+(8)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_8_r055	567	ch13-055		
+(8)	項目の宣言	台帳	定理	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r050	279	ch13-049、ch13-050		
+(8)	項目の宣言	台帳	定理	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r051	286	ch13-049、ch13-051		
+(8)	項目の宣言	台帳	定理	6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_13_8	150	ch13-049、ch13-051		
+(8)	項目の宣言	台帳	定理	6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_13_8_conj	144	ch13-049、ch13-050		
+(8)	項目の宣言	写し	定理	7c	phases/keynes_part_ii_phase7c.lean	Keynes.th_13_8	82			
+(8)	項目の宣言	写し	定理	7c	phases/keynes_part_ii_phase7c.lean	Keynes.th_13_8_conj	76			
+(9)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_9_r058	572	ch13-058		
+(9)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_9_r059	576	ch13-059		
+(9)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_9_r060	590	ch13-060		
+(9)	項目の宣言	台帳	定理	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r057	296	ch13-056、ch13-057		
+(9)	項目の宣言	台帳	定理	6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_13_9	160	ch13-056、ch13-057		
+(9)	項目の宣言	写し	定理	7c	phases/keynes_part_ii_phase7c.lean	Keynes.th_13_9	91			
+(10)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_10_r063	595	ch13-063		
+(10)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_10_r065	602	ch13-064、ch13-065、ch13-066		
+(10)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_10_r067	610	ch13-067		
+(10)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_10_r068	620	ch13-068		
+(10)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_10_r069	630	ch13-069		
+(10)	項目の宣言	台帳	定理	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r062	305	ch13-061、ch13-062		
+(10)	項目の宣言	名前	定理	6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_13_10	169			
+(10)	項目の宣言	台帳	定理	7i	phases/keynes_part_ii_phase7i.lean	Keynes.th_13_10_src	202	ch13-061、ch13-062		
+(11)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_11_r072	641	ch13-072		
+(11)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_11_r073	646	ch13-073		
+(11)	項目の宣言	台帳	定理	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r071	316	ch13-070、ch13-071		
+(11)	項目の宣言	名前	定理	6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_13_11	183			
+(11)	項目の宣言	台帳	定理	7i	phases/keynes_part_ii_phase7i.lean	Keynes.th_13_11_src	221	ch13-070、ch13-071		
+(12)	項目の宣言	同名	定理	13a	phases/keynes_part_i_phase13a_irrelevance.lean	KeynesIrr.th_12_i_short	159			
+(12)	項目の宣言	同名	定理	15a	phases/keynes_part_i_phase15a_ch05_ch08.lean	KeynesP15a.th_12_i_short	462			
+(12)	項目の宣言	同名	定理	10a	phases/keynes_part_ii_phase10a.lean	KeynesXII.th_12_i_short	174			
+(12)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_12_r076	653	ch13-076		
+(12)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_12_r077	659	ch13-077		
+(12)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_12_r078	667	ch13-078		
+(12)	項目の宣言	写し	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_12_i_short	143			
+(12)	項目の宣言	写し	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.th_12_i_short	166			
+(12)	項目の宣言	写し	定理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_12_i_short	141			
+(12)	項目の宣言	写し	定理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.th_12_i_short	226			
+(12)	項目の宣言	台帳	定理	6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_13_12	198	ch13-074、ch13-075		
+(12)	項目の宣言	台帳	定理	6c	phases/keynes_part_ii_phase6c.lean	KeynesI.th_12_i	279	ch13-074、ch13-075		
+(12)	項目の宣言	台帳	定理	6c	phases/keynes_part_ii_phase6c.lean	KeynesI.th_12_i_short	332	ch13-074、ch13-075		
+(12)	項目の宣言	同名	定理	6c_inconsistency	phases/keynes_part_ii_phase6c_inconsistency.lean	KeynesI_old.th_12_i	104			
+(12)	項目の宣言	写し	定理	7c	phases/keynes_part_ii_phase7c.lean	Keynes.th_13_12	99			
+(12)	項目の宣言	写し	定理	9a	phases/keynes_part_iii_phase9a.lean	KeynesI.th_12_i	189			
+(12)	項目の宣言	同名	定理	9b	phases/keynes_part_iii_phase9b.lean	KeynesIII.th_12_i	217			
+(12)	項目の宣言	写し	定理	9c	phases/keynes_part_iii_phase9c.lean	KeynesI.th_12_i	176			
+(12)	項目の宣言	同名	定理	14a	phases/keynes_part_v_phase14a_bernoulli_premises.lean	KeynesXXIX.th_12_i_short	198			
+(12)	項目の宣言	同名	定理	16b	phases/keynes_part_v_phase16b_poisson_succession.lean	KeynesXXIXc.th_12_i_short	231			
+(12)	項目の宣言	同名	定理	16c	phases/keynes_part_v_phase16c_tchebycheff.lean	KeynesXXIXd.th_12_i_short	259			
+(12.1)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_12_1_r081	707	ch13-081		
+(12.1)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_12_1_r082	712	ch13-082		
+(12.1)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_12_1_r083	718	ch13-083		
+(12.1)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_12_1_r084	723	ch13-084		
+(12.1)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_12_1_r085	728	ch13-085		
+(12.1)	項目の宣言	台帳	定理	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r080	325	ch13-079、ch13-080		
+(12.1)	項目の宣言	台帳	定理	7c	phases/keynes_part_ii_phase7c.lean	Keynes.th_13_12_1	155	ch13-079、ch13-080		
+(13)	項目の宣言	同名	定理	13a	phases/keynes_part_i_phase13a_irrelevance.lean	KeynesIrr.th_13_13_conj_i	213			
+(13)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_13_r088	754	ch13-088		
+(13)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_13_r089	761	ch13-089		
+(13)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_13_r090	772	ch13-090		
+(13)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_13_r091	782	ch13-091		
+(13)	項目の宣言	写し	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_13_13_conj_i	274			
+(13)	項目の宣言	台帳	定理	6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_13_13	219	ch13-087		
+(13)	項目の宣言	台帳	定理	6c	phases/keynes_part_ii_phase6c.lean	KeynesI.th_13_13_conj_i	427	ch13-087		
+(13.1)	項目の宣言	台帳	定理	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r092	334	ch13-092		
+(13.1)	項目の宣言	台帳	定理	6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_13_13_1	232	ch13-092		
+(13.2)	項目の宣言	台帳	定理	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r093	341	ch13-093		
+(13.2)	項目の宣言	台帳	定理	6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_13_13_2	238	ch13-093		
+(14)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_14_r096	794	ch13-096		
+(14)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_14_r097	800	ch13-097		
+(14)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_14_r098	805	ch13-098		
+(14)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_14_r099	811	ch13-099		
+(14)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_14_r100	815	ch13-100		
+(14)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_14_r101	824	ch13-101		
+(14)	項目の宣言	台帳	定理	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r095	349	ch13-094、ch13-095		
+(14)	項目の宣言	台帳	定理	6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_13_14	244	ch13-094、ch13-095		
+(15)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_15_r104	835	ch13-104		
+(15)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_15_r106	841	ch13-105、ch13-106、ch13-107		
+(15)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_15_r108	850	ch13-108		
+(15)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_15_r109	859	ch13-109		
+(15)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_15_r110	870	ch13-110		
+(15)	項目の宣言	台帳	定理	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r103	364	ch13-102、ch13-103		
+(15)	項目の宣言	台帳	定理	6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_13_15	255	ch13-102、ch13-103		
+(15.1)	項目の宣言	台帳	定理	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r112	370	ch13-111、ch13-112		
+(15.1)	項目の宣言	台帳	定理	7c	phases/keynes_part_ii_phase7c.lean	Keynes.th_13_15_1	137	ch13-111、ch13-112		
+(16)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r115	879	ch13-115		
+(16)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r116	884	ch13-116		
+(16)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r117	889	ch13-117		
+(16)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r118	894	ch13-118		
+(16)	項目の宣言	台帳	定理	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r114	379	ch13-113、ch13-114		
+(16)	項目の宣言	台帳	定理	7c	phases/keynes_part_ii_phase7c.lean	Keynes.th_13_16	165	ch13-113、ch13-114		
+(16.1)	項目の宣言	台帳	定理	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r120	398	ch13-119、ch13-120		
+(16.1)	項目の宣言	台帳	定理	7a	phases/keynes_part_ii_phase7a.lean	Keynes.th_13_16_1	67	ch13-119、ch13-120		
+(16.1)	除いた	判定欄	定義	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.iimp	103		番号の文でない	記法「⊃」の def。行の定理の言明を書くのに使う記号で、この番号の式の定理ではない (行の Lean 欄の括弧の中に「def iimp」と書かれているので拾われる)
+(16.2)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r124	905	ch13-124		
+(16.2)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r125	916	ch13-125		
+(16.2)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r126	924	ch13-126		
+(16.2)	項目の宣言	台帳	定理	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r123	404	ch13-122、ch13-123		
+(16.2)	項目の宣言	台帳	定理	7c	phases/keynes_part_ii_phase7c.lean	Keynes.th_13_16_2	182	ch13-122、ch13-123		
+(16.3)	項目の宣言	台帳	定理	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r128	420	ch13-127、ch13-128		
+(16.3)	項目の宣言	台帳	定理	7a	phases/keynes_part_ii_phase7a.lean	Keynes.th_13_16_3	88	ch13-127、ch13-128		
+(16.3)	項目の宣言	台帳	定理	7c	phases/keynes_part_ii_phase7c.lean	Keynes.th_13_16_3	117	ch13-127、ch13-128		
+(16.3)	除いた	判定欄	定義	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.iimp	103		番号の文でない	記法「⊃」の def。行の定理の言明を書くのに使う記号で、この番号の式の定理ではない (行の Lean 欄の括弧の中に「def iimp」と書かれているので拾われる)
+(17)	項目の宣言	台帳	定理	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r131	426	ch13-130、ch13-131		
+(17)	項目の宣言	台帳	定理	7c	phases/keynes_part_ii_phase7c.lean	Keynes.th_13_17	197	ch13-130、ch13-131		
+(17)	除いた	判定欄	定義	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.iimp	103		番号の文でない	記法「⊃」の def。行の定理の言明を書くのに使う記号で、この番号の式の定理ではない (行の Lean 欄の括弧の中に「def iimp」と書かれているので拾われる)
+(18)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r134	946	ch13-134		
+(18)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r135	951	ch13-135		
+(18)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r136	957	ch13-136		
+(18)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r137	962	ch13-137		
+(18)	項目の宣言	台帳	定理	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r132	436	ch13-132、ch13-133		
+(18)	項目の宣言	台帳	定理	6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_13_18	263	ch13-132、ch13-133		
+(19)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r139	969	ch13-139		
+(19)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r140	976	ch13-140		
+(19)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r141	987	ch13-141		
+(19)	項目の宣言	台帳	定理	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r138	450	ch13-138		
+(19)	項目の宣言	台帳	定理	P2	phases/keynes_part_ii_phase2.lean	Keynes.th_13_19	215	ch13-138		
+(19)	項目の宣言	写し	定理	3a	phases/keynes_part_ii_phase3a.lean	Keynes.th_13_19	120			
+(20)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r143	993	ch13-143		
+(20)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r144	1001	ch13-144		
+(20)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r145	1006	ch13-145		
+(20)	項目の宣言	台帳	定理	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r142	458	ch13-142		
+(20)	項目の宣言	台帳	定理	P2	phases/keynes_part_ii_phase2.lean	Keynes.th_13_20	236	ch13-142		
+(20)	項目の宣言	写し	定理	3a	phases/keynes_part_ii_phase3a.lean	Keynes.th_13_20	128			
+(21)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r149	1019	ch13-149		
+(21)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r150	1025	ch13-150		
+(21)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r151	1032	ch13-151		
+(21)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r152	1041	ch13-152		
+(21)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r154	1046	ch13-153、ch13-154		
+(21)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r155	1054	ch13-155		
+(21)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r156	1097	ch13-156		
+(21)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r157	1069	ch13-157		
+(21)	項目の宣言	台帳	定理	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r148	473	ch13-146、ch13-147、ch13-148		
+(21)	項目の宣言	台帳	定理	6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_13_21	276	ch13-146、ch13-147、ch13-148		
+(22)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r161	1112	ch13-161		
+(22)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r162	1118	ch13-162		
+(22)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r163	1123	ch13-163		
+(22)	項目の宣言	台帳	定理	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r160	503	ch13-158、ch13-159、ch13-160		
+(22)	項目の宣言	台帳	定理	6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_13_22	295	ch13-158、ch13-159、ch13-160		
+(23)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r167	1131	ch13-167		
+(23)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r168	1139	ch13-168		
+(23)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r169	1145	ch13-169		
+(23)	項目の宣言	台帳	定理	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r170	1150	ch13-170		
+(23)	項目の宣言	台帳	定理	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r166	510	ch13-164、ch13-165、ch13-166		
+(23)	項目の宣言	台帳	定理	6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_13_23	311	ch13-164、ch13-165、ch13-166		
+(24)	項目の宣言	同名	定理	13a	phases/keynes_part_i_phase13a_irrelevance.lean	KeynesIrr.th_24_i	194			
+(24)	項目の宣言	同名	定理	15a	phases/keynes_part_i_phase15a_ch05_ch08.lean	KeynesP15a.th_24_i	497			
+(24)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r002	285	ch14-002		
+(24)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r003	292	ch14-003		
+(24)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r004	312	ch14-004		
+(24)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r005	324	ch14-005		
+(24)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r006	335	ch14-006		
+(24)	項目の宣言	写し	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_24_i	182			
+(24)	項目の宣言	写し	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.th_24_i	201			
+(24)	項目の宣言	写し	定理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.th_24_i	220			
+(24)	項目の宣言	写し	定理	10h	phases/keynes_part_ii_phase10h.lean	KeynesI.th_24_i	196			
+(24)	項目の宣言	写し	定理	10i	phases/keynes_part_ii_phase10i.lean	KeynesI.th_24_i	222			
+(24)	項目の宣言	写し	定理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_24_i	195			
+(24)	項目の宣言	写し	定理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.th_24_i	261			
+(24)	項目の宣言	台帳	定理	P2	phases/keynes_part_ii_phase2.lean	Keynes.th_24	150	ch08-006、ch10-023、ch14-001		
+(24)	項目の宣言	写し	定理	3a	phases/keynes_part_ii_phase3a.lean	Keynes.th_24	94	ch10-023		
+(24)	項目の宣言	写し	定理	3b	phases/keynes_part_ii_phase3b.lean	Keynes.th_24	83			
+(24)	項目の宣言	写し	定理	4	phases/keynes_part_ii_phase4.lean	Keynes.th_24	105			
+(24)	項目の宣言	写し	定理	5	phases/keynes_part_ii_phase5.lean	Keynes.th_24	78			
+(24)	項目の宣言	写し	定理	6a	phases/keynes_part_ii_phase6a.lean	Keynes.th_24	93	ch10-023		
+(24)	項目の宣言	写し	定理	6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_24	81	ch10-023		
+(24)	項目の宣言	台帳	定理	6c	phases/keynes_part_ii_phase6c.lean	KeynesI.th_24_i	377	ch10-023、ch14-001		
+(24)	項目の宣言	写し	定理	7g	phases/keynes_part_ii_phase7g.lean	Keynes.th_24	68	ch10-023		
+(24)	項目の宣言	写し	定理	7i	phases/keynes_part_ii_phase7i.lean	Keynes.th_24	148	ch10-023		
+(24)	項目の宣言	台帳	定理	pilot	phases/keynes_part_ii_pilot.lean	Keynes.th_24	142	ch10-023、ch14-001		
+(24.1)	項目の宣言	台帳	定理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_14_r010	643	ch14-009、ch14-010		
+(24.1)	項目の宣言	台帳	定理	P2	phases/keynes_part_ii_phase2.lean	Keynes.th_24_1	162	ch10-024、ch14-009、ch14-010		
+(24.1)	項目の宣言	台帳	定理	3a	phases/keynes_part_ii_phase3a.lean	Keynes.th_24_1	105	ch10-024、ch14-009、ch14-010		
+(24.1)	項目の宣言	台帳	定理	pilot	phases/keynes_part_ii_pilot.lean	Keynes.th_24_1	167	ch10-024、ch14-009、ch14-010		
+(24.2)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r012	344	ch14-012		
+(24.2)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r013	352	ch14-013		
+(24.2)	項目の宣言	台帳	定理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_14_r011	648	ch14-011		
+(24.2)	項目の宣言	台帳	定理	3a	phases/keynes_part_ii_phase3a.lean	Keynes.th_14_24_2	150	ch14-011		
+(24.3)	項目の宣言	台帳	定理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_14_r014	653	ch14-014		
+(24.3)	項目の宣言	台帳	定理	6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_14_24_3	430	ch14-014		
+(24.4)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r015	358	ch14-015		
+(24.4)	項目の宣言	台帳	定理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_14_r016	662	ch14-016		
+(24.4)	項目の宣言	名前	定理	6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_14_24_4	439			
+(24.4)	項目の宣言	台帳	定理	7g	phases/keynes_part_ii_phase7g.lean	Keynes.th_14_24_4_src	187	ch14-016		
+(24.5)	項目の宣言	台帳	定理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_14_r017	682	ch14-017		
+(24.5)	項目の宣言	台帳	定理	6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_14_24_5	447	ch14-017		
+(24.5)	項目の宣言	台帳	定理	7g	phases/keynes_part_ii_phase7g.lean	Keynes.th_14_24_5_src	181	ch14-017		
+(24.6)	項目の宣言	台帳	定理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_14_r019	688	ch14-018、ch14-019		
+(24.6)	項目の宣言	台帳	定理	6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_14_24_6	452	ch10-025、ch14-018、ch14-019		
+(24.6)	項目の宣言	台帳	定理	7g	phases/keynes_part_ii_phase7g.lean	Keynes.th_14_24_6_src	209	ch14-019		
+(24.7)	項目の宣言	台帳	定理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_14_r022	695	ch14-020、ch14-021、ch14-022		
+(24.7)	項目の宣言	台帳	定理	6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_14_24_7	460	ch14-020、ch14-021、ch14-022、ch14-024、ch14-026		
+(24.7)	項目の宣言	台帳	定理	7g	phases/keynes_part_ii_phase7g.lean	Keynes.th_14_24_7_src	222	ch14-022		
+(25)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r025	469	ch14-025		
+(25)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r027	475	ch14-027		
+(25)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r028	480	ch14-028		
+(25)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r029	486	ch14-029		
+(25)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r030	492	ch14-030		
+(25)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r031	496	ch14-031		
+(25)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r032	505	ch14-032		
+(25)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r033	512	ch14-033		
+(25)	項目の宣言	台帳	定理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_14_r023	702	ch14-023、ch14-024、ch14-026		
+(25)	項目の宣言	名前	定理	6a	phases/keynes_part_ii_phase6a.lean	Keynes.th_14_25	360			
+(25)	項目の宣言	台帳	定理	6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_14_24_7	460	ch14-020、ch14-021、ch14-022、ch14-024、ch14-026		
+(25)	項目の宣言	台帳	定理	7g	phases/keynes_part_ii_phase7g.lean	Keynes.th_14_25_src	232	ch10-025、ch14-023		
+(25.1)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r034	519	ch14-034		
+(25.1)	項目の宣言	台帳	定理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_14_r035	709	ch14-035		
+(25.1)	項目の宣言	名前	定理	6a	phases/keynes_part_ii_phase6a.lean	Keynes.th_14_25_1	386			
+(25.1)	項目の宣言	台帳	定理	7g	phases/keynes_part_ii_phase7g.lean	Keynes.th_14_25_1_src	249	ch14-035		
+(26)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r037	533	ch14-037		
+(26)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r038	539	ch14-038		
+(26)	項目の宣言	台帳	定理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_14_r036	725	ch14-036		
+(26)	項目の宣言	名前	定理	6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_14_26	469			
+(26)	項目の宣言	台帳	定理	7g	phases/keynes_part_ii_phase7g.lean	Keynes.th_14_26_src	262	ch14-036		
+(26.1)	項目の宣言	台帳	定理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_14_r039	736	ch14-039		
+(26.1)	項目の宣言	名前	定理	6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_14_26_1	478			
+(26.1)	項目の宣言	台帳	定理	7g	phases/keynes_part_ii_phase7g.lean	Keynes.th_14_26_1_src	272	ch14-039		
+(27)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r042	550	ch14-042		
+(27)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r043	555	ch14-043		
+(27)	項目の宣言	台帳	定理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_14_r041	740	ch14-040、ch14-041		
+(27)	項目の宣言	台帳	定理	6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_14_27	489	ch14-040、ch14-041		
+(27.1)	項目の宣言	台帳	定理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_14_r046	745	ch14-044、ch14-045、ch14-046		
+(27.1)	項目の宣言	台帳	定理	6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_14_27_1	496	ch14-044、ch14-045、ch14-046		
+(28)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r049	563	ch14-049		
+(28)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r050	571	ch14-050		
+(28)	項目の宣言	台帳	定理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_14_r048	750	ch14-047、ch14-048		
+(28)	項目の宣言	名前	定理	6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_14_28	504			
+(28)	項目の宣言	台帳	定理	7g	phases/keynes_part_ii_phase7g.lean	Keynes.th_14_28_src	280	ch14-047、ch14-048		
+(28.1)	項目の宣言	台帳	定理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_14_r052	758	ch14-051、ch14-052		
+(28.1)	項目の宣言	台帳	定理	6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_14_28_1	511	ch14-051、ch14-052		
+(28.1)	項目の宣言	台帳	定理	7g	phases/keynes_part_ii_phase7g.lean	Keynes.th_14_28_1_src	288	ch14-051、ch14-052		
+(29)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r055	583	ch14-055		
+(29)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r056	593	ch14-056		
+(29)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r057	599	ch14-057		
+(29)	項目の宣言	台帳	定理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_14_r054	777	ch14-053、ch14-054		
+(29)	項目の宣言	台帳	定理	6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_14_29	520	ch14-053、ch14-054		
+(29.1)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r060	684	ch14-058、ch14-059、ch14-060		
+(29.1)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r061	649	ch14-061		
+(29.1)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r062	675	ch14-062		
+(29.2)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r064	701	ch14-063、ch14-064		
+(29.3)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r067	711	ch14-065、ch14-066、ch14-067		
+(30)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r070	727	ch14-070		
+(30)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r071	733	ch14-071		
+(30)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r072	739	ch14-072		
+(30)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r073	744	ch14-073		
+(30)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r074	752	ch14-074		
+(30)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r075	759	ch14-075		
+(30)	項目の宣言	台帳	定理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_14_r069	799	ch14-068、ch14-069		
+(30)	項目の宣言	台帳	定理	7b	phases/keynes_part_ii_phase7b.lean	Keynes.th_14_30	93	ch10-026、ch10-027、ch14-068、ch14-069		
+(31)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r078	764	ch14-078		
+(31)	項目の宣言	台帳	定理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_14_r077	813	ch14-076、ch14-077		
+(31)	定義・公理の項目の側に数える (Def. XIII)	台帳	定義	P2	phases/keynes_part_ii_phase2.lean	Keynes.Independent	139	ch10-020、ch10-032、ch10-033、ch12-072、ch14-079、ch14-094、ch16-001		
+(31)	定義・公理の項目の側に数える (Def. XIII)	写し	定義	3a	phases/keynes_part_ii_phase3a.lean	Keynes.Independent	87	ch10-018、ch10-019、ch12-070、ch12-071、ch14-097		
+(31)	定義・公理の項目の側に数える (Def. XIII)	写し	定義	3b	phases/keynes_part_ii_phase3b.lean	Keynes.Independent	77			
+(31)	定義・公理の項目の側に数える (Def. XIII)	写し	定義	3c	phases/keynes_part_ii_phase3c.lean	Keynes.Independent	74			
+(31)	項目の宣言	台帳	定理	6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_14_31	536	ch04-055、ch04-056、ch10-028、ch10-029、ch14-076、ch14-077		
+(31)	定義・公理の項目の側に数える (Def. XIII)	写し	定義	pilot	phases/keynes_part_ii_pilot.lean	Keynes.Independent	99			
+(31)	除いた	同名	定義	10a	phases/keynes_part_ii_phase10a.lean	KeynesXII.Independent	466		別の番号	定義 XIII (Independence) の def。この項目の行が前提として挙げる def と同じ名前なので拾われる
+(31)	除いた	同名	定義	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.Independent	886		別の番号	定義 XIII (Independence) の def。この項目の行が前提として挙げる def と同じ名前なので拾われる
+(31)	除いた	同名	定義	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.Independent	240		別の番号	定義 XIII (Independence) の def。この項目の行が前提として挙げる def と同じ名前なので拾われる
+(31)	除いた	同名	定義	10i	phases/keynes_part_ii_phase10i.lean	KeynesI.Independent	461		別の番号	定義 XIII (Independence) の def。この項目の行が前提として挙げる def と同じ名前なので拾われる
+(31)	除いた	同名	定義	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.Independent	841	ch14-097	別の番号	定義 XIII (Independence) の def。この項目の行が前提として挙げる def と同じ名前なので拾われる
+(31)	除いた	同名	定義	14a	phases/keynes_part_v_phase14a_bernoulli_premises.lean	KeynesXXIX.Independent	244		別の番号	定義 XIII (Independence) の def。この項目の行が前提として挙げる def と同じ名前なので拾われる
+(32)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r082	772	ch14-082		
+(32)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r083	779	ch14-083		
+(32)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r084	785	ch14-084		
+(32)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r085	792	ch14-085		
+(32)	項目の宣言	台帳	定理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_14_r081	824	ch14-080、ch14-081		
+(32)	項目の宣言	台帳	定理	6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_14_32	552	ch14-080、ch14-081		
+(33)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r088	820	ch14-088		
+(33)	項目の宣言	台帳	定理	7b	phases/keynes_part_ii_phase7b.lean	Keynes.th_14_33	120	ch14-087		
+(33.1)	項目の宣言	台帳	定理	7b	phases/keynes_part_ii_phase7b.lean	Keynes.th_14_33_1	133	ch14-089		
+(34)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	Ch14Models.printed_34_false	2019	ch14-091		
+(34)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r091_cor	856	ch14-091		
+(34)	項目の宣言	台帳	定理	7d	phases/keynes_part_ii_phase7d.lean	Keynes.th_14_34	99	ch14-090		
+(34)	項目の宣言	台帳	定理	7d	phases/keynes_part_ii_phase7d.lean	Keynes.th_34_printed_rhs_trivial	72	ch14-090		
+(35)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r093	876	ch14-093		
+(35)	項目の宣言	台帳	定理	7b	phases/keynes_part_ii_phase7b.lean	Keynes.th_14_35	149	ch14-092		
+(36)	定義・公理の項目の側に数える (Def. XIII)	写し	定義	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.Independent	886			
+(36)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r096	890	ch14-096		
+(36)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r098	899	ch14-098		
+(36)	定義・公理の項目の側に数える (Def. XIII)	写し	定義	10i	phases/keynes_part_ii_phase10i.lean	KeynesI.Independent	461			
+(36)	項目の宣言	同名	定理	10i	phases/keynes_part_ii_phase10i.lean	KeynesI.th_14_36_i	481			
+(36)	定義・公理の項目の側に数える (Def. XIII)	台帳	定義	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.Independent	841	ch14-097		
+(36)	項目の宣言	台帳	定理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_14_r097	846	ch14-097		
+(36)	定義・公理の項目の側に数える (Def. XIII)	台帳	定義	P2	phases/keynes_part_ii_phase2.lean	Keynes.Independent	139	ch10-020、ch10-032、ch10-033、ch12-072、ch14-079、ch14-094、ch16-001		
+(36)	定義・公理の項目の側に数える (Def. XIII)	台帳	定義	3a	phases/keynes_part_ii_phase3a.lean	Keynes.Independent	87	ch10-018、ch10-019、ch12-070、ch12-071、ch14-097		
+(36)	項目の宣言	台帳	定理	3a	phases/keynes_part_ii_phase3a.lean	Keynes.th_14_36	173	ch10-018、ch10-019、ch10-034、ch12-070、ch12-071、ch14-095、ch14-097、ch16-002		
+(36)	定義・公理の項目の側に数える (Def. XIII)	写し	定義	3b	phases/keynes_part_ii_phase3b.lean	Keynes.Independent	77			
+(36)	項目の宣言	台帳	定理	3b	phases/keynes_part_ii_phase3b.lean	Keynes.th_14_36	94	ch10-034、ch14-095、ch16-002		
+(36)	定義・公理の項目の側に数える (Def. XIII)	写し	定義	3c	phases/keynes_part_ii_phase3c.lean	Keynes.Independent	74			
+(36)	項目の宣言	台帳	定理	3c	phases/keynes_part_ii_phase3c.lean	Keynes.th_14_36	82	ch10-034、ch14-095、ch16-002		
+(36)	項目の宣言	台帳	定理	6c	phases/keynes_part_ii_phase6c.lean	KeynesI.th_14_36_i	397	ch10-034、ch14-095		
+(36)	定義・公理の項目の側に数える (Def. XIII)	写し	定義	pilot	phases/keynes_part_ii_pilot.lean	Keynes.Independent	99			
+(36)	項目の宣言	同名	定理	14a	phases/keynes_part_v_phase14a_bernoulli_premises.lean	KeynesXXIX.th_14_36_i	234			
+(36)	除いた	同名	定義	10a	phases/keynes_part_ii_phase10a.lean	KeynesXII.Independent	466		別の番号	定義 XIII (Independence) の def。この項目の行が前提として挙げる def と同じ名前なので拾われる
+(36)	除いた	同名	定義	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.Independent	240		別の番号	定義 XIII (Independence) の def。この項目の行が前提として挙げる def と同じ名前なので拾われる
+(36)	除いた	同名	定義	14a	phases/keynes_part_v_phase14a_bernoulli_premises.lean	KeynesXXIX.Independent	244		別の番号	定義 XIII (Independence) の def。この項目の行が前提として挙げる def と同じ名前なので拾われる
+(37)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r101	911	ch14-101		
+(37)	項目の宣言	台帳	定理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_14_r100	867	ch14-099、ch14-100		
+(37)	項目の宣言	台帳	定理	6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_14_37	565	ch14-099		
+(37)	項目の宣言	台帳	定理	7i	phases/keynes_part_ii_phase7i.lean	Keynes.th_14_37_src	240	ch14-099、ch14-100		
+(38)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r103	921	ch14-103		
+(38)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r104	925	ch14-104		
+(38)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r105	929	ch14-105		
+(38)	項目の宣言	台帳	定理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_14_r102	877	ch14-102		
+(38)	項目の宣言	台帳	定理	3c	phases/keynes_part_ii_phase3c.lean	Keynes.th_14_38_full	216	ch14-102、ch25-001、ch25-002、ch25-003、ch25-004、ch25-005、ch25-006、ch25-007		
+(38)	項目の宣言	台帳	定理	3d	phases/keynes_part_ii_phase3d.lean	Keynes.th_14_38_full	51	ch14-102		
+(38)	項目の宣言	台帳	定理	3d	phases/keynes_part_ii_phase3d.lean	Keynes.th_14_47_odds	106	ch08-027、ch10-035、ch14-102		
+(38)	項目の宣言	台帳	定理	5	phases/keynes_part_ii_phase5.lean	Keynes.th_14_38_full	96	ch14-102		
+(38)	項目の宣言	台帳	定理	6a	phases/keynes_part_ii_phase6a.lean	Keynes.th_14_38_full	123	ch14-102		
+(38)	項目の宣言	台帳	定理	7b	phases/keynes_part_ii_phase7b.lean	Keynes.th_14_38_full	77	ch14-102		
+(38.1)	項目の宣言	台帳	定理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_14_r112	891	ch14-106、ch14-107、ch14-108、ch14-109、ch14-110、ch14-111、ch14-112		
+(38.1)	項目の宣言	台帳	定理	7i	phases/keynes_part_ii_phase7i.lean	Keynes.th_14_38_1_src	260	ch10-036、ch10-037、ch10-038、ch10-039、ch10-040、ch10-041、ch14-106、ch14-107、ch14-108、ch14-109、ch14-110、ch14-111、ch14-112		
+(38.2)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r114	934	ch14-113、ch14-114、ch14-115		
+(38.2)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r116	963	ch14-116		
+(39)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r120	977	ch14-120		
+(39)	項目の宣言	台帳	定理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_14_r121	915	ch14-121		
+(39)	項目の宣言	台帳	定理	7b	phases/keynes_part_ii_phase7b.lean	Keynes.th_14_39	166	ch14-121		
+(40)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r122	990	ch14-122、ch14-125		
+(40)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r124	1005	ch14-124		
+(40)	項目の宣言	台帳	定理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_14_r123	927	ch14-123		
+(40)	項目の宣言	台帳	定理	7b	phases/keynes_part_ii_phase7b.lean	Keynes.th_14_40	184	ch14-123		
+(40.1)	項目の宣言	台帳	定理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_14_r127	939	ch14-126、ch14-127		
+(40.1)	項目の宣言	台帳	定理	7g	phases/keynes_part_ii_phase7g.lean	Keynes.th_14_40_1_src	302	ch14-126、ch14-127		
+Def. XV	項目の宣言	写し	定義	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.coef2	801			
+Def. XV	項目の宣言	台帳	定義	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.coef2	950	ch14-129		
+Def. XV	項目の宣言	台帳	定理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_14_r129	967	ch14-129		
+Def. XV	項目の宣言	台帳	定義	3b	phases/keynes_part_ii_phase3b.lean	Keynes.Infl	111	ch14-129、ch14-130、ch14-136		
+Def. XV	項目の宣言	写し	定義	3c	phases/keynes_part_ii_phase3c.lean	Keynes.Infl	80			
+Def. XV	項目の宣言	写し	定義	5	phases/keynes_part_ii_phase5.lean	Keynes.Infl	121			
+Def. XV	項目の宣言	台帳	定義	7i	phases/keynes_part_ii_phase7i.lean	Keynes.coef2	288	ch14-129、ch14-130、ch14-136		
+Def. XV	除いた	台帳の記録	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r131	1027	ch14-131	別の番号	定義 XVI の行 (ch14-131) の定理。台帳 ch14 の章頭の同じ文にこの番号と並んで出るので拾われる
+Def. XV	除いた	判定欄	定理	3b	phases/keynes_part_ii_phase3b.lean	Keynes.th_14_41_b	128	ch14-133	別の番号	論理式 (41) の定理。行の Lean 欄に、この定義の def を使う定理として書かれているので拾われる
+Def. XV	除いた	台帳の記録	定理	7b	phases/keynes_part_ii_phase7b.lean	Keynes.th_14_40	184	ch14-123	別の番号	論理式 (40) の定理。台帳 ch14 の章頭の同じ文にこの番号と並んで出るので拾われる
+Def. XVI	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r131	1027	ch14-131		
+Def. XVI	項目の宣言	台帳	定理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_14_r132	978	ch14-132		
+Def. XVI	項目の宣言	台帳	定理	7i	phases/keynes_part_ii_phase7i.lean	Keynes.th_14_43_src	303	ch14-132、ch14-147		
+(41)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r134	1056	ch14-134		
+(41)	項目の宣言	台帳	定理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_14_r133	992	ch14-133		
+(41)	項目の宣言	台帳	定理	3b	phases/keynes_part_ii_phase3b.lean	Keynes.th_14_41_b	128	ch14-133		
+(41.1)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r138	1060	ch14-138		
+(41.1)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r139	1065	ch14-139		
+(41.1)	項目の宣言	台帳	定理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_14_r137	1007	ch14-137		
+(41.1)	項目の宣言	台帳	定理	3c	phases/keynes_part_ii_phase3c.lean	Keynes.th_14_41_c	144	ch14-137		
+(41.2)	項目の宣言	台帳	定理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_14_r140	1091	ch14-140		
+(41.2)	項目の宣言	台帳	定理	6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_14_41_2	586	ch14-140、ch14-176		
+(42)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r142	1071	ch14-142		
+(42)	項目の宣言	台帳	定理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_14_r141	1096	ch14-141		
+(42)	項目の宣言	台帳	定理	3b	phases/keynes_part_ii_phase3b.lean	Keynes.th_14_42	148	ch14-141		
+(42)	項目の宣言	写し	定理	3c	phases/keynes_part_ii_phase3c.lean	Keynes.th_14_42	88			
+(42.1)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r144	1075	ch14-144		
+(42.1)	項目の宣言	台帳	定理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_14_r143	1100	ch14-143		
+(42.1)	項目の宣言	台帳	定理	3c	phases/keynes_part_ii_phase3c.lean	Keynes.th_14_42_c	164	ch14-143		
+(42.2)	項目の宣言	台帳	定理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_14_r145	1110	ch14-145		
+(42.2)	項目の宣言	台帳	定理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_14_r146	1127	ch14-146		
+(42.2)	項目の宣言	台帳	定理	7e	phases/keynes_part_ii_phase7e.lean	Keynes.th_14_42_2	92	ch14-145、ch14-146		
+(43)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r148	1123	ch14-148		
+(43)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r149	1130	ch14-149		
+(43)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r150	1137	ch14-150		
+(43)	項目の宣言	台帳	定理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_14_r147	1149	ch14-147		
+(43)	項目の宣言	台帳	定理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_14_r151	1155	ch14-151		
+(43)	項目の宣言	名前	定理	3c	phases/keynes_part_ii_phase3c.lean	Keynes.th_14_43	188			
+(43)	項目の宣言	台帳	定理	7i	phases/keynes_part_ii_phase7i.lean	Keynes.th_14_43_src	303	ch14-132、ch14-147		
+(43)	項目の宣言	台帳	定理	7i	phases/keynes_part_ii_phase7i.lean	Keynes.th_14_43_src_2	314	ch14-151		
+(44)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r152	1143	ch14-152		
+(44)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r153	1150	ch14-153		
+(44)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r154	1157	ch14-154		
+(44)	項目の宣言	名前	定理	3b	phases/keynes_part_ii_phase3b.lean	Keynes.th_14_44	166			
+(44.1)	項目の宣言	台帳	定理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_14_r155	1180	ch14-155		
+(44.1)	項目の宣言	台帳	定理	3b	phases/keynes_part_ii_phase3b.lean	Keynes.th_14_44_1	178	ch14-155		
+(45)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r158	1162	ch14-158		
+(45)	項目の宣言	台帳	定理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_14_r157	1196	ch14-157		
+(45)	項目の宣言	台帳	定理	3c	phases/keynes_part_ii_phase3c.lean	Keynes.th_14_45_b	118	ch14-157		
+(46)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	Ch14Models.printed_46_line2_false	2127	ch14-162		
+(46)	項目の宣言	台帳	定義	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.Printed46Line2	1366	ch14-162		
+(46)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r160	1335	ch14-160		
+(46)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r162_cor	1347	ch14-162		
+(46)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r165	1402	ch14-165		
+(46)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r167	1410	ch14-167		
+(46)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r168	1417	ch14-168		
+(46)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r170	1423	ch14-170		
+(46)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r171	1435	ch14-171		
+(46.1)	項目の宣言	台帳	定理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_14_r176	1210	ch14-176		
+(46.1)	項目の宣言	名前	定理	6a	phases/keynes_part_ii_phase6a.lean	Keynes.th_14_46_1	403			
+(46.1)	項目の宣言	台帳	定理	6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_14_41_2	586	ch14-140、ch14-176		
+(46.1)	項目の宣言	台帳	定理	7h	phases/keynes_part_ii_phase7h.lean	Keynes.th_14_46_1_src	127	ch14-177		
+(46.1)	項目の宣言	台帳	定理	7i	phases/keynes_part_ii_phase7i.lean	Erratum46_1Countermodel.corrected_46_holds	874	ch14-177		
+(46.1)	項目の宣言	台帳	定理	7i	phases/keynes_part_ii_phase7i.lean	Erratum46_1Countermodel.printed_46_1_false	868	ch14-177		
+(46.2)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	Ch14Models.printed_46_2_false	2091	ch14-178		
+(46.2)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	Ch14Models.printed_46_2_prop_false	2104	ch14-179		
+(46.2)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r178_cor	1503	ch14-178		
+(46.2)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r179_cor	1483	ch14-179		
+(46.2)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r180	1476	ch14-180		
+(46.2)	項目の宣言	名前	定理	6a	phases/keynes_part_ii_phase6a.lean	Keynes.th_14_46_2	414			
+(47)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r183	1541	ch14-183		
+(47)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r184	1548	ch14-184		
+(47)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r186	1565	ch14-186		
+(47)	項目の宣言	台帳	定理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_14_r181	1245	ch14-181		
+(47)	項目の宣言	台帳	定理	7h	phases/keynes_part_ii_phase7h.lean	Keynes.th_14_47_1_src	147	ch14-181、ch14-182、ch14-187		
+(47.1)	項目の宣言	台帳	定理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_14_r187	1262	ch14-187		
+(47.1)	項目の宣言	台帳	定理	6a	phases/keynes_part_ii_phase6a.lean	Keynes.th_14_47_1	427	ch14-187		
+(47.1)	項目の宣言	台帳	定理	7h	phases/keynes_part_ii_phase7h.lean	Keynes.th_14_47_1_src	147	ch14-181、ch14-182、ch14-187		
+(48)	項目の宣言	台帳	定理	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_14_r188	1303	ch14-188		
+(48)	項目の宣言	台帳	定理	3d	phases/keynes_part_ii_phase3d.lean	Keynes.th_14_48_binary	145	ch14-188		
+(48)	項目の宣言	台帳	定理	7h	phases/keynes_part_ii_phase7h.lean	Keynes.th_14_48_src	160	ch14-188		
+(48.1)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r190	1576	ch14-190		
+(48.1)	項目の宣言	名前	定理	7h	phases/keynes_part_ii_phase7h.lean	Keynes.th_14_48_1_src	181			
+(49)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	Ch14Models.printed_49_line4_false	2054	ch14-199		
+(49)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r195	1616	ch14-195		
+(49)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r196	1621	ch14-196		
+(49)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r197	1638	ch14-197		
+(49)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r198	1652	ch14-198		
+(49)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r199_cor	1680	ch14-199		
+(49)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r203	1698	ch14-203		
+(49)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r205	1718	ch14-205		
+(49)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r207	1723	ch14-207		
+(49)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r208	1732	ch14-208		
+(49)	項目の宣言	台帳	定理	5	phases/keynes_part_ii_phase5.lean	Keynes.th_14_49	141	ch14-191		
+(49)	項目の宣言	台帳	定理	5	phases/keynes_part_ii_phase5.lean	Keynes.th_14_49_infl	154	ch14-191		
+(49)	項目の宣言	台帳	定理	7h	phases/keynes_part_ii_phase7h.lean	Keynes.th_14_49_step_src	194	ch14-191、ch14-193、ch14-204		
+(49.1)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r210	1767	ch14-210		
+(49.1)	項目の宣言	台帳	定理	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.th_14_r213	1850	ch14-213		
+(49.1)	項目の宣言	名前	定理	6a	phases/keynes_part_ii_phase6a.lean	Keynes.th_14_49_1	441			
+(49.1)	項目の宣言	名前	定理	7h	phases/keynes_part_ii_phase7h.lean	Keynes.th_14_49_1_src	207			
+(49.1)	項目の宣言	台帳	定理	7i	phases/keynes_part_ii_phase7i.lean	Keynes.th_14_49_1_cor2	413	ch14-214、ch14-215		
+(49.1)	項目の宣言	台帳	定理	7i	phases/keynes_part_ii_phase7i.lean	Keynes.th_14_49_1_src2	386	ch14-209、ch14-211、ch14-212		
+Def. XVII	項目の宣言	同名	定義	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.addTimes	249			
+Def. XVII	項目の宣言	docstring+台帳の記録+同名	定理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.addTimes_eq	255			
+Def. XVII	項目の宣言	判定欄+同名	定義	4	phases/keynes_part_ii_phase4.lean	Keynes.addTimes	174			
+Def. XVII	項目の宣言	台帳	定理	4	phases/keynes_part_ii_phase4.lean	Keynes.th_ax_xviii_absorbed	182	ch15-001		
+Def. XVII	項目の宣言	同名	定義	7g	phases/keynes_part_ii_phase7g.lean	Keynes.Intensional.addTimes	346			
+Def. XVII	項目の宣言	台帳の記録+同名	定理	7g	phases/keynes_part_ii_phase7g.lean	Keynes.Intensional.addTimes_eq	350			
+Def. XVIII	項目の宣言	台帳	定理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.th_15_def_XVIII	265	ch15-002、ch15-003		
+Def. XVIII	項目の宣言	台帳の記録	定理	4	phases/keynes_part_ii_phase4.lean	Keynes.th_ax_xix_absorbed	194			
+Def. XIX	項目の宣言	台帳	定理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.th_15_def_XIX	273	ch15-004、ch15-005		
+Def. XIX	除いた	docstring	定義	7g	phases/keynes_part_ii_phase7g.lean	Keynes.Intensional.addTimes	346		別の番号	定義 XVII の def (反復和)。tools/isolated_type.py の表で定義 XVII の項目の宣言に入っている。docstring の先頭の「定義XIX機構」で拾われる
+Ax. (vii.)	項目の宣言	台帳	公理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.ax_vii_i	130	ch15-012、ch15-024		
+Ax. (vii.)	項目の宣言	台帳	定理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.th_15_vii_int_reading_fails	315	ch15-012		
+Ax. (vii.)	項目の宣言	台帳	定理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.th_15_vii_le	305	ch15-012		
+Ax. (vii.)	項目の宣言	台帳	公理	4	phases/keynes_part_ii_phase4.lean	Keynes.Intensional.ax_mae	216	ch15-013		
+Ax. (vii.)	項目の宣言	台帳	公理	7g	phases/keynes_part_ii_phase7g.lean	Keynes.Intensional.ax_vii	342	ch15-013		
+(50)	項目の宣言	台帳	定理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.th_15_50	327	ch15-014、ch15-015、ch15-016		
+(50)	項目の宣言	台帳	定理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.th_15_50_r017	338	ch15-017		
+(50)	項目の宣言	台帳	定理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.th_15_50_r018	347	ch15-018		
+(50)	項目の宣言	台帳	定理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.th_15_50_r019	356	ch15-019		
+(50)	項目の宣言	台帳	定理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.th_15_50_r020	365	ch15-020		
+(50)	項目の宣言	台帳	定理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.th_15_50_r021	374	ch15-021		
+(50)	項目の宣言	台帳	定理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.th_15_50_r022	384	ch15-022		
+(50)	項目の宣言	台帳	定理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.th_15_50_r023	396	ch15-023		
+(50)	項目の宣言	名前+同名	定理	4	phases/keynes_part_ii_phase4.lean	Keynes.Intensional.th_15_50	229			
+(50)	項目の宣言	名前	定理	7g	phases/keynes_part_ii_phase7g.lean	Keynes.Intensional.th_15_50_src	359			
+(51)	項目の宣言	台帳	定理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.th_15_51_r033	498	ch15-033		
+(51)	項目の宣言	台帳	定理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.th_15_51_r034	505	ch15-034		
+(51)	項目の宣言	台帳	定理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.th_15_51_r035	514	ch15-035		
+(51)	項目の宣言	台帳	定理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.th_15_51_r036	519	ch15-036		
+(51)	項目の宣言	台帳	定理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.th_15_51_r037	530	ch15-037		
+(51)	項目の宣言	台帳	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.th_15_51_i	237	ch15-031、ch15-032		
+(51)	項目の宣言	台帳	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.th_15_r031	226	ch15-031		
+(51)	項目の宣言	台帳	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.th_15_r032	231	ch15-032		
+(51)	項目の宣言	台帳	定理	4	phases/keynes_part_ii_phase4.lean	Keynes.th_15_51	257	ch15-031、ch15-032		
+(52)	項目の宣言	台帳	定理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.th_15_52_r042	568	ch15-042		
+(52)	項目の宣言	台帳	定理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.th_15_52_r042_strict_fails	574	ch15-042		
+(52)	項目の宣言	台帳	定理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.th_15_52_r043	589	ch15-043		
+(52)	項目の宣言	台帳	定理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.th_15_52_r043_strict_fails	599	ch15-043		
+(52)	項目の宣言	台帳	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.th_15_r041	255	ch15-041		
+(52)	項目の宣言	台帳	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.th_15_r041_strict_fails	273	ch15-041		
+(52)	項目の宣言	台帳	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI_model.not_52_strict	1334	ch15-041		
+(52)	項目の宣言	台帳	定理	4	phases/keynes_part_ii_phase4.lean	Keynes.th_15_52	305	ch15-041		
+(52)	項目の宣言	台帳	定理	7i	phases/keynes_part_ii_phase7i.lean	Keynes.th_15_52_strict_fails	701	ch15-041		
+(53)	項目の宣言	台帳	定理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.th_15_53_r046	616	ch15-046		
+(53)	項目の宣言	台帳	定理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.th_15_53_r047	622	ch15-047		
+(53)	項目の宣言	台帳	定理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.th_15_53_r048	629	ch15-048		
+(53)	項目の宣言	台帳	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.th_15_r044	301	ch15-044		
+(53)	項目の宣言	台帳	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.th_15_r044_strict_fails	316	ch15-044		
+(53)	項目の宣言	台帳	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.th_15_r045	308	ch15-045		
+(53)	項目の宣言	台帳	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.th_15_r045_strict_fails	331	ch15-045		
+(53)	項目の宣言	台帳	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI_model.not_53_strict	1344	ch15-044		
+(53)	項目の宣言	台帳	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI_model.not_53_strict_second	1356	ch15-045		
+(53)	項目の宣言	台帳	定理	4	phases/keynes_part_ii_phase4.lean	Keynes.th_15_53	327	ch15-044、ch15-045		
+(53)	項目の宣言	台帳	定理	7i	phases/keynes_part_ii_phase7i.lean	Keynes.th_15_53_strict_fails	709	ch15-044、ch15-045		
+(54)	項目の宣言	台帳	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.th_15_r049	346	ch15-049		
+(54)	項目の宣言	台帳	定理	4	phases/keynes_part_ii_phase4.lean	Keynes.th_15_54	352	ch15-049		
+(55)	項目の宣言	台帳	定理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.th_15_55_r056	644	ch15-056		
+(55)	項目の宣言	台帳	定理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.th_15_55_r057	658	ch15-057		
+(55)	項目の宣言	台帳	定理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.th_15_55_r058	663	ch15-058		
+(55)	項目の宣言	台帳	定理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.th_15_55_r059	668	ch15-059		
+(55)	項目の宣言	台帳	定理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.th_15_55_r060	675	ch15-060		
+(55)	項目の宣言	台帳	定理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.th_15_55_r061	683	ch15-061		
+(55)	項目の宣言	台帳	定理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.th_15_55_r062	693	ch15-062		
+(55)	項目の宣言	台帳	定理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.th_15_55_r063	700	ch15-063		
+(55)	項目の宣言	台帳	定理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.th_15_55_r064	707	ch15-064		
+(55)	項目の宣言	台帳	定理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.th_15_55_r065	712	ch15-065		
+(55)	項目の宣言	台帳	定理	10e	phases/keynes_part_ii_phase10e.lean	KeynesI.th_15_55_r066	717	ch15-066		
+(55)	項目の宣言	名前	定理	4	phases/keynes_part_ii_phase4.lean	Keynes.th_15_55	375			
+(55)	項目の宣言	台帳	定理	7g	phases/keynes_part_ii_phase7g.lean	Keynes.th_15_55_worked	390	ch15-050、ch15-051、ch15-052、ch15-053、ch15-054、ch15-055、ch15-067、ch15-068		
+(56)	項目の宣言	台帳	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.th_17_56_l014	336	ch17-013、ch17-014、ch17-015		
+(56)	項目の宣言	台帳	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.th_17_56_l017	347	ch17-017		
+(56)	項目の宣言	台帳	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.th_17_56_l018	355	ch17-006、ch17-007、ch17-008、ch17-009、ch17-011、ch17-018		
+(56)	項目の宣言	台帳	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.th_17_56_l021	372	ch17-012、ch17-020、ch17-021		
+(56)	項目の宣言	台帳	定理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.th_17_56_l014_i	363	ch17-013、ch17-014、ch17-015		
+(56)	項目の宣言	台帳	定理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.th_17_56_l016_cited	392	ch17-016		
+(56)	項目の宣言	台帳	定理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.th_17_56_l016_i	375	ch17-016		
+(56)	項目の宣言	台帳	定理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.th_17_56_l017_cited	409	ch17-017		
+(56)	項目の宣言	台帳	定理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.th_17_56_l017_i	402	ch17-017		
+(56)	項目の宣言	台帳	定理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.th_17_56_l018_i	418	ch17-006、ch17-007、ch17-008、ch17-009、ch17-011、ch17-018		
+(56)	項目の宣言	台帳	定理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.th_17_56_l019_cited	432	ch17-019		
+(56)	項目の宣言	台帳	定理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.th_17_56_l019_i	445	ch17-012、ch17-019		
+(56)	項目の宣言	台帳	定理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.th_17_56_l021_i	460	ch17-020、ch17-021		
+(56)	項目の宣言	台帳	定理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.th_17_56_l022_cited	469	ch17-022		
+(56)	項目の宣言	台帳	定理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.th_17_56_l022_i	478	ch17-022		
+(56)	項目の宣言	台帳	定理	5	phases/keynes_part_ii_phase5.lean	Keynes.th_17_56	196	ch17-001、ch17-010、ch17-016、ch17-019		
+(56)	項目の宣言	台帳	定理	5	phases/keynes_part_ii_phase5.lean	Keynes.th_17_56_raw	175	ch17-022		
+(56)	項目の宣言	写し	定理	7i	phases/keynes_part_ii_phase7i.lean	Keynes.th_17_56_raw	485			
+(56.1)	項目の宣言	台帳	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.th_17_56_l023	380	ch17-023		
+(56.1)	項目の宣言	台帳	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.th_17_56_l025	386	ch17-025		
+(56.1)	項目の宣言	台帳	定理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.th_17_56_1_cited	593	ch17-029		
+(56.1)	項目の宣言	台帳	定理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.th_17_56_1_i	604	ch17-029		
+(56.1)	項目の宣言	台帳	定理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.th_17_56_l023_i	493	ch17-023		
+(56.1)	項目の宣言	台帳	定理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.th_17_56_l024_cited	500	ch17-024		
+(56.1)	項目の宣言	台帳	定理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.th_17_56_l024_i	506	ch17-024		
+(56.1)	項目の宣言	台帳	定理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.th_17_56_l025_cited	539	ch17-025		
+(56.1)	項目の宣言	台帳	定理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.th_17_56_l025_i	517	ch17-025		
+(56.1)	項目の宣言	台帳	定理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.th_17_56_l026_i	553	ch17-026		
+(56.1)	項目の宣言	台帳	定理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.th_17_56_l027_cited	577	ch17-027、ch17-028		
+(56.1)	項目の宣言	台帳	定理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.th_17_56_l027_i	561	ch17-027、ch17-028		
+(56.1)	項目の宣言	台帳	定理	5	phases/keynes_part_ii_phase5.lean	Keynes.th_17_56_1	213	ch17-024、ch17-026、ch17-027、ch17-028、ch17-029		
+(56.2)	項目の宣言	台帳	定理	15a	phases/keynes_part_i_phase15a_ch05_ch08.lean	KeynesP15a.th_17_56_2_eq_model	606	ch17-030		
+(56.2)	項目の宣言	台帳	定理	15a	phases/keynes_part_i_phase15a_ch05_ch08.lean	KeynesP15a.th_17_56_2_strict_cm	616	ch17-030		
+(56.2)	項目の宣言	台帳	定理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.th_17_56_2_cited	620	ch17-030		
+(56.2)	項目の宣言	台帳	定理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.th_17_56_2_i	633	ch17-030		
+(56.2)	項目の宣言	台帳	定理	5	phases/keynes_part_ii_phase5.lean	Keynes.th_17_56_2	253	ch17-030		
+(56.3)	項目の宣言	台帳	定理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.th_17_56_3_cited	642	ch17-031		
+(56.3)	項目の宣言	台帳	定理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.th_17_56_3_i	648	ch17-031		
+(56.3)	項目の宣言	台帳	定理	5	phases/keynes_part_ii_phase5.lean	Keynes.th_17_56_3	267	ch17-031		
+(56.4)	項目の宣言	台帳	定理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.th_17_56_4_cited	659	ch17-032、ch17-033		
+(56.4)	項目の宣言	台帳	定理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.th_17_56_4_i	669	ch17-032、ch17-033		
+(56.4)	項目の宣言	台帳	定理	5	phases/keynes_part_ii_phase5.lean	Keynes.th_17_56_4	275	ch17-032		
+(56.4)	項目の宣言	台帳	定理	7i	phases/keynes_part_ii_phase7i.lean	Keynes.th_17_56_4_src	501	ch17-032、ch17-033		
+(56.5)	項目の宣言	台帳	定理	15a	phases/keynes_part_i_phase15a_ch05_ch08.lean	KeynesP15a.th_17_56_5_eq_model	630	ch17-037		
+(56.5)	項目の宣言	台帳	定理	15a	phases/keynes_part_i_phase15a_ch05_ch08.lean	KeynesP15a.th_17_56_5_strict_cm	643	ch17-037		
+(56.5)	項目の宣言	台帳	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.th_17_56_l035	407	ch17-035		
+(56.5)	項目の宣言	台帳	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.th_17_56_l036	420	ch17-036		
+(56.5)	項目の宣言	台帳	定理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.th_17_56_5_cited	714	ch17-037		
+(56.5)	項目の宣言	台帳	定理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.th_17_56_5_i	726	ch17-034、ch17-037		
+(56.5)	項目の宣言	台帳	定理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.th_17_56_l035_i	683	ch17-035		
+(56.5)	項目の宣言	台帳	定理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.th_17_56_l036_cited	696	ch17-036		
+(56.5)	項目の宣言	台帳	定理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.th_17_56_l036_i	702	ch17-036		
+(56.5)	項目の宣言	台帳	定理	5	phases/keynes_part_ii_phase5.lean	Keynes.th_17_56_5	288	ch17-034、ch17-037		
+(57)	項目の宣言	台帳	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.th_17_57_l039	443	ch17-039		
+(57)	項目の宣言	台帳	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.th_17_57_l040	455	ch17-040		
+(57)	項目の宣言	台帳	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.th_17_57_l041	469	ch17-041		
+(57)	項目の宣言	台帳	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.th_17_57_l042	481	ch17-042		
+(57)	項目の宣言	台帳	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.th_17_57_l043	498	ch17-043		
+(57)	項目の宣言	台帳	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.th_17_57_l044	507	ch17-044		
+(57)	項目の宣言	台帳	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.th_17_57_l045	518	ch17-045		
+(57)	項目の宣言	台帳	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.th_17_57_l046	530	ch17-046		
+(57)	項目の宣言	台帳	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.th_17_57_l047	560	ch17-047		
+(57)	項目の宣言	台帳	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.th_17_57_l048	570	ch17-048		
+(57)	項目の宣言	台帳	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.th_17_57_l049	577	ch17-049		
+(57)	項目の宣言	台帳	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.th_17_57_l050	588	ch17-050		
+(57)	項目の宣言	台帳	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.th_17_57_l051	599	ch17-051		
+(57)	項目の宣言	台帳	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.th_17_57_l054	618	ch17-054		
+(57)	項目の宣言	台帳	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.th_17_r053	422	ch17-052、ch17-053		
+(57)	項目の宣言	台帳	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.th_17_r055	431	ch17-055		
+(57)	項目の宣言	台帳	定理	5	phases/keynes_part_ii_phase5.lean	Keynes.th_17_57	384	ch17-038、ch17-053、ch17-055		
+(57)	項目の宣言	台帳	定理	6a	phases/keynes_part_ii_phase6a.lean	Keynes.th_17_57	166	ch17-038、ch17-053、ch17-055		
+(57)	項目の宣言	台帳	定理	7i	phases/keynes_part_ii_phase7i.lean	Keynes.th_17_57_1_src	606	ch17-052、ch17-056、ch17-061		
+(57.1)	項目の宣言	台帳	定理	10d	phases/keynes_part_ii_phase10d.lean	Erratum57.th_17_57_l059_printed_fails	1875	ch17-059		
+(57.1)	項目の宣言	台帳	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.th_17_57_l057	629	ch17-057		
+(57.1)	項目の宣言	台帳	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.th_17_57_l058	649	ch17-058		
+(57.1)	項目の宣言	台帳	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.th_17_57_l059	660	ch17-059、ch17-060		
+(57.1)	項目の宣言	台帳	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.th_17_r056	458	ch17-056		
+(57.1)	項目の宣言	台帳	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.th_17_r056_n2	495	ch17-056		
+(57.1)	項目の宣言	台帳	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.th_17_r061	482	ch17-061		
+(57.1)	項目の宣言	台帳	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI_model.model_57_1_printed_fails	1436	ch17-061		
+(57.1)	項目の宣言	台帳	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI_model.model_57_pairwise_only	1425	ch17-056		
+(57.1)	項目の宣言	台帳	定理	6a	phases/keynes_part_ii_phase6a.lean	Keynes.th_17_57_1	468	ch17-056、ch17-061		
+(57.1)	項目の宣言	台帳	定理	7i	phases/keynes_part_ii_phase7i.lean	Keynes.th_17_57_1_src	606	ch17-052、ch17-056、ch17-061		
+(57.2)	項目の宣言	台帳	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.th_17_r062	558	ch17-062		
+(57.2)	項目の宣言	台帳	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.th_17_r063	564	ch17-063		
+(57.2)	項目の宣言	台帳	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.th_17_r064	570	ch17-064		
+(57.2)	項目の宣言	台帳	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.th_17_r065	581	ch17-065		
+(57.2)	項目の宣言	台帳	定理	5	phases/keynes_part_ii_phase5.lean	Keynes.th_17_57_2	400	ch17-062		
+(57.2)	項目の宣言	台帳	定理	7i	phases/keynes_part_ii_phase7i.lean	Keynes.th_17_57_2_src	632	ch17-062、ch17-063、ch17-064、ch17-065		
+(57.3)	項目の宣言	台帳	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.th_17_57_l067	706	ch17-067		
+(57.3)	項目の宣言	台帳	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.th_17_r066	594	ch17-066		
+(57.3)	項目の宣言	台帳	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI_model.model_57_3_printed_fails	1460	ch17-066		
+(57.3)	項目の宣言	台帳	定理	6a	phases/keynes_part_ii_phase6a.lean	Keynes.th_17_57_3	481	ch17-066		
+(57.3)	項目の宣言	台帳	定理	7i	phases/keynes_part_ii_phase7i.lean	Keynes.th_17_57_3_src	690	ch17-066		
+(57.4)	項目の宣言	台帳	定理	10d	phases/keynes_part_ii_phase10d.lean	Erratum57.th_17_57_l070_printed_fails	1886	ch17-070		
+(57.4)	項目の宣言	台帳	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.th_17_57_l069	769	ch17-069		
+(57.4)	項目の宣言	台帳	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.th_17_57_l070	791	ch17-068、ch17-070		
+(57.4)	項目の宣言	台帳	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.th_17_r071	666	ch17-071		
+(57.4)	項目の宣言	台帳	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI_model.model_57_4_printed_fails	1474	ch17-071		
+(57.4)	項目の宣言	台帳	定理	6a	phases/keynes_part_ii_phase6a.lean	Keynes.th_17_57_4	506	ch17-071		
+(57.5)	項目の宣言	台帳	定理	10d	phases/keynes_part_ii_phase10d.lean	Erratum57.th_17_57_l072_printed_fails	1900	ch17-072		
+(57.5)	項目の宣言	台帳	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.th_17_57_l072	814	ch17-072		
+(57.5)	項目の宣言	名前	定理	6a	phases/keynes_part_ii_phase6a.lean	Keynes.th_17_57_5	527			
+(57.6)	項目の宣言	台帳	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.th_17_r073	681	ch17-073		
+(57.6)	項目の宣言	台帳	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.th_17_r074	688	ch17-074		
+(57.6)	項目の宣言	台帳	定理	5	phases/keynes_part_ii_phase5.lean	Keynes.th_17_57_6	422	ch17-073、ch17-074		
+(58)	項目の宣言	写し	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.boole58_old_degenerate	1203			
+(58)	項目の宣言	同名	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.boole58_old_inconsistent	1225			
+(58)	項目の宣言	台帳	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.th_17_58_l079	924	ch17-079		
+(58)	項目の宣言	台帳	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.th_17_58_l080	994	ch17-080		
+(58)	項目の宣言	台帳	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.th_17_58_l081	1003	ch17-081		
+(58)	項目の宣言	台帳	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.th_17_58_l082	1014	ch17-082		
+(58)	項目の宣言	台帳	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.th_17_58_l083	1032	ch17-077、ch17-083		
+(58)	項目の宣言	台帳	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.th_17_58_l084	1049	ch17-084		
+(58)	項目の宣言	台帳	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.th_17_58_l085	1062	ch17-085		
+(58)	項目の宣言	同名	定理	10d	phases/keynes_part_ii_phase10d.lean	Model58.boole58_satisfiable	1772			
+(58)	項目の宣言	同名	定理	10d	phases/keynes_part_ii_phase10d.lean	Model58.model_old_neg078_fails	1781			
+(58)	項目の宣言	台帳	帰納型	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.Boole58	721	ch17-076		
+(58)	項目の宣言	台帳	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.boole58_old_degenerate	905	ch17-078		
+(58)	項目の宣言	台帳	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.boole58_old_inconsistent	924	ch17-078		
+(58)	項目の宣言	台帳	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.th_17_r076	758	ch17-076		
+(58)	項目の宣言	台帳	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.th_17_r078	791	ch17-078		
+(58)	項目の宣言	台帳	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.th_17_r086	823	ch17-086		
+(58)	項目の宣言	台帳	帰納型	10l	phases/keynes_part_ii_phase10l.lean	KeynesI_model.Ops.Boole58	1018	ch17-076		
+(58)	項目の宣言	台帳	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI_model.boole58_satisfiable	1599	ch17-078		
+(58)	項目の宣言	台帳	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI_model.model_old_neg078_fails	1609	ch17-078		
+(58)	項目の宣言	台帳	定理	5	phases/keynes_part_ii_phase5.lean	Keynes.th_17_58	445	ch17-075		
+(58)	項目の宣言	台帳	定理	7h	phases/keynes_part_ii_phase7h.lean	Keynes.q_value	284	ch17-076		
+(58)	項目の宣言	台帳	定理	7h	phases/keynes_part_ii_phase7h.lean	Keynes.th_17_58_closed	329	ch17-075、ch17-076、ch17-078、ch17-086、ch17-097		
+(58.1)	項目の宣言	台帳	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.th_17_r088	834	ch17-087、ch17-088		
+(58.1)	項目の宣言	台帳	定理	5	phases/keynes_part_ii_phase5.lean	Keynes.th_17_58_1	457	ch17-087		
+(58.1)	項目の宣言	台帳	定理	7h	phases/keynes_part_ii_phase7h.lean	Keynes.th_17_58_1_src	349	ch17-087、ch17-088		
+(58.2)	項目の宣言	台帳	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.th_17_58_l093	1090	ch17-093、ch17-094		
+(58.2)	項目の宣言	台帳	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.th_17_58_l095	1113	ch17-095		
+(58.2)	項目の宣言	台帳	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.th_17_r092	848	ch17-090、ch17-092		
+(58.2)	項目の宣言	名前	定理	5	phases/keynes_part_ii_phase5.lean	Keynes.th_17_58_2	480			
+(58.2)	項目の宣言	台帳	定理	7h	phases/keynes_part_ii_phase7h.lean	Keynes.th_17_58_2_src	379	ch17-090、ch17-092		
+(58.2)	項目の宣言	台帳	定理	7i	phases/keynes_part_ii_phase7i.lean	Erratum58.corrected_58_2_holds	751	ch17-089		
+(58.2)	項目の宣言	台帳	定理	7i	phases/keynes_part_ii_phase7i.lean	Erratum58.printed_58_2_false	744	ch17-089		
+(58.2)	項目の宣言	台帳	定理	7i	phases/keynes_part_ii_phase7i.lean	Keynes.th_17_58_2_numerator	721	ch17-089、ch17-092		
+(58.3)	項目の宣言	台帳	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.th_17_58_l096	1133	ch17-096		
+(58.3)	項目の宣言	台帳	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.th_17_58_l098	1147	ch17-098		
+(58.3)	項目の宣言	台帳	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI.th_17_58_l098_printed_fails	1173	ch17-098		
+(58.3)	項目の宣言	名前	定理	5	phases/keynes_part_ii_phase5.lean	Keynes.th_17_58_3	503			
+(58.3)	項目の宣言	台帳	定理	7h	phases/keynes_part_ii_phase7h.lean	Keynes.th_17_58_3_src	401	ch17-097		
+(58.3)	項目の宣言	台帳	定理	7h	phases/keynes_part_ii_phase7h.lean	Keynes.th_17_58_closed	329	ch17-075、ch17-076、ch17-078、ch17-086、ch17-097		
+(58.3)	項目の宣言	台帳	定理	7i	phases/keynes_part_ii_phase7i.lean	Erratum58.printed_58_3_false	757	ch17-097		

@@ -29,6 +29,7 @@ Def. XI	モデルの上の検算	モデルの検算	定理	13a	phases/keynes_par
 Def. XI	モデルの上の検算	docstring+モデルの検算	定理	10d	phases/keynes_part_ii_phase10d.lean	KeynesI_model.model_def_XI_i	1437	なし	なし	10d/KeynesI_model.finSys	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
 Def. XI	別の番号	docstring	定義	10g	phases/keynes_part_ii_phase10g.lean	KeynesX.Independent	240	—	—	—	第 X 章 folio 120 の一覧の番号 XI (Independence)。第 XII 章の番号では XIII で、定義 XI (除法) ではない
 Def. XI	モデルの上の検算	モデルの検算	定理	10l	phases/keynes_part_ii_phase10l.lean	KeynesI_model.model_def_XI_i	1164	なし	なし	10l/KeynesI_model.finSys	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
+Def. XI	モデルの上の検算	モデルの検算	定理	10m	phases/keynes_part_ii_phase10m.lean	KeynesI_model.model_def_XI_i	357	なし	なし	10m/KeynesI_model.finSys	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
 Def. XI	モデルの上の検算	docstring+モデルの検算	定理	12b	phases/keynes_part_ii_phase12b_underdetermination.lean	KeynesI_underdet.model_def_XI_i	254	なし	なし	12b/KeynesI_underdet.wSys	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
 Def. XI	モデルの上の検算	モデルの検算	定理	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.NoX.model_def_XI	886	なし	なし	16a/KeynesI.NoX.wSysNoX	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
 Def. XI	モデルの上の検算	docstring+モデルの検算	定理	6c_model	phases/keynes_part_ii_phase6c_model.lean	KeynesI_model.model_def_XI_i	229	なし	なし	6c_model/KeynesI_model.finSys	モデルの上の検算。モデルの中でこの番号の文が成り立つことを証明する定理で、この番号の公理・定義の宣言を仮定として使っていない
