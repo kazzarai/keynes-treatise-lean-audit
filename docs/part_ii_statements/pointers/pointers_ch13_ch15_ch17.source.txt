@@ -1,0 +1,722 @@
+# Source of pointers_ch13_ch15_ch17.json and pointers_ch13_ch15_ch17.md (hand-written).
+# Built by build_pointers.py.  One block per place; the fields are read line by line.
+#   === pNN   a place picked        (item, folio, rows, where, kind, scope, dir, to, unnumbered, certainty, phrase, note)
+#   === nNN   a place seen and not picked   (item, folio, phrase, reason)
+#   === oNN   words that stand under no item of the three chapters   (folio, phrase, note)
+# Phrases are written as statements.json writes the statements (LaTeX; \kOmit marks words left out).
+
+@statements_version: v1.49
+@statements_sha256: 1afb5099a17881817a9d230e46a92ebfcee33ab001b004019ec2f932969bd7a1
+@chapters: 13 15 17
+@folios_read: 139 140 141 142 143 159 160 161 162 163 186 187 188 189 190 191 192 193 194
+@folios_read_for_targets: 133 134 135 158
+@none: (1) (1.1) (1.3) (2) (3) (4) (5) (6) (7) (8) (9) (10) (11) (12) (12.1) (13) (13.1) (13.2) (15.1) (16) (16.1) (16.2) (18) (19) (20) (21) (22) (23) (55) (58)
+
+=== p01
+item: (1.2)
+folio: 139
+rows: ch13-012 ch13-013
+where: 言明
+kind: a
+dir: 前
+to: (1.1)
+certainty: 確か
+phrase: Similarly, if $\bar{a}/h=1$, $a/h=0$.
+note: 番号 (1.2) のもとにあるのはこの 1 文だけで、導出の行も「by …」も無い。すぐ前にあるのは (1.1) とその導出 (by (1),・by (iv. b),・by (iv. c).)。
+
+=== p02
+item: (1.4)
+folio: 139
+rows: ch13-019 ch13-020
+where: 言明
+kind: a
+dir: 前
+to: (1.3)
+certainty: 確か
+phrase: Similarly, if $\bar{a}/h=0$, $a/h=1$.
+note: 番号 (1.4) のもとにあるのはこの 1 文だけで、導出の行も「by …」も無い。すぐ前にあるのは (1.3) とその導出 (by (1),・by (iv. b),・by (iv. c).)。
+
+=== p03
+item: (14)
+folio: 141
+rows:
+where: 導出
+kind: b
+dir: 前
+to:
+unnumbered: 第 XII 章 §5 の公理 (i.)〜(iii.) の前に置かれた文 (folio 135)「We shall assume that there is included in every premiss with which we are concerned the formal implications which allow us to assert the following axioms :」と、§1 (folio 133) の「we need only assume that our data always include those logical rules, of which the steps of our proofs are instances, together with the axioms relating to probability which we shall enunciate.」。どちらも番号つきの項目ではない。
+certainty: 読みによる
+phrase: Let $f$ be the group of assumptions, common to $a$ and $b$, which we have supposed to be included in every real group ;
+note: 「which we have supposed」が指す所を頁は挙げていない。上の 2 つの文は、前提に含まれるものについての仮定を述べる所として作業役が第 XII 章の頁から拾ったもので、頁の (14) がそこを指すと書いてあるわけではない。「real group」の語は第 XI 章にある (台帳 ch11-012・ch11-018 の原文欄、folio 129・130。この 2 頁は今回読んでいない)。この文には台帳の行が無い (次の式の行は ch13-096)。
+
+=== p04
+item: (15)
+folio: 142
+rows: ch13-109
+where: 導出
+kind: d
+dir: 前
+to: Ax. (i.)
+certainty: 読みによる
+phrase: since we assume that $h$ is not inconsistent, and hence
+note: 公理 (i.) (folio 135) に「and that $h$ is not an inconsistent conjunction」がある。頁はここで公理 (i.) の番号も名も挙げていない。すぐ前の「by (14),」は citations に既記録 (別の語句)。
+
+=== p05
+item: (16.3)
+folio: 142
+rows: ch13-129
+where: 言明のあとの地の文
+kind: d
+dir: 前
+to: Def. VII
+certainty: 読みによる
+phrase: Thus, if we define a `\,group\,' as a set of propositions, which follow from and are certain relatively to the proposition which specifies them, this proposition proves that, if $h_2\supset h_1$ and $h_2$ belong to a group $h_2h$, then $h_1$ also belongs to this group.
+note: 定義 VII (folio 134) は「The class of propositions $a$ such that $a/h=1$ is \textit{the group specified by $h$} or (for short) \textit{the group $h$}.」。頁は「if we define」と書き、定義 VII の番号を挙げていない。語も定義 VII と同じではない。「this proposition」は (16.3) 自身。
+
+=== p06
+item: (16.3)
+folio: 142
+rows: ch13-127
+where: 言明
+kind: e
+scope: 番号つきの式が導入した記法
+dir: 前
+to: (16.1)
+certainty: 読みによる
+phrase: If $(h_2\supset h_1)/h=1$ and $h_2h$ is not inconsistent, $h_1/h_2h=1$.
+note: 記号 $\supset$ は (16.1) の「where `\,$\supset$\,' symbolises `\,implies.'」で導入される (folio 142)。(16.1) の番号は書かれていない。指す先は 1 つだが、定義 XV〜XIX の記法ではなく、依頼の (e) の線引きの外なので「読みによる」。前の文「We may write (16.2) :」は mentions に既記録 (別の語句)。
+
+=== p07
+item: (17)
+folio: 142
+rows: ch13-130
+where: 言明
+kind: e
+scope: 番号つきの式が導入した記法
+dir: 前
+to: (16.1)
+certainty: 読みによる
+phrase: If $(h_1\supset\,:\,a\equiv b)/h=1$ and $h_1h$ is not inconsistent, $a/h_1h=b/h_1h$.
+note: 記号 $\supset$ は (16.1) で導入される。導出は「This follows from (16.3) and (12).」で、(16.1) の番号は無い。指す先は 1 つだが、依頼の (e) の線引きの外なので「読みによる」。
+
+=== p08
+item: (50)
+folio: 159
+rows:
+where: 言明の前の地の文
+kind: b
+dir: 前
+to: Def. XVII, Def. XVIII, Def. XIX, Ax. (vii.)
+certainty: 読みによる
+phrase: From these axioms and definitions combined with those of Chapter XII., it is easy to show \kOmit Of the kind of proofs necessary for the complete demonstration of this the following is given as an example :
+note: §3 の書き出しで、番号 (50) のすぐ前に立つ。第 XV 章 §2 (folio 158〜159) が番号つきで置くのは定義 XVII.・XVIII.・XIX. と公理 (vii.) の 4 つ (頁の語は複数形の「axioms」)。頁は番号を挙げない。「those of Chapter XII.」は章を指し、ここでは項目に開いていない。番号の前の文なので、(50) の記録に入れるかどうかは読みによる。この文には台帳の行が無い。
+
+=== p09
+item: (50)
+folio: 159
+rows: ch15-014 ch15-015 ch15-016
+where: 言明
+kind: e
+scope: 定義 XV〜XIX
+dir: 前
+to: Def. XVII, Def. XVIII, Def. XIX, Ax. (vii.)
+certainty: 読みによる
+phrase: If $a/f=\dfrac{1}{m}$ and $b/h=\dfrac{1}{n}$, $a/f+b/h=\dfrac{m+n}{mn}$.
+note: 確率の値を分数で書く書き方。公理 (vii.) (folio 159) は「can be expressed, by means of the convention of the foregoing definitions, as $\dfrac{q}{r}$」と言い、「the foregoing definitions」は XVII.・XVIII.・XIX.。言明のどの分数がどの定義の記法かを頁は言わない。導出は (vii.) と (XIX.) を番号で引く (citations に既記録、別の語句)。
+
+=== p10
+item: (50)
+folio: 159
+rows: ch15-020 ch15-021
+where: 導出
+kind: e
+scope: 定義 XV〜XIX
+dir: 前
+to: Def. XVII
+certainty: 確か
+phrase: $\therefore\ a/f+b/h=n\mathbin{.}\mathrm{P}+m\mathbin{.}\mathrm{P}$, if this probability exists, $=\mathrm{P}+\mathrm{P}\ldots$ to $n$ terms $+\mathrm{P}+\mathrm{P}\ldots$ to $m$ terms,
+note: $n\mathbin{.}\mathrm{P}$ は定義 XVII の $r\mathbin{.}a/h$ の書き方で、「to $n$ terms」は定義 XVII の「$r$ terms」。この 2 行に番号は無い (同じ導出の「by (XIX.),」「by (XIX.).」は別の行に付く)。
+
+=== p11
+item: (51)
+folio: 162
+rows: ch15-031
+where: 脚注
+kind: b
+dir: 後
+to: (55), (56.1), (57.2), (57.3)
+certainty: 読みによる
+phrase: In this and the following theorems the term `\,between\,' includes the limits.
+note: (51) の言明の「between」に付いた脚注 1。「the following theorems」がどこまでかを頁は言わない。挙げたのは、statements.json の言明に語「between」がある、(51) より後の式 (機械で引いた 4 つ)。(52)・(53)・(54) の言明に「between」は無い。脚注の文は statements.json の footnotes にある (citations・mentions には無い)。
+
+=== p12
+item: (51)
+folio: 162
+rows: ch15-036 ch15-037
+where: 導出
+kind: c
+dir: 前
+to: (1)
+certainty: 読みによる
+phrase: $\therefore\ xy/h$ lies between $x/h$ and $x/h-\bar{y}/h$, \textit{i.e.} between $x/h$ and $x/h+y/h-1$.
+note: 「i.e.」は同じ導出のすぐ前の行を受ける。前の行の $-\bar{y}/h$ が後の行で $+y/h-1$ になる書き換えに、頁は番号を付けていない。$y/h$ と $\bar{y}/h$ をつなぐ言明をもつ項目として (1) $a/h+\bar{a}/h=1$ を挙げた (挙げ方は作業役による)。依頼の「すぐ前の行を受けるだけの語は拾わない」に当たるとも読めるので「読みによる」。
+
+=== p13
+item: (51)
+folio: 162
+rows:
+where: 導出のあとの地の文
+kind: d
+dir: 前
+to: Def. XIII
+certainty: 読みによる
+phrase: We thus have limits for $xy/h$, close enough sometimes to be useful, which are available whether or not $x/h$ and $y/h$ are \textit{independent} arguments.
+note: 「independent」は頁で斜体。定義 XIII (folio 138) は「the probabilities $a_1/h$ and $a_2/h$ are \textit{independent}」。頁は定義の番号を挙げない。続く文にも「quite independently of whether or not $x$ and $y$ are independent」がある。この文には台帳の行が無い。
+
+=== p14
+item: (52)
+folio: 162
+rows: ch15-041 ch15-042 ch15-043
+where: 言明
+kind: e
+scope: 定義 XV〜XIX
+dir: 前
+to: Def. XVII
+certainty: 読みによる
+phrase: $x_1x_2\ldots x_{n+1}/h$ is always greater than $\sum\limits_{1}^{n+1}x_r/h-n$.
+note: 確率の和から整数 $n$ を引く (導出の 2 行では $-1$、$-2$)。1 を超える整数を確率の式に書くことが定義 XVII ($r\mathbin{.}a/h$) の記法に当たるかどうかは頁に書かれていない。迷うので拾った。
+
+=== p15
+item: (53)
+folio: 162
+rows: ch15-048
+where: 導出
+kind: e
+scope: 定義 XV〜XIX
+dir: 前
+to: Def. XVII
+certainty: 読みによる
+phrase: $\therefore\ xy/h+\bar{x}\bar{y}/h=x/h-y/h+1-2x\bar{y}/h$,
+note: $2x\bar{y}/h$ は整数と確率の積。定義 XVII は $r\mathbin{.}a/h$ と点を入れて書く。頁のこの行は点なしで、番号も無い。同じ導出の「For as in (51)」は citations に既記録 (別の語句)。
+
+=== p16
+item: (54)
+folio: 162
+rows:
+where: 言明のあとの地の文
+kind: b
+dir: 前
+to: (53), (51)
+certainty: 読みによる
+phrase: This proposition, which follows immediately from the above, is really out of place here.
+note: 「the above」が何かを頁は言わない。すぐ上は (53) とその導出 ($xy/h=x/h-x\bar{y}/h$ と $\bar{x}\bar{y}/h=\bar{y}/h-x\bar{y}/h$) で、その 1 行めは「as in (51)」。続く文は「its close connection with conclusions (51) and (53)」と番号で言う (mentions に既記録、別の文)。この文は statements.json の notes に引かれている。台帳の行は無い (言明の行は ch15-049)。
+
+=== p17
+item: (54)
+folio: 162
+rows:
+where: 言明のあとの地の文
+kind: d
+dir: 前
+to: Def. XIII
+certainty: 読みによる
+phrase: It is slightly unexpected, perhaps, that the difference of the probabilities that both of two events will occur and that neither of them will, is independent of whether or not the events themselves are independent.
+note: 「the events themselves are independent」。定義 XIII は確率 $a_1/h$・$a_2/h$ について「independent」と言う。頁は番号を挙げない。この文には台帳の行が無い。
+
+=== p18
+item: (56)
+folio: 188
+rows: ch17-014 ch17-015 ch17-016
+where: 導出
+kind: c
+dir: 前
+to: Ax. (iii.), (1.4)
+certainty: 読みによる
+phrase: It follows from this that $\bar{a}_1\bar{a}_2/eh=0$, unless $e/h=0$, \textit{i.e.} $(a_1+a_2)/eh=1$,
+note: 「i.e.」は同じ導出のすぐ前の行を受ける。$\bar{a}_1\bar{a}_2/eh=0$ を $(a_1+a_2)/eh=1$ に書き換える所に、頁は番号を付けていない。この 2 つの形をつなぐ言明をもつ項目として、公理 (iii.) の 1 行め $(a\,\overline{+\,b}\equiv\bar{a}\bar{b})/h=1$ と (1.4)「if $\bar{a}/h=0$, $a/h=1$」を挙げた (挙げ方は作業役による)。(51) の「i.e.」と同じ理由で「読みによる」。次の行は「by (24).」と番号で引く (citations に既記録、別の語句)。
+
+=== p19
+item: (56.1)
+folio: 188
+rows: ch17-023 ch17-024
+where: 言明
+kind: b
+dir: 前
+to: (56)
+certainty: 確か
+phrase: Suppose that we wish to find limits for the solution which are independent of $y$ and $z$ : then, since $y\geqslant 0$, $u\leqslant c_1p_1+c_2p_2$.
+note: 「the solution」と文字 $y$・$z$・$u$ は (56) のもの ((56) の「Let $e/h=u$, and let $a_1a_2/eh=z$.」「If we write $ea_1a_2/h=y$,」「$u=(c_1p_1+c_2p_2)-y$.」、folio 188)。番号 (56) は書かれていない。
+
+=== p20
+item: (56.1)
+folio: 189
+rows:
+where: 導出のあとの地の文
+kind: b
+dir: 前
+to: (56)
+certainty: 読みによる
+phrase: It will be seen that these numerical limits are the same as the limits obtained by Boole for the roots of his equations.
+note: Boole の限界は、番号 (56) のもとで Boole の解を述べる段 (folio 187、台帳 ch17-003) に「which is not less than $c_1p_1$ and $c_2p_2$ and not greater than $1-c_1(1-p_1)$, $1-c_2(1-p_2)$, or $c_1p_1+c_2p_2$.」と刷られている。頁のこの文は Boole の名を挙げ、その段を指すとは書いていない。この文は statements.json の notes に引かれている。台帳の行は無い (限界の行は ch17-029)。
+
+=== p21
+item: (56.2)
+folio: 189
+rows: ch17-030
+where: 言明
+kind: e
+scope: 番号つきの式が導入した記法
+dir: 前
+to: (56), (56.1)
+certainty: 読みによる
+phrase: Suppose that the \textit{\`a priori} probabilities of the causes $c_1$ and $c_2$ are to be eliminated. The only limit we then have is $u<p_1+p_2$.
+note: 文字 $c_1$・$c_2$・$u$・$p_1$・$p_2$ と「the causes」は (56) のもの。導出の行は無く、番号も無い。「The only limit we then have」が (56.1) の限界から来るとは頁に書かれていない ((56.1) は候補)。
+
+=== p22
+item: (56.3)
+folio: 189
+rows: ch17-031
+where: 言明
+kind: e
+scope: 番号つきの式が導入した記法
+dir: 前
+to: (56), (56.1)
+certainty: 読みによる
+phrase: Suppose that one of the \textit{\`a priori} probabilities $c_2$ is to be eliminated. We then have limits $c_1p_1\leqslant u\leqslant 1-c_1+c_1p_1$.
+note: 文字 $c_1$・$c_2$・$u$・$p_1$ は (56) のもの。導出の行は無く、番号も無い。「We then have limits」が (56.1) の限界から来るとは頁に書かれていない ((56.1) は候補)。
+
+=== p23
+item: (56.4)
+folio: 189
+rows: ch17-032 ch17-033
+where: 言明
+kind: e
+scope: 番号つきの式が導入した記法
+dir: 前
+to: (56), (56.1)
+certainty: 読みによる
+phrase: Suppose $p_2$ is to be eliminated. We then have
+note: 文字 $p_2$ と、続く表示の $c_1$・$c_2$・$p_1$・$u$ は (56) のもの。導出の行は無く、番号も無い。「We then have」が (56.1) の限界から来るとは頁に書かれていない ((56.1) は候補)。
+
+=== p24
+item: (56.5)
+folio: 189
+rows: ch17-034
+where: 言明
+kind: d
+dir: 前
+to: Def. XIII, Def. XIV
+certainty: 読みによる
+phrase: If $a_1/a_2h=a_1/h$, \textit{i.e.} if our knowledge of each of the causes is independent,
+note: 式 $a_1/a_2h=a_1/h$ は定義 XIV (folio 138) の条件と同じ形で、定義 XIII の 2 つの条件の一方。「independent」は定義 XIII の語。頁は定義の番号を挙げない。
+
+=== p25
+item: (56.5)
+folio: 189
+rows: ch17-034
+where: 言明
+kind: b
+dir: 前
+to: (56.1), (56.2), (56.3), (56.4)
+certainty: 読みによる
+phrase: we have a closer approximation.
+note: 「closer」が何と比べてかを頁は言わない。前にあるのは (56.1)〜(56.4) の限界。迷うので拾った。
+
+=== p26
+item: (56.5)
+folio: 189
+rows: ch17-035 ch17-036
+where: 導出
+kind: e
+scope: 番号つきの式が導入した記法
+dir: 前
+to: (56)
+certainty: 読みによる
+phrase: For $y=ea_1a_2/h=e/a_1a_2h\mathbin{.}a_1/a_2h\mathbin{.}a_2/h=e/a_1a_2h\mathbin{.}c_1c_2$, $\therefore\ u=c_1p_1+c_2p_2-c_1c_2\mathbin{.}e/a_1a_2h$,
+note: 文字 $y$・$u$ は (56) で導入される。2 行めは (56) の最後の式 $u=(c_1p_1+c_2p_2)-y$ の形。番号は無い。指す先は 1 つだが、依頼の (e) の線引きの外なので「読みによる」。
+
+=== p27
+item: (57)
+folio: 189
+rows: ch17-039
+where: 導出
+kind: e
+scope: 番号つきの式が導入した記法
+dir: 前
+to: (56)
+certainty: 読みによる
+phrase: The solution is as follows : $e/h=e\bar{a}_1/h+ea_1/h=e\bar{a}_1/h+e/a_1h\mathbin{.}a_1/h=e\bar{a}_1/h+c_1p_1$
+note: 文字 $e$・$a_1$・$h$ は (57) の中で導入されない。(56) に「Let $a_1$, $a_2$, $e$ assert the occurrences of the two causes and the event respectively, and let $h$ be the \textit{data} of the problem.」がある (folio 188)。言明の「We may now generalise (56)」は mentions に既記録 (別の語句)。指す先は 1 つだが、依頼の (e) の線引きの外なので「読みによる」。
+
+=== p28
+item: (57.1)
+folio: 190
+rows: ch17-056
+where: 言明
+kind: d
+dir: 前
+to: Def. XIII, Def. XIV
+certainty: 読みによる
+phrase: If our knowledge of the several causes is independent, if, that is to say, our knowledge of the existence of any one of them is not relevant to the probability of the existence of any other, so that $a_r/a_sh=a_r/h=c_r$, then
+note: 「independent」は定義 XIII の語。定義 XIV の語は「irrelevant」で、頁のここは「not relevant」。式 $a_r/a_sh=a_r/h$ は定義 XIV の条件の形。頁は定義の番号を挙げない。
+
+=== p29
+item: (57.1)
+folio: 190
+rows: ch17-057 ch17-061
+where: 導出
+kind: e
+scope: 番号つきの式が導入した記法
+dir: 前
+to: (57)
+certainty: 読みによる
+phrase: $e\overline{\bar{a}_1\ldots\bar{a}_{r-1}}a_r/h=e\overline{\bar{a}_1\ldots\bar{a}_{r-1}}/a_rh\mathbin{.}c_r$ \kOmit then $e/h=\sum_{r=1}^{r=n}c_rp_r-\sum_{r=2}^{r=n}c_r[1-\prod_{s=1}^{s=r-1}(1-c_s)]m_r$.
+note: 書き換えられる項 $e\overline{\bar{a}_1\ldots\bar{a}_{r-1}}a_r/h$ は (57) が $n_r$ と名づけた項で、最後の式は (57) の (iii.) $e/h=\sum c_rp_r-\sum n_r$ の形。頁は (57) の番号も (iii.) の札も挙げない。指す先は 1 つだが、依頼の (e) の線引きの外なので「読みによる」。
+
+=== p30
+item: (57.1)
+folio: 190
+rows:
+where: 導出のあとの地の文
+kind: b
+dir: 前
+to: (57)
+certainty: 確か
+phrase: These results do not look very promising as they stand, but they lead to some useful approximations on the elimination of $m_r$ and $n_r$ and to some interesting special cases.
+note: 「These results」は $n_r$ と $m_r$ の式。$n_r$ は (57) (「Let … $=n_r$ ;」)、$m_r$ は (57.1) 自身 (「Let … $=m_r$,」) で導入される。番号は書かれていない。この文には台帳の行が無い。
+
+=== p31
+item: (57.1)
+folio: 190
+rows:
+where: 導出のあとの地の文
+kind: b
+dir: 後
+to: (57.2), (57.3), (57.4), (57.5)
+certainty: 読みによる
+phrase: These results do not look very promising as they stand, but they lead to some useful approximations on the elimination of $m_r$ and $n_r$ and to some interesting special cases.
+note: p30 と同じ文の、後ろを指す側。「some useful approximations」「some interesting special cases」が後のどの項目かを頁は言わない。後に続くのは (57.2)〜(57.6)。挙げたのは、言明が限界 (lies between) を述べる (57.2)・(57.3) と、「Now consider the case」「Let … be small quantities」で始まる (57.4)・(57.5)。(57.6) は挙げなかった。
+
+=== p32
+item: (57.2)
+folio: 191
+rows: ch17-062 ch17-063 ch17-064
+where: 言明
+kind: b
+dir: 前
+to: (57)
+certainty: 確か
+phrase: From equation (i.) it follows that $e/h\geqslant c_1p_1$ and $e/h\leqslant 1-c_1(1-p_1)$ ; and from equation (ii.) that $e/h\leqslant\sum\limits_{1}^{n}c_rp_r$ ;
+note: (i.)・(ii.) は (57) の解の中の式に付いた札 (folio 189・190)。項目の番号 (57) は書かれていない。札 (i.)・(ii.) は公理 (i.)・(ii.) と (55) の中の式にも付いているが、$e/h$ の式は (57) のもの。statements.json はこの 2 つを citations・mentions に入れず、notes に書いている。
+
+=== p33
+item: (57.3)
+folio: 191
+rows: ch17-066 ch17-067
+where: 言明
+kind: b
+dir: 前
+to: (57.2)
+certainty: 読みによる
+phrase: Further, if the causes are independent it follows from (57.1) that \kOmit so that $e/h$ lies between
+note: 「Further,」が何に足すのかを頁は言わない。2 つめの表示の限界は、(57.2) の限界の並びの先頭に 1 つ足したもの。(57.2) の番号は書かれていない。(57.1) を指すことは citations に既記録で、(57.2) は記録に無い。
+
+=== p34
+item: (57.3)
+folio: 191
+rows: ch17-066
+where: 言明
+kind: d
+dir: 前
+to: Def. XIII
+certainty: 読みによる
+phrase: Further, if the causes are independent it follows from (57.1) that
+note: 「the causes are independent」は、(57.1) の言明の条件「If our knowledge of the several causes is independent, …」と同じ語で、定義 XIII の語。頁は定義の番号を挙げない。(57.1) を指すことは citations に既記録で、定義 XIII は記録に無い。
+
+=== p35
+item: (57.4)
+folio: 191
+rows: ch17-068
+where: 言明
+kind: c
+dir: 前
+to: (57), (57.1)
+certainty: 読みによる
+phrase: Now consider the case in which $p_1=p_2=\ldots=p_n=1$, \textit{i.e.} in which any of the causes would be sufficient, and in which the causes are independent.
+note: 何の「the case」かを頁は番号で言わない。$p_r$ と「the causes」は (57) の問題のもの、「the causes are independent」は (57.1) の言明の条件の語 (定義 XIII の語でもある)。
+
+=== p36
+item: (57.4)
+folio: 191
+rows: ch17-069 ch17-070
+where: 言明
+kind: e
+scope: 番号つきの式が導入した記法
+dir: 前
+to: (57.1)
+certainty: 読みによる
+phrase: Then $m_r=1$ ; so that
+note: $m_r$ は (57.1) の「Let … $=m_r$,」だけが導入する。続く表示の式は、(57.1) の最後の式で $p_r=1$・$m_r=1$ と置いた形。番号は無い。指す先は 1 つだが、依頼の (e) の線引きの外なので「読みによる」。
+
+=== p37
+item: (57.5)
+folio: 191
+rows: ch17-072
+where: 言明
+kind: e
+scope: 番号つきの式が導入した記法
+dir: 前
+to: (57), (57.1)
+certainty: 読みによる
+phrase: Let $c_1$, $c_2\ldots c_n$ be small quantities so that their squares and products may be neglected. Then \[ e/h=\Sigma c_rp_r, \]
+note: 文字 $c_r$・$p_r$・$e/h$ は (57) のもの。どの式から出るかを頁は書いていない ((57) の (ii.)・(iii.) と (57.1) の最後の式は、どちらも $\sum c_rp_r$ から引く形)。
+
+=== p38
+item: (57.5)
+folio: 191
+rows:
+where: 言明
+kind: c
+dir: 前
+to: (24.1), (56)
+certainty: 読みによる
+phrase: \textit{i.e.} the smaller the probabilities of the causes the more do they approach the condition of being mutually exclusive.\textsuperscript{1}
+note: 「the condition of being mutually exclusive」がどの項目のことかを頁は言わない。候補 2 つ: (24.1) の言明 (folio 144) に「if $a$ and $b$ are exclusive alternatives relative to the hypothesis」がある。番号 (56) のもと (folio 187〜188、台帳 ch17-004) に「in the case where $\mathrm{A}_1$ and $\mathrm{A}_2$ cannot both occur, the solution is $u=c_1p_1+c_2p_2$」がある (「mutually exclusive」の語はそこには無い)。folio 144 は今回読んでいない (statements.json の言明による)。
+
+=== p39
+item: (57.6)
+folio: 191
+rows: ch17-073
+where: 言明
+kind: e
+scope: 番号つきの式が導入した記法
+dir: 前
+to: (57)
+certainty: 読みによる
+phrase: The \textit{\`a post\`eriori} probability of a particular cause $a_r$ after the event has been observed is
+note: $a_r$・「the event」と、続く式の $e$・$h$・$p_r$・$c_r$ は (57) のもの。式に番号は付いていない。指す先は 1 つだが、依頼の (e) の線引きの外なので「読みによる」。
+
+=== p40
+item: (58.1)
+folio: 193
+rows: ch17-087 ch17-088
+where: 言明
+kind: e
+scope: 番号つきの式が導入した記法
+dir: 前
+to: (58)
+certainty: 読みによる
+phrase: If $p=a$, $y_n=1$ ;
+note: $p$・$a$・$y_n$ は (58) で導入される (「$x_r/h=p,\ t/h=a,\ x_r/th=1,$」「$x_{n+1}/x_1\ldots x_nh=y_{n+1}.$」、folio 192)。続く「for if an event can only occur as the result of a permanent cause, …」は語による理由で、番号は無い。指す先は 1 つだが、依頼の (e) の線引きの外なので「読みによる」。
+
+=== p41
+item: (58.2)
+folio: 193
+rows: ch17-089
+where: 言明
+kind: e
+scope: 番号つきの式が導入した記法
+dir: 前
+to: (58)
+certainty: 読みによる
+phrase: (by easy algebra) ;
+note: 表示 $y_{n+1}-y_n=\ldots$ のあとの語。何からの代数かを頁は書かない。$y_{n+1}$ の式は (58) の最後の式 (folio 193 の上)。番号は無い。指す先は 1 つだが、依頼の (e) の線引きの外なので「読みによる」。
+
+=== p42
+item: (58.3)
+folio: 193
+rows: ch17-096 ch17-097
+where: 言明
+kind: e
+scope: 番号つきの式が導入した記法
+dir: 前
+to: (58)
+certainty: 読みによる
+phrase: \[ t/x_1\ldots x_nh=\frac{x_1\ldots x_n/th\mathbin{.}t/h}{x_1\ldots x_n/h}=\frac{a}{y_1y_2\ldots y_n}, \] \textit{i.e.} \[ t_n=\frac{a}{a+(p-a)\left(\dfrac{p-a}{1-a}\right)^{n}}, \]
+note: $t$・$x_r$・$a$・$p$・$y_r$ は (58) で導入される。「i.e.」の前後をつなぐ $y_r$ の式は (58) の解の中 (folio 192、台帳 ch17-084) にあり、番号は無い。指す先は 1 つだが、依頼の (e) の線引きの外なので「読みによる」。
+
+=== n01
+item: (3)
+folio: 139
+phrase: \textit{i.e.} there are no negative probabilities.
+reason: (3) 自身を語で言い直したもの。ほかの項目を指さない。
+
+=== n02
+item: (5)
+folio: 140
+phrase: Hence, if $\mathrm{P}+\mathrm{Q}=0$, $\mathrm{Q}=0$ and similarly $\mathrm{P}=0$.
+reason: 「similarly」は同じ導出の中の、番号のない行を指す。
+
+=== n03
+item: (6)
+folio: 140
+phrase: Whence, if $\mathrm{PQ}=0$, the result follows.
+reason: 「the result」は (6) 自身の言明。同じ導出の「\textit{i.e.}」の行には「by (iv. b).」と番号がある。
+
+=== n04
+item: (7)
+folio: 140
+phrase: Hence $\mathrm{P}=1$ ; similarly $\mathrm{Q}=1$.
+reason: 「similarly」は同じ導出の中の、番号のない行を指す。
+
+=== n05
+item: (8)
+folio: 140
+phrase: Thus, if a conclusion is impossible, we may add to the conclusion or add consistently to the premisses without affecting the argument.
+reason: (8) 自身を語で言い直したもの。「impossible」は定義 III の語、「consistently」は定義 VI の「inconsistent」に当たる語で、どちらも指す語を伴わない使用 (「拾わないもの」の 3)。(9) のあとの「Thus we may add to premisses, which make a conclusion certain, …」も同じ。
+
+=== n06
+item: (12.1)
+folio: 141
+phrase: This is the \textit{principle of equivalence}. In virtue of it and of axiom (ii.),
+reason: (12.1) 自身に名を付ける文で、「it」も (12.1) 自身。「axiom (ii.)」は番号つきで、mentions に既記録。
+
+=== n07
+item: (13)
+folio: 141
+phrase: \textit{i.e.} $a/a=1$, unless $a$ is inconsistent by (iii.), (12), and VI.
+reason: 「i.e.」の行に番号がある (citations に既記録)。
+
+=== n08
+item: (14)
+folio: 141
+phrase: Since $a/bf=0$ by hypothesis, and $a/f\neq 0$, since $a$ is not inconsistent,
+reason: 「by hypothesis」「since $a$ is not inconsistent」は (14) 自身の言明の条件を指す。
+
+=== n09
+item: (15)
+folio: 142
+phrase: Thus, if $h_1$ is impossible given $h_2$, $h_1h_2$ is always impossible and is excluded from every group.
+reason: (15) 自身を語で言い直したもの。「impossible」「group」は定義 III・VII の語の、指す語を伴わない使用。(14) のあとの「Thus, if $a$ is impossible given $b$, then $b$ is impossible given $a$.」も同じ。
+
+=== n10
+item: (16.1)
+folio: 142
+phrase: where `\,$\supset$\,' symbolises `\,implies.' Thus if $h_1$ follows from $h_2$, then it is always certain that $h_2$ implies $h_1$.
+reason: 記号を (16.1) 自身が導入する所と、(16.1) 自身の語による言い直し。「We may write (16) :」は番号つきで mentions に既記録。
+
+=== n11
+item: (18)
+folio: 142
+phrase: If $a$ is inconsistent, $a/h=0$, where $h$ is not inconsistent, and therefore
+reason: 番号も、ほかの項目を指す語も無い。「inconsistent」は定義 VI の語の、指す語を伴わない使用。(15) の「since we assume that …」(p04) と違い、「we assume」の語が無い。
+
+=== n12
+item: (19)
+folio: 143
+phrase: Thus it is impossible that both $a$ and its contradictory should be true. This is the Law of Contradiction.
+reason: (19) 自身を語で言い直し、名を付ける文。(20) のあとの「This is the Law of Excluded Middle.」も同じ。(19)・(21) の「In either case」は同じ導出のすぐ前の行を受ける。
+
+=== n13
+item: (21)
+folio: 143
+phrase: since, by hypothesis and (1), $\bar{a}/h_1=0$ and $a/h_2=0$,
+reason: 「by hypothesis」は (21) 自身の言明の条件。(1) は番号つきで citations に既記録。
+
+=== n14
+item: (51)
+folio: 162
+phrase: As $xy/h\nless 0$, the above limits may be replaced by $x/h$ and 0, if $x/h+y/h-1<0$.
+reason: 「the above limits」は (51) 自身の限界。「$xy/h\nless 0$」には番号も指す語も無い。
+
+=== n15
+item: (52)
+folio: 162
+phrase: and so on.
+reason: 同じ導出の中の手順のくり返しを言う語。
+
+=== n16
+item: (53)
+folio: 162
+phrase: whence the required result.
+reason: (53) 自身の言明を指す。
+
+=== n17
+item: (55)
+folio: 163
+phrase: A general method of solving these problems
+reason: 「these problems」は §7 の地の文 (「This is the general problem for solution.」、folio 163) を指し、番号つきの項目ではない。
+
+=== n18
+item: (55)
+folio: 163
+phrase: $\lambda$, $\mu$, etc., must all lie between 0 and 1.
+reason: 番号も、ほかの項目を指す語も無い ((51) の導出では同じ言い方に「by (2) and (3),」が付く)。導出の「From (i.) and (iii.)」などの札は (55) の中の式の札。
+
+=== n19
+item: (55)
+folio: 163
+phrase: This example, which is only slightly modified from one given by Boole, represents the actual conditions of a well-known problem in probability.
+reason: Boole の例と「a well-known problem」を言い、番号つきの項目を挙げない。どの項目のことかを頁は言わない。
+
+=== n20
+item: (56)
+folio: 187
+phrase: For in the case where $\mathrm{A}_1$ and $\mathrm{A}_2$ cannot both occur, the solution is $u=c_1p_1+c_2p_2$ ;
+reason: (56) 自身の問題の、場合を限った解。ほかの項目を指す語が無い。同じ段の「referred to in Chapter XVI., \S\,6.」(folio 188) は章と節を指す。
+
+=== n21
+item: (56)
+folio: 188
+phrase: Since the event cannot occur in the absence of both the causes,
+reason: (56) 自身の問題の文 (「the event $\mathrm{E}$ cannot appear in the absence of both the causes」) を指す。続く「It follows from this that」の「this」はすぐ前の行。
+
+=== n22
+item: (56.1)
+folio: 188
+phrase: Similarly $e/h\leqslant 1-c_2+c_2p_2$. From the same equations it appears that $e/h\geqslant c_1p_1$ and $\geqslant c_2p_2$.
+reason: 「Similarly」「the same equations」は同じ導出の中の、番号のない行 (「Again $e/h=e\bar{a}_1/h+ea_1/h\leqslant\ldots$ by (24.2) and (4).」) を指す。
+
+=== n23
+item: (57)
+folio: 190
+phrase: But since the $n$ causes are supposed to be exhaustive
+reason: (57) 自身の問題の文 (「can only happen as a consequence of one \textit{or more} of certain causes」) を指す。同じ解の「In general」「$\therefore$ finally we have」は同じ導出の中の行を受ける。
+
+=== n24
+item: (58)
+folio: 192
+phrase: Boole arrives by his own method at the same result as that given below.
+reason: 「that given below」は (58) 自身の結果。
+
+=== n25
+item: (58)
+folio: 192
+phrase: It is also assumed that if there is \textit{no} permanent cause the probability of $x_s$ is not affected by the observations $x_r$, etc., \textit{i.e.}
+reason: 続く式 $x_s/x_r\ldots x_t\bar{t}h=x_s/\bar{t}h$ は定義 XIV の条件の形だが、頁の語は「not affected by」で、定義 XIII・XIV の語 (independent・irrelevant) も番号も無い。脚注 1 の「will be discussed in dealing with Pure Induction」は第 III 部を指す。
+
+=== n26
+item: (58.2)
+folio: 193
+phrase: and $p$ is always $>a$ and $<1$.
+reason: 番号も、ほかの項目を指す語も無い。
+
+=== o01
+folio: 159
+phrase: are numerically measurable in the sense that there is \textit{some} other probability with which they are comparable in the manner described above.
+note: 第 XV 章 §4。「the manner described above」が指す所を頁は番号で言わない。§4 は (50) とは別の節で、どの番号つきの項目にも属さない。
+
+=== o02
+folio: 160
+phrase: it follows from (32) that $ab/h=\dfrac{q_1q_2}{r_1r_2}$ only if $a/h$ and $b/h$ are independent arguments.
+note: 第 XV 章 §4。(32) は番号つき (どの項目にも属さない語として statements.json の README に既記録)。「independent arguments」は定義 XIII の語。
+
+=== o03
+folio: 161
+phrase: The theorems given below are chiefly suggested by some work of Boole's.
+note: 第 XV 章 §6 の書き出し ((51) の前)。「The theorems given below」がどこまでかを頁は言わない。
+
+=== o04
+folio: 162
+phrase: Some less systematic approximations of the same kind are given in the course of the solutions in Chapter XVII.
+note: 第 XV 章 §7 の書き出し ((54) のあと、節が変わる)。第 XVII 章のどの項目かを頁は言わない。
+
+=== o05
+folio: 186
+phrase: applications to particular abstract questions of some of the fundamental theorems demonstrated in Chapter XIV.
+note: 第 XVII 章 §1。章を指し、項目の番号は無い。
+
+=== o06
+folio: 194
+phrase: The application of the theorem of inverse probability yields the following result :
+note: 第 XVII 章 §4 (台帳 ch17-100、項目 ID は U1)。定理を名で呼ぶ語 (種類 d に当たる) だが、導かれる式は対象の 57 個に入らない。指す先の番号は調べていない。
