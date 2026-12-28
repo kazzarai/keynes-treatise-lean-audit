@@ -47,9 +47,13 @@ die = IT.die
 
 STATEMENTS = "docs/part_ii_statements/statements.json"
 B79_DOC = "docs/ISOLATED_TYPE_2012.md"
-# 10 節で比べる相手の版。この道具を作ったときにリポジトリにあった B79_DOC (版の名前と、ファイルの SHA-256)。
+# 10 節で比べる相手の版。文書を作り直したときにリポジトリにあった B79_DOC (版の名前と、ファイルの SHA-256)。
+# B88 では v1.47、B90 で v1.48 に改めた (v1.48 で B79_DOC が作り直され、(57.6) の分類が変わったため)。
+# B90 r1 で、v1.48 のあとに B79_DOC を作り直した (phase10b の行番号と others/tp12/axiom_iii_equiv_sources を読ませるため)。
+# 3 つ目は、版 (タグ) のファイルをそのあとに作り直したときの、作り直しの名前 (版のファイルそのものなら空)。
+# まだ付いていないタグの名は書かない。
 # ファイルがこれと違えば、文書は「この版のものとは違う」と書く (版の名前を言い切らない)。
-B79_DOC_AT = ("v1.47", "9a77bdda040d2fdcdb7cff489ab104f81cc72ad3899e0a580f0f128a7bfc5af5")
+B79_DOC_AT = ("v1.48", "46298df6f77aa68b9da88849eba425f955efc21c1a1fb67f88e6109db6e5eeb0", "B90 r1")
 KIND_JA = {"definition": "定義", "axiom": "公理", "formula": "論理式"}
 # 第 X 章 folio 120 の定義の一覧 (番号つきの再掲) の行を、どの項目の行に数えるか。
 # 一覧の XI.・XII. は Independence・Irrelevance で、第 XII 章の番号では XIII・XIV (台帳 ch10-018・ch10-021 の備考、
@@ -87,38 +91,49 @@ ALG_FORM = ("公理 (iii.) の印刷の 4 本を、積・和・否定をもつ�
             "確率の関数の上の公理 (iii.) の宣言ではない")
 NOTATION = ("記法「⊃」の def。行の定理の言明を書くのに使う記号で、この番号の式の定理ではない "
             "(行の Lean 欄の括弧の中に「def iimp」と書かれているので拾われる)")
+# others/tp12/axiom_iii_equiv_sources.lean (B89) が、頁の文を定理の仮定に受け取るために置いた def と、その def の文を
+# phase6c の上で証明し直した定理 (B90 で書き入れた)。項目の宣言はこれまで phases/ のものだけで、others/ の宣言は
+# 1 つも入れていないので、同じ扱いにして除く (司令塔の裁定、B90 r1: 除く。モデルの上の検算を一律に除くのと同じ扱い。
+# 区分の名は道具の中の仕分けの名)。入れる側に書くと Lean の直接の依存は 3 組増える (B90 r1 の報告: 公理 (ii.) が
+# (12)・定義 VI・定義 X を使う組。3 組とも定理 stmtII_holds の証明から。試しの render で比べた)。
+RESTATED = ("頁のこの番号の文を、定理の仮定に受け取るために命題として書いた def (others/tp12 の検討)。"
+            "台帳が指す宣言ではない。others/ の宣言は項目の宣言に入れていない")
+REPROVED = ("上の def の文が phase6c の公理から出ることを、others/tp12 の検討のなかで証明し直した定理。"
+            "台帳が指す定理 (10i/th_12_r017) とは別のファイルの宣言。others/ の宣言は項目の宣言に入れていない")
 KIND_OTHER, KIND_MODEL, KIND_MODEL_HAND, KIND_NOT_STMT = "別の番号", "モデルの上の検算", "モデルの上の定理", "番号の文でない"
+KIND_OTHERS_DIR = "others/ の検討で書いた文"
 EXCLUDED_KIND = {IS_AX_II: KIND_OTHER, IS_AX_II_ROW: KIND_OTHER, IS_XIV: KIND_OTHER, IS_XIII: KIND_OTHER,
                  IS_36: KIND_OTHER, IS_40: KIND_OTHER, IS_41: KIND_OTHER, IS_XVI: KIND_OTHER, IS_XVII: KIND_OTHER,
                  FIN_MODEL: KIND_MODEL_HAND, MODEL_INST: KIND_MODEL_HAND, MODEL_SET: KIND_MODEL_HAND,
                  MODEL_READ: KIND_MODEL_HAND, NOT_DERIVABLE: KIND_MODEL_HAND,
-                 ALG_FORM: KIND_NOT_STMT, NOTATION: KIND_NOT_STMT}
-EXCLUDED_KINDS = [KIND_MODEL, KIND_MODEL_HAND, KIND_OTHER, KIND_NOT_STMT]
+                 ALG_FORM: KIND_NOT_STMT, NOTATION: KIND_NOT_STMT,
+                 RESTATED: KIND_OTHERS_DIR, REPROVED: KIND_OTHERS_DIR}
+EXCLUDED_KINDS = [KIND_MODEL, KIND_MODEL_HAND, KIND_OTHER, KIND_NOT_STMT, KIND_OTHERS_DIR]
 
 EXTRA = {
     "Def. II": [("P2,3a,3b,3c", "Certain")],
     "Def. VI": [("P2,3a,3b,3c", "Inconsistent"),
-                ("19a,10b,10e,10h,10i,10j,10k,10l,9a,9b,9c,13a,15a,10a,10c,10d,10f,10g,16a,6c,14a,16b,16c", "cons_of_pos"),
+                ("19a,10b,10e,10h,10i,10j,10k,10l,10m,9a,9b,9c,13a,15a,10a,10c,10d,10f,10g,16a,6c,14a,16b,16c", "cons_of_pos"),
                 ("13a,19a,10a,10f,10g,19b,14a,16b,16c", "cons_of_pos_src")],
     "Def. VIII": [("P2,3a,3b,3c", "KEq"), ("16a", "def_VIII"),
-                  ("13a,10a,10b,10c,10d,10e,10g,10h,10l,12b,16a,6c,6c_inconsistency,6c_model,6c_necessity,9b,14a,16b,16c",
+                  ("13a,10a,10b,10c,10d,10e,10g,10h,10l,10m,12b,16a,6c,6c_inconsistency,6c_model,6c_necessity,9b,14a,16b,16c",
                    "def_VIII_i"),
                   ("6c_necessity", "def_VIII_i_bicond"),
-                  ("13a,10a,10d,10g,10l,12b,6c_model,6c_necessity,14a,16b,16c", "def_VIII_i_src"),
+                  ("13a,10a,10d,10g,10l,10m,12b,6c_model,6c_necessity,14a,16b,16c", "def_VIII_i_src"),
                   ("16a", "def_VIII_src")],
     "Ax. (iii.)": [("9b", "ax_iii_all"), ("6a,6b", "ax_iii_ev"),
                    ("P2,3a,3b,3c,3d,4,5,6a,6b,7a,7b,7c,7e,7g,7h,7i,pilot", "ax_iii_op"),
                    ("6c_skeleton", "ax_iii_pedantic"),
-                   ("13a,15a,19a,10a,10d,10f,10g,10l,12b,6c_inconsistency,6c_model,6c_necessity,9b,9c,14a,16b,16c",
+                   ("13a,15a,19a,10a,10d,10f,10g,10l,10m,12b,6c_inconsistency,6c_model,6c_necessity,9b,9c,14a,16b,16c",
                     "ax_iii_taut"),
                    ("6c_necessity", "ax_iii_taut_cons"),
                    ("P2,3a,3b,3c,3d,4,5,6a,6b,7a,7b,7c,7g,7h,7i", "ax_iii_true")],
     "Def. IX": [("16a", "def_IX"),
-                ("13a,13b,15a,19a,8dp,10a,10d,10f,10g,10l,12b,6c_inconsistency,6c_model,6c_necessity,9b,9c,14a,16b,16c",
+                ("13a,13b,15a,19a,8dp,10a,10d,10f,10g,10l,10m,12b,6c_inconsistency,6c_model,6c_necessity,9b,9c,14a,16b,16c",
                  "def_IX_i")],
-    "Def. X": [("13a,13b,15a,19a,8dp,10a,10d,10f,10g,10l,12b,6c_inconsistency,6c_model,6c_necessity,9b,9c,19b,14a,16b,16c",
+    "Def. X": [("13a,13b,15a,19a,8dp,10a,10d,10f,10g,10l,10m,12b,6c_inconsistency,6c_model,6c_necessity,9b,9c,19b,14a,16b,16c",
                 "def_X_left_i"),
-               ("13a,13b,15a,19a,8dp,10a,10d,10f,10g,10l,12b,6c_inconsistency,6c_model,6c_necessity,9b,9c,19b,14a,16b,16c",
+               ("13a,13b,15a,19a,8dp,10a,10d,10f,10g,10l,10m,12b,6c_inconsistency,6c_model,6c_necessity,9b,9c,19b,14a,16b,16c",
                 "def_X_right_i")],
     "Ax. (iv. b)": [("12a", "ax_ivb_add_eq"), ("12a", "ax_ivb_add_gt"), ("12a", "ax_ivb_mul_eq"), ("12a", "ax_ivb_mul_lt")],
     "Ax. (iv. c)": [("P2,3a,3b,3c", "ax_ivc"), ("12a", "ax_ivc_add"), ("12a", "ax_ivc_mul")],
@@ -154,9 +169,12 @@ EXCLUDE = {
     "Def. VIII": [("7i_model", "KEqM", MODEL_READ), ("P2,3a,3b,3c", "ax_ii", IS_AX_II),
                   ("16b", "csubset_miff_iff", MODEL_SET), ("9c", "finPr_VIII", FIN_MODEL),
                   ("6c_necessity", "not_def_VIII_back", NOT_DERIVABLE),
-                  ("10d,10l,12b,6c_model,6c_necessity,9b,14a", "subset_miff_iff", MODEL_SET),
+                  ("10d,10l,10m,12b,6c_model,6c_necessity,9b,14a", "subset_miff_iff", MODEL_SET),
                   ("10i", "th_12_r017", IS_AX_II_ROW)],
-    "Ax. (iii.)": [("others/tp12/axiom_iii_comm_assoc", "Pr4", ALG_FORM), ("9c", "finPr_taut", FIN_MODEL)],
+    "Ax. (ii.)": [("others/tp12/axiom_iii_equiv_sources", "StmtII", RESTATED),
+                  ("others/tp12/axiom_iii_equiv_sources", "stmtII_holds", REPROVED)],
+    "Ax. (iii.)": [("others/tp12/axiom_iii_comm_assoc", "Pr4", ALG_FORM), ("9c", "finPr_taut", FIN_MODEL),
+                   ("others/tp12/axiom_iii_equiv_sources", "StmtLine3", RESTATED)],
     "Def. IX": [("9c", "finPr_IX", FIN_MODEL)],
     "Def. X": [("P2,3a,3b,3c", "ax_ii", IS_AX_II), ("9b", "corrected_form_holds", MODEL_INST),
                ("9c", "finPr_X_left", FIN_MODEL), ("9c", "finPr_X_right", FIN_MODEL),
@@ -1126,7 +1144,9 @@ def build(work, base):
       "書き方の違うものを含む) と、その番号の式の定理 (名前がその番号の形のもの、同じ名前の別ファイルのもの)。"
       f"除くのは、{KIND_OTHER} (別の番号のもの)、{KIND_MODEL} (規則「{IT.MODEL_LABEL}」で拾う定理。B79 の裁定どおり一律)、"
       f"{KIND_MODEL_HAND} (有限のモデルの中の定理・モデルの集合の補題・公理の組から出ないことをモデルで示す定理。その項目の宣言を、たどった先でも使っていないことを道具が確かめる)、"
-      f"{KIND_NOT_STMT} (記法の def、別の構造の上の書き直し)。")
+      f"{KIND_NOT_STMT} (記法の def、別の構造の上の書き直し)、"
+      f"{KIND_OTHERS_DIR} (`others/tp12/axiom_iii_equiv_sources.lean` が、頁の文を定理の仮定に受け取るために命題として書いた def と、"
+      "その文を phase6c の上で証明し直した定理。項目の宣言に入れているのは phases/ の宣言だけで、others/ の宣言は 1 つも入れていない)。")
     A("")
     A("| 項目 | 台帳が指す | 写し | 規則で拾って入れた宣言 (ファイル; 拾い方) | 規則で拾って除いた宣言 (ファイル; 拾い方): 区分 |")
     A("|---|---|---|---|---|")
@@ -1162,7 +1182,15 @@ def build(work, base):
       + f"。理由つきの全件は `{base}_decls.tsv` の「除いた」の行。")
     A("- 仕分けで決めたこと (B88 修正 r1 の裁定で、そのままでよいとされた): 定義 VI の逆向きの公理 `cons_of_pos` (docstring が「Def. VI の逆向き」と名指す) を定義 VI の項目の宣言に入れた。"
       "公理 (iii.) は、作用形 `ax_iii_op`・確実形 `ax_iii_true`・証拠の側の形 `ax_iii_ev`・但し書き付きの `ax_iii_taut`・量化子への拡張 `ax_iii_all` を、どれも公理 (iii.) の項目の宣言に入れた。"
-      "第 I 部のファイルの `Irrelevant` (folio 55 の無関連) は、同じ名前の def として定義 XIV の項目の宣言に入れた。")
+      "第 I 部のファイルの `Irrelevant` (folio 55 の無関連) は、同じ名前の def として定義 XIV の項目の宣言に入れた。"
+      "記法「⊃」の def `iimp` (phase10j) は、(16.1)・(16.3)・(17) の行の Lean 欄の括弧の中に名前が書かれているので拾われるが、"
+      "行の定理の言明を書くのに使う記号で、その番号の式の定理ではないので、3 項目とも項目の宣言から除いた。")
+    A("- 仕分けで決めたこと (5 つ目。司令塔の裁定、B90 r1): `others/tp12/axiom_iii_equiv_sources` の def `StmtII` と定理 `stmtII_holds` (公理 (ii.))、"
+      "def `StmtLine3` (公理 (iii.)) は、docstring の先頭がその番号の見出しなので拾われるが、項目の宣言から除いた "
+      f"(除いた区分「{KIND_OTHERS_DIR}」。区分の名は、この道具の中の仕分けの名)。"
+      "項目の宣言に入れているのは、台帳が指す宣言と、その写し・書き方の違うもので、`phases/` の検証の中に置かれたものだけである。"
+      "この 3 本は、頁の文から何が出るかを調べるために `others/` で書き直した命題と、その証明し直しなので、"
+      "モデルの上の検算を一律に除いている (B79 修正 r2 の裁定) のと同じ扱いにした。")
     A("")
     A(f"**台帳の Lean 欄の名前のうち、dump に宣言が無いもの**: {len(unresolved)} 件。")
     A("")
@@ -1194,7 +1222,13 @@ def build(work, base):
       "食い違いがあっても、この道具は B79 の文書を直さない。")
     A("")
     b79_ver, b79_same, b79_hash = b79_doc_version()
-    if b79_same:
+    b79_redo = B79_DOC_AT[2]
+    if b79_same and b79_redo:
+        A(f"比べた相手は、{b79_ver} の `{B79_DOC}` を、そのあとに {b79_redo} で作り直したものである "
+          f"(リポジトリの {b79_ver} にあるファイルとは内容が違う。SHA-256 の初めの 12 桁 `{b79_hash[:12]}`)。"
+          "下の食い違いの件数はこの作り直したファイルについてのもので、相手の文書がまた作り直されれば変わりうる。")
+        b79_when = f"{b79_redo} で作り直した文書について "
+    elif b79_same:
         A(f"比べた相手は、{b79_ver} の `{B79_DOC}` である (リポジトリの {b79_ver} にあるファイル。SHA-256 の初めの 12 桁 `{b79_hash[:12]}`)。"
           f"下の食い違いの件数は {b79_ver} の時点のもので、相手の文書が作り直されれば変わりうる。")
         b79_when = f"{b79_ver} の時点で "

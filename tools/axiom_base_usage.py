@@ -90,6 +90,7 @@ TYPE_EVIDENCE = {
     "phases/keynes_part_ii_phase10j.lean": "6c_model/finSys (部分集合)",
     "phases/keynes_part_ii_phase10k.lean": "6c_model/finSys (部分集合)",
     "phases/keynes_part_ii_phase10l.lean": "6c_model/finSys (部分集合)",
+    "phases/keynes_part_ii_phase10m.lean": "6c_model/finSys・12b/wSys (同文)",
     "phases/keynes_part_ii_phase16a_boole_challenge.lean": "6c_model/finSys・12b/wSys (同文)",
     "phases/keynes_part_ii_phase6c.lean": "6c_model/finSys・12b/wSys",
     "phases/keynes_part_ii_phase6c_skeleton.lean": "T3 (2 値のモデル)",
@@ -219,6 +220,9 @@ def import_evidence(f, info, files):
     """others/ の import つきで自分の公理を置かないファイルの根拠の文: import した (推移的) ファイルのうち公理を置くものを挙げる。"""
     deps = [g for g in all_imports(f) if info[g]["axs"]]
     deps = sorted(g for g in deps if g.startswith("phases/")) + [g for g in deps if not g.startswith("phases/")]
+    if not deps:
+        # import したファイルがどれも公理を置かない (others/tp12/axiom_iii_defs_bridge.lean)
+        return "公理なし (import したファイルも公理を置かない)"
     return "公理なし (import した " + "・".join(file_label(g, files) for g in deps) + " の公理に乗る)"
 
 

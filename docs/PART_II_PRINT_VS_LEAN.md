@@ -28,7 +28,7 @@ Besides the 145 pairs, the derivation of (23) cites “(iv.)” without a letter
 - **項目の宣言。** B79 の規則 (台帳・写し・名前・docstring・判定欄・台帳の記録・同名・モデルの検算) で拾う。「台帳」「写し」のほかの規則で拾った宣言を項目に入れるか除くかは、B79 の 21 項目は `tools/isolated_type.py` の表 `ITEMS` をそのまま使い、残りの 118 項目はこの道具の表 `EXTRA`・`EXCLUDE` に書いてある (9 節)。規則で拾った宣言が表と過不足なく合わなければ、道具は止まる。
 - **2 つ以上の項目に入る宣言。** 定理でない宣言 (def・公理・記号・構造体の欄) が、定義・公理の項目と論理式の項目の両方に入るときは、定義・公理の項目の側だけに数える (論理式の行が定義の関係を再掲して同じ def を挙げている場合。13 本)。定理が 2 つの項目に入るとき (12 本) は両方に入れ、その定理が相手の項目の宣言を使う場合も関係に数えて、一覧に印を付ける (9 節)。
 - **Lean の直接の依存。** 項目 X の宣言 k (定理・定義・公理・構造体の欄) の言明か本体に、項目 Y (X と別) の宣言 d が直接現れるとき、「X は Y を直接使う」と数える (d が X の項目の宣言でもあるときは数えない)。Lean が自動で作る補助の定数は、それを使う宣言に畳む (B79 と同じ)。ほかの宣言を介した依存は数えない。
-- **`#print axioms`。** 項目の宣言である定理について、Lean の `collectAxioms` の結果 (間接の依存を含む) に、ほかの項目の宣言 (公理・記号) が出るかどうかを、直接の出現と分けて取る (8 節)。`collectAxioms` の結果は、dump の使用関係をたどった閉包に入る公理の全部と同じである (道具が 1712 本の宣言で確かめ、合わなければ止まる)。
+- **`#print axioms`。** 項目の宣言である定理について、Lean の `collectAxioms` の結果 (間接の依存を含む) に、ほかの項目の宣言 (公理・記号) が出るかどうかを、直接の出現と分けて取る (8 節)。`collectAxioms` の結果は、dump の使用関係をたどった閉包に入る公理の全部と同じである (道具が 1752 本の宣言で確かめ、合わなければ止まる)。
 - **突き合わせ。** 組 (X, Y) を、頁が引き Lean も直接使う「両方」、頁は引くが Lean は直接使わない「頁だけ」、頁は引かないが Lean は直接使う「Lean だけ」に分ける。頁の側は、導きに明記された引用 (`cite`) だけを数え、言及 (`mention`) は数えない (7 節に別に挙げる)。
 
 ## 2. 139 項目の上の関係 (本数)
@@ -109,20 +109,20 @@ Besides the 145 pairs, the derivation of (23) cites “(iv.)” without a letter
 
 | 項目 | folio | 式の行の判定 | 項目の宣言 | 両方 | 頁だけ | Lean だけ | 頁で引かれる | Lean で使われる |
 |---|---|---|---|---|---|---|---|---|
-| Def. I | 134 | 定1 | 記号 35 | — | — | — | — | 134 項目 (名前は一覧のファイル) |
+| Def. I | 134 | 定1 | 記号 36 | — | — | — | — | 134 項目 (名前は一覧のファイル) |
 | Def. II | 134 | 定2 | 定理 4、定義 5 | — | — | Def. I、Def. III、Ax. (i.)、Def. IX、(1) | (15)、(23) | Def. III、Def. VII |
 | Def. III | 134 | 定2 | 定理 4、定義 5 | — | — | Def. I、Def. II、Def. VI、Ax. (i.)、(1) | — | Def. II |
 | Def. IV | 134 | ≈1 | 定理 2、定義 5 | — | — | Def. I、Def. V、Ax. (i.)、(1) | (2)、(7) | Def. V、(2) |
 | Def. V | 134 | ≈1 | 定理 2、定義 5 | — | — | Def. I、Def. IV、Ax. (i.)、(1) | (3)、(5)、(6) | Def. IV、(3) |
-| Def. VI | 134 | ≈2 | 公理 43、定義 4 | — | — | Def. I、Ax. (i.) | (8)、(13) | 38 項目 (名前は一覧のファイル) |
+| Def. VI | 134 | ≈2 | 公理 45、定義 4 | — | — | Def. I、Ax. (i.) | (8)、(13) | 38 項目 (名前は一覧のファイル) |
 | Def. VII | 134 | 定2 | 定理 4、定義 6 | — | — | Def. I、Def. II、Ax. (i.)、(1) | — | — |
-| Def. VIII | 134 | ✓6 | 公理 27、定義 4、構造体の欄 20 | — | — | Def. I、Ax. (i.) | (12) | Ax. (ii.)、(12)、(13) |
-| Ax. (i.) | 135 | 式の行なし (ほかに式でない行 1) | 記号 24 | — | — | — | — | 100 項目 (名前は一覧のファイル) |
+| Def. VIII | 134 | ✓6 | 公理 29、定義 4、構造体の欄 22 | — | — | Def. I、Ax. (i.) | (12) | Ax. (ii.)、(12)、(13) |
+| Ax. (i.) | 135 | 式の行なし (ほかに式でない行 1) | 記号 25 | — | — | — | — | 100 項目 (名前は一覧のファイル) |
 | Ax. (ii.) | 135 | ✓2 | 定理 1、公理 4 | — | — | Def. I、Def. VIII、Ax. (i.) | (1)、(12.1)、(13) | — |
-| Ax. (iii.) | 135 | ✓1 ≈5 | 定理 1、公理 60、構造体の欄 14 | — | — | Def. I、Ax. (i.)、Def. X、(1) | (1)、(13)、(13.2)、(14)、(16)、(20)、(24)、(24.2) | 42 項目 (名前は一覧のファイル) |
-| Def. IX | 135 | ≈2 | 公理 44、構造体の欄 13 | — | — | Def. I | (1)、(24) | 31 項目 (名前は一覧のファイル) |
-| Def. X | 135 | ✓2 | 公理 88、構造体の欄 24 | — | — | Def. I | 19 項目 (名前は一覧のファイル) | 62 項目 (名前は一覧のファイル) |
-| Def. XI | 136 | ✓2 | 公理 25、構造体の欄 8 | — | — | — | — | (38)、(39) |
+| Ax. (iii.) | 135 | ✓1 ≈5 | 定理 1、公理 61、構造体の欄 15 | — | — | Def. I、Ax. (i.)、Def. X、(1) | (1)、(13)、(13.2)、(14)、(16)、(20)、(24)、(24.2) | 42 項目 (名前は一覧のファイル) |
+| Def. IX | 135 | ≈2 | 公理 45、構造体の欄 14 | — | — | Def. I | (1)、(24) | 31 項目 (名前は一覧のファイル) |
+| Def. X | 135 | ✓2 | 公理 90、構造体の欄 26 | — | — | Def. I | 19 項目 (名前は一覧のファイル) | 62 項目 (名前は一覧のファイル) |
+| Def. XI | 136 | ✓2 | 公理 26、構造体の欄 9 | — | — | — | — | (38)、(39) |
 | Def. XII | 136 | ✓2 | 定理 1、公理 5 | — | — | Def. I | — | — |
 | Ax. (iv. a) | 136 | ✓2 (ほかに式でない行 2) | 定理 2、公理 8 | — | — | Def. I | — | — |
 | Ax. (iv. b) | 136 | ✓10 | 定理 6、公理 8 | — | — | Def. I | (1)、(1.1)、(1.3)、(4)、(5)、(6)、(7)、(8)、(10)、(12)、(15) | — |
@@ -131,7 +131,7 @@ Besides the 145 pairs, the derivation of (23) cites “(iv.)” without a letter
 | Ax. (vi.) | 137 | ✓1 (ほかに式でない行 1) | 定理 1、公理 4 | — | — | Def. I | (45) | — |
 | Def. XIII | 138 | ✓4 (ほかに式でない行 2) | 定理 8、定義 11 | — | — | Def. I、Def. X | (36) | Def. XIV、(36)、(44)、(44.1) |
 | Def. XIV | 138 | 定2 (ほかに式でない行 2) | 定理 6、定義 9 | — | — | Def. I、Def. X、Def. XIII | — | — |
-| (1) | 139 | ✓5 ≈1 | 定理 40 | Ax. (iii.)、Def. IX、Def. X | Ax. (ii.)、Ax. (iv. b) | Def. I、Ax. (i.) | (1.1)、(1.3)、(16)、(21) | 40 項目 (名前は一覧のファイル) |
+| (1) | 139 | ✓5 ≈1 | 定理 41 | Ax. (iii.)、Def. IX、Def. X | Ax. (ii.)、Ax. (iv. b) | Def. I、Ax. (i.) | (1.1)、(1.3)、(16)、(21) | 40 項目 (名前は一覧のファイル) |
 | (1.1) | 139 | ✓5 | 定理 4 | (1) | Ax. (iv. b)、Ax. (iv. c) | Def. I、Ax. (i.) | (9)、(13.1)、(19)、(28) | (9)、(16)、(19)、(21) |
 | (1.2) | 139 | ✓2 | 定理 1 | — | — | Def. I、Ax. (i.)、(1) | (19) | (19) |
 | (1.3) | 139 | ✓5 | 定理 4 | (1) | Ax. (iv. b)、Ax. (iv. c) | Def. I、Ax. (i.) | (16)、(18)、(20) | (16)、(18) |
@@ -154,7 +154,7 @@ Besides the 145 pairs, the derivation of (23) cites “(iv.)” without a letter
 | (14) | 141 | ✓3 ≈5 | 定理 8 | Def. X | Ax. (iii.)、(12) | Def. I、Def. VI、Ax. (i.) | (15) | — |
 | (15) | 141 | ✓3 ≈6 | 定理 7 | — | Def. II、Ax. (iv. b)、(8)、(14) | Def. I、Def. VI、Ax. (i.)、Def. X | (16)、(19)、(21)、(22)、(23)、(29) | — |
 | (15.1) | 142 | ✓2 | 定理 2 | Def. X | (6) | Def. I、Def. VI、Ax. (i.) | (16.2) | (16.2) |
-| (16) | 142 | ✓3 ≈3 | 定理 6 | Ax. (iii.)、(1)、(1.3) | (12)、(15) | Def. I、Def. VI、Ax. (i.)、Def. X、(1.1) | (16.2) | (16.1) |
+| (16) | 142 | ✓2 ≈3 ✎1 | 定理 9 | Ax. (iii.)、(1)、(1.3) | (12)、(15) | Def. I、Def. VI、Ax. (i.)、Def. X、(1.1) | (16.2) | (16.1) |
 | (16.1) | 142 | ✓1 ≈1 (ほかに式でない行 1) | 定理 2 | — | — | Def. I、Ax. (i.)、Ax. (iii.)、Def. X、(1)、(16) | — | — |
 | (16.2) | 142 | ✓5 | 定理 5 | (1.4)、(15.1) | (16) | Def. I、Def. VI、Ax. (i.)、Ax. (iii.)、Def. X、(1) | — | (16.3) |
 | (16.3) | 142 | ✓2 | 定理 3 | — | — | Def. I、Ax. (i.)、Ax. (iii.)、Def. X、(1)、(16.2) | (17) | (17) |
@@ -255,8 +255,8 @@ Besides the 145 pairs, the derivation of (23) cites “(iv.)” without a letter
 
 | 引く項目 X | 引かれる項目 Y | 頁の語句 | X の定理 | Y が見える | たどると着く | `#print axioms` |
 |---|---|---|---|---|---|---|
-| (1) | Ax. (ii.) | “by (ii.).” (folio 139) | 40 | 3 | 0 | 0 |
-| (1) | Ax. (iv. b) | “by (iv. b),” (folio 139) | 40 | 3 | 0 | 0 |
+| (1) | Ax. (ii.) | “by (ii.).” (folio 139) | 41 | 3 | 0 | 0 |
+| (1) | Ax. (iv. b) | “by (iv. b),” (folio 139) | 41 | 3 | 0 | 0 |
 | (1.1) | Ax. (iv. b) | “by (iv. b),” (folio 139) | 4 | 0 | 0 | 0 |
 | (1.1) | Ax. (iv. c) | “by (iv. c).” (folio 139) | 4 | 0 | 0 | 0 |
 | (1.3) | Ax. (iv. b) | “by (iv. b),” (folio 139) | 4 | 0 | 0 | 0 |
@@ -288,8 +288,8 @@ Besides the 145 pairs, the derivation of (23) cites “(iv.)” without a letter
 | (15) | (8) | “by (8),” (folio 141)、“by (8).” (folio 142) | 7 | 7 | 0 | — |
 | (15) | (14) | “by (14),” (folio 142) | 7 | 7 | 0 | — |
 | (15.1) | (6) | “This, which is the converse of (15), follows from X. and (6).” (folio 142) | 2 | 1 | 0 | — |
-| (16) | (12) | “by (12) and (iii.).” (folio 142) | 6 | 5 | 0 | — |
-| (16) | (15) | “by (15),” (folio 142) | 6 | 5 | 0 | — |
+| (16) | (12) | “by (12) and (iii.).” (folio 142) | 9 | 5 | 0 | — |
+| (16) | (15) | “by (15),” (folio 142) | 9 | 5 | 0 | — |
 | (16.2) | (16) | “as in (16),” (folio 142) | 5 | 5 | 0 | — |
 | (19) | (15) | “by (15).” (folio 142) | 6 | 4 | 0 | — |
 | (20) | (1.3) | “by (1.3).” (folio 143) | 6 | 3 | 2 | — |
@@ -343,8 +343,8 @@ Besides the 145 pairs, the derivation of (23) cites “(iv.)” without a letter
 - (10) → (8): `10j/th_13_r062` (phases/keynes_part_ii_phase10j.lean:305)
 - (13.2) → Ax. (iii.): `10j/th_13_r093` (phases/keynes_part_ii_phase10j.lean:341)、`6b/th_13_13_2` (phases/keynes_part_ii_phase6b.lean:238)
 - (14) → Ax. (iii.): `10b/th_13_14_r096` (phases/keynes_part_ii_phase10b.lean:794)、`10b/th_13_14_r098` (phases/keynes_part_ii_phase10b.lean:805)、`10b/th_13_14_r101` (phases/keynes_part_ii_phase10b.lean:824)
-- (20) → (1.3): `10b/th_13_20_r144` (phases/keynes_part_ii_phase10b.lean:1001)、`10b/th_13_20_r145` (phases/keynes_part_ii_phase10b.lean:1006)
-- (22) → (9): `10b/th_13_22_r162` (phases/keynes_part_ii_phase10b.lean:1118)、`10b/th_13_22_r163` (phases/keynes_part_ii_phase10b.lean:1123)
+- (20) → (1.3): `10b/th_13_20_r144` (phases/keynes_part_ii_phase10b.lean:1005)、`10b/th_13_20_r145` (phases/keynes_part_ii_phase10b.lean:1010)
+- (22) → (9): `10b/th_13_22_r162` (phases/keynes_part_ii_phase10b.lean:1122)、`10b/th_13_22_r163` (phases/keynes_part_ii_phase10b.lean:1127)
 - (24.6) → Def. X: `10k/th_14_r019` (phases/keynes_part_ii_phase10k.lean:688)
 - (29.2) → (29): `10c/th_14_r064` (phases/keynes_part_ii_phase10c.lean:701)
 - (45) → (12): `10c/th_14_r158` (phases/keynes_part_ii_phase10c.lean:1162)、`10k/th_14_r157` (phases/keynes_part_ii_phase10k.lean:1196)
@@ -373,23 +373,23 @@ Besides the 145 pairs, the derivation of (23) cites “(iv.)” without a letter
 | Def. V | Def. IV | 定義 `NonCertain` | `10i/th_12_r009` (phases/keynes_part_ii_phase10i.lean:417) | 証明 1 |
 | Def. V | Ax. (i.) | 記号 `Cons` | `10i/th_12_r009` (phases/keynes_part_ii_phase10i.lean:417) | 証明 1 |
 | Def. V | (1) | 定理 `th_13_1_i` | `10i/th_12_r009` (phases/keynes_part_ii_phase10i.lean:417) | 証明 1 |
-| Def. VI | Def. I | 記号 `PrI` | `13a/KeynesIrr.cons_of_pos_src` (phases/keynes_part_i_phase13a_irrelevance.lean:120)、`13a/KeynesIrr.cons_of_pos` (phases/keynes_part_i_phase13a_irrelevance.lean:121)、`15a/cons_of_pos` (phases/keynes_part_i_phase15a_ch05_ch08.lean:429) ほか 40 本 | 言明だけ 43 |
-| Def. VI | Ax. (i.) | 記号 `Cons` | `13a/KeynesIrr.cons_of_pos_src` (phases/keynes_part_i_phase13a_irrelevance.lean:120)、`13a/KeynesIrr.cons_of_pos` (phases/keynes_part_i_phase13a_irrelevance.lean:121)、`15a/cons_of_pos` (phases/keynes_part_i_phase15a_ch05_ch08.lean:429) ほか 40 本 | 言明だけ 43 |
+| Def. VI | Def. I | 記号 `PrI` | `13a/KeynesIrr.cons_of_pos_src` (phases/keynes_part_i_phase13a_irrelevance.lean:120)、`13a/KeynesIrr.cons_of_pos` (phases/keynes_part_i_phase13a_irrelevance.lean:121)、`15a/cons_of_pos` (phases/keynes_part_i_phase15a_ch05_ch08.lean:429) ほか 42 本 | 言明だけ 45 |
+| Def. VI | Ax. (i.) | 記号 `Cons` | `13a/KeynesIrr.cons_of_pos_src` (phases/keynes_part_i_phase13a_irrelevance.lean:120)、`13a/KeynesIrr.cons_of_pos` (phases/keynes_part_i_phase13a_irrelevance.lean:121)、`15a/cons_of_pos` (phases/keynes_part_i_phase15a_ch05_ch08.lean:429) ほか 42 本 | 言明だけ 45 |
 | Def. VII | Def. I | 記号 `PrI` | `10f/groupOf` (phases/keynes_part_ii_phase10f.lean:167)、`10g/groupOf` (phases/keynes_part_ii_phase10g.lean:212)、`10g/th_10_VII` (phases/keynes_part_ii_phase10g.lean:215) ほか 1 本 | 証明 3、言明だけ 1 |
 | Def. VII | Def. II | 定理 `th_10_II_conj` | `10g/th_10_VII_conj` (phases/keynes_part_ii_phase10g.lean:223) | 証明 1 |
 | Def. VII | Ax. (i.) | 記号 `Cons` | `10g/th_10_VII_true` (phases/keynes_part_ii_phase10g.lean:219)、`10g/th_10_VII_conj` (phases/keynes_part_ii_phase10g.lean:223)、`10g/th_10_VII_not` (phases/keynes_part_ii_phase10g.lean:228) | 証明 3 |
 | Def. VII | (1) | 定理 `th_13_1_i` | `10g/th_10_VII_not` (phases/keynes_part_ii_phase10g.lean:228) | 証明 1 |
-| Def. VIII | Def. I | 記号 `PrI` | `13a/KeynesIrr.def_VIII_i` (phases/keynes_part_i_phase13a_irrelevance.lean:80)、`13a/KeynesIrr.def_VIII_i_src` (phases/keynes_part_i_phase13a_irrelevance.lean:84)、`10a/def_VIII_i` (phases/keynes_part_ii_phase10a.lean:90) ほか 24 本 | 言明だけ 27 |
-| Def. VIII | Ax. (i.) | 記号 `Cons` | `13a/KeynesIrr.def_VIII_i` (phases/keynes_part_i_phase13a_irrelevance.lean:80)、`10a/def_VIII_i` (phases/keynes_part_ii_phase10a.lean:90)、`10b/def_VIII_i` (phases/keynes_part_ii_phase10b.lean:61) ほか 10 本 | 言明だけ 13 |
+| Def. VIII | Def. I | 記号 `PrI` | `13a/KeynesIrr.def_VIII_i` (phases/keynes_part_i_phase13a_irrelevance.lean:80)、`13a/KeynesIrr.def_VIII_i_src` (phases/keynes_part_i_phase13a_irrelevance.lean:84)、`10a/def_VIII_i` (phases/keynes_part_ii_phase10a.lean:90) ほか 26 本 | 言明だけ 29 |
+| Def. VIII | Ax. (i.) | 記号 `Cons` | `13a/KeynesIrr.def_VIII_i` (phases/keynes_part_i_phase13a_irrelevance.lean:80)、`10a/def_VIII_i` (phases/keynes_part_ii_phase10a.lean:90)、`10b/def_VIII_i` (phases/keynes_part_ii_phase10b.lean:61) ほか 11 本 | 言明だけ 14 |
 | Ax. (ii.) | Def. I | 記号 `PrI` | `10i/th_12_r017` (phases/keynes_part_ii_phase10i.lean:430) | 証明 1 |
 | Ax. (ii.) | Def. VIII | 定義 `KEq` | `P2/ax_ii` (phases/keynes_part_ii_phase2.lean:80)、`3a/ax_ii` (phases/keynes_part_ii_phase3a.lean:57)、`3b/ax_ii` (phases/keynes_part_ii_phase3b.lean:56) ほか 1 本 | 言明だけ 4 |
 | Ax. (ii.) | Ax. (i.) | 記号 `Cons` | `10i/th_12_r017` (phases/keynes_part_ii_phase10i.lean:430) | 証明 1 |
-| Ax. (iii.) | Def. I | 記号 `PrI` | `13a/KeynesIrr.ax_iii_taut` (phases/keynes_part_i_phase13a_irrelevance.lean:116)、`15a/ax_iii_taut` (phases/keynes_part_i_phase15a_ch05_ch08.lean:426)、`19a/ax_iii_taut` (phases/keynes_part_i_phase19a.lean:107) ほか 24 本 | 証明 1、言明だけ 26 |
-| Ax. (iii.) | Ax. (i.) | 記号 `Cons` | `13a/KeynesIrr.ax_iii_taut` (phases/keynes_part_i_phase13a_irrelevance.lean:116)、`15a/ax_iii_taut` (phases/keynes_part_i_phase15a_ch05_ch08.lean:426)、`19a/ax_iii_taut` (phases/keynes_part_i_phase19a.lean:107) ほか 22 本 | 証明 1、言明だけ 24 |
+| Ax. (iii.) | Def. I | 記号 `PrI` | `13a/KeynesIrr.ax_iii_taut` (phases/keynes_part_i_phase13a_irrelevance.lean:116)、`15a/ax_iii_taut` (phases/keynes_part_i_phase15a_ch05_ch08.lean:426)、`19a/ax_iii_taut` (phases/keynes_part_i_phase19a.lean:107) ほか 25 本 | 証明 1、言明だけ 27 |
+| Ax. (iii.) | Ax. (i.) | 記号 `Cons` | `13a/KeynesIrr.ax_iii_taut` (phases/keynes_part_i_phase13a_irrelevance.lean:116)、`15a/ax_iii_taut` (phases/keynes_part_i_phase15a_ch05_ch08.lean:426)、`19a/ax_iii_taut` (phases/keynes_part_i_phase19a.lean:107) ほか 23 本 | 証明 1、言明だけ 25 |
 | Ax. (iii.) | Def. X | 公理 `def_X_left_i` | `10a/th_12_iii_last` (phases/keynes_part_ii_phase10a.lean:220) | 証明 1 |
 | Ax. (iii.) | (1) | 定理 `th_13_1_i` | `10a/th_12_iii_last` (phases/keynes_part_ii_phase10a.lean:220) | 証明 1 |
-| Def. IX | Def. I | 記号 `PrI` | `13a/KeynesIrr.def_IX_i` (phases/keynes_part_i_phase13a_irrelevance.lean:69)、`13b/def_IX_i` (phases/keynes_part_i_phase13b_weight_lines.lean:81)、`15a/def_IX_i` (phases/keynes_part_i_phase15a_ch05_ch08.lean:390) ほか 25 本 | 言明だけ 28 |
-| Def. X | Def. I | 記号 `PrI` | `13a/KeynesIrr.def_X_left_i` (phases/keynes_part_i_phase13a_irrelevance.lean:71)、`13a/KeynesIrr.def_X_right_i` (phases/keynes_part_i_phase13a_irrelevance.lean:73)、`13b/def_X_left_i` (phases/keynes_part_i_phase13b_weight_lines.lean:84) ほか 55 本 | 言明だけ 58 |
+| Def. IX | Def. I | 記号 `PrI` | `13a/KeynesIrr.def_IX_i` (phases/keynes_part_i_phase13a_irrelevance.lean:69)、`13b/def_IX_i` (phases/keynes_part_i_phase13b_weight_lines.lean:81)、`15a/def_IX_i` (phases/keynes_part_i_phase15a_ch05_ch08.lean:390) ほか 26 本 | 言明だけ 29 |
+| Def. X | Def. I | 記号 `PrI` | `13a/KeynesIrr.def_X_left_i` (phases/keynes_part_i_phase13a_irrelevance.lean:71)、`13a/KeynesIrr.def_X_right_i` (phases/keynes_part_i_phase13a_irrelevance.lean:73)、`13b/def_X_left_i` (phases/keynes_part_i_phase13b_weight_lines.lean:84) ほか 57 本 | 言明だけ 60 |
 | Def. XII | Def. I | 記号 `PrI` | `10i/th_12_r031` (phases/keynes_part_ii_phase10i.lean:442) | 証明 1 |
 | Ax. (iv. a) | Def. I | 記号 `PrI` | `10i/th_12_r034` (phases/keynes_part_ii_phase10i.lean:448)、`10i/th_12_r036` (phases/keynes_part_ii_phase10i.lean:453) | 証明 2 |
 | Ax. (iv. b) | Def. I | 記号 `PrI` | `10a/th_12_ivb_mul_lt` (phases/keynes_part_ii_phase10a.lean:243)、`10a/th_12_ivb_mul_lt_unless` (phases/keynes_part_ii_phase10a.lean:252)、`10a/th_12_ivb_add_gt` (phases/keynes_part_ii_phase10a.lean:263) ほか 3 本 | 証明 6 |
@@ -401,8 +401,8 @@ Besides the 145 pairs, the derivation of (23) cites “(iv.)” without a letter
 | Def. XIV | Def. I | 記号 `PrI` | `13a/Irrelevant` (phases/keynes_part_i_phase13a_irrelevance.lean:224)、`19a/Irrelevant` (phases/keynes_part_i_phase19a.lean:192)、`10a/Irrelevant` (phases/keynes_part_ii_phase10a.lean:471) ほか 8 本 | 証明 11 |
 | Def. XIV | Def. X | 公理 `def_X_left_i`、公理 `def_X_right_i` | `10a/th_12_XIV_symm` (phases/keynes_part_ii_phase10a.lean:476)、`10g/th_10_XII_symm` (phases/keynes_part_ii_phase10g.lean:258)、`14a/th_12_XIV_symm` (phases/keynes_part_v_phase14a_bernoulli_premises.lean:251) | 証明 3 |
 | Def. XIV | Def. XIII | 定義 `Independent` | `10a/th_12_XIV_indep` (phases/keynes_part_ii_phase10a.lean:488)、`10g/th_10_XII_indep` (phases/keynes_part_ii_phase10g.lean:270) | 言明だけ 2 |
-| (1) | Def. I | 記号 `PrI` | `13a/th_13_1_i` (phases/keynes_part_i_phase13a_irrelevance.lean:140)、`15a/th_13_1_i` (phases/keynes_part_i_phase15a_ch05_ch08.lean:444)、`19a/th_13_1_i` (phases/keynes_part_i_phase19a.lean:130) ほか 26 本 | 証明 29 |
-| (1) | Ax. (i.) | 記号 `Cons` | `13a/th_13_1_i` (phases/keynes_part_i_phase13a_irrelevance.lean:140)、`15a/th_13_1_i` (phases/keynes_part_i_phase15a_ch05_ch08.lean:444)、`19a/th_13_1_i` (phases/keynes_part_i_phase19a.lean:130) ほか 25 本 | 証明 28 |
+| (1) | Def. I | 記号 `PrI` | `13a/th_13_1_i` (phases/keynes_part_i_phase13a_irrelevance.lean:140)、`15a/th_13_1_i` (phases/keynes_part_i_phase15a_ch05_ch08.lean:444)、`19a/th_13_1_i` (phases/keynes_part_i_phase19a.lean:130) ほか 27 本 | 証明 30 |
+| (1) | Ax. (i.) | 記号 `Cons` | `13a/th_13_1_i` (phases/keynes_part_i_phase13a_irrelevance.lean:140)、`15a/th_13_1_i` (phases/keynes_part_i_phase15a_ch05_ch08.lean:444)、`19a/th_13_1_i` (phases/keynes_part_i_phase19a.lean:130) ほか 26 本 | 証明 29 |
 | (1.1) | Def. I | 記号 `PrI` | `10b/th_13_1_1` (phases/keynes_part_ii_phase10b.lean:390)、`10b/th_13_1_1_r009` (phases/keynes_part_ii_phase10b.lean:395)、`10b/th_13_1_1_r010` (phases/keynes_part_ii_phase10b.lean:399) ほか 1 本 | 証明 3、言明だけ 1 |
 | (1.1) | Ax. (i.) | 記号 `Cons` | `10b/th_13_1_1` (phases/keynes_part_ii_phase10b.lean:390)、`10b/th_13_1_1_r009` (phases/keynes_part_ii_phase10b.lean:395)、`10b/th_13_1_1_r010` (phases/keynes_part_ii_phase10b.lean:399) ほか 1 本 | 証明 4 |
 | (1.2) | Def. I | 記号 `PrI` | `10b/th_13_1_2` (phases/keynes_part_ii_phase10b.lean:413) | 証明 1 |
@@ -464,10 +464,10 @@ Besides the 145 pairs, the derivation of (23) cites “(iv.)” without a letter
 | (15.1) | Def. I | 記号 `PrI` | `10j/th_13_r112` (phases/keynes_part_ii_phase10j.lean:370) | 証明 1 |
 | (15.1) | Def. VI | 公理 `cons_of_pos_src` | `10j/th_13_r112` (phases/keynes_part_ii_phase10j.lean:370) | 証明 1 |
 | (15.1) | Ax. (i.) | 記号 `Cons` | `10j/th_13_r112` (phases/keynes_part_ii_phase10j.lean:370) | 証明 1 |
-| (16) | Def. I | 記号 `PrI` | `10b/th_13_16_r115` (phases/keynes_part_ii_phase10b.lean:879)、`10b/th_13_16_r116` (phases/keynes_part_ii_phase10b.lean:884)、`10b/th_13_16_r117` (phases/keynes_part_ii_phase10b.lean:889) ほか 2 本 | 証明 5 |
-| (16) | Def. VI | 公理 `cons_of_pos` | `10j/th_13_r114` (phases/keynes_part_ii_phase10j.lean:379) | 証明 1 |
-| (16) | Ax. (i.) | 記号 `Cons` | `10b/th_13_16_r115` (phases/keynes_part_ii_phase10b.lean:879)、`10b/th_13_16_r117` (phases/keynes_part_ii_phase10b.lean:889)、`10b/th_13_16_r118` (phases/keynes_part_ii_phase10b.lean:894) ほか 1 本 | 証明 4 |
-| (16) | Def. X | 公理 `def_X_left`、公理 `def_X_left_i` | `10b/th_13_16_r116` (phases/keynes_part_ii_phase10b.lean:884)、`10j/th_13_r114` (phases/keynes_part_ii_phase10j.lean:379)、`7c/th_13_16` (phases/keynes_part_ii_phase7c.lean:165) | 証明 3 |
+| (16) | Def. I | 記号 `PrI` | `10b/th_13_16_r115` (phases/keynes_part_ii_phase10b.lean:879)、`10b/th_13_16_r116` (phases/keynes_part_ii_phase10b.lean:884)、`10b/th_13_16_r117` (phases/keynes_part_ii_phase10b.lean:893) ほか 4 本 | 証明 7 |
+| (16) | Def. VI | 公理 `cons_of_pos` | `10j/th_13_r114` (phases/keynes_part_ii_phase10j.lean:379)、`10m/th_13_16_r117_printed_fails` (phases/keynes_part_ii_phase10m.lean:167) | 証明 2 |
+| (16) | Ax. (i.) | 記号 `Cons` | `10b/th_13_16_r115` (phases/keynes_part_ii_phase10b.lean:879)、`10b/th_13_16_r117` (phases/keynes_part_ii_phase10b.lean:893)、`10b/th_13_16_r118` (phases/keynes_part_ii_phase10b.lean:898) ほか 3 本 | 証明 6 |
+| (16) | Def. X | 公理 `def_X_left`、公理 `def_X_left_i`、公理 `def_X_right_i` | `10b/th_13_16_r116` (phases/keynes_part_ii_phase10b.lean:884)、`10j/th_13_r114` (phases/keynes_part_ii_phase10j.lean:379)、`10m/th_13_16_r117_printed_fails` (phases/keynes_part_ii_phase10m.lean:167) ほか 1 本 | 証明 4 |
 | (16) | (1.1) | 定理 `th_13_1_1` | `10b/th_13_16_r115` (phases/keynes_part_ii_phase10b.lean:879) | 証明 1 |
 | (16.1) | Def. I | 記号 `PrI` | `10j/th_13_r120` (phases/keynes_part_ii_phase10j.lean:398) | 証明 1 |
 | (16.1) | Ax. (i.) | 記号 `Cons` | `10j/th_13_r120` (phases/keynes_part_ii_phase10j.lean:398) | 証明 1 |
@@ -475,12 +475,12 @@ Besides the 145 pairs, the derivation of (23) cites “(iv.)” without a letter
 | (16.1) | Def. X | 公理 `def_X_left` | `7a/th_13_16_1` (phases/keynes_part_ii_phase7a.lean:67) | 証明 1 |
 | (16.1) | (1) | 定理 `th_13_1` | `7a/th_13_16_1` (phases/keynes_part_ii_phase7a.lean:67) | 証明 1 |
 | (16.1) | (16) | 定理 `th_13_r114` | `10j/th_13_r120` (phases/keynes_part_ii_phase10j.lean:398) | 証明 1 |
-| (16.2) | Def. I | 記号 `PrI` | `10b/th_13_16_2_r124` (phases/keynes_part_ii_phase10b.lean:905)、`10b/th_13_16_2_r125` (phases/keynes_part_ii_phase10b.lean:916)、`10b/th_13_16_2_r126` (phases/keynes_part_ii_phase10b.lean:924) ほか 1 本 | 証明 4 |
-| (16.2) | Def. VI | 公理 `cons_of_pos_src` | `10b/th_13_16_2_r125` (phases/keynes_part_ii_phase10b.lean:916) | 証明 1 |
-| (16.2) | Ax. (i.) | 記号 `Cons` | `10b/th_13_16_2_r124` (phases/keynes_part_ii_phase10b.lean:905)、`10b/th_13_16_2_r125` (phases/keynes_part_ii_phase10b.lean:916)、`10b/th_13_16_2_r126` (phases/keynes_part_ii_phase10b.lean:924) ほか 1 本 | 証明 4 |
+| (16.2) | Def. I | 記号 `PrI` | `10b/th_13_16_2_r124` (phases/keynes_part_ii_phase10b.lean:909)、`10b/th_13_16_2_r125` (phases/keynes_part_ii_phase10b.lean:920)、`10b/th_13_16_2_r126` (phases/keynes_part_ii_phase10b.lean:928) ほか 1 本 | 証明 4 |
+| (16.2) | Def. VI | 公理 `cons_of_pos_src` | `10b/th_13_16_2_r125` (phases/keynes_part_ii_phase10b.lean:920) | 証明 1 |
+| (16.2) | Ax. (i.) | 記号 `Cons` | `10b/th_13_16_2_r124` (phases/keynes_part_ii_phase10b.lean:909)、`10b/th_13_16_2_r125` (phases/keynes_part_ii_phase10b.lean:920)、`10b/th_13_16_2_r126` (phases/keynes_part_ii_phase10b.lean:928) ほか 1 本 | 証明 4 |
 | (16.2) | Ax. (iii.) | 公理 `ax_iii_op` | `7c/th_13_16_2` (phases/keynes_part_ii_phase7c.lean:182) | 証明 1 |
-| (16.2) | Def. X | 公理 `def_X_left_i` | `10b/th_13_16_2_r125` (phases/keynes_part_ii_phase10b.lean:916) | 証明 1 |
-| (16.2) | (1) | 定理 `th_13_1`、定理 `th_13_1_i` | `10b/th_13_16_2_r124` (phases/keynes_part_ii_phase10b.lean:905)、`10j/th_13_r123` (phases/keynes_part_ii_phase10j.lean:404)、`7c/th_13_16_2` (phases/keynes_part_ii_phase7c.lean:182) | 証明 3 |
+| (16.2) | Def. X | 公理 `def_X_left_i` | `10b/th_13_16_2_r125` (phases/keynes_part_ii_phase10b.lean:920) | 証明 1 |
+| (16.2) | (1) | 定理 `th_13_1`、定理 `th_13_1_i` | `10b/th_13_16_2_r124` (phases/keynes_part_ii_phase10b.lean:909)、`10j/th_13_r123` (phases/keynes_part_ii_phase10j.lean:404)、`7c/th_13_16_2` (phases/keynes_part_ii_phase7c.lean:182) | 証明 3 |
 | (16.3) | Def. I | 記号 `PrI` | `10j/th_13_r128` (phases/keynes_part_ii_phase10j.lean:420) | 証明 1 |
 | (16.3) | Ax. (i.) | 記号 `Cons` | `10j/th_13_r128` (phases/keynes_part_ii_phase10j.lean:420) | 証明 1 |
 | (16.3) | Ax. (iii.) | 公理 `ax_iii_op` | `7a/th_13_16_3` (phases/keynes_part_ii_phase7a.lean:88)、`7c/th_13_16_3` (phases/keynes_part_ii_phase7c.lean:117) | 証明 2 |
@@ -489,41 +489,41 @@ Besides the 145 pairs, the derivation of (23) cites “(iv.)” without a letter
 | (16.3) | (16.2) | 定理 `th_13_r123` | `10j/th_13_r128` (phases/keynes_part_ii_phase10j.lean:420) | 証明 1 |
 | (17) | Def. I | 記号 `PrI` | `10j/th_13_r131` (phases/keynes_part_ii_phase10j.lean:426) | 証明 1 |
 | (17) | Ax. (i.) | 記号 `Cons` | `10j/th_13_r131` (phases/keynes_part_ii_phase10j.lean:426) | 証明 1 |
-| (18) | Def. I | 記号 `PrI` | `10b/th_13_18_r134` (phases/keynes_part_ii_phase10b.lean:946)、`10b/th_13_18_r135` (phases/keynes_part_ii_phase10b.lean:951)、`10b/th_13_18_r136` (phases/keynes_part_ii_phase10b.lean:957) ほか 2 本 | 証明 3、言明だけ 2 |
-| (18) | Def. VI | 公理 `cons_of_pos` | `10b/th_13_18_r135` (phases/keynes_part_ii_phase10b.lean:951)、`10b/th_13_18_r137` (phases/keynes_part_ii_phase10b.lean:962)、`10j/th_13_r132` (phases/keynes_part_ii_phase10j.lean:436) | 証明 3 |
-| (18) | Ax. (i.) | 記号 `Cons` | `10b/th_13_18_r134` (phases/keynes_part_ii_phase10b.lean:946)、`10b/th_13_18_r135` (phases/keynes_part_ii_phase10b.lean:951)、`10b/th_13_18_r136` (phases/keynes_part_ii_phase10b.lean:957) ほか 2 本 | 証明 5 |
+| (18) | Def. I | 記号 `PrI` | `10b/th_13_18_r134` (phases/keynes_part_ii_phase10b.lean:950)、`10b/th_13_18_r135` (phases/keynes_part_ii_phase10b.lean:955)、`10b/th_13_18_r136` (phases/keynes_part_ii_phase10b.lean:961) ほか 2 本 | 証明 3、言明だけ 2 |
+| (18) | Def. VI | 公理 `cons_of_pos` | `10b/th_13_18_r135` (phases/keynes_part_ii_phase10b.lean:955)、`10b/th_13_18_r137` (phases/keynes_part_ii_phase10b.lean:966)、`10j/th_13_r132` (phases/keynes_part_ii_phase10j.lean:436) | 証明 3 |
+| (18) | Ax. (i.) | 記号 `Cons` | `10b/th_13_18_r134` (phases/keynes_part_ii_phase10b.lean:950)、`10b/th_13_18_r135` (phases/keynes_part_ii_phase10b.lean:955)、`10b/th_13_18_r136` (phases/keynes_part_ii_phase10b.lean:961) ほか 2 本 | 証明 5 |
 | (18) | (1) | 定理 `th_13_1`、定理 `th_13_1_i` | `10j/th_13_r132` (phases/keynes_part_ii_phase10j.lean:436)、`6b/th_13_18` (phases/keynes_part_ii_phase6b.lean:263) | 証明 2 |
-| (19) | Def. I | 記号 `PrI` | `10b/th_13_19_r139` (phases/keynes_part_ii_phase10b.lean:969)、`10b/th_13_19_r140` (phases/keynes_part_ii_phase10b.lean:976)、`10b/th_13_19_r141` (phases/keynes_part_ii_phase10b.lean:987) ほか 1 本 | 証明 4 |
-| (19) | Def. VI | 公理 `cons_of_pos` | `10b/th_13_19_r140` (phases/keynes_part_ii_phase10b.lean:976)、`10j/th_13_r138` (phases/keynes_part_ii_phase10j.lean:450) | 証明 2 |
-| (19) | Ax. (i.) | 記号 `Cons` | `10b/th_13_19_r139` (phases/keynes_part_ii_phase10b.lean:969)、`10b/th_13_19_r140` (phases/keynes_part_ii_phase10b.lean:976)、`10b/th_13_19_r141` (phases/keynes_part_ii_phase10b.lean:987) ほか 1 本 | 証明 4 |
+| (19) | Def. I | 記号 `PrI` | `10b/th_13_19_r139` (phases/keynes_part_ii_phase10b.lean:973)、`10b/th_13_19_r140` (phases/keynes_part_ii_phase10b.lean:980)、`10b/th_13_19_r141` (phases/keynes_part_ii_phase10b.lean:991) ほか 1 本 | 証明 4 |
+| (19) | Def. VI | 公理 `cons_of_pos` | `10b/th_13_19_r140` (phases/keynes_part_ii_phase10b.lean:980)、`10j/th_13_r138` (phases/keynes_part_ii_phase10j.lean:450) | 証明 2 |
+| (19) | Ax. (i.) | 記号 `Cons` | `10b/th_13_19_r139` (phases/keynes_part_ii_phase10b.lean:973)、`10b/th_13_19_r140` (phases/keynes_part_ii_phase10b.lean:980)、`10b/th_13_19_r141` (phases/keynes_part_ii_phase10b.lean:991) ほか 1 本 | 証明 4 |
 | (19) | Ax. (iii.) | 公理 `ax_iii_op` | `P2/th_13_19` (phases/keynes_part_ii_phase2.lean:215)、`3a/th_13_19` (phases/keynes_part_ii_phase3a.lean:120) | 証明 2 |
 | (19) | Def. IX | 公理 `def_IX` | `P2/th_13_19` (phases/keynes_part_ii_phase2.lean:215)、`3a/th_13_19` (phases/keynes_part_ii_phase3a.lean:120) | 証明 2 |
-| (19) | Def. X | 公理 `def_X_left_i`、公理 `def_X_right_i` | `10b/th_13_19_r141` (phases/keynes_part_ii_phase10b.lean:987)、`10j/th_13_r138` (phases/keynes_part_ii_phase10j.lean:450) | 証明 2 |
+| (19) | Def. X | 公理 `def_X_left_i`、公理 `def_X_right_i` | `10b/th_13_19_r141` (phases/keynes_part_ii_phase10b.lean:991)、`10j/th_13_r138` (phases/keynes_part_ii_phase10j.lean:450) | 証明 2 |
 | (19) | (13.1) | 定理 `th_13_r092` | `10j/th_13_r138` (phases/keynes_part_ii_phase10j.lean:450) | 証明 1 |
-| (20) | Def. I | 記号 `PrI` | `10b/th_13_20_r143` (phases/keynes_part_ii_phase10b.lean:993)、`10b/th_13_20_r144` (phases/keynes_part_ii_phase10b.lean:1001)、`10b/th_13_20_r145` (phases/keynes_part_ii_phase10b.lean:1006) ほか 1 本 | 証明 3、言明だけ 1 |
-| (20) | Ax. (i.) | 記号 `Cons` | `10b/th_13_20_r143` (phases/keynes_part_ii_phase10b.lean:993)、`10b/th_13_20_r144` (phases/keynes_part_ii_phase10b.lean:1001)、`10b/th_13_20_r145` (phases/keynes_part_ii_phase10b.lean:1006) ほか 1 本 | 証明 4 |
-| (20) | (1) | 定理 `th_13_1`、定理 `th_13_1_i` | `10b/th_13_20_r145` (phases/keynes_part_ii_phase10b.lean:1006)、`10j/th_13_r142` (phases/keynes_part_ii_phase10j.lean:458)、`P2/th_13_20` (phases/keynes_part_ii_phase2.lean:236) ほか 1 本 | 証明 4 |
+| (20) | Def. I | 記号 `PrI` | `10b/th_13_20_r143` (phases/keynes_part_ii_phase10b.lean:997)、`10b/th_13_20_r144` (phases/keynes_part_ii_phase10b.lean:1005)、`10b/th_13_20_r145` (phases/keynes_part_ii_phase10b.lean:1010) ほか 1 本 | 証明 3、言明だけ 1 |
+| (20) | Ax. (i.) | 記号 `Cons` | `10b/th_13_20_r143` (phases/keynes_part_ii_phase10b.lean:997)、`10b/th_13_20_r144` (phases/keynes_part_ii_phase10b.lean:1005)、`10b/th_13_20_r145` (phases/keynes_part_ii_phase10b.lean:1010) ほか 1 本 | 証明 4 |
+| (20) | (1) | 定理 `th_13_1`、定理 `th_13_1_i` | `10b/th_13_20_r145` (phases/keynes_part_ii_phase10b.lean:1010)、`10j/th_13_r142` (phases/keynes_part_ii_phase10j.lean:458)、`P2/th_13_20` (phases/keynes_part_ii_phase2.lean:236) ほか 1 本 | 証明 4 |
 | (20) | (24) | 定理 `th_24` | `P2/th_13_20` (phases/keynes_part_ii_phase2.lean:236)、`3a/th_13_20` (phases/keynes_part_ii_phase3a.lean:128) | 証明 2 |
-| (21) | Def. I | 記号 `PrI` | `10b/th_13_21_r149` (phases/keynes_part_ii_phase10b.lean:1019)、`10b/th_13_21_r150` (phases/keynes_part_ii_phase10b.lean:1025)、`10b/th_13_21_r151` (phases/keynes_part_ii_phase10b.lean:1032) ほか 6 本 | 証明 9 |
-| (21) | Def. VI | 公理 `cons_of_pos`、公理 `cons_of_pos_src` | `10b/th_13_21_r155` (phases/keynes_part_ii_phase10b.lean:1054)、`10b/th_13_21_r157` (phases/keynes_part_ii_phase10b.lean:1069)、`10b/th_13_21_r156` (phases/keynes_part_ii_phase10b.lean:1097) ほか 1 本 | 証明 4 |
-| (21) | Ax. (i.) | 記号 `Cons` | `10b/th_13_21_r152` (phases/keynes_part_ii_phase10b.lean:1041)、`10b/th_13_21_r155` (phases/keynes_part_ii_phase10b.lean:1054)、`10b/th_13_21_r157` (phases/keynes_part_ii_phase10b.lean:1069) ほか 2 本 | 証明 5 |
+| (21) | Def. I | 記号 `PrI` | `10b/th_13_21_r149` (phases/keynes_part_ii_phase10b.lean:1023)、`10b/th_13_21_r150` (phases/keynes_part_ii_phase10b.lean:1029)、`10b/th_13_21_r151` (phases/keynes_part_ii_phase10b.lean:1036) ほか 6 本 | 証明 9 |
+| (21) | Def. VI | 公理 `cons_of_pos`、公理 `cons_of_pos_src` | `10b/th_13_21_r155` (phases/keynes_part_ii_phase10b.lean:1058)、`10b/th_13_21_r157` (phases/keynes_part_ii_phase10b.lean:1073)、`10b/th_13_21_r156` (phases/keynes_part_ii_phase10b.lean:1101) ほか 1 本 | 証明 4 |
+| (21) | Ax. (i.) | 記号 `Cons` | `10b/th_13_21_r152` (phases/keynes_part_ii_phase10b.lean:1045)、`10b/th_13_21_r155` (phases/keynes_part_ii_phase10b.lean:1058)、`10b/th_13_21_r157` (phases/keynes_part_ii_phase10b.lean:1073) ほか 2 本 | 証明 5 |
 | (21) | Ax. (iii.) | 公理 `ax_iii_ev` | `6b/th_13_21` (phases/keynes_part_ii_phase6b.lean:276) | 証明 1 |
-| (21) | Def. IX | 公理 `def_IX_i` | `10b/th_13_21_r157` (phases/keynes_part_ii_phase10b.lean:1069)、`10j/th_13_r148` (phases/keynes_part_ii_phase10j.lean:473) | 証明 2 |
-| (21) | (1.1) | 定理 `th_13_1_1` | `10b/th_13_21_r152` (phases/keynes_part_ii_phase10b.lean:1041)、`10b/th_13_21_r157` (phases/keynes_part_ii_phase10b.lean:1069) | 証明 2 |
-| (21) | (1.4) | 定理 `th_13_1_4` | `10b/th_13_21_r155` (phases/keynes_part_ii_phase10b.lean:1054) | 証明 1 |
+| (21) | Def. IX | 公理 `def_IX_i` | `10b/th_13_21_r157` (phases/keynes_part_ii_phase10b.lean:1073)、`10j/th_13_r148` (phases/keynes_part_ii_phase10j.lean:473) | 証明 2 |
+| (21) | (1.1) | 定理 `th_13_1_1` | `10b/th_13_21_r152` (phases/keynes_part_ii_phase10b.lean:1045)、`10b/th_13_21_r157` (phases/keynes_part_ii_phase10b.lean:1073) | 証明 2 |
+| (21) | (1.4) | 定理 `th_13_1_4` | `10b/th_13_21_r155` (phases/keynes_part_ii_phase10b.lean:1058) | 証明 1 |
 | (21) | (8) | 定理 `th_13_8` | `6b/th_13_21` (phases/keynes_part_ii_phase6b.lean:276) | 証明 1 |
 | (21) | (9) | 定理 `th_13_9` | `6b/th_13_21` (phases/keynes_part_ii_phase6b.lean:276) | 証明 1 |
-| (22) | Def. I | 記号 `PrI` | `10b/th_13_22_r161` (phases/keynes_part_ii_phase10b.lean:1112)、`10b/th_13_22_r162` (phases/keynes_part_ii_phase10b.lean:1118)、`10b/th_13_22_r163` (phases/keynes_part_ii_phase10b.lean:1123) ほか 1 本 | 証明 4 |
-| (22) | Ax. (i.) | 記号 `Cons` | `10b/th_13_22_r162` (phases/keynes_part_ii_phase10b.lean:1118)、`10b/th_13_22_r163` (phases/keynes_part_ii_phase10b.lean:1123)、`10j/th_13_r160` (phases/keynes_part_ii_phase10j.lean:503) | 証明 3 |
+| (22) | Def. I | 記号 `PrI` | `10b/th_13_22_r161` (phases/keynes_part_ii_phase10b.lean:1116)、`10b/th_13_22_r162` (phases/keynes_part_ii_phase10b.lean:1122)、`10b/th_13_22_r163` (phases/keynes_part_ii_phase10b.lean:1127) ほか 1 本 | 証明 4 |
+| (22) | Ax. (i.) | 記号 `Cons` | `10b/th_13_22_r162` (phases/keynes_part_ii_phase10b.lean:1122)、`10b/th_13_22_r163` (phases/keynes_part_ii_phase10b.lean:1127)、`10j/th_13_r160` (phases/keynes_part_ii_phase10j.lean:503) | 証明 3 |
 | (22) | Def. IX | 公理 `def_IX` | `6b/th_13_22` (phases/keynes_part_ii_phase6b.lean:295) | 証明 1 |
-| (22) | Def. X | 公理 `def_X_left`、公理 `def_X_left_i`、公理 `def_X_right_i` | `10b/th_13_22_r161` (phases/keynes_part_ii_phase10b.lean:1112)、`6b/th_13_22` (phases/keynes_part_ii_phase6b.lean:295) | 証明 2 |
+| (22) | Def. X | 公理 `def_X_left`、公理 `def_X_left_i`、公理 `def_X_right_i` | `10b/th_13_22_r161` (phases/keynes_part_ii_phase10b.lean:1116)、`6b/th_13_22` (phases/keynes_part_ii_phase6b.lean:295) | 証明 2 |
 | (22) | (1) | 定理 `th_13_1` | `6b/th_13_22` (phases/keynes_part_ii_phase6b.lean:295) | 証明 1 |
-| (22) | (10) | 定理 `th_13_10_r065` | `10b/th_13_22_r162` (phases/keynes_part_ii_phase10b.lean:1118) | 証明 1 |
-| (23) | Def. I | 記号 `PrI` | `10b/th_13_23_r167` (phases/keynes_part_ii_phase10b.lean:1131)、`10b/th_13_23_r168` (phases/keynes_part_ii_phase10b.lean:1139)、`10b/th_13_23_r169` (phases/keynes_part_ii_phase10b.lean:1145) ほか 2 本 | 証明 5 |
-| (23) | Def. VI | 公理 `cons_of_pos` | `10b/th_13_23_r170` (phases/keynes_part_ii_phase10b.lean:1150) | 証明 1 |
-| (23) | Ax. (i.) | 記号 `Cons` | `10b/th_13_23_r167` (phases/keynes_part_ii_phase10b.lean:1131)、`10b/th_13_23_r170` (phases/keynes_part_ii_phase10b.lean:1150)、`10j/th_13_r166` (phases/keynes_part_ii_phase10j.lean:510) | 証明 3 |
+| (22) | (10) | 定理 `th_13_10_r065` | `10b/th_13_22_r162` (phases/keynes_part_ii_phase10b.lean:1122) | 証明 1 |
+| (23) | Def. I | 記号 `PrI` | `10b/th_13_23_r167` (phases/keynes_part_ii_phase10b.lean:1135)、`10b/th_13_23_r168` (phases/keynes_part_ii_phase10b.lean:1143)、`10b/th_13_23_r169` (phases/keynes_part_ii_phase10b.lean:1149) ほか 2 本 | 証明 5 |
+| (23) | Def. VI | 公理 `cons_of_pos` | `10b/th_13_23_r170` (phases/keynes_part_ii_phase10b.lean:1154) | 証明 1 |
+| (23) | Ax. (i.) | 記号 `Cons` | `10b/th_13_23_r167` (phases/keynes_part_ii_phase10b.lean:1135)、`10b/th_13_23_r170` (phases/keynes_part_ii_phase10b.lean:1154)、`10j/th_13_r166` (phases/keynes_part_ii_phase10j.lean:510) | 証明 3 |
 | (23) | Def. IX | 公理 `def_IX`、公理 `def_IX_i` | `10j/th_13_r166` (phases/keynes_part_ii_phase10j.lean:510)、`6b/th_13_23` (phases/keynes_part_ii_phase6b.lean:311) | 証明 2 |
-| (23) | Def. X | 公理 `def_X_left`、公理 `def_X_left_i`、公理 `def_X_right_i` | `10b/th_13_23_r167` (phases/keynes_part_ii_phase10b.lean:1131)、`10b/th_13_23_r168` (phases/keynes_part_ii_phase10b.lean:1139)、`10j/th_13_r166` (phases/keynes_part_ii_phase10j.lean:510) ほか 1 本 | 証明 4 |
+| (23) | Def. X | 公理 `def_X_left`、公理 `def_X_left_i`、公理 `def_X_right_i` | `10b/th_13_23_r167` (phases/keynes_part_ii_phase10b.lean:1135)、`10b/th_13_23_r168` (phases/keynes_part_ii_phase10b.lean:1143)、`10j/th_13_r166` (phases/keynes_part_ii_phase10j.lean:510) ほか 1 本 | 証明 4 |
 | (24) | Def. I | 記号 `PrI` | `13a/th_24_i` (phases/keynes_part_i_phase13a_irrelevance.lean:194)、`15a/th_24_i` (phases/keynes_part_i_phase15a_ch05_ch08.lean:497)、`10c/th_24_i` (phases/keynes_part_ii_phase10c.lean:182) ほか 12 本 | 証明 15 |
 | (24) | Def. VI | 公理 `cons_of_pos` | `10c/th_14_r005` (phases/keynes_part_ii_phase10c.lean:324) | 証明 1 |
 | (24) | Ax. (i.) | 記号 `Cons` | `13a/th_24_i` (phases/keynes_part_i_phase13a_irrelevance.lean:194)、`15a/th_24_i` (phases/keynes_part_i_phase15a_ch05_ch08.lean:497)、`10c/th_24_i` (phases/keynes_part_ii_phase10c.lean:182) ほか 11 本 | 証明 14 |
@@ -905,9 +905,9 @@ Besides the 145 pairs, the derivation of (23) cites “(iv.)” without a letter
 | 引く項目 | 引かれる定義・公理 | 頁の語句 | 直接 | `#print axioms` に出る定理 |
 |---|---|---|---|---|
 | (1) | Ax. (ii.) | “by (ii.).” (folio 139) | なし | 0 本 |
-| (1) | Ax. (iii.) | “by (iii.).” (folio 139) | 証明で 11 本 (公理 `ax_iii_op`、公理 `ax_iii_true`) | 40 本 |
-| (1) | Def. IX | “by IX.,” (folio 139) | 証明で 36 本 (公理 `def_IX`、公理 `def_IX_i`) | 40 本 |
-| (1) | Def. X | “by X.” (folio 139) | 証明で 1 本 (公理 `def_X_left_i`) | 29 本 |
+| (1) | Ax. (iii.) | “by (iii.).” (folio 139) | 証明で 11 本 (公理 `ax_iii_op`、公理 `ax_iii_true`) | 41 本 |
+| (1) | Def. IX | “by IX.,” (folio 139) | 証明で 37 本 (公理 `def_IX`、公理 `def_IX_i`) | 41 本 |
+| (1) | Def. X | “by X.” (folio 139) | 証明で 1 本 (公理 `def_X_left_i`) | 30 本 |
 | (1) | Ax. (iv. b) | “by (iv. b),” (folio 139) | なし | 0 本 |
 | (1.1) | Ax. (iv. b) | “by (iv. b),” (folio 139) | なし | 0 本 |
 | (1.1) | Ax. (iv. c) | “by (iv. c).” (folio 139) | なし | 0 本 |
@@ -945,7 +945,7 @@ Besides the 145 pairs, the derivation of (23) cites “(iv.)” without a letter
 | (15) | Def. II | “by II.,” (folio 141) | なし | — (公理・記号の宣言なし) |
 | (15) | Ax. (iv. b) | “by (iv. b),” (folio 141) | なし | 0 本 |
 | (15.1) | Def. X | “This, which is the converse of (15), follows from X. and (6).” (folio 142) | 証明で 2 本 (公理 `def_X_left`、公理 `def_X_left_i`) | 2 本 |
-| (16) | Ax. (iii.) | “by (12) and (iii.).” (folio 142) | 証明で 1 本 (公理 `ax_iii_op`) | 5 本 |
+| (16) | Ax. (iii.) | “by (12) and (iii.).” (folio 142) | 証明で 1 本 (公理 `ax_iii_op`) | 7 本 |
 | (20) | Ax. (iii.) | “by (iii.),” (folio 143) | 証明で 1 本 (公理 `ax_iii_taut`) | 6 本 |
 | (21) | Def. X | “by X.,” (folio 143) | 証明で 6 本 (公理 `def_X_left`、公理 `def_X_left_i`、公理 `def_X_right`、公理 `def_X_right_i`) | 10 本 |
 | (23) | Def. II | “by II. and (iv.),” (folio 143) | なし | — (公理・記号の宣言なし) |
@@ -969,22 +969,22 @@ Besides the 145 pairs, the derivation of (23) cites “(iv.)” without a letter
 
 ## 9. 項目の宣言の拾い方 (B79 の 21 項目のほかの 118 項目)
 
-規則は `docs/ISOLATED_TYPE_2012.md` の 5 節「宣言の拾い方 (規則と結果)」と同じ (道具は `tools/isolated_type.py` の `Item.collect` を呼ぶ)。「台帳」「写し」のほかの規則で拾った宣言の仕分けは次のとおり。入れるのは、その番号の文を述べる宣言 (def・公理・構造体の欄。作用形・確実形・但し書き付き・逆向きなど、書き方の違うものを含む) と、その番号の式の定理 (名前がその番号の形のもの、同じ名前の別ファイルのもの)。除くのは、別の番号 (別の番号のもの)、モデルの上の検算 (規則「モデルの検算」で拾う定理。B79 の裁定どおり一律)、モデルの上の定理 (有限のモデルの中の定理・モデルの集合の補題・公理の組から出ないことをモデルで示す定理。その項目の宣言を、たどった先でも使っていないことを道具が確かめる)、番号の文でない (記法の def、別の構造の上の書き直し)。
+規則は `docs/ISOLATED_TYPE_2012.md` の 5 節「宣言の拾い方 (規則と結果)」と同じ (道具は `tools/isolated_type.py` の `Item.collect` を呼ぶ)。「台帳」「写し」のほかの規則で拾った宣言の仕分けは次のとおり。入れるのは、その番号の文を述べる宣言 (def・公理・構造体の欄。作用形・確実形・但し書き付き・逆向きなど、書き方の違うものを含む) と、その番号の式の定理 (名前がその番号の形のもの、同じ名前の別ファイルのもの)。除くのは、別の番号 (別の番号のもの)、モデルの上の検算 (規則「モデルの検算」で拾う定理。B79 の裁定どおり一律)、モデルの上の定理 (有限のモデルの中の定理・モデルの集合の補題・公理の組から出ないことをモデルで示す定理。その項目の宣言を、たどった先でも使っていないことを道具が確かめる)、番号の文でない (記法の def、別の構造の上の書き直し)、others/ の検討で書いた文 (`others/tp12/axiom_iii_equiv_sources.lean` が、頁の文を定理の仮定に受け取るために命題として書いた def と、その文を phase6c の上で証明し直した定理。項目の宣言に入れているのは phases/ の宣言だけで、others/ の宣言は 1 つも入れていない)。
 
 | 項目 | 台帳が指す | 写し | 規則で拾って入れた宣言 (ファイル; 拾い方) | 規則で拾って除いた宣言 (ファイル; 拾い方): 区分 |
 |---|---|---|---|---|
 | Def. II | 5 本 | 0 本 | 定義 `Certain` (`P2`・`3a`・`3b`・`3c`; docstring・台帳の記録・同名) | — |
-| Def. VI | 1 本 | 10 本 | 公理 `cons_of_pos` (`13a`・`15a`・`19a`・`10a`・`10b`・`10c`・`10d`・`10e`・`10f`・`10g`・`10h`・`10i`・`10j`・`10k`・`10l`・`16a`・`6c`・`9a`・`9b`・`9c`・`14a`・`16b`・`16c`; docstring・同名)<br>公理 `cons_of_pos_src` (`13a`・`19a`・`10a`・`10f`・`10g`・`19b`・`14a`・`16b`・`16c`; docstring・同名)<br>定義 `Inconsistent` (`P2`・`3a`・`3b`・`3c`; docstring・同名) | 定義 `Irrelevant` (`13a`・`19a`・`10a`・`10g`・`P2`・`3a`・`3b`・`3c`・`14a`; 台帳の記録): 別の番号 |
-| Def. VIII | 1 本 | 6 本 | 公理 `def_VIII_i` (`13a`・`10a`・`10b`・`10c`・`10d`・`10e`・`10g`・`10h`・`16a`・`6c`・`6c_inconsistency`・`14a`・`16b`・`16c`; 名前・docstring・同名)<br>公理 `def_VIII_i_src` (`13a`・`10a`・`10g`・`14a`・`16b`・`16c`; 名前・docstring・同名)<br>定義 `KEq` (`P2`・`3a`・`3b`・`3c`; docstring・同名)<br>構造体の欄 `def_VIII` (`16a`; 名前)<br>構造体の欄 `def_VIII_i` (`13a`・`10d`・`10l`・`12b`・`6c_model`・`6c_necessity`・`9b`・`14a`・`16b`; 名前・同名)<br>構造体の欄 `def_VIII_i_bicond` (`6c_necessity`; 名前)<br>構造体の欄 `def_VIII_i_src` (`13a`・`10d`・`10l`・`12b`・`6c_model`・`6c_necessity`・`14a`・`16b`; 名前・同名)<br>構造体の欄 `def_VIII_src` (`16a`; 名前) | 公理 `ax_ii` (`P2`・`3a`・`3b`・`3c`; 台帳の記録): 別の番号<br>定理 `cmodel_def_VIII_i` (`16b`; docstring・モデルの検算): モデルの上の検算<br>定理 `cmodel_def_VIII_i_src` (`16b`; docstring・モデルの検算): モデルの上の検算<br>定理 `csubset_miff_iff` (`16b`; docstring): モデルの上の定理<br>定理 `finPr_VIII` (`9c`; docstring): モデルの上の定理<br>定理 `m_def_VIII` (`others/tp15x17/limits_55_sharp`; モデルの検算): モデルの上の検算<br>定理 `m_def_VIII_src` (`others/tp15x17/limits_55_sharp`; モデルの検算): モデルの上の検算<br>定理 `model_def_VIII` (`16a`; モデルの検算): モデルの上の検算<br>定理 `model_def_VIII_back_fails` (`6c_necessity`; docstring・モデルの検算): モデルの上の検算<br>定理 `model_def_VIII_i` (`13a`・`10d`・`10l`・`12b`・`6c_model`・`6c_necessity`・`9b`・`14a`; docstring・モデルの検算): モデルの上の検算<br>定理 `model_def_VIII_i_src` (`13a`・`10d`・`10l`・`12b`・`6c_model`・`6c_necessity`・`14a`; docstring・モデルの検算): モデルの上の検算<br>定理 `model_def_VIII_src` (`16a`; モデルの検算): モデルの上の検算<br>定理 `not_def_VIII_back` (`6c_necessity`; docstring): モデルの上の定理<br>定理 `subset_miff_iff` (`10d`・`10l`・`12b`・`6c_model`・`6c_necessity`・`9b`・`14a`; docstring): モデルの上の定理<br>定理 `th_12_r017` (`10i`; 台帳の記録): 別の番号<br>定義 `KEqM` (`7i_model`; docstring): モデルの上の定理 |
-| Ax. (ii.) | 5 本 | 0 本 | — | 定理 `m_ax_ii` (`7i_model`; モデルの検算): モデルの上の検算<br>定理 `model_ax_ii` (`12b`; docstring・モデルの検算): モデルの上の検算 |
-| Ax. (iii.) | 2 本 | 12 本 | 公理 `ax_iii_all` (`9b`; 名前・docstring)<br>公理 `ax_iii_ev` (`6a`・`6b`; 名前・docstring・同名)<br>公理 `ax_iii_op` (`P2`・`3a`・`3b`・`3c`・`3d`・`4`・`5`・`6a`・`6b`・`7a`・`7b`・`7c`・`7e`・`7g`・`7h`・`7i`・`pilot`; 名前・docstring・同名)<br>公理 `ax_iii_pedantic` (`6c_skeleton`; 名前・docstring)<br>公理 `ax_iii_taut` (`13a`・`15a`・`19a`・`10a`・`10f`・`10g`・`6c_inconsistency`・`9b`・`14a`・`16b`・`16c`; 名前・docstring・同名)<br>公理 `ax_iii_true` (`P2`・`3a`・`3b`・`3c`・`3d`・`4`・`5`・`6a`・`6b`・`7a`・`7b`・`7c`・`7g`・`7h`・`7i`; 名前・docstring・同名)<br>構造体の欄 `ax_iii_all` (`9b`・`9b`; 名前・同名)<br>構造体の欄 `ax_iii_taut` (`13a`・`10d`・`10l`・`12b`・`6c_model`・`6c_necessity`・`9b`・`9c`・`14a`・`16b`; 名前・同名)<br>構造体の欄 `ax_iii_taut_cons` (`6c_necessity`・`6c_necessity`; 名前・同名) | 定理 `finPr_taut` (`9c`; docstring): モデルの上の定理<br>定理 `m_ax_iii_ev` (`7i_model`; モデルの検算): モデルの上の検算<br>定理 `m_ax_iii_op` (`7i_model`; モデルの検算): モデルの上の検算<br>定理 `m_ax_iii_true` (`7i_model`; モデルの検算): モデルの上の検算<br>定理 `model_ax_iii_all` (`9b`; モデルの検算): モデルの上の検算<br>定理 `model_ax_iii_taut` (`13a`・`10d`・`10l`・`12b`・`6c_model`・`6c_necessity`・`9b`・`14a`; docstring・モデルの検算): モデルの上の検算<br>帰納型 `Pr4` (`others/tp12/axiom_iii_comm_assoc`; docstring): 番号の文でない |
-| Def. IX | 15 本 | 16 本 | 公理 `def_IX_i` (`13a`・`13b`・`15a`・`19a`・`8dp`・`10a`・`10f`・`10g`・`6c_inconsistency`・`9b`・`14a`・`16b`・`16c`; 名前・docstring・同名)<br>構造体の欄 `def_IX` (`16a`; 名前)<br>構造体の欄 `def_IX_i` (`13a`・`10d`・`10l`・`12b`・`6c_model`・`6c_necessity`・`6c_necessity`・`9b`・`9b`・`9c`・`14a`・`16b`; 名前・同名) | 定理 `cmodel_def_IX_i` (`16b`; docstring・モデルの検算): モデルの上の検算<br>定理 `finPr_IX` (`9c`; docstring): モデルの上の定理<br>定理 `m_def_IX` (`others/tp15x17/limits_55_sharp`・`7i_model`; モデルの検算): モデルの上の検算<br>定理 `model_def_IX` (`16a`; モデルの検算): モデルの上の検算<br>定理 `model_def_IX_i` (`13a`・`10d`・`10l`・`12b`・`6c_model`・`6c_necessity`・`9b`・`14a`; docstring・モデルの検算): モデルの上の検算 |
-| Def. X | 30 本 | 30 本 | 公理 `def_X_left_i` (`13a`・`13b`・`15a`・`19a`・`8dp`・`10a`・`10f`・`10g`・`6c_inconsistency`・`9b`・`19b`・`14a`・`16b`・`16c`; 名前・docstring・同名)<br>公理 `def_X_right_i` (`13a`・`13b`・`15a`・`19a`・`8dp`・`10a`・`10f`・`10g`・`6c_inconsistency`・`9b`・`19b`・`14a`・`16b`・`16c`; 名前・docstring・同名)<br>構造体の欄 `def_X_left_i` (`13a`・`10d`・`10l`・`12b`・`6c_model`・`6c_necessity`・`6c_necessity`・`9b`・`9b`・`9c`・`14a`・`16b`; 名前・同名)<br>構造体の欄 `def_X_right_i` (`13a`・`10d`・`10l`・`12b`・`6c_model`・`6c_necessity`・`6c_necessity`・`9b`・`9b`・`9c`・`14a`・`16b`; 名前・同名) | 公理 `ax_ii` (`P2`・`3a`・`3b`・`3c`; 台帳の記録): 別の番号<br>定理 `cmodel_def_X_left_i` (`16b`; docstring・モデルの検算): モデルの上の検算<br>定理 `cmodel_def_X_right_i` (`16b`; docstring・モデルの検算): モデルの上の検算<br>定理 `corrected_form_holds` (`9b`; docstring): モデルの上の定理<br>定理 `finPr_X_left` (`9c`; docstring): モデルの上の定理<br>定理 `finPr_X_right` (`9c`; docstring): モデルの上の定理<br>定理 `m_def_X` (`10f`; モデルの検算): モデルの上の検算<br>定理 `m_def_X_left` (`others/tp15x17/limits_55_sharp`・`7i_model`; モデルの検算): モデルの上の検算<br>定理 `m_def_X_right` (`others/tp15x17/limits_55_sharp`・`7i_model`; モデルの検算): モデルの上の検算<br>定理 `model_def_X_left_fails` (`16a`; モデルの検算): モデルの上の検算<br>定理 `model_def_X_left_i` (`13a`・`10d`・`10l`・`12b`・`6c_model`・`6c_necessity`・`9b`・`14a`; docstring・モデルの検算): モデルの上の検算<br>定理 `model_def_X_right_i` (`13a`・`10d`・`10l`・`12b`・`6c_model`・`6c_necessity`・`9b`・`14a`; docstring・モデルの検算): モデルの上の検算<br>定理 `model_satisfies_X_instances` (`7i`; docstring): モデルの上の定理<br>定理 `stmt56_1_needs_def_X` (`others/tp15x17/limits_55_sharp`; docstring): モデルの上の定理<br>定理 `th_12_r017` (`10i`; 台帳の記録): 別の番号 |
+| Def. VI | 1 本 | 11 本 | 公理 `cons_of_pos` (`13a`・`15a`・`19a`・`10a`・`10b`・`10c`・`10d`・`10e`・`10f`・`10g`・`10h`・`10i`・`10j`・`10k`・`10l`・`10m`・`16a`・`6c`・`9a`・`9b`・`9c`・`14a`・`16b`・`16c`; docstring・同名)<br>公理 `cons_of_pos_src` (`13a`・`19a`・`10a`・`10f`・`10g`・`19b`・`14a`・`16b`・`16c`; docstring・同名)<br>定義 `Inconsistent` (`P2`・`3a`・`3b`・`3c`; docstring・同名) | 定義 `Irrelevant` (`13a`・`19a`・`10a`・`10g`・`P2`・`3a`・`3b`・`3c`・`14a`; 台帳の記録): 別の番号 |
+| Def. VIII | 1 本 | 7 本 | 公理 `def_VIII_i` (`13a`・`10a`・`10b`・`10c`・`10d`・`10e`・`10g`・`10h`・`10m`・`16a`・`6c`・`6c_inconsistency`・`14a`・`16b`・`16c`; 名前・docstring・同名)<br>公理 `def_VIII_i_src` (`13a`・`10a`・`10g`・`14a`・`16b`・`16c`; 名前・docstring・同名)<br>定義 `KEq` (`P2`・`3a`・`3b`・`3c`; docstring・同名)<br>構造体の欄 `def_VIII` (`16a`; 名前)<br>構造体の欄 `def_VIII_i` (`13a`・`10d`・`10l`・`10m`・`12b`・`6c_model`・`6c_necessity`・`9b`・`14a`・`16b`; 名前・同名)<br>構造体の欄 `def_VIII_i_bicond` (`6c_necessity`; 名前)<br>構造体の欄 `def_VIII_i_src` (`13a`・`10d`・`10l`・`10m`・`12b`・`6c_model`・`6c_necessity`・`14a`・`16b`; 名前・同名)<br>構造体の欄 `def_VIII_src` (`16a`; 名前) | 公理 `ax_ii` (`P2`・`3a`・`3b`・`3c`; 台帳の記録): 別の番号<br>定理 `cmodel_def_VIII_i` (`16b`; docstring・モデルの検算): モデルの上の検算<br>定理 `cmodel_def_VIII_i_src` (`16b`; docstring・モデルの検算): モデルの上の検算<br>定理 `csubset_miff_iff` (`16b`; docstring): モデルの上の定理<br>定理 `finPr_VIII` (`9c`; docstring): モデルの上の定理<br>定理 `m_def_VIII` (`others/tp15x17/limits_55_sharp`; モデルの検算): モデルの上の検算<br>定理 `m_def_VIII_src` (`others/tp15x17/limits_55_sharp`; モデルの検算): モデルの上の検算<br>定理 `model_def_VIII` (`16a`; モデルの検算): モデルの上の検算<br>定理 `model_def_VIII_back_fails` (`6c_necessity`; docstring・モデルの検算): モデルの上の検算<br>定理 `model_def_VIII_i` (`13a`・`10d`・`10l`・`10m`・`12b`・`6c_model`・`6c_necessity`・`9b`・`14a`; docstring・モデルの検算): モデルの上の検算<br>定理 `model_def_VIII_i_src` (`13a`・`10d`・`10l`・`10m`・`12b`・`6c_model`・`6c_necessity`・`14a`; docstring・モデルの検算): モデルの上の検算<br>定理 `model_def_VIII_src` (`16a`; モデルの検算): モデルの上の検算<br>定理 `not_def_VIII_back` (`6c_necessity`; docstring): モデルの上の定理<br>定理 `subset_miff_iff` (`10d`・`10l`・`10m`・`12b`・`6c_model`・`6c_necessity`・`9b`・`14a`; docstring): モデルの上の定理<br>定理 `th_12_r017` (`10i`; 台帳の記録): 別の番号<br>定義 `KEqM` (`7i_model`; docstring): モデルの上の定理 |
+| Ax. (ii.) | 5 本 | 0 本 | — | 定理 `m_ax_ii` (`7i_model`; モデルの検算): モデルの上の検算<br>定理 `model_ax_ii` (`12b`; docstring・モデルの検算): モデルの上の検算<br>定理 `stmtII_holds` (`others/tp12/axiom_iii_equiv_sources`; docstring): others/ の検討で書いた文<br>定義 `StmtII` (`others/tp12/axiom_iii_equiv_sources`; docstring): others/ の検討で書いた文 |
+| Ax. (iii.) | 2 本 | 13 本 | 公理 `ax_iii_all` (`9b`; 名前・docstring)<br>公理 `ax_iii_ev` (`6a`・`6b`; 名前・docstring・同名)<br>公理 `ax_iii_op` (`P2`・`3a`・`3b`・`3c`・`3d`・`4`・`5`・`6a`・`6b`・`7a`・`7b`・`7c`・`7e`・`7g`・`7h`・`7i`・`pilot`; 名前・docstring・同名)<br>公理 `ax_iii_pedantic` (`6c_skeleton`; 名前・docstring)<br>公理 `ax_iii_taut` (`13a`・`15a`・`19a`・`10a`・`10f`・`10g`・`6c_inconsistency`・`9b`・`14a`・`16b`・`16c`; 名前・docstring・同名)<br>公理 `ax_iii_true` (`P2`・`3a`・`3b`・`3c`・`3d`・`4`・`5`・`6a`・`6b`・`7a`・`7b`・`7c`・`7g`・`7h`・`7i`; 名前・docstring・同名)<br>構造体の欄 `ax_iii_all` (`9b`・`9b`; 名前・同名)<br>構造体の欄 `ax_iii_taut` (`13a`・`10d`・`10l`・`10m`・`12b`・`6c_model`・`6c_necessity`・`9b`・`9c`・`14a`・`16b`; 名前・同名)<br>構造体の欄 `ax_iii_taut_cons` (`6c_necessity`・`6c_necessity`; 名前・同名) | 定理 `finPr_taut` (`9c`; docstring): モデルの上の定理<br>定理 `m_ax_iii_ev` (`7i_model`; モデルの検算): モデルの上の検算<br>定理 `m_ax_iii_op` (`7i_model`; モデルの検算): モデルの上の検算<br>定理 `m_ax_iii_true` (`7i_model`; モデルの検算): モデルの上の検算<br>定理 `model_ax_iii_all` (`9b`; モデルの検算): モデルの上の検算<br>定理 `model_ax_iii_taut` (`13a`・`10d`・`10l`・`10m`・`12b`・`6c_model`・`6c_necessity`・`9b`・`14a`; docstring・モデルの検算): モデルの上の検算<br>定義 `StmtLine3` (`others/tp12/axiom_iii_equiv_sources`; docstring): others/ の検討で書いた文<br>帰納型 `Pr4` (`others/tp12/axiom_iii_comm_assoc`; docstring): 番号の文でない |
+| Def. IX | 15 本 | 17 本 | 公理 `def_IX_i` (`13a`・`13b`・`15a`・`19a`・`8dp`・`10a`・`10f`・`10g`・`6c_inconsistency`・`9b`・`14a`・`16b`・`16c`; 名前・docstring・同名)<br>構造体の欄 `def_IX` (`16a`; 名前)<br>構造体の欄 `def_IX_i` (`13a`・`10d`・`10l`・`10m`・`12b`・`6c_model`・`6c_necessity`・`6c_necessity`・`9b`・`9b`・`9c`・`14a`・`16b`; 名前・同名) | 定理 `cmodel_def_IX_i` (`16b`; docstring・モデルの検算): モデルの上の検算<br>定理 `finPr_IX` (`9c`; docstring): モデルの上の定理<br>定理 `m_def_IX` (`others/tp15x17/limits_55_sharp`・`7i_model`; モデルの検算): モデルの上の検算<br>定理 `model_def_IX` (`16a`; モデルの検算): モデルの上の検算<br>定理 `model_def_IX_i` (`13a`・`10d`・`10l`・`10m`・`12b`・`6c_model`・`6c_necessity`・`9b`・`14a`; docstring・モデルの検算): モデルの上の検算 |
+| Def. X | 30 本 | 32 本 | 公理 `def_X_left_i` (`13a`・`13b`・`15a`・`19a`・`8dp`・`10a`・`10f`・`10g`・`6c_inconsistency`・`9b`・`19b`・`14a`・`16b`・`16c`; 名前・docstring・同名)<br>公理 `def_X_right_i` (`13a`・`13b`・`15a`・`19a`・`8dp`・`10a`・`10f`・`10g`・`6c_inconsistency`・`9b`・`19b`・`14a`・`16b`・`16c`; 名前・docstring・同名)<br>構造体の欄 `def_X_left_i` (`13a`・`10d`・`10l`・`10m`・`12b`・`6c_model`・`6c_necessity`・`6c_necessity`・`9b`・`9b`・`9c`・`14a`・`16b`; 名前・同名)<br>構造体の欄 `def_X_right_i` (`13a`・`10d`・`10l`・`10m`・`12b`・`6c_model`・`6c_necessity`・`6c_necessity`・`9b`・`9b`・`9c`・`14a`・`16b`; 名前・同名) | 公理 `ax_ii` (`P2`・`3a`・`3b`・`3c`; 台帳の記録): 別の番号<br>定理 `cmodel_def_X_left_i` (`16b`; docstring・モデルの検算): モデルの上の検算<br>定理 `cmodel_def_X_right_i` (`16b`; docstring・モデルの検算): モデルの上の検算<br>定理 `corrected_form_holds` (`9b`; docstring): モデルの上の定理<br>定理 `finPr_X_left` (`9c`; docstring): モデルの上の定理<br>定理 `finPr_X_right` (`9c`; docstring): モデルの上の定理<br>定理 `m_def_X` (`10f`; モデルの検算): モデルの上の検算<br>定理 `m_def_X_left` (`others/tp15x17/limits_55_sharp`・`7i_model`; モデルの検算): モデルの上の検算<br>定理 `m_def_X_right` (`others/tp15x17/limits_55_sharp`・`7i_model`; モデルの検算): モデルの上の検算<br>定理 `model_def_X_left_fails` (`16a`; モデルの検算): モデルの上の検算<br>定理 `model_def_X_left_i` (`13a`・`10d`・`10l`・`10m`・`12b`・`6c_model`・`6c_necessity`・`9b`・`14a`; docstring・モデルの検算): モデルの上の検算<br>定理 `model_def_X_right_i` (`13a`・`10d`・`10l`・`10m`・`12b`・`6c_model`・`6c_necessity`・`9b`・`14a`; docstring・モデルの検算): モデルの上の検算<br>定理 `model_satisfies_X_instances` (`7i`; docstring): モデルの上の定理<br>定理 `stmt56_1_needs_def_X` (`others/tp15x17/limits_55_sharp`; docstring): モデルの上の定理<br>定理 `th_12_r017` (`10i`; 台帳の記録): 別の番号 |
 | Ax. (iv. b) | 10 本 | 0 本 | 公理 `ax_ivb_add_eq` (`12a`; 名前)<br>公理 `ax_ivb_add_gt` (`12a`; 名前)<br>公理 `ax_ivb_mul_eq` (`12a`; 名前)<br>公理 `ax_ivb_mul_lt` (`12a`; 名前) | 定理 `m_ax_ivb` (`7i_model`; モデルの検算): モデルの上の検算<br>定義 `Irrelevant` (`13a`・`19a`・`10a`・`10g`・`P2`・`3a`・`3b`・`3c`・`14a`; 台帳の記録): 別の番号 |
 | Ax. (iv. c) | 6 本 | 0 本 | 公理 `ax_ivc` (`P2`・`3a`・`3b`・`3c`; 名前・同名)<br>公理 `ax_ivc_add` (`12a`; 名前)<br>公理 `ax_ivc_mul` (`12a`; 名前) | 定理 `m_ax_ivc` (`7i_model`; モデルの検算): モデルの上の検算 |
 | Def. XIII | 7 本 | 5 本 | 定理 `independent_intro` (`10i`; docstring)<br>定義 `Independent` (`10a`・`10c`・`10g`・`10i`・`10k`・`14a`; docstring・判定欄・台帳の記録・同名) | 定理 `th_14_36_i` (`10i`; 判定欄・台帳の記録): 別の番号 |
 | Def. XIV | 6 本 | 3 本 | 定理 `th_12_XIV_indep` (`10a`; docstring)<br>定理 `th_12_XIV_symm` (`10a`・`14a`; docstring・同名)<br>定義 `Irrelevant` (`13a`・`19a`・`14a`; docstring・台帳の記録・同名) | — |
-| (1) | 7 本 | 22 本 | 定理 `th_13_1_i` (`13a`・`15a`・`19a`・`10a`・`10f`・`10g`・`6c_inconsistency`・`9b`・`14a`・`16b`・`16c`; 同名) | — |
+| (1) | 7 本 | 23 本 | 定理 `th_13_1_i` (`13a`・`15a`・`19a`・`10a`・`10f`・`10g`・`6c_inconsistency`・`9b`・`14a`・`16b`・`16c`; 同名) | — |
 | (2) | 2 本 | 0 本 | 定理 `th_13_2` (`P2`; 名前) | — |
 | (3) | 2 本 | 0 本 | 定理 `th_13_3` (`P2`; 名前) | — |
 | (10) | 7 本 | 0 本 | 定理 `th_13_10` (`6b`; 名前) | — |
@@ -1016,14 +1016,12 @@ Besides the 145 pairs, the derivation of (23) cites “(iv.)” without a letter
 | (58.2) | 7 本 | 0 本 | 定理 `th_17_58_2` (`5`; 名前) | — |
 
 - 118 項目のうち、「台帳」「写し」のほかに何も拾われなかった項目: 77 個。B79 の 21 項目の仕分けは `docs/ISOLATED_TYPE_2012.md` の 5 節。
-- 除いた宣言 (139 項目の合計、項目ごとに数える): モデルの上の検算 90 行、モデルの上の定理 18 行、別の番号 66 行、番号の文でない 4 行。理由つきの全件は `PART_II_PRINT_VS_LEAN_decls.tsv` の「除いた」の行。
-- 仕分けで決めたこと (B88 修正 r1 の裁定で、そのままでよいとされた): 定義 VI の逆向きの公理 `cons_of_pos` (docstring が「Def. VI の逆向き」と名指す) を定義 VI の項目の宣言に入れた。公理 (iii.) は、作用形 `ax_iii_op`・確実形 `ax_iii_true`・証拠の側の形 `ax_iii_ev`・但し書き付きの `ax_iii_taut`・量化子への拡張 `ax_iii_all` を、どれも公理 (iii.) の項目の宣言に入れた。第 I 部のファイルの `Irrelevant` (folio 55 の無関連) は、同じ名前の def として定義 XIV の項目の宣言に入れた。
+- 除いた宣言 (139 項目の合計、項目ごとに数える): モデルの上の検算 97 行、モデルの上の定理 19 行、別の番号 66 行、番号の文でない 4 行、others/ の検討で書いた文 3 行。理由つきの全件は `PART_II_PRINT_VS_LEAN_decls.tsv` の「除いた」の行。
+- 仕分けで決めたこと (B88 修正 r1 の裁定で、そのままでよいとされた): 定義 VI の逆向きの公理 `cons_of_pos` (docstring が「Def. VI の逆向き」と名指す) を定義 VI の項目の宣言に入れた。公理 (iii.) は、作用形 `ax_iii_op`・確実形 `ax_iii_true`・証拠の側の形 `ax_iii_ev`・但し書き付きの `ax_iii_taut`・量化子への拡張 `ax_iii_all` を、どれも公理 (iii.) の項目の宣言に入れた。第 I 部のファイルの `Irrelevant` (folio 55 の無関連) は、同じ名前の def として定義 XIV の項目の宣言に入れた。記法「⊃」の def `iimp` (phase10j) は、(16.1)・(16.3)・(17) の行の Lean 欄の括弧の中に名前が書かれているので拾われるが、行の定理の言明を書くのに使う記号で、その番号の式の定理ではないので、3 項目とも項目の宣言から除いた。
+- 仕分けで決めたこと (5 つ目。司令塔の裁定、B90 r1): `others/tp12/axiom_iii_equiv_sources` の def `StmtII` と定理 `stmtII_holds` (公理 (ii.))、def `StmtLine3` (公理 (iii.)) は、docstring の先頭がその番号の見出しなので拾われるが、項目の宣言から除いた (除いた区分「others/ の検討で書いた文」。区分の名は、この道具の中の仕分けの名)。項目の宣言に入れているのは、台帳が指す宣言と、その写し・書き方の違うもので、`phases/` の検証の中に置かれたものだけである。この 3 本は、頁の文から何が出るかを調べるために `others/` で書き直した命題と、その証明し直しなので、モデルの上の検算を一律に除いている (B79 修正 r2 の裁定) のと同じ扱いにした。
 
-**台帳の Lean 欄の名前のうち、dump に宣言が無いもの**: 3 件。
+**台帳の Lean 欄の名前のうち、dump に宣言が無いもの**: 0 件。
 
-- Def. IX の行 ch12-026: `7d/def_IX` — `phases/keynes_part_ii_phase7d.lean` に `def_IX` の宣言が無い (Lean 欄の略号の並びに、この名前を宣言していないファイルが入っている)。
-- Def. X の行 ch12-027: `7a/def_X_right` — `phases/keynes_part_ii_phase7a.lean` に `def_X_right` の宣言が無い (Lean 欄の略号の並びに、この名前を宣言していないファイルが入っている)。
-- Def. X の行 ch12-027: `7c/def_X_right` — `phases/keynes_part_ii_phase7c.lean` に `def_X_right` の宣言が無い (Lean 欄の略号の並びに、この名前を宣言していないファイルが入っている)。
 
 **2 つの項目に入る定理**: 12 本。
 
@@ -1051,7 +1049,7 @@ Besides the 145 pairs, the derivation of (23) cites “(iv.)” without a letter
 
 `docs/ISOLATED_TYPE_2012.md` の 3 節の分類と、この道具の結果を比べる。確かめること: (1) 文書の分類が、いまの Lean ファイルから B79 の道具の決め方 (`isolated_type.Item`) で出る分類と同じ。(2) 項目の行 (B79 は番号の欄、この道具は項目 ID の欄で拾う) が同じ。(3) 項目の宣言が同じ。(4) 頁の引用の有無・引く項目が、B79 の表 `PRINT` と `statements.json` で同じ。(5) この道具が「使う定理」とした宣言が、B79 の道具の「使う宣言」にある。(6) 分類「両方で孤立」「導かれる」「証明の対象でない」の項目で、この道具の結果がそれと両立する。食い違いがあっても、この道具は B79 の文書を直さない。
 
-比べた相手は、v1.47 の `docs/ISOLATED_TYPE_2012.md` である (リポジトリの v1.47 にあるファイル。SHA-256 の初めの 12 桁 `9a77bdda040d`)。下の食い違いの件数は v1.47 の時点のもので、相手の文書が作り直されれば変わりうる。
+比べた相手は、v1.48 の `docs/ISOLATED_TYPE_2012.md` を、そのあとに B90 r1 で作り直したものである (リポジトリの v1.48 にあるファイルとは内容が違う。SHA-256 の初めの 12 桁 `46298df6f77a`)。下の食い違いの件数はこの作り直したファイルについてのもので、相手の文書がまた作り直されれば変わりうる。
 
 | 項目 | B79 の文書の分類 | いまの Lean ファイルでの分類 (B79 の決め方) | 頁: 引く / 引かれる | Lean: この項目を使う項目 (うち定理で) | B79 の数え方での使う定理 (項目の外の全部) | 食い違い |
 |---|---|---|---|---|---|---|
@@ -1062,33 +1060,31 @@ Besides the 145 pairs, the derivation of (23) cites “(iv.)” without a letter
 | (56.4) | 印刷では孤立、Lean では導かれる | 印刷では孤立、Lean では導かれる | 0 / 0 | 0 (0) | 0 | なし |
 | (56.5) | 印刷では孤立、Lean では使われる | 印刷では孤立、Lean では使われる | 0 / 0 | 0 (0) | 1 | なし |
 | (57.5) | 印刷では孤立、Lean では導かれる | 印刷では孤立、Lean では導かれる | 0 / 0 | 0 (0) | 0 | なし |
-| (57.6) | 印刷では孤立、Lean では導かれる | 印刷では孤立、Lean では使われる | 0 / 0 | 0 (0) | 2 | docs/ISOLATED_TYPE_2012.md の分類「印刷では孤立、Lean では導かれる」と、いまの Lean ファイルから B79 の道具の決め方で出る分類「印刷では孤立、Lean では使われる」が違う |
+| (57.6) | 印刷では孤立、Lean では使われる | 印刷では孤立、Lean では使われる | 0 / 0 | 0 (0) | 2 | なし |
 | (58.3) | 印刷では孤立、Lean では使われる | 印刷では孤立、Lean では使われる | 0 / 0 | 2 (2) | 2 | なし |
-| Ax. (i.) | 印刷では孤立、Lean では使われる | 印刷では孤立、Lean では使われる | 0 / 0 | 100 (98) | 880 | なし |
+| Ax. (i.) | 印刷では孤立、Lean では使われる | 印刷では孤立、Lean では使われる | 0 / 0 | 100 (98) | 920 | なし |
 | Ax. (iv. a) | 印刷では孤立、Lean では導かれる | 印刷では孤立、Lean では導かれる | 0 / 0 | 0 (0) | 0 | なし |
 | Ax. (v.) | その他 | その他 | 0 / 1 | 0 (0) | 0 | なし |
 | Ax. (vi.) | その他 | その他 | 0 / 1 | 0 (0) | 0 | なし |
-| Def. I | 証明の対象でない | 証明の対象でない | 0 / 0 | 134 (130) | 1266 | なし |
+| Def. I | 証明の対象でない | 証明の対象でない | 0 / 0 | 134 (130) | 1293 | なし |
 | Def. III | 証明の対象でない | 証明の対象でない | 0 / 0 | 1 (1) | 0 | なし |
 | Def. IV | その他 | その他 | 0 / 2 | 2 (2) | 1 | なし |
 | Def. VII | 証明の対象でない | 証明の対象でない | 0 / 0 | 0 (0) | 1 | なし |
-| Def. XI | 印刷では孤立、Lean では使われる | 印刷では孤立、Lean では使われる | 0 / 0 | 2 (2) | 14 | なし |
+| Def. XI | 印刷では孤立、Lean では使われる | 印刷では孤立、Lean では使われる | 0 / 0 | 2 (2) | 15 | なし |
 | Def. XII | 印刷では孤立、Lean では導かれる | 印刷では孤立、Lean では導かれる | 0 / 0 | 0 (0) | 0 | なし |
 | Def. XVII | 印刷では孤立、Lean では使われる | 印刷では孤立、Lean では使われる | 0 / 0 | 1 (1) | 5 | なし |
 | Def. XVIII | 印刷では孤立、Lean では導かれる | 印刷では孤立、Lean では導かれる | 0 / 0 | 0 (0) | 0 | なし |
 
-- 食い違い: v1.47 の時点で 1 件。
-    - (57.6): docs/ISOLATED_TYPE_2012.md の分類「印刷では孤立、Lean では導かれる」と、いまの Lean ファイルから B79 の道具の決め方で出る分類「印刷では孤立、Lean では使われる」が違う
-    - (57.6) を使う定理 (いまの Lean ファイルで、項目の外): `others/tp15x17/limits_57_2_from_55` の `post_57_6_at_57_5` (others/tp15x17/limits_57_2_from_55.lean:363)、`others/tp15x17/limits_57_2_from_55` の `post_57_6_limits` (others/tp15x17/limits_57_2_from_55.lean:344)。`docs/ISOLATED_TYPE_2012.md` が作られたあとに足されたファイルの定理が項目の宣言を使っていれば、文書の分類は古くなる。
+- 食い違い: B90 r1 で作り直した文書について 0 件。
 - 「この項目を使う項目」は 139 項目のあいだの関係で、B79 の「使う定理」は項目に入らない定理 (補題・others/ の定理) も数えるので、後者のほうが大きい。
 
 参考: B79 の文書と一覧 4 本を、いまの Lean ファイルから B79 の道具 (`isolated_type.build`) で作り直したものと、リポジトリにあるものとの違い (作り直したものはどこにも書き出していない。B79 の 4 本は関門の検査に入っていない):
 
 | ファイル | 同じか | リポジトリの側だけにある行 | 作り直した側だけにある行 |
 |---|---|---|---|
-| `docs/ISOLATED_TYPE_2012.md` | 違う | 25 | 28 |
+| `docs/ISOLATED_TYPE_2012.md` | 同じ | 0 | 0 |
 | `docs/ISOLATED_TYPE_2012_decls.tsv` | 同じ | 0 | 0 |
-| `docs/ISOLATED_TYPE_2012_users.tsv` | 違う | 0 | 33 |
+| `docs/ISOLATED_TYPE_2012_users.tsv` | 同じ | 0 | 0 |
 | `docs/ISOLATED_TYPE_2012_excluded.tsv` | 同じ | 0 | 0 |
 
 ## 11. 頁の側のデータの確かめ
@@ -1133,9 +1129,9 @@ python3 -I -B tools/print_vs_lean.py check  <作業dir> docs/PART_II_PRINT_VS_LE
 python3 -I -B tools/print_vs_lean.py cands  <作業dir>                 # 規則で拾った宣言のうち、表に無いものを貼れる形で出す
 ```
 
-- 入力: `docs/part_ii_statements/statements.json` (頁の側)、台帳の項目の行の Lean 欄と章頭・章末の記録、`phases/` 64 本と `others/` 27 本の Lean ファイル、`tools/isolated_type.py` (規則と、21 項目の表)、この道具の表 `EXTRA`・`EXCLUDE`。
-- dump が読んだ宣言: 7709 本 (位置を持つ定数)。139 項目の宣言: 延べ 1267 本 (別々の宣言で 1255 本)。
-- 一覧: `PART_II_PRINT_VS_LEAN_items.tsv` (139 行)、`PART_II_PRINT_VS_LEAN_edges.tsv` (3558 行)、`PART_II_PRINT_VS_LEAN_decls.tsv` (1458 行)。どれもタブ区切りで 1 行目が列の名前 (行数は 1 行目を除く)。
+- 入力: `docs/part_ii_statements/statements.json` (頁の側)、台帳の項目の行の Lean 欄と章頭・章末の記録、`phases/` 65 本と `others/` 28 本の Lean ファイル、`tools/isolated_type.py` (規則と、21 項目の表)、この道具の表 `EXTRA`・`EXCLUDE`。
+- dump が読んだ宣言: 7893 本 (位置を持つ定数)。139 項目の宣言: 延べ 1289 本 (別々の宣言で 1277 本)。
+- 一覧: `PART_II_PRINT_VS_LEAN_items.tsv` (139 行)、`PART_II_PRINT_VS_LEAN_edges.tsv` (3591 行)、`PART_II_PRINT_VS_LEAN_decls.tsv` (1491 行)。どれもタブ区切りで 1 行目が列の名前 (行数は 1 行目を除く)。
 - dump は `tools/isolated_type.py` の dump と同じ断片を使い、`#print axioms` を取る名前だけを 139 項目ぶんに広げてある (その道具のファイルは変えず、読み込んだあとメモリの上で名前の並びを差し替える)。そのため、この道具の作業 dir は `tools/isolated_type.py` の `check` には使えない (見出しが合わず「dump が古い」で止まる)。
 - `<作業dir>` は `build/` の下など、リポジトリに入らない場所に置く。元の Lean ファイル・台帳・`statements.json`・`tools/isolated_type.py` は書き換えない。
 - 関門 `tools/check_all.sh` には入れていない (dump が Lean を全ファイルに回すため)。

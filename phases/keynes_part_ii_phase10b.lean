@@ -885,7 +885,11 @@ theorem th_13_16_r116 (h₁ h₂ h : IProp) (h0 : PrI (inot h₁) (iand h₂ h) 
     PrI (iand (inot h₁) h₂) h = 0 := by
   rw [def_X_left_i, h0, zero_mul]
 
-/-- ch13-117 (folio 142): ∴ (h̄₁h₂ の上にバー)/h = 1 — 「by (1.3),」。 -/
+/-- ch13-117 (folio 142): ∴ h̄₁(h₂ の上にバー)/h = 1 — 「by (1.3),」。
+頁では h₁ の上に短いバーがあり、長い横線は h₁ の字の右 (添字 1 の上) から h₂ を越えて斜線の上まで延びる。
+字面どおりに読めば h̄₁h̄₂/h = 1。台帳の判定は ✎ で、この定理はその修正形 (横線を h̄₁h₂ の全体に):
+前行 ch13-116 の h̄₁h₂/h = 0 から、h̄₁h₂ の全体の否定の確率が 1 であることを述べる。
+字面の形の反駁は phase10m の th_13_16_r117_printed_fails。 -/
 theorem th_13_16_r117 (h₁ h₂ h : IProp) (hc : Cons h) (h0 : PrI (iand (inot h₁) h₂) h = 0) :
     PrI (inot (iand (inot h₁) h₂)) h = 1 :=
   th_13_1_3 _ h hc h0

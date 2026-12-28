@@ -1,11 +1,11 @@
 # 公理 (ii) の中身 (前提側の置換) への依存の再集計 (全 phases)
 
-- 作った元の記録: `logs/check_20261209T224437Z.log`、`logs/check_20261209T224941Z.log`、`logs/check_20261209T225158Z.log`、`logs/check_20261209T225449Z.log` (64 ファイル; git には入らない)。再生成: `bash tools/check_all.sh` の後に `python3 -I tools/axiom_ii_usage.py phases docs/全数台帳/axiom_ii_usage.md logs/check_<日時>.log` (関門 [9] は、引数なしで全体を回したとき、その回の記録で `--check` する)。
+- 作った元の記録: `logs/check_20261227T173004Z.log`、`logs/check_20261227T173403Z.log`、`logs/check_20261227T173634Z.log`、`logs/check_20261227T174014Z.log` (65 ファイル; git には入らない)。再生成: `bash tools/check_all.sh` の後に `python3 -I tools/axiom_ii_usage.py phases docs/全数台帳/axiom_ii_usage.md logs/check_<日時>.log` (関門 [9] は、引数なしで全体を回したとき、その回の記録で `--check` する)。
 - 公理 (ii) (folio 135): (a ≡ b)/h = 1 ならば x/ah = x/bh。前提 (証拠) の側の置換。列は名前ではなく中身で分ける。
 - (A) 前提側の置換の公理: 型が「前提の同値 → 同じ結論の確率が等しい」の形の公理 (下の表 A; 名前が (ii) でないものも含む)。(B) 整合性の移送の公理 `cons_iff_taut` (論証的同値な命題は整合性を共有する)。(C) どちらにも依存しない。
 - #print axioms の行数は関門 [3] の verdicts と同じ数え方 (「depends on axioms」の数)。
 
-#print axioms の **2,288** 行 (64 ファイル) のうち、(A) 前提側の置換の公理に依存するのは **5** 行、(B) 整合性の移送の公理に依存するのは **7** 行、(C) どちらにも依存しないのは **2,276** 行 ((A) と (B) の両方に依存するのは 0 行)。内訳は下表。
+#print axioms の **2,299** 行 (65 ファイル) のうち、(A) 前提側の置換の公理に依存するのは **5** 行、(B) 整合性の移送の公理に依存するのは **9** 行、(C) どちらにも依存しないのは **2,285** 行 ((A) と (B) の両方に依存するのは 0 行)。内訳は下表。
 
 | ファイル | #print axioms の行数 | (A) 前提側の置換 | (B) 整合性の移送 | (C) どちらにも依存しない |
 |---|---|---|---|---|
@@ -29,6 +29,7 @@
 | `keynes_part_ii_phase10j.lean` | 30 | 0 | 0 | 30 |
 | `keynes_part_ii_phase10k.lean` | 46 | 0 | 5 | 41 |
 | `keynes_part_ii_phase10l.lean` | 48 | 0 | 0 | 48 |
+| `keynes_part_ii_phase10m.lean` | 11 | 0 | 2 | 9 |
 | `keynes_part_ii_phase12b_underdetermination.lean` | 22 | 0 | 0 | 22 |
 | `keynes_part_ii_phase16a_boole_challenge.lean` | 48 | 0 | 0 | 48 |
 | `keynes_part_ii_phase2.lean` | 7 | 0 | 0 | 7 |
@@ -73,7 +74,7 @@
 | `keynes_part_v_phase15c_lexis_constructive.lean` | 95 | 0 | 0 | 95 |
 | `keynes_part_v_phase16b_poisson_succession.lean` | 145 | 0 | 0 | 145 |
 | `keynes_part_v_phase16c_tchebycheff.lean` | 133 | 0 | 0 | 133 |
-| **計** | **2,288** | **5** | **7** | **2,276** |
+| **計** | **2,299** | **5** | **9** | **2,285** |
 
 ## 表 A — (A) に数えた公理
 
@@ -96,7 +97,7 @@
 - `keynes_part_ii_phase6b.lean`: `Keynes.th_14_26_1` (依存: `Keynes.ax_iii_ev`)
 - `keynes_part_ii_phase6b.lean`: `Keynes.th_14_29` (依存: `Keynes.ax_iii_ev`)
 
-## (B) に依存する定理 (7 本)
+## (B) に依存する定理 (9 本)
 
 - `keynes_part_ii_phase10b.lean`: `KeynesI.th_13_13_r090`
 - `keynes_part_ii_phase10d.lean`: `KeynesI.keynesSys`
@@ -105,6 +106,8 @@
 - `keynes_part_ii_phase10k.lean`: `KeynesI.self_cert_src`
 - `keynes_part_ii_phase10k.lean`: `KeynesI.th_14_r036`
 - `keynes_part_ii_phase10k.lean`: `KeynesI.th_14_r039`
+- `keynes_part_ii_phase10m.lean`: `KeynesI.keynesSys`
+- `keynes_part_ii_phase10m.lean`: `KeynesI.th_13_16_r117_printed_of_sys`
 
 ## 脚注
 

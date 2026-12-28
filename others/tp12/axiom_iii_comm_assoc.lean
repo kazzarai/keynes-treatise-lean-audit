@@ -910,7 +910,7 @@ theorem taut_of_tautCheck (f : Form) (h : tautCheck f = true) : Taut f := by
 /-- 環境を有限の列から作る (列の外は `d`)。 -/
 def envOf {α : Type u} (l : List α) (d : α) : ℕ → α := fun n => l.getD n d
 
-/-! ## §8 拾えた式 70 種の仕分け
+/-! ## §8 調べた式 70 種の仕分け
 
 拾い方 (repo の外の作業材料の道具 `scan.py`、2026-12-05): `phases/`・`others/` の `.lean` から
 注釈を除き、`ax_iii_taut`・`taut_neg_zero`・`subst_taut`・`le_of_taut` の 4 つの名前の現れを拾う
@@ -1166,7 +1166,7 @@ theorem uses_taut : ∀ p ∈ uses, Taut p.2.taut := fun p hp =>
   taut_of_tautCheck _ (List.all_eq_true.mp uses_tautCheck p hp)
 
 /-- **(ロ) 一括**: 特定の式 60 種の使い方の読みは、印刷の 4 本 + 和の交換 + 和の結合を満たす
-どの構造でも成り立つ。したがって、拾えた特定の式に (ハ)「それでも出ない」に入るものは無い。 -/
+どの構造でも成り立つ。したがって、調べた 70 種のうちの特定の式に (ハ)「それでも出ない」に入るものは無い。 -/
 theorem uses_from_CA {α : Type u} (S : Pr4CA α) (e : α) (env : ℕ → α) :
     ∀ p ∈ uses, S.Holds (S.add e (S.neg e)) env p.2 := fun p hp =>
   S.holds_of_taut e env p.2 (uses_taut p hp)

@@ -85,6 +85,8 @@ Def. VI	Def. I	Lean だけ	直接			10j	phases/keynes_part_ii_phase10j.lean	Keyn
 Def. VI	Def. I	Lean だけ	直接			10k	phases/keynes_part_ii_phase10k.lean	KeynesI.cons_of_pos	103	公理	10k/KeynesI.PrI	記号	言明だけ	
 Def. VI	Def. I	Lean だけ	直接			10k	phases/keynes_part_ii_phase10k.lean	KeynesI.cons_of_pos_src	101	公理	10k/KeynesI.PrI	記号	言明だけ	
 Def. VI	Def. I	Lean だけ	直接			10l	phases/keynes_part_ii_phase10l.lean	KeynesI.cons_of_pos	119	公理	10l/KeynesI.PrI	記号	言明だけ	
+Def. VI	Def. I	Lean だけ	直接			10m	phases/keynes_part_ii_phase10m.lean	KeynesI.cons_of_pos	102	公理	10m/KeynesI.PrI	記号	言明だけ	
+Def. VI	Def. I	Lean だけ	直接			10m	phases/keynes_part_ii_phase10m.lean	KeynesI.cons_of_pos_src	100	公理	10m/KeynesI.PrI	記号	言明だけ	
 Def. VI	Def. I	Lean だけ	直接			16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.cons_of_pos	189	公理	16a/KeynesI.PrI	記号	言明だけ	
 Def. VI	Def. I	Lean だけ	直接			16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.cons_of_pos_src	187	公理	16a/KeynesI.PrI	記号	言明だけ	
 Def. VI	Def. I	Lean だけ	直接			6c	phases/keynes_part_ii_phase6c.lean	KeynesI.cons_of_pos	206	公理	6c/KeynesI.PrI	記号	言明だけ	
@@ -128,6 +130,8 @@ Def. VI	Ax. (i.)	Lean だけ	直接			10j	phases/keynes_part_ii_phase10j.lean	Ke
 Def. VI	Ax. (i.)	Lean だけ	直接			10k	phases/keynes_part_ii_phase10k.lean	KeynesI.cons_of_pos	103	公理	10k/KeynesI.Cons	記号	言明だけ	
 Def. VI	Ax. (i.)	Lean だけ	直接			10k	phases/keynes_part_ii_phase10k.lean	KeynesI.cons_of_pos_src	101	公理	10k/KeynesI.Cons	記号	言明だけ	
 Def. VI	Ax. (i.)	Lean だけ	直接			10l	phases/keynes_part_ii_phase10l.lean	KeynesI.cons_of_pos	119	公理	10l/KeynesI.Cons	記号	言明だけ	
+Def. VI	Ax. (i.)	Lean だけ	直接			10m	phases/keynes_part_ii_phase10m.lean	KeynesI.cons_of_pos	102	公理	10m/KeynesI.Cons	記号	言明だけ	
+Def. VI	Ax. (i.)	Lean だけ	直接			10m	phases/keynes_part_ii_phase10m.lean	KeynesI.cons_of_pos_src	100	公理	10m/KeynesI.Cons	記号	言明だけ	
 Def. VI	Ax. (i.)	Lean だけ	直接			16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.cons_of_pos	189	公理	16a/KeynesI.Cons	記号	言明だけ	
 Def. VI	Ax. (i.)	Lean だけ	直接			16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.cons_of_pos_src	187	公理	16a/KeynesI.Cons	記号	言明だけ	
 Def. VI	Ax. (i.)	Lean だけ	直接			6c	phases/keynes_part_ii_phase6c.lean	KeynesI.cons_of_pos	206	公理	6c/KeynesI.Cons	記号	言明だけ	
@@ -179,6 +183,8 @@ Def. VIII	Def. I	Lean だけ	直接			10g	phases/keynes_part_ii_phase10g.lean	Ke
 Def. VIII	Def. I	Lean だけ	直接			10g	phases/keynes_part_ii_phase10g.lean	KeynesX.def_VIII_i_src	79	公理	10g/KeynesX.PrI	記号	言明だけ	
 Def. VIII	Def. I	Lean だけ	直接			10h	phases/keynes_part_ii_phase10h.lean	KeynesI.def_VIII_i	66	公理	10h/KeynesI.PrI	記号	言明だけ	
 Def. VIII	Def. I	Lean だけ	直接			10h	phases/keynes_part_ii_phase10h.lean	KeynesI.def_VIII_i_src	70	公理	10h/KeynesI.PrI	記号	言明だけ	
+Def. VIII	Def. I	Lean だけ	直接			10m	phases/keynes_part_ii_phase10m.lean	KeynesI.def_VIII_i	58	公理	10m/KeynesI.PrI	記号	言明だけ	
+Def. VIII	Def. I	Lean だけ	直接			10m	phases/keynes_part_ii_phase10m.lean	KeynesI.def_VIII_i_src	62	公理	10m/KeynesI.PrI	記号	言明だけ	
 Def. VIII	Def. I	Lean だけ	直接			16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.def_VIII_i	145	公理	16a/KeynesI.PrI	記号	言明だけ	
 Def. VIII	Def. I	Lean だけ	直接			16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.def_VIII_i_src	149	公理	16a/KeynesI.PrI	記号	言明だけ	
 Def. VIII	Def. I	Lean だけ	直接			6c	phases/keynes_part_ii_phase6c.lean	KeynesI.def_VIII_i	131	公理	6c/KeynesI.PrI	記号	言明だけ	
@@ -198,6 +204,7 @@ Def. VIII	Ax. (i.)	Lean だけ	直接			10d	phases/keynes_part_ii_phase10d.lean	
 Def. VIII	Ax. (i.)	Lean だけ	直接			10e	phases/keynes_part_ii_phase10e.lean	KeynesI.def_VIII_i	77	公理	10e/KeynesI.Cons	記号	言明だけ	
 Def. VIII	Ax. (i.)	Lean だけ	直接			10g	phases/keynes_part_ii_phase10g.lean	KeynesX.def_VIII_i	75	公理	10g/KeynesX.Cons	記号	言明だけ	
 Def. VIII	Ax. (i.)	Lean だけ	直接			10h	phases/keynes_part_ii_phase10h.lean	KeynesI.def_VIII_i	66	公理	10h/KeynesI.Cons	記号	言明だけ	
+Def. VIII	Ax. (i.)	Lean だけ	直接			10m	phases/keynes_part_ii_phase10m.lean	KeynesI.def_VIII_i	58	公理	10m/KeynesI.Cons	記号	言明だけ	
 Def. VIII	Ax. (i.)	Lean だけ	直接			16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.def_VIII_i	145	公理	16a/KeynesI.Cons	記号	言明だけ	
 Def. VIII	Ax. (i.)	Lean だけ	直接			6c	phases/keynes_part_ii_phase6c.lean	KeynesI.def_VIII_i	131	公理	6c/KeynesI.Cons	記号	言明だけ	
 Def. VIII	Ax. (i.)	Lean だけ	直接			14a	phases/keynes_part_v_phase14a_bernoulli_premises.lean	KeynesXXIX.def_VIII_i	114	公理	14a/KeynesXXIX.Cons	記号	言明だけ	
@@ -231,6 +238,7 @@ Ax. (iii.)	Def. I	Lean だけ	直接			10i	phases/keynes_part_ii_phase10i.lean	K
 Ax. (iii.)	Def. I	Lean だけ	直接			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.ax_iii_taut	93	公理	10j/KeynesI.PrI	記号	言明だけ	
 Ax. (iii.)	Def. I	Lean だけ	直接			10k	phases/keynes_part_ii_phase10k.lean	KeynesI.ax_iii_taut	97	公理	10k/KeynesI.PrI	記号	言明だけ	
 Ax. (iii.)	Def. I	Lean だけ	直接			10l	phases/keynes_part_ii_phase10l.lean	KeynesI.ax_iii_taut	114	公理	10l/KeynesI.PrI	記号	言明だけ	
+Ax. (iii.)	Def. I	Lean だけ	直接			10m	phases/keynes_part_ii_phase10m.lean	KeynesI.ax_iii_taut	95	公理	10m/KeynesI.PrI	記号	言明だけ	
 Ax. (iii.)	Def. I	Lean だけ	直接			16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.ax_iii_taut	183	公理	16a/KeynesI.PrI	記号	言明だけ	
 Ax. (iii.)	Def. I	Lean だけ	直接			6c	phases/keynes_part_ii_phase6c.lean	KeynesI.ax_iii_taut	181	公理	6c/KeynesI.PrI	記号	言明だけ	
 Ax. (iii.)	Def. I	Lean だけ	直接			6c_inconsistency	phases/keynes_part_ii_phase6c_inconsistency.lean	KeynesI_old.ax_iii_taut	99	公理	6c_inconsistency/KeynesI_old.PrI	記号	言明だけ	
@@ -259,6 +267,7 @@ Ax. (iii.)	Ax. (i.)	Lean だけ	直接			10i	phases/keynes_part_ii_phase10i.lean
 Ax. (iii.)	Ax. (i.)	Lean だけ	直接			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.ax_iii_taut	93	公理	10j/KeynesI.Cons	記号	言明だけ	
 Ax. (iii.)	Ax. (i.)	Lean だけ	直接			10k	phases/keynes_part_ii_phase10k.lean	KeynesI.ax_iii_taut	97	公理	10k/KeynesI.Cons	記号	言明だけ	
 Ax. (iii.)	Ax. (i.)	Lean だけ	直接			10l	phases/keynes_part_ii_phase10l.lean	KeynesI.ax_iii_taut	114	公理	10l/KeynesI.Cons	記号	言明だけ	
+Ax. (iii.)	Ax. (i.)	Lean だけ	直接			10m	phases/keynes_part_ii_phase10m.lean	KeynesI.ax_iii_taut	95	公理	10m/KeynesI.Cons	記号	言明だけ	
 Ax. (iii.)	Ax. (i.)	Lean だけ	直接			16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.ax_iii_taut	183	公理	16a/KeynesI.Cons	記号	言明だけ	
 Ax. (iii.)	Ax. (i.)	Lean だけ	直接			6c	phases/keynes_part_ii_phase6c.lean	KeynesI.ax_iii_taut	181	公理	6c/KeynesI.Cons	記号	言明だけ	
 Ax. (iii.)	Ax. (i.)	Lean だけ	直接			9a	phases/keynes_part_iii_phase9a.lean	KeynesI.ax_iii_taut	136	公理	9a/KeynesI.Cons	記号	言明だけ	
@@ -289,6 +298,7 @@ Def. IX	Def. I	Lean だけ	直接			10i	phases/keynes_part_ii_phase10i.lean	Keyn
 Def. IX	Def. I	Lean だけ	直接			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.def_IX_i	54	公理	10j/KeynesI.PrI	記号	言明だけ	
 Def. IX	Def. I	Lean だけ	直接			10k	phases/keynes_part_ii_phase10k.lean	KeynesI.def_IX_i	58	公理	10k/KeynesI.PrI	記号	言明だけ	
 Def. IX	Def. I	Lean だけ	直接			10l	phases/keynes_part_ii_phase10l.lean	KeynesI.def_IX_i	75	公理	10l/KeynesI.PrI	記号	言明だけ	
+Def. IX	Def. I	Lean だけ	直接			10m	phases/keynes_part_ii_phase10m.lean	KeynesI.def_IX_i	47	公理	10m/KeynesI.PrI	記号	言明だけ	
 Def. IX	Def. I	Lean だけ	直接			16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.def_IX_i	134	公理	16a/KeynesI.PrI	記号	言明だけ	
 Def. IX	Def. I	Lean だけ	直接			6c	phases/keynes_part_ii_phase6c.lean	KeynesI.def_IX_i	115	公理	6c/KeynesI.PrI	記号	言明だけ	
 Def. IX	Def. I	Lean だけ	直接			6c_inconsistency	phases/keynes_part_ii_phase6c_inconsistency.lean	KeynesI_old.def_IX_i	58	公理	6c_inconsistency/KeynesI_old.PrI	記号	言明だけ	
@@ -334,6 +344,8 @@ Def. X	Def. I	Lean だけ	直接			10k	phases/keynes_part_ii_phase10k.lean	Keyne
 Def. X	Def. I	Lean だけ	直接			10k	phases/keynes_part_ii_phase10k.lean	KeynesI.def_X_right_i	62	公理	10k/KeynesI.PrI	記号	言明だけ	
 Def. X	Def. I	Lean だけ	直接			10l	phases/keynes_part_ii_phase10l.lean	KeynesI.def_X_left_i	77	公理	10l/KeynesI.PrI	記号	言明だけ	
 Def. X	Def. I	Lean だけ	直接			10l	phases/keynes_part_ii_phase10l.lean	KeynesI.def_X_right_i	79	公理	10l/KeynesI.PrI	記号	言明だけ	
+Def. X	Def. I	Lean だけ	直接			10m	phases/keynes_part_ii_phase10m.lean	KeynesI.def_X_left_i	49	公理	10m/KeynesI.PrI	記号	言明だけ	
+Def. X	Def. I	Lean だけ	直接			10m	phases/keynes_part_ii_phase10m.lean	KeynesI.def_X_right_i	51	公理	10m/KeynesI.PrI	記号	言明だけ	
 Def. X	Def. I	Lean だけ	直接			16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.def_X_left_i	136	公理	16a/KeynesI.PrI	記号	言明だけ	
 Def. X	Def. I	Lean だけ	直接			16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.def_X_right_i	138	公理	16a/KeynesI.PrI	記号	言明だけ	
 Def. X	Def. I	Lean だけ	直接			6c	phases/keynes_part_ii_phase6c.lean	KeynesI.def_X_left_i	117	公理	6c/KeynesI.PrI	記号	言明だけ	
@@ -435,6 +447,7 @@ Def. XIV	Def. XIII	Lean だけ	直接			10g	phases/keynes_part_ii_phase10g.lean	
 (1)	Def. I	Lean だけ	直接 + #print axioms			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_1_i	120	定理	10j/KeynesI.PrI	記号	証明	
 (1)	Def. I	Lean だけ	直接 + #print axioms			10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_13_1_i	123	定理	10k/KeynesI.PrI	記号	証明	
 (1)	Def. I	Lean だけ	直接 + #print axioms			10l	phases/keynes_part_ii_phase10l.lean	KeynesI.th_13_1_i	136	定理	10l/KeynesI.PrI	記号	証明	
+(1)	Def. I	Lean だけ	直接 + #print axioms			10m	phases/keynes_part_ii_phase10m.lean	KeynesI.th_13_1_i	121	定理	10m/KeynesI.PrI	記号	証明	
 (1)	Def. I	Lean だけ	直接 + #print axioms			16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.th_13_1_i	208	定理	16a/KeynesI.PrI	記号	証明	
 (1)	Def. I	Lean だけ	直接 + #print axioms			6c	phases/keynes_part_ii_phase6c.lean	KeynesI.th_13_1_i	241	定理	6c/KeynesI.PrI	記号	証明	
 (1)	Def. I	Lean だけ	直接 + #print axioms			6c_inconsistency	phases/keynes_part_ii_phase6c_inconsistency.lean	KeynesI_old.th_13_1_i	121	定理	6c_inconsistency/KeynesI_old.PrI	記号	証明	
@@ -464,6 +477,7 @@ Def. XIV	Def. XIII	Lean だけ	直接			10g	phases/keynes_part_ii_phase10g.lean	
 (1)	Def. VI	`#print axioms` だけ	#print axioms だけ			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_1_i	120	定理	10j/KeynesI.cons_of_pos	公理		
 (1)	Def. VI	`#print axioms` だけ	#print axioms だけ			10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_13_1_i	123	定理	10k/KeynesI.cons_of_pos	公理		
 (1)	Def. VI	`#print axioms` だけ	#print axioms だけ			10l	phases/keynes_part_ii_phase10l.lean	KeynesI.th_13_1_i	136	定理	10l/KeynesI.cons_of_pos	公理		
+(1)	Def. VI	`#print axioms` だけ	#print axioms だけ			10m	phases/keynes_part_ii_phase10m.lean	KeynesI.th_13_1_i	121	定理	10m/KeynesI.cons_of_pos	公理		
 (1)	Def. VI	`#print axioms` だけ	#print axioms だけ			16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.th_13_1_i	208	定理	16a/KeynesI.cons_of_pos	公理		
 (1)	Def. VI	`#print axioms` だけ	#print axioms だけ			6c	phases/keynes_part_ii_phase6c.lean	KeynesI.th_13_1_i	241	定理	6c/KeynesI.cons_of_pos	公理		
 (1)	Def. VI	`#print axioms` だけ	#print axioms だけ			9a	phases/keynes_part_iii_phase9a.lean	KeynesI.th_13_1_i	167	定理	9a/KeynesI.cons_of_pos	公理		
@@ -493,6 +507,7 @@ Def. XIV	Def. XIII	Lean だけ	直接			10g	phases/keynes_part_ii_phase10g.lean	
 (1)	Ax. (i.)	Lean だけ	直接 + #print axioms			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_1_i	120	定理	10j/KeynesI.Cons	記号	証明	
 (1)	Ax. (i.)	Lean だけ	直接 + #print axioms			10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_13_1_i	123	定理	10k/KeynesI.Cons	記号	証明	
 (1)	Ax. (i.)	Lean だけ	直接 + #print axioms			10l	phases/keynes_part_ii_phase10l.lean	KeynesI.th_13_1_i	136	定理	10l/KeynesI.Cons	記号	証明	
+(1)	Ax. (i.)	Lean だけ	直接 + #print axioms			10m	phases/keynes_part_ii_phase10m.lean	KeynesI.th_13_1_i	121	定理	10m/KeynesI.Cons	記号	証明	
 (1)	Ax. (i.)	Lean だけ	直接 + #print axioms			16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.th_13_1_i	208	定理	16a/KeynesI.Cons	記号	証明	
 (1)	Ax. (i.)	Lean だけ	直接 + #print axioms			6c	phases/keynes_part_ii_phase6c.lean	KeynesI.th_13_1_i	241	定理	6c/KeynesI.Cons	記号	証明	
 (1)	Ax. (i.)	Lean だけ	直接 + #print axioms			9a	phases/keynes_part_iii_phase9a.lean	KeynesI.th_13_1_i	167	定理	9a/KeynesI.Cons	記号	証明	
@@ -544,6 +559,7 @@ Def. XIV	Def. XIII	Lean だけ	直接			10g	phases/keynes_part_ii_phase10g.lean	
 (1)	Ax. (iii.)	両方	#print axioms だけ	by (iii.).	139	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_1_i	120	定理	10j/KeynesI.ax_iii_taut	公理		
 (1)	Ax. (iii.)	両方	#print axioms だけ	by (iii.).	139	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_13_1_i	123	定理	10k/KeynesI.ax_iii_taut	公理		
 (1)	Ax. (iii.)	両方	#print axioms だけ	by (iii.).	139	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.th_13_1_i	136	定理	10l/KeynesI.ax_iii_taut	公理		
+(1)	Ax. (iii.)	両方	#print axioms だけ	by (iii.).	139	10m	phases/keynes_part_ii_phase10m.lean	KeynesI.th_13_1_i	121	定理	10m/KeynesI.ax_iii_taut	公理		
 (1)	Ax. (iii.)	両方	#print axioms だけ	by (iii.).	139	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.th_13_1_i	208	定理	16a/KeynesI.ax_iii_taut	公理		
 (1)	Ax. (iii.)	両方	#print axioms だけ	by (iii.).	139	6c	phases/keynes_part_ii_phase6c.lean	KeynesI.th_13_1_i	241	定理	6c/KeynesI.ax_iii_taut	公理		
 (1)	Ax. (iii.)	両方	#print axioms だけ	by (iii.).	139	6c_inconsistency	phases/keynes_part_ii_phase6c_inconsistency.lean	KeynesI_old.th_13_1_i	121	定理	6c_inconsistency/KeynesI_old.ax_iii_taut	公理		
@@ -569,6 +585,7 @@ Def. XIV	Def. XIII	Lean だけ	直接			10g	phases/keynes_part_ii_phase10g.lean	
 (1)	Def. IX	両方	直接 + #print axioms	by IX.,	139	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_1_i	120	定理	10j/KeynesI.def_IX_i	公理	証明	
 (1)	Def. IX	両方	直接 + #print axioms	by IX.,	139	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_13_1_i	123	定理	10k/KeynesI.def_IX_i	公理	証明	
 (1)	Def. IX	両方	直接 + #print axioms	by IX.,	139	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.th_13_1_i	136	定理	10l/KeynesI.def_IX_i	公理	証明	
+(1)	Def. IX	両方	直接 + #print axioms	by IX.,	139	10m	phases/keynes_part_ii_phase10m.lean	KeynesI.th_13_1_i	121	定理	10m/KeynesI.def_IX_i	公理	証明	
 (1)	Def. IX	両方	直接 + #print axioms	by IX.,	139	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.th_13_1_i	208	定理	16a/KeynesI.def_IX_i	公理	証明	
 (1)	Def. IX	両方	直接 + #print axioms	by IX.,	139	P2	phases/keynes_part_ii_phase2.lean	Keynes.th_13_1	180	定理	P2/Keynes.def_IX	公理	証明	
 (1)	Def. IX	両方	直接 + #print axioms	by IX.,	139	3a	phases/keynes_part_ii_phase3a.lean	Keynes.th_13_1	110	定理	3a/Keynes.def_IX	公理	証明	
@@ -618,6 +635,7 @@ Def. XIV	Def. XIII	Lean だけ	直接			10g	phases/keynes_part_ii_phase10g.lean	
 (1)	Def. X	両方	#print axioms だけ	by X.	139	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_1_i	120	定理	10j/KeynesI.def_X_left_i	公理		
 (1)	Def. X	両方	#print axioms だけ	by X.	139	10k	phases/keynes_part_ii_phase10k.lean	KeynesI.th_13_1_i	123	定理	10k/KeynesI.def_X_left_i	公理		
 (1)	Def. X	両方	#print axioms だけ	by X.	139	10l	phases/keynes_part_ii_phase10l.lean	KeynesI.th_13_1_i	136	定理	10l/KeynesI.def_X_left_i	公理		
+(1)	Def. X	両方	#print axioms だけ	by X.	139	10m	phases/keynes_part_ii_phase10m.lean	KeynesI.th_13_1_i	121	定理	10m/KeynesI.def_X_left_i	公理		
 (1)	Def. X	両方	#print axioms だけ	by X.	139	16a	phases/keynes_part_ii_phase16a_boole_challenge.lean	KeynesI.th_13_1_i	208	定理	16a/KeynesI.def_X_left_i	公理		
 (1)	Def. X	両方	#print axioms だけ	by X.	139	6c	phases/keynes_part_ii_phase6c.lean	KeynesI.th_13_1_i	241	定理	6c/KeynesI.def_X_left_i	公理		
 (1)	Def. X	両方	#print axioms だけ	by X.	139	6c_inconsistency	phases/keynes_part_ii_phase6c_inconsistency.lean	KeynesI_old.th_13_1_i	121	定理	6c_inconsistency/KeynesI_old.def_X_left_i	公理		
@@ -1190,40 +1208,55 @@ Def. XIV	Def. XIII	Lean だけ	直接			10g	phases/keynes_part_ii_phase10g.lean	
 (15.1)	(6)	頁だけ	—	This, which is the converse of (15), follows from X. and (6).	142									
 (16)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r115	879	定理	10b/KeynesI.PrI	記号	証明	
 (16)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r116	884	定理	10b/KeynesI.PrI	記号	証明	
-(16)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r117	889	定理	10b/KeynesI.PrI	記号	証明	
-(16)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r118	894	定理	10b/KeynesI.PrI	記号	証明	
+(16)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r117	893	定理	10b/KeynesI.PrI	記号	証明	
+(16)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r118	898	定理	10b/KeynesI.PrI	記号	証明	
 (16)	Def. I	Lean だけ	直接 + #print axioms			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r114	379	定理	10j/KeynesI.PrI	記号	証明	
+(16)	Def. I	Lean だけ	直接 + #print axioms			10m	phases/keynes_part_ii_phase10m.lean	KeynesI.th_13_16_r117_printed_fails	167	定理	10m/KeynesI.PrI	記号	証明	
+(16)	Def. I	Lean だけ	直接 + #print axioms			10m	phases/keynes_part_ii_phase10m.lean	KeynesI.th_13_16_r117_printed_imp	151	定理	10m/KeynesI.PrI	記号	証明	
 (16)	Def. VI	Lean だけ	直接 + #print axioms			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r114	379	定理	10j/KeynesI.cons_of_pos	公理	証明	
+(16)	Def. VI	Lean だけ	直接 + #print axioms			10m	phases/keynes_part_ii_phase10m.lean	KeynesI.th_13_16_r117_printed_fails	167	定理	10m/KeynesI.cons_of_pos	公理	証明	
 (16)	Def. VI	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r115	879	定理	10b/KeynesI.cons_of_pos	公理		
-(16)	Def. VI	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r117	889	定理	10b/KeynesI.cons_of_pos	公理		
-(16)	Def. VI	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r118	894	定理	10b/KeynesI.cons_of_pos	公理		
+(16)	Def. VI	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r117	893	定理	10b/KeynesI.cons_of_pos	公理		
+(16)	Def. VI	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r118	898	定理	10b/KeynesI.cons_of_pos	公理		
+(16)	Def. VI	Lean だけ	#print axioms だけ			10m	phases/keynes_part_ii_phase10m.lean	KeynesI.th_13_16_r117_printed_imp	151	定理	10m/KeynesI.cons_of_pos	公理		
 (16)	Ax. (i.)	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r115	879	定理	10b/KeynesI.Cons	記号	証明	
-(16)	Ax. (i.)	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r117	889	定理	10b/KeynesI.Cons	記号	証明	
-(16)	Ax. (i.)	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r118	894	定理	10b/KeynesI.Cons	記号	証明	
+(16)	Ax. (i.)	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r117	893	定理	10b/KeynesI.Cons	記号	証明	
+(16)	Ax. (i.)	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r118	898	定理	10b/KeynesI.Cons	記号	証明	
 (16)	Ax. (i.)	Lean だけ	直接 + #print axioms			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r114	379	定理	10j/KeynesI.Cons	記号	証明	
+(16)	Ax. (i.)	Lean だけ	直接 + #print axioms			10m	phases/keynes_part_ii_phase10m.lean	KeynesI.th_13_16_r117_printed_fails	167	定理	10m/KeynesI.Cons	記号	証明	
+(16)	Ax. (i.)	Lean だけ	直接 + #print axioms			10m	phases/keynes_part_ii_phase10m.lean	KeynesI.th_13_16_r117_printed_imp	151	定理	10m/KeynesI.Cons	記号	証明	
 (16)	Ax. (iii.)	両方	直接 + #print axioms	by (12) and (iii.).	142	7c	phases/keynes_part_ii_phase7c.lean	Keynes.th_13_16	165	定理	7c/Keynes.ax_iii_op	公理	証明	
 (16)	Ax. (iii.)	両方	#print axioms だけ	by (12) and (iii.).	142	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r115	879	定理	10b/KeynesI.ax_iii_taut	公理		
-(16)	Ax. (iii.)	両方	#print axioms だけ	by (12) and (iii.).	142	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r117	889	定理	10b/KeynesI.ax_iii_taut	公理		
-(16)	Ax. (iii.)	両方	#print axioms だけ	by (12) and (iii.).	142	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r118	894	定理	10b/KeynesI.ax_iii_taut	公理		
+(16)	Ax. (iii.)	両方	#print axioms だけ	by (12) and (iii.).	142	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r117	893	定理	10b/KeynesI.ax_iii_taut	公理		
+(16)	Ax. (iii.)	両方	#print axioms だけ	by (12) and (iii.).	142	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r118	898	定理	10b/KeynesI.ax_iii_taut	公理		
 (16)	Ax. (iii.)	両方	#print axioms だけ	by (12) and (iii.).	142	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r114	379	定理	10j/KeynesI.ax_iii_taut	公理		
+(16)	Ax. (iii.)	両方	#print axioms だけ	by (12) and (iii.).	142	10m	phases/keynes_part_ii_phase10m.lean	KeynesI.th_13_16_r117_printed_fails	167	定理	10m/KeynesI.ax_iii_taut	公理		
+(16)	Ax. (iii.)	両方	#print axioms だけ	by (12) and (iii.).	142	10m	phases/keynes_part_ii_phase10m.lean	KeynesI.th_13_16_r117_printed_imp	151	定理	10m/KeynesI.ax_iii_taut	公理		
 (16)	Ax. (iii.)	両方	#print axioms だけ	by (12) and (iii.).	142	7c	phases/keynes_part_ii_phase7c.lean	Keynes.th_13_16	165	定理	7c/Keynes.ax_iii_true	公理		
 (16)	Def. IX	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r115	879	定理	10b/KeynesI.def_IX_i	公理		
-(16)	Def. IX	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r117	889	定理	10b/KeynesI.def_IX_i	公理		
-(16)	Def. IX	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r118	894	定理	10b/KeynesI.def_IX_i	公理		
+(16)	Def. IX	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r117	893	定理	10b/KeynesI.def_IX_i	公理		
+(16)	Def. IX	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r118	898	定理	10b/KeynesI.def_IX_i	公理		
 (16)	Def. IX	`#print axioms` だけ	#print axioms だけ			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r114	379	定理	10j/KeynesI.def_IX_i	公理		
+(16)	Def. IX	`#print axioms` だけ	#print axioms だけ			10m	phases/keynes_part_ii_phase10m.lean	KeynesI.th_13_16_r117_printed_fails	167	定理	10m/KeynesI.def_IX_i	公理		
+(16)	Def. IX	`#print axioms` だけ	#print axioms だけ			10m	phases/keynes_part_ii_phase10m.lean	KeynesI.th_13_16_r117_printed_imp	151	定理	10m/KeynesI.def_IX_i	公理		
 (16)	Def. IX	`#print axioms` だけ	#print axioms だけ			7c	phases/keynes_part_ii_phase7c.lean	Keynes.th_13_16	165	定理	7c/Keynes.def_IX	公理		
 (16)	Def. X	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r116	884	定理	10b/KeynesI.def_X_left_i	公理	証明	
 (16)	Def. X	Lean だけ	直接 + #print axioms			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r114	379	定理	10j/KeynesI.def_X_left_i	公理	証明	
+(16)	Def. X	Lean だけ	直接 + #print axioms			10m	phases/keynes_part_ii_phase10m.lean	KeynesI.th_13_16_r117_printed_fails	167	定理	10m/KeynesI.def_X_right_i	公理	証明	
 (16)	Def. X	Lean だけ	直接 + #print axioms			7c	phases/keynes_part_ii_phase7c.lean	Keynes.th_13_16	165	定理	7c/Keynes.def_X_left	公理	証明	
 (16)	Def. X	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r115	879	定理	10b/KeynesI.def_X_left_i	公理		
-(16)	Def. X	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r117	889	定理	10b/KeynesI.def_X_left_i	公理		
-(16)	Def. X	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r118	894	定理	10b/KeynesI.def_X_left_i	公理		
-(16)	Def. X	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r118	894	定理	10b/KeynesI.def_X_right_i	公理		
+(16)	Def. X	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r117	893	定理	10b/KeynesI.def_X_left_i	公理		
+(16)	Def. X	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r118	898	定理	10b/KeynesI.def_X_left_i	公理		
+(16)	Def. X	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r118	898	定理	10b/KeynesI.def_X_right_i	公理		
 (16)	Def. X	Lean だけ	#print axioms だけ			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r114	379	定理	10j/KeynesI.def_X_right_i	公理		
+(16)	Def. X	Lean だけ	#print axioms だけ			10m	phases/keynes_part_ii_phase10m.lean	KeynesI.th_13_16_r117_printed_fails	167	定理	10m/KeynesI.def_X_left_i	公理		
+(16)	Def. X	Lean だけ	#print axioms だけ			10m	phases/keynes_part_ii_phase10m.lean	KeynesI.th_13_16_r117_printed_imp	151	定理	10m/KeynesI.def_X_left_i	公理		
 (16)	(1)	両方	直接	by (1),	142	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r114	379	定理	10j/KeynesI.th_13_1_i	定理	証明	
+(16)	(1)	両方	直接	by (1),	142	10m	phases/keynes_part_ii_phase10m.lean	KeynesI.th_13_16_r117_printed_fails	167	定理	10m/KeynesI.th_13_1_i	定理	証明	
+(16)	(1)	両方	直接	by (1),	142	10m	phases/keynes_part_ii_phase10m.lean	KeynesI.th_13_16_r117_printed_imp	151	定理	10m/KeynesI.th_13_1_i	定理	証明	
 (16)	(1)	両方	直接	by (1),	142	7c	phases/keynes_part_ii_phase7c.lean	Keynes.th_13_16	165	定理	7c/Keynes.th_13_1	定理	証明	
 (16)	(1.1)	Lean だけ	直接			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r115	879	定理	10b/KeynesI.th_13_1_1	定理	証明	
-(16)	(1.3)	両方	直接	by (1.3),	142	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r117	889	定理	10b/KeynesI.th_13_1_3	定理	証明	
+(16)	(1.3)	両方	直接	by (1.3),	142	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r117	893	定理	10b/KeynesI.th_13_1_3	定理	証明	
 (16)	(12)	頁だけ	—	by (12) and (iii.).	142									
 (16)	(15)	頁だけ	—	by (15),	142									
 (16.1)	Def. I	Lean だけ	直接 + #print axioms			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r120	398	定理	10j/KeynesI.PrI	記号	証明	
@@ -1239,39 +1272,39 @@ Def. XIV	Def. XIII	Lean だけ	直接			10g	phases/keynes_part_ii_phase10g.lean	
 (16.1)	Def. X	Lean だけ	#print axioms だけ			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r120	398	定理	10j/KeynesI.def_X_right_i	公理		
 (16.1)	(1)	Lean だけ	直接			7a	phases/keynes_part_ii_phase7a.lean	Keynes.th_13_16_1	67	定理	7a/Keynes.th_13_1	定理	証明	
 (16.1)	(16)	Lean だけ	直接			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r120	398	定理	10j/KeynesI.th_13_r114	定理	証明	
-(16.2)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r124	905	定理	10b/KeynesI.PrI	記号	証明	
-(16.2)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r125	916	定理	10b/KeynesI.PrI	記号	証明	
-(16.2)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r126	924	定理	10b/KeynesI.PrI	記号	証明	
+(16.2)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r124	909	定理	10b/KeynesI.PrI	記号	証明	
+(16.2)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r125	920	定理	10b/KeynesI.PrI	記号	証明	
+(16.2)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r126	928	定理	10b/KeynesI.PrI	記号	証明	
 (16.2)	Def. I	Lean だけ	直接 + #print axioms			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r123	404	定理	10j/KeynesI.PrI	記号	証明	
-(16.2)	Def. VI	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r125	916	定理	10b/KeynesI.cons_of_pos_src	公理	証明	
-(16.2)	Def. VI	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r124	905	定理	10b/KeynesI.cons_of_pos	公理		
-(16.2)	Def. VI	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r126	924	定理	10b/KeynesI.cons_of_pos	公理		
+(16.2)	Def. VI	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r125	920	定理	10b/KeynesI.cons_of_pos_src	公理	証明	
+(16.2)	Def. VI	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r124	909	定理	10b/KeynesI.cons_of_pos	公理		
+(16.2)	Def. VI	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r126	928	定理	10b/KeynesI.cons_of_pos	公理		
 (16.2)	Def. VI	Lean だけ	#print axioms だけ			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r123	404	定理	10j/KeynesI.cons_of_pos	公理		
 (16.2)	Def. VI	Lean だけ	#print axioms だけ			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r123	404	定理	10j/KeynesI.cons_of_pos_src	公理		
-(16.2)	Ax. (i.)	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r124	905	定理	10b/KeynesI.Cons	記号	証明	
-(16.2)	Ax. (i.)	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r125	916	定理	10b/KeynesI.Cons	記号	証明	
-(16.2)	Ax. (i.)	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r126	924	定理	10b/KeynesI.Cons	記号	証明	
+(16.2)	Ax. (i.)	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r124	909	定理	10b/KeynesI.Cons	記号	証明	
+(16.2)	Ax. (i.)	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r125	920	定理	10b/KeynesI.Cons	記号	証明	
+(16.2)	Ax. (i.)	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r126	928	定理	10b/KeynesI.Cons	記号	証明	
 (16.2)	Ax. (i.)	Lean だけ	直接 + #print axioms			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r123	404	定理	10j/KeynesI.Cons	記号	証明	
 (16.2)	Ax. (iii.)	Lean だけ	直接 + #print axioms			7c	phases/keynes_part_ii_phase7c.lean	Keynes.th_13_16_2	182	定理	7c/Keynes.ax_iii_op	公理	証明	
-(16.2)	Ax. (iii.)	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r124	905	定理	10b/KeynesI.ax_iii_taut	公理		
-(16.2)	Ax. (iii.)	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r126	924	定理	10b/KeynesI.ax_iii_taut	公理		
+(16.2)	Ax. (iii.)	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r124	909	定理	10b/KeynesI.ax_iii_taut	公理		
+(16.2)	Ax. (iii.)	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r126	928	定理	10b/KeynesI.ax_iii_taut	公理		
 (16.2)	Ax. (iii.)	Lean だけ	#print axioms だけ			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r123	404	定理	10j/KeynesI.ax_iii_taut	公理		
 (16.2)	Ax. (iii.)	Lean だけ	#print axioms だけ			7c	phases/keynes_part_ii_phase7c.lean	Keynes.th_13_16_2	182	定理	7c/Keynes.ax_iii_true	公理		
-(16.2)	Def. IX	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r124	905	定理	10b/KeynesI.def_IX_i	公理		
-(16.2)	Def. IX	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r126	924	定理	10b/KeynesI.def_IX_i	公理		
+(16.2)	Def. IX	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r124	909	定理	10b/KeynesI.def_IX_i	公理		
+(16.2)	Def. IX	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r126	928	定理	10b/KeynesI.def_IX_i	公理		
 (16.2)	Def. IX	`#print axioms` だけ	#print axioms だけ			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r123	404	定理	10j/KeynesI.def_IX_i	公理		
 (16.2)	Def. IX	`#print axioms` だけ	#print axioms だけ			7c	phases/keynes_part_ii_phase7c.lean	Keynes.th_13_16_2	182	定理	7c/Keynes.def_IX	公理		
-(16.2)	Def. X	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r125	916	定理	10b/KeynesI.def_X_left_i	公理	証明	
-(16.2)	Def. X	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r124	905	定理	10b/KeynesI.def_X_left_i	公理		
-(16.2)	Def. X	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r124	905	定理	10b/KeynesI.def_X_right_i	公理		
-(16.2)	Def. X	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r126	924	定理	10b/KeynesI.def_X_left_i	公理		
+(16.2)	Def. X	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r125	920	定理	10b/KeynesI.def_X_left_i	公理	証明	
+(16.2)	Def. X	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r124	909	定理	10b/KeynesI.def_X_left_i	公理		
+(16.2)	Def. X	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r124	909	定理	10b/KeynesI.def_X_right_i	公理		
+(16.2)	Def. X	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r126	928	定理	10b/KeynesI.def_X_left_i	公理		
 (16.2)	Def. X	Lean だけ	#print axioms だけ			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r123	404	定理	10j/KeynesI.def_X_left_i	公理		
 (16.2)	Def. X	Lean だけ	#print axioms だけ			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r123	404	定理	10j/KeynesI.def_X_right_i	公理		
 (16.2)	Def. X	Lean だけ	#print axioms だけ			7c	phases/keynes_part_ii_phase7c.lean	Keynes.th_13_16_2	182	定理	7c/Keynes.def_X_left	公理		
-(16.2)	(1)	Lean だけ	直接			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r124	905	定理	10b/KeynesI.th_13_1_i	定理	証明	
+(16.2)	(1)	Lean だけ	直接			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r124	909	定理	10b/KeynesI.th_13_1_i	定理	証明	
 (16.2)	(1)	Lean だけ	直接			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r123	404	定理	10j/KeynesI.th_13_1_i	定理	証明	
 (16.2)	(1)	Lean だけ	直接			7c	phases/keynes_part_ii_phase7c.lean	Keynes.th_13_16_2	182	定理	7c/Keynes.th_13_1	定理	証明	
-(16.2)	(1.4)	両方	直接	by (1.4).	142	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r126	924	定理	10b/KeynesI.th_13_1_4	定理	証明	
+(16.2)	(1.4)	両方	直接	by (1.4).	142	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r126	928	定理	10b/KeynesI.th_13_1_4	定理	証明	
 (16.2)	(15.1)	両方	直接	by (15.1),	142	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r123	404	定理	10j/KeynesI.th_13_r112	定理	証明	
 (16.2)	(15.1)	両方	直接	by (15.1),	142	7c	phases/keynes_part_ii_phase7c.lean	Keynes.th_13_16_2	182	定理	7c/Keynes.th_13_15_1	定理	証明	
 (16.2)	(16)	頁だけ	—	as in (16),	142									
@@ -1309,257 +1342,257 @@ Def. XIV	Def. XIII	Lean だけ	直接			10g	phases/keynes_part_ii_phase10g.lean	
 (17)	(12)	両方	直接	This follows from (16.3) and (12).	142	7c	phases/keynes_part_ii_phase7c.lean	Keynes.th_13_17	197	定理	7c/Keynes.th_13_12	定理	証明	
 (17)	(16.3)	両方	直接	This follows from (16.3) and (12).	142	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r131	426	定理	10j/KeynesI.th_13_r128	定理	証明	
 (17)	(16.3)	両方	直接	This follows from (16.3) and (12).	142	7c	phases/keynes_part_ii_phase7c.lean	Keynes.th_13_17	197	定理	7c/Keynes.th_13_16_3	定理	証明	
-(18)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r134	946	定理	10b/KeynesI.PrI	記号	言明だけ	
-(18)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r135	951	定理	10b/KeynesI.PrI	記号	証明	
-(18)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r136	957	定理	10b/KeynesI.PrI	記号	言明だけ	
-(18)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r137	962	定理	10b/KeynesI.PrI	記号	証明	
+(18)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r134	950	定理	10b/KeynesI.PrI	記号	言明だけ	
+(18)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r135	955	定理	10b/KeynesI.PrI	記号	証明	
+(18)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r136	961	定理	10b/KeynesI.PrI	記号	言明だけ	
+(18)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r137	966	定理	10b/KeynesI.PrI	記号	証明	
 (18)	Def. I	Lean だけ	直接 + #print axioms			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r132	436	定理	10j/KeynesI.PrI	記号	証明	
-(18)	Def. VI	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r135	951	定理	10b/KeynesI.cons_of_pos	公理	証明	
-(18)	Def. VI	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r137	962	定理	10b/KeynesI.cons_of_pos	公理	証明	
+(18)	Def. VI	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r135	955	定理	10b/KeynesI.cons_of_pos	公理	証明	
+(18)	Def. VI	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r137	966	定理	10b/KeynesI.cons_of_pos	公理	証明	
 (18)	Def. VI	Lean だけ	直接 + #print axioms			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r132	436	定理	10j/KeynesI.cons_of_pos	公理	証明	
-(18)	Def. VI	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r134	946	定理	10b/KeynesI.cons_of_pos	公理		
-(18)	Def. VI	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r134	946	定理	10b/KeynesI.cons_of_pos_src	公理		
-(18)	Def. VI	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r136	957	定理	10b/KeynesI.cons_of_pos	公理		
-(18)	Def. VI	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r137	962	定理	10b/KeynesI.cons_of_pos_src	公理		
+(18)	Def. VI	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r134	950	定理	10b/KeynesI.cons_of_pos	公理		
+(18)	Def. VI	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r134	950	定理	10b/KeynesI.cons_of_pos_src	公理		
+(18)	Def. VI	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r136	961	定理	10b/KeynesI.cons_of_pos	公理		
+(18)	Def. VI	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r137	966	定理	10b/KeynesI.cons_of_pos_src	公理		
 (18)	Def. VI	Lean だけ	#print axioms だけ			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r132	436	定理	10j/KeynesI.cons_of_pos_src	公理		
-(18)	Ax. (i.)	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r134	946	定理	10b/KeynesI.Cons	記号	証明	
-(18)	Ax. (i.)	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r135	951	定理	10b/KeynesI.Cons	記号	証明	
-(18)	Ax. (i.)	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r136	957	定理	10b/KeynesI.Cons	記号	証明	
-(18)	Ax. (i.)	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r137	962	定理	10b/KeynesI.Cons	記号	証明	
+(18)	Ax. (i.)	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r134	950	定理	10b/KeynesI.Cons	記号	証明	
+(18)	Ax. (i.)	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r135	955	定理	10b/KeynesI.Cons	記号	証明	
+(18)	Ax. (i.)	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r136	961	定理	10b/KeynesI.Cons	記号	証明	
+(18)	Ax. (i.)	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r137	966	定理	10b/KeynesI.Cons	記号	証明	
 (18)	Ax. (i.)	Lean だけ	直接 + #print axioms			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r132	436	定理	10j/KeynesI.Cons	記号	証明	
-(18)	Ax. (iii.)	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r134	946	定理	10b/KeynesI.ax_iii_taut	公理		
-(18)	Ax. (iii.)	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r136	957	定理	10b/KeynesI.ax_iii_taut	公理		
-(18)	Ax. (iii.)	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r137	962	定理	10b/KeynesI.ax_iii_taut	公理		
+(18)	Ax. (iii.)	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r134	950	定理	10b/KeynesI.ax_iii_taut	公理		
+(18)	Ax. (iii.)	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r136	961	定理	10b/KeynesI.ax_iii_taut	公理		
+(18)	Ax. (iii.)	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r137	966	定理	10b/KeynesI.ax_iii_taut	公理		
 (18)	Ax. (iii.)	`#print axioms` だけ	#print axioms だけ			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r132	436	定理	10j/KeynesI.ax_iii_taut	公理		
 (18)	Ax. (iii.)	`#print axioms` だけ	#print axioms だけ			6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_13_18	263	定理	6b/Keynes.ax_iii_op	公理		
 (18)	Ax. (iii.)	`#print axioms` だけ	#print axioms だけ			6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_13_18	263	定理	6b/Keynes.ax_iii_true	公理		
-(18)	Def. IX	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r134	946	定理	10b/KeynesI.def_IX_i	公理		
-(18)	Def. IX	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r136	957	定理	10b/KeynesI.def_IX_i	公理		
-(18)	Def. IX	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r137	962	定理	10b/KeynesI.def_IX_i	公理		
+(18)	Def. IX	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r134	950	定理	10b/KeynesI.def_IX_i	公理		
+(18)	Def. IX	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r136	961	定理	10b/KeynesI.def_IX_i	公理		
+(18)	Def. IX	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r137	966	定理	10b/KeynesI.def_IX_i	公理		
 (18)	Def. IX	`#print axioms` だけ	#print axioms だけ			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r132	436	定理	10j/KeynesI.def_IX_i	公理		
 (18)	Def. IX	`#print axioms` だけ	#print axioms だけ			6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_13_18	263	定理	6b/Keynes.def_IX	公理		
-(18)	Def. X	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r134	946	定理	10b/KeynesI.def_X_left_i	公理		
-(18)	Def. X	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r134	946	定理	10b/KeynesI.def_X_right_i	公理		
-(18)	Def. X	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r136	957	定理	10b/KeynesI.def_X_left_i	公理		
-(18)	Def. X	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r137	962	定理	10b/KeynesI.def_X_left_i	公理		
-(18)	Def. X	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r137	962	定理	10b/KeynesI.def_X_right_i	公理		
+(18)	Def. X	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r134	950	定理	10b/KeynesI.def_X_left_i	公理		
+(18)	Def. X	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r134	950	定理	10b/KeynesI.def_X_right_i	公理		
+(18)	Def. X	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r136	961	定理	10b/KeynesI.def_X_left_i	公理		
+(18)	Def. X	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r137	966	定理	10b/KeynesI.def_X_left_i	公理		
+(18)	Def. X	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r137	966	定理	10b/KeynesI.def_X_right_i	公理		
 (18)	Def. X	`#print axioms` だけ	#print axioms だけ			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r132	436	定理	10j/KeynesI.def_X_left_i	公理		
 (18)	Def. X	`#print axioms` だけ	#print axioms だけ			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r132	436	定理	10j/KeynesI.def_X_right_i	公理		
 (18)	Def. X	`#print axioms` だけ	#print axioms だけ			6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_13_18	263	定理	6b/Keynes.def_X_left	公理		
 (18)	(1)	Lean だけ	直接			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r132	436	定理	10j/KeynesI.th_13_1_i	定理	証明	
 (18)	(1)	Lean だけ	直接			6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_13_18	263	定理	6b/Keynes.th_13_1	定理	証明	
-(18)	(1.3)	両方	直接	by (1.3).	142	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r136	957	定理	10b/KeynesI.th_13_1_3	定理	証明	
+(18)	(1.3)	両方	直接	by (1.3).	142	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r136	961	定理	10b/KeynesI.th_13_1_3	定理	証明	
 (18)	(13)	両方	直接	by (13).	142	6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_13_18	263	定理	6b/Keynes.th_13_13	定理	証明	
-(19)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r139	969	定理	10b/KeynesI.PrI	記号	証明	
-(19)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r140	976	定理	10b/KeynesI.PrI	記号	証明	
-(19)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r141	987	定理	10b/KeynesI.PrI	記号	証明	
+(19)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r139	973	定理	10b/KeynesI.PrI	記号	証明	
+(19)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r140	980	定理	10b/KeynesI.PrI	記号	証明	
+(19)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r141	991	定理	10b/KeynesI.PrI	記号	証明	
 (19)	Def. I	Lean だけ	直接 + #print axioms			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r138	450	定理	10j/KeynesI.PrI	記号	証明	
-(19)	Def. VI	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r140	976	定理	10b/KeynesI.cons_of_pos	公理	証明	
+(19)	Def. VI	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r140	980	定理	10b/KeynesI.cons_of_pos	公理	証明	
 (19)	Def. VI	Lean だけ	直接 + #print axioms			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r138	450	定理	10j/KeynesI.cons_of_pos	公理	証明	
-(19)	Def. VI	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r139	969	定理	10b/KeynesI.cons_of_pos	公理		
-(19)	Def. VI	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r139	969	定理	10b/KeynesI.cons_of_pos_src	公理		
-(19)	Def. VI	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r140	976	定理	10b/KeynesI.cons_of_pos_src	公理		
-(19)	Def. VI	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r141	987	定理	10b/KeynesI.cons_of_pos	公理		
-(19)	Def. VI	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r141	987	定理	10b/KeynesI.cons_of_pos_src	公理		
+(19)	Def. VI	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r139	973	定理	10b/KeynesI.cons_of_pos	公理		
+(19)	Def. VI	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r139	973	定理	10b/KeynesI.cons_of_pos_src	公理		
+(19)	Def. VI	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r140	980	定理	10b/KeynesI.cons_of_pos_src	公理		
+(19)	Def. VI	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r141	991	定理	10b/KeynesI.cons_of_pos	公理		
+(19)	Def. VI	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r141	991	定理	10b/KeynesI.cons_of_pos_src	公理		
 (19)	Def. VI	Lean だけ	#print axioms だけ			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r138	450	定理	10j/KeynesI.cons_of_pos_src	公理		
-(19)	Ax. (i.)	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r139	969	定理	10b/KeynesI.Cons	記号	証明	
-(19)	Ax. (i.)	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r140	976	定理	10b/KeynesI.Cons	記号	証明	
-(19)	Ax. (i.)	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r141	987	定理	10b/KeynesI.Cons	記号	証明	
+(19)	Ax. (i.)	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r139	973	定理	10b/KeynesI.Cons	記号	証明	
+(19)	Ax. (i.)	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r140	980	定理	10b/KeynesI.Cons	記号	証明	
+(19)	Ax. (i.)	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r141	991	定理	10b/KeynesI.Cons	記号	証明	
 (19)	Ax. (i.)	Lean だけ	直接 + #print axioms			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r138	450	定理	10j/KeynesI.Cons	記号	証明	
 (19)	Ax. (iii.)	Lean だけ	直接 + #print axioms			P2	phases/keynes_part_ii_phase2.lean	Keynes.th_13_19	215	定理	P2/Keynes.ax_iii_op	公理	証明	
 (19)	Ax. (iii.)	Lean だけ	直接 + #print axioms			3a	phases/keynes_part_ii_phase3a.lean	Keynes.th_13_19	120	定理	3a/Keynes.ax_iii_op	公理	証明	
-(19)	Ax. (iii.)	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r139	969	定理	10b/KeynesI.ax_iii_taut	公理		
-(19)	Ax. (iii.)	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r140	976	定理	10b/KeynesI.ax_iii_taut	公理		
-(19)	Ax. (iii.)	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r141	987	定理	10b/KeynesI.ax_iii_taut	公理		
+(19)	Ax. (iii.)	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r139	973	定理	10b/KeynesI.ax_iii_taut	公理		
+(19)	Ax. (iii.)	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r140	980	定理	10b/KeynesI.ax_iii_taut	公理		
+(19)	Ax. (iii.)	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r141	991	定理	10b/KeynesI.ax_iii_taut	公理		
 (19)	Ax. (iii.)	Lean だけ	#print axioms だけ			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r138	450	定理	10j/KeynesI.ax_iii_taut	公理		
 (19)	Def. IX	Lean だけ	直接 + #print axioms			P2	phases/keynes_part_ii_phase2.lean	Keynes.th_13_19	215	定理	P2/Keynes.def_IX	公理	証明	
 (19)	Def. IX	Lean だけ	直接 + #print axioms			3a	phases/keynes_part_ii_phase3a.lean	Keynes.th_13_19	120	定理	3a/Keynes.def_IX	公理	証明	
-(19)	Def. IX	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r139	969	定理	10b/KeynesI.def_IX_i	公理		
-(19)	Def. IX	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r140	976	定理	10b/KeynesI.def_IX_i	公理		
-(19)	Def. IX	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r141	987	定理	10b/KeynesI.def_IX_i	公理		
+(19)	Def. IX	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r139	973	定理	10b/KeynesI.def_IX_i	公理		
+(19)	Def. IX	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r140	980	定理	10b/KeynesI.def_IX_i	公理		
+(19)	Def. IX	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r141	991	定理	10b/KeynesI.def_IX_i	公理		
 (19)	Def. IX	Lean だけ	#print axioms だけ			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r138	450	定理	10j/KeynesI.def_IX_i	公理		
-(19)	Def. X	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r141	987	定理	10b/KeynesI.def_X_left_i	公理	証明	
-(19)	Def. X	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r141	987	定理	10b/KeynesI.def_X_right_i	公理	証明	
+(19)	Def. X	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r141	991	定理	10b/KeynesI.def_X_left_i	公理	証明	
+(19)	Def. X	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r141	991	定理	10b/KeynesI.def_X_right_i	公理	証明	
 (19)	Def. X	Lean だけ	直接 + #print axioms			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r138	450	定理	10j/KeynesI.def_X_right_i	公理	証明	
-(19)	Def. X	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r139	969	定理	10b/KeynesI.def_X_left_i	公理		
-(19)	Def. X	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r139	969	定理	10b/KeynesI.def_X_right_i	公理		
-(19)	Def. X	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r140	976	定理	10b/KeynesI.def_X_left_i	公理		
-(19)	Def. X	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r140	976	定理	10b/KeynesI.def_X_right_i	公理		
+(19)	Def. X	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r139	973	定理	10b/KeynesI.def_X_left_i	公理		
+(19)	Def. X	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r139	973	定理	10b/KeynesI.def_X_right_i	公理		
+(19)	Def. X	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r140	980	定理	10b/KeynesI.def_X_left_i	公理		
+(19)	Def. X	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r140	980	定理	10b/KeynesI.def_X_right_i	公理		
 (19)	Def. X	Lean だけ	#print axioms だけ			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r138	450	定理	10j/KeynesI.def_X_left_i	公理		
-(19)	(1.1)	両方	直接	by (1.1) and (1.2).	142	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r140	976	定理	10b/KeynesI.th_13_1_1	定理	証明	
-(19)	(1.2)	両方	直接	by (1.1) and (1.2).	142	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r140	976	定理	10b/KeynesI.th_13_1_2	定理	証明	
+(19)	(1.1)	両方	直接	by (1.1) and (1.2).	142	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r140	980	定理	10b/KeynesI.th_13_1_1	定理	証明	
+(19)	(1.2)	両方	直接	by (1.1) and (1.2).	142	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r140	980	定理	10b/KeynesI.th_13_1_2	定理	証明	
 (19)	(13.1)	Lean だけ	直接			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r138	450	定理	10j/KeynesI.th_13_r092	定理	証明	
 (19)	(15)	頁だけ	—	by (15).	142									
-(19)	(18)	両方	直接	by (18),	142	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r139	969	定理	10b/KeynesI.th_13_18_r134	定理	証明	
-(19)	(18)	両方	直接	by (18),	142	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r139	969	定理	10b/KeynesI.th_13_18_r137	定理	証明	
-(19)	(18)	両方	直接	by (18),	142	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r140	976	定理	10b/KeynesI.th_13_18_r134	定理	証明	
-(19)	(18)	両方	直接	by (18),	142	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r140	976	定理	10b/KeynesI.th_13_18_r136	定理	証明	
-(19)	(18)	両方	直接	by (18),	142	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r140	976	定理	10b/KeynesI.th_13_18_r137	定理	証明	
-(20)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r143	993	定理	10b/KeynesI.PrI	記号	言明だけ	
-(20)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r144	1001	定理	10b/KeynesI.PrI	記号	証明	
-(20)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r145	1006	定理	10b/KeynesI.PrI	記号	証明	
+(19)	(18)	両方	直接	by (18),	142	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r139	973	定理	10b/KeynesI.th_13_18_r134	定理	証明	
+(19)	(18)	両方	直接	by (18),	142	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r139	973	定理	10b/KeynesI.th_13_18_r137	定理	証明	
+(19)	(18)	両方	直接	by (18),	142	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r140	980	定理	10b/KeynesI.th_13_18_r134	定理	証明	
+(19)	(18)	両方	直接	by (18),	142	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r140	980	定理	10b/KeynesI.th_13_18_r136	定理	証明	
+(19)	(18)	両方	直接	by (18),	142	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r140	980	定理	10b/KeynesI.th_13_18_r137	定理	証明	
+(20)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r143	997	定理	10b/KeynesI.PrI	記号	言明だけ	
+(20)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r144	1005	定理	10b/KeynesI.PrI	記号	証明	
+(20)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r145	1010	定理	10b/KeynesI.PrI	記号	証明	
 (20)	Def. I	Lean だけ	直接 + #print axioms			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r142	458	定理	10j/KeynesI.PrI	記号	証明	
-(20)	Def. VI	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r144	1001	定理	10b/KeynesI.cons_of_pos	公理		
-(20)	Def. VI	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r144	1001	定理	10b/KeynesI.cons_of_pos_src	公理		
-(20)	Def. VI	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r145	1006	定理	10b/KeynesI.cons_of_pos	公理		
-(20)	Def. VI	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r145	1006	定理	10b/KeynesI.cons_of_pos_src	公理		
+(20)	Def. VI	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r144	1005	定理	10b/KeynesI.cons_of_pos	公理		
+(20)	Def. VI	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r144	1005	定理	10b/KeynesI.cons_of_pos_src	公理		
+(20)	Def. VI	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r145	1010	定理	10b/KeynesI.cons_of_pos	公理		
+(20)	Def. VI	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r145	1010	定理	10b/KeynesI.cons_of_pos_src	公理		
 (20)	Def. VI	`#print axioms` だけ	#print axioms だけ			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r142	458	定理	10j/KeynesI.cons_of_pos	公理		
 (20)	Def. VI	`#print axioms` だけ	#print axioms だけ			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r142	458	定理	10j/KeynesI.cons_of_pos_src	公理		
-(20)	Ax. (i.)	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r143	993	定理	10b/KeynesI.Cons	記号	証明	
-(20)	Ax. (i.)	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r144	1001	定理	10b/KeynesI.Cons	記号	証明	
-(20)	Ax. (i.)	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r145	1006	定理	10b/KeynesI.Cons	記号	証明	
+(20)	Ax. (i.)	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r143	997	定理	10b/KeynesI.Cons	記号	証明	
+(20)	Ax. (i.)	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r144	1005	定理	10b/KeynesI.Cons	記号	証明	
+(20)	Ax. (i.)	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r145	1010	定理	10b/KeynesI.Cons	記号	証明	
 (20)	Ax. (i.)	Lean だけ	直接 + #print axioms			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r142	458	定理	10j/KeynesI.Cons	記号	証明	
-(20)	Ax. (iii.)	両方	直接 + #print axioms	by (iii.),	143	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r143	993	定理	10b/KeynesI.ax_iii_taut	公理	証明	
-(20)	Ax. (iii.)	両方	#print axioms だけ	by (iii.),	143	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r144	1001	定理	10b/KeynesI.ax_iii_taut	公理		
-(20)	Ax. (iii.)	両方	#print axioms だけ	by (iii.),	143	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r145	1006	定理	10b/KeynesI.ax_iii_taut	公理		
+(20)	Ax. (iii.)	両方	直接 + #print axioms	by (iii.),	143	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r143	997	定理	10b/KeynesI.ax_iii_taut	公理	証明	
+(20)	Ax. (iii.)	両方	#print axioms だけ	by (iii.),	143	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r144	1005	定理	10b/KeynesI.ax_iii_taut	公理		
+(20)	Ax. (iii.)	両方	#print axioms だけ	by (iii.),	143	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r145	1010	定理	10b/KeynesI.ax_iii_taut	公理		
 (20)	Ax. (iii.)	両方	#print axioms だけ	by (iii.),	143	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r142	458	定理	10j/KeynesI.ax_iii_taut	公理		
 (20)	Ax. (iii.)	両方	#print axioms だけ	by (iii.),	143	P2	phases/keynes_part_ii_phase2.lean	Keynes.th_13_20	236	定理	P2/Keynes.ax_iii_op	公理		
 (20)	Ax. (iii.)	両方	#print axioms だけ	by (iii.),	143	P2	phases/keynes_part_ii_phase2.lean	Keynes.th_13_20	236	定理	P2/Keynes.ax_iii_true	公理		
 (20)	Ax. (iii.)	両方	#print axioms だけ	by (iii.),	143	3a	phases/keynes_part_ii_phase3a.lean	Keynes.th_13_20	128	定理	3a/Keynes.ax_iii_op	公理		
 (20)	Ax. (iii.)	両方	#print axioms だけ	by (iii.),	143	3a	phases/keynes_part_ii_phase3a.lean	Keynes.th_13_20	128	定理	3a/Keynes.ax_iii_true	公理		
-(20)	Def. IX	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r144	1001	定理	10b/KeynesI.def_IX_i	公理		
-(20)	Def. IX	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r145	1006	定理	10b/KeynesI.def_IX_i	公理		
+(20)	Def. IX	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r144	1005	定理	10b/KeynesI.def_IX_i	公理		
+(20)	Def. IX	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r145	1010	定理	10b/KeynesI.def_IX_i	公理		
 (20)	Def. IX	`#print axioms` だけ	#print axioms だけ			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r142	458	定理	10j/KeynesI.def_IX_i	公理		
 (20)	Def. IX	`#print axioms` だけ	#print axioms だけ			P2	phases/keynes_part_ii_phase2.lean	Keynes.th_13_20	236	定理	P2/Keynes.def_IX	公理		
 (20)	Def. IX	`#print axioms` だけ	#print axioms だけ			3a	phases/keynes_part_ii_phase3a.lean	Keynes.th_13_20	128	定理	3a/Keynes.def_IX	公理		
-(20)	Def. X	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r144	1001	定理	10b/KeynesI.def_X_left_i	公理		
-(20)	Def. X	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r144	1001	定理	10b/KeynesI.def_X_right_i	公理		
-(20)	Def. X	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r145	1006	定理	10b/KeynesI.def_X_left_i	公理		
-(20)	Def. X	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r145	1006	定理	10b/KeynesI.def_X_right_i	公理		
+(20)	Def. X	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r144	1005	定理	10b/KeynesI.def_X_left_i	公理		
+(20)	Def. X	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r144	1005	定理	10b/KeynesI.def_X_right_i	公理		
+(20)	Def. X	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r145	1010	定理	10b/KeynesI.def_X_left_i	公理		
+(20)	Def. X	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r145	1010	定理	10b/KeynesI.def_X_right_i	公理		
 (20)	Def. X	`#print axioms` だけ	#print axioms だけ			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r142	458	定理	10j/KeynesI.def_X_left_i	公理		
 (20)	Def. X	`#print axioms` だけ	#print axioms だけ			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r142	458	定理	10j/KeynesI.def_X_right_i	公理		
-(20)	(1)	Lean だけ	直接			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r145	1006	定理	10b/KeynesI.th_13_1_i	定理	証明	
+(20)	(1)	Lean だけ	直接			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r145	1010	定理	10b/KeynesI.th_13_1_i	定理	証明	
 (20)	(1)	Lean だけ	直接			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r142	458	定理	10j/KeynesI.th_13_1_i	定理	証明	
 (20)	(1)	Lean だけ	直接			P2	phases/keynes_part_ii_phase2.lean	Keynes.th_13_20	236	定理	P2/Keynes.th_13_1	定理	証明	
 (20)	(1)	Lean だけ	直接			3a	phases/keynes_part_ii_phase3a.lean	Keynes.th_13_20	128	定理	3a/Keynes.th_13_1	定理	証明	
 (20)	(1.3)	頁だけ	—	by (1.3).	143									
 (20)	(12)	頁だけ	—	by (19) and (12),	143									
-(20)	(19)	両方	直接	by (19) and (12),	143	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r144	1001	定理	10b/KeynesI.th_13_19_r141	定理	証明	
+(20)	(19)	両方	直接	by (19) and (12),	143	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r144	1005	定理	10b/KeynesI.th_13_19_r141	定理	証明	
 (20)	(19)	両方	直接	by (19) and (12),	143	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r142	458	定理	10j/KeynesI.th_13_r138	定理	証明	
 (20)	(19)	両方	直接	by (19) and (12),	143	P2	phases/keynes_part_ii_phase2.lean	Keynes.th_13_20	236	定理	P2/Keynes.th_13_19	定理	証明	
 (20)	(19)	両方	直接	by (19) and (12),	143	3a	phases/keynes_part_ii_phase3a.lean	Keynes.th_13_20	128	定理	3a/Keynes.th_13_19	定理	証明	
 (20)	(24)	Lean だけ	直接			P2	phases/keynes_part_ii_phase2.lean	Keynes.th_13_20	236	定理	P2/Keynes.th_24	定理	証明	
 (20)	(24)	Lean だけ	直接			3a	phases/keynes_part_ii_phase3a.lean	Keynes.th_13_20	128	定理	3a/Keynes.th_24	定理	証明	
-(21)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r149	1019	定理	10b/KeynesI.PrI	記号	証明	
-(21)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r150	1025	定理	10b/KeynesI.PrI	記号	証明	
-(21)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r151	1032	定理	10b/KeynesI.PrI	記号	証明	
-(21)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r152	1041	定理	10b/KeynesI.PrI	記号	証明	
-(21)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r154	1046	定理	10b/KeynesI.PrI	記号	証明	
-(21)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r155	1054	定理	10b/KeynesI.PrI	記号	証明	
-(21)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r156	1097	定理	10b/KeynesI.PrI	記号	証明	
-(21)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r157	1069	定理	10b/KeynesI.PrI	記号	証明	
+(21)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r149	1023	定理	10b/KeynesI.PrI	記号	証明	
+(21)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r150	1029	定理	10b/KeynesI.PrI	記号	証明	
+(21)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r151	1036	定理	10b/KeynesI.PrI	記号	証明	
+(21)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r152	1045	定理	10b/KeynesI.PrI	記号	証明	
+(21)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r154	1050	定理	10b/KeynesI.PrI	記号	証明	
+(21)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r155	1058	定理	10b/KeynesI.PrI	記号	証明	
+(21)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r156	1101	定理	10b/KeynesI.PrI	記号	証明	
+(21)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r157	1073	定理	10b/KeynesI.PrI	記号	証明	
 (21)	Def. I	Lean だけ	直接 + #print axioms			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r148	473	定理	10j/KeynesI.PrI	記号	証明	
-(21)	Def. VI	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r155	1054	定理	10b/KeynesI.cons_of_pos	公理	証明	
-(21)	Def. VI	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r156	1097	定理	10b/KeynesI.cons_of_pos_src	公理	証明	
-(21)	Def. VI	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r157	1069	定理	10b/KeynesI.cons_of_pos	公理	証明	
+(21)	Def. VI	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r155	1058	定理	10b/KeynesI.cons_of_pos	公理	証明	
+(21)	Def. VI	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r156	1101	定理	10b/KeynesI.cons_of_pos_src	公理	証明	
+(21)	Def. VI	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r157	1073	定理	10b/KeynesI.cons_of_pos	公理	証明	
 (21)	Def. VI	Lean だけ	直接 + #print axioms			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r148	473	定理	10j/KeynesI.cons_of_pos	公理	証明	
-(21)	Def. VI	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r152	1041	定理	10b/KeynesI.cons_of_pos	公理		
-(21)	Def. VI	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r156	1097	定理	10b/KeynesI.cons_of_pos	公理		
-(21)	Ax. (i.)	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r152	1041	定理	10b/KeynesI.Cons	記号	証明	
-(21)	Ax. (i.)	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r155	1054	定理	10b/KeynesI.Cons	記号	証明	
-(21)	Ax. (i.)	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r156	1097	定理	10b/KeynesI.Cons	記号	証明	
-(21)	Ax. (i.)	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r157	1069	定理	10b/KeynesI.Cons	記号	証明	
+(21)	Def. VI	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r152	1045	定理	10b/KeynesI.cons_of_pos	公理		
+(21)	Def. VI	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r156	1101	定理	10b/KeynesI.cons_of_pos	公理		
+(21)	Ax. (i.)	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r152	1045	定理	10b/KeynesI.Cons	記号	証明	
+(21)	Ax. (i.)	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r155	1058	定理	10b/KeynesI.Cons	記号	証明	
+(21)	Ax. (i.)	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r156	1101	定理	10b/KeynesI.Cons	記号	証明	
+(21)	Ax. (i.)	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r157	1073	定理	10b/KeynesI.Cons	記号	証明	
 (21)	Ax. (i.)	Lean だけ	直接 + #print axioms			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r148	473	定理	10j/KeynesI.Cons	記号	証明	
 (21)	Ax. (iii.)	Lean だけ	直接 + #print axioms			6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_13_21	276	定理	6b/Keynes.ax_iii_ev	公理	証明	
-(21)	Ax. (iii.)	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r152	1041	定理	10b/KeynesI.ax_iii_taut	公理		
-(21)	Ax. (iii.)	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r155	1054	定理	10b/KeynesI.ax_iii_taut	公理		
-(21)	Ax. (iii.)	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r156	1097	定理	10b/KeynesI.ax_iii_taut	公理		
-(21)	Ax. (iii.)	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r157	1069	定理	10b/KeynesI.ax_iii_taut	公理		
+(21)	Ax. (iii.)	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r152	1045	定理	10b/KeynesI.ax_iii_taut	公理		
+(21)	Ax. (iii.)	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r155	1058	定理	10b/KeynesI.ax_iii_taut	公理		
+(21)	Ax. (iii.)	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r156	1101	定理	10b/KeynesI.ax_iii_taut	公理		
+(21)	Ax. (iii.)	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r157	1073	定理	10b/KeynesI.ax_iii_taut	公理		
 (21)	Ax. (iii.)	Lean だけ	#print axioms だけ			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r148	473	定理	10j/KeynesI.ax_iii_taut	公理		
 (21)	Ax. (iii.)	Lean だけ	#print axioms だけ			6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_13_21	276	定理	6b/Keynes.ax_iii_op	公理		
 (21)	Ax. (iii.)	Lean だけ	#print axioms だけ			6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_13_21	276	定理	6b/Keynes.ax_iii_true	公理		
-(21)	Def. IX	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r157	1069	定理	10b/KeynesI.def_IX_i	公理	証明	
+(21)	Def. IX	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r157	1073	定理	10b/KeynesI.def_IX_i	公理	証明	
 (21)	Def. IX	Lean だけ	直接 + #print axioms			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r148	473	定理	10j/KeynesI.def_IX_i	公理	証明	
-(21)	Def. IX	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r152	1041	定理	10b/KeynesI.def_IX_i	公理		
-(21)	Def. IX	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r155	1054	定理	10b/KeynesI.def_IX_i	公理		
-(21)	Def. IX	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r156	1097	定理	10b/KeynesI.def_IX_i	公理		
+(21)	Def. IX	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r152	1045	定理	10b/KeynesI.def_IX_i	公理		
+(21)	Def. IX	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r155	1058	定理	10b/KeynesI.def_IX_i	公理		
+(21)	Def. IX	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r156	1101	定理	10b/KeynesI.def_IX_i	公理		
 (21)	Def. IX	Lean だけ	#print axioms だけ			6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_13_21	276	定理	6b/Keynes.def_IX	公理		
-(21)	Def. X	両方	直接 + #print axioms	by X.,	143	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r149	1019	定理	10b/KeynesI.def_X_left_i	公理	証明	
-(21)	Def. X	両方	直接 + #print axioms	by X.,	143	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r149	1019	定理	10b/KeynesI.def_X_right_i	公理	証明	
-(21)	Def. X	両方	直接 + #print axioms	by X.,	143	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r150	1025	定理	10b/KeynesI.def_X_left_i	公理	証明	
-(21)	Def. X	両方	直接 + #print axioms	by X.,	143	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r150	1025	定理	10b/KeynesI.def_X_right_i	公理	証明	
-(21)	Def. X	両方	直接 + #print axioms	by X.,	143	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r156	1097	定理	10b/KeynesI.def_X_right_i	公理	証明	
-(21)	Def. X	両方	直接 + #print axioms	by X.,	143	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r157	1069	定理	10b/KeynesI.def_X_left_i	公理	証明	
+(21)	Def. X	両方	直接 + #print axioms	by X.,	143	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r149	1023	定理	10b/KeynesI.def_X_left_i	公理	証明	
+(21)	Def. X	両方	直接 + #print axioms	by X.,	143	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r149	1023	定理	10b/KeynesI.def_X_right_i	公理	証明	
+(21)	Def. X	両方	直接 + #print axioms	by X.,	143	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r150	1029	定理	10b/KeynesI.def_X_left_i	公理	証明	
+(21)	Def. X	両方	直接 + #print axioms	by X.,	143	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r150	1029	定理	10b/KeynesI.def_X_right_i	公理	証明	
+(21)	Def. X	両方	直接 + #print axioms	by X.,	143	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r156	1101	定理	10b/KeynesI.def_X_right_i	公理	証明	
+(21)	Def. X	両方	直接 + #print axioms	by X.,	143	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r157	1073	定理	10b/KeynesI.def_X_left_i	公理	証明	
 (21)	Def. X	両方	直接 + #print axioms	by X.,	143	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r148	473	定理	10j/KeynesI.def_X_left_i	公理	証明	
 (21)	Def. X	両方	直接 + #print axioms	by X.,	143	6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_13_21	276	定理	6b/Keynes.def_X_left	公理	証明	
 (21)	Def. X	両方	直接 + #print axioms	by X.,	143	6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_13_21	276	定理	6b/Keynes.def_X_right	公理	証明	
-(21)	Def. X	両方	#print axioms だけ	by X.,	143	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r151	1032	定理	10b/KeynesI.def_X_left_i	公理		
-(21)	Def. X	両方	#print axioms だけ	by X.,	143	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r151	1032	定理	10b/KeynesI.def_X_right_i	公理		
-(21)	Def. X	両方	#print axioms だけ	by X.,	143	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r152	1041	定理	10b/KeynesI.def_X_left_i	公理		
-(21)	Def. X	両方	#print axioms だけ	by X.,	143	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r154	1046	定理	10b/KeynesI.def_X_left_i	公理		
-(21)	Def. X	両方	#print axioms だけ	by X.,	143	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r154	1046	定理	10b/KeynesI.def_X_right_i	公理		
-(21)	Def. X	両方	#print axioms だけ	by X.,	143	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r155	1054	定理	10b/KeynesI.def_X_left_i	公理		
-(21)	Def. X	両方	#print axioms だけ	by X.,	143	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r155	1054	定理	10b/KeynesI.def_X_right_i	公理		
-(21)	Def. X	両方	#print axioms だけ	by X.,	143	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r156	1097	定理	10b/KeynesI.def_X_left_i	公理		
-(21)	Def. X	両方	#print axioms だけ	by X.,	143	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r157	1069	定理	10b/KeynesI.def_X_right_i	公理		
+(21)	Def. X	両方	#print axioms だけ	by X.,	143	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r151	1036	定理	10b/KeynesI.def_X_left_i	公理		
+(21)	Def. X	両方	#print axioms だけ	by X.,	143	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r151	1036	定理	10b/KeynesI.def_X_right_i	公理		
+(21)	Def. X	両方	#print axioms だけ	by X.,	143	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r152	1045	定理	10b/KeynesI.def_X_left_i	公理		
+(21)	Def. X	両方	#print axioms だけ	by X.,	143	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r154	1050	定理	10b/KeynesI.def_X_left_i	公理		
+(21)	Def. X	両方	#print axioms だけ	by X.,	143	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r154	1050	定理	10b/KeynesI.def_X_right_i	公理		
+(21)	Def. X	両方	#print axioms だけ	by X.,	143	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r155	1058	定理	10b/KeynesI.def_X_left_i	公理		
+(21)	Def. X	両方	#print axioms だけ	by X.,	143	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r155	1058	定理	10b/KeynesI.def_X_right_i	公理		
+(21)	Def. X	両方	#print axioms だけ	by X.,	143	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r156	1101	定理	10b/KeynesI.def_X_left_i	公理		
+(21)	Def. X	両方	#print axioms だけ	by X.,	143	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r157	1073	定理	10b/KeynesI.def_X_right_i	公理		
 (21)	(1)	両方	直接	by hypothesis and (1),	143	10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r148	473	定理	10j/KeynesI.th_13_1_i	定理	証明	
-(21)	(1.1)	Lean だけ	直接			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r152	1041	定理	10b/KeynesI.th_13_1_1	定理	証明	
-(21)	(1.1)	Lean だけ	直接			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r157	1069	定理	10b/KeynesI.th_13_1_1	定理	証明	
-(21)	(1.4)	Lean だけ	直接			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r155	1054	定理	10b/KeynesI.th_13_1_4	定理	証明	
+(21)	(1.1)	Lean だけ	直接			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r152	1045	定理	10b/KeynesI.th_13_1_1	定理	証明	
+(21)	(1.1)	Lean だけ	直接			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r157	1073	定理	10b/KeynesI.th_13_1_1	定理	証明	
+(21)	(1.4)	Lean だけ	直接			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r155	1058	定理	10b/KeynesI.th_13_1_4	定理	証明	
 (21)	(8)	Lean だけ	直接			6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_13_21	276	定理	6b/Keynes.th_13_8	定理	証明	
 (21)	(9)	Lean だけ	直接			6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_13_21	276	定理	6b/Keynes.th_13_9	定理	証明	
 (21)	(15)	頁だけ	—	by (15).	143									
-(22)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r161	1112	定理	10b/KeynesI.PrI	記号	証明	
-(22)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r162	1118	定理	10b/KeynesI.PrI	記号	証明	
-(22)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r163	1123	定理	10b/KeynesI.PrI	記号	証明	
+(22)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r161	1116	定理	10b/KeynesI.PrI	記号	証明	
+(22)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r162	1122	定理	10b/KeynesI.PrI	記号	証明	
+(22)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r163	1127	定理	10b/KeynesI.PrI	記号	証明	
 (22)	Def. I	Lean だけ	直接 + #print axioms			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r160	503	定理	10j/KeynesI.PrI	記号	証明	
-(22)	Def. VI	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r162	1118	定理	10b/KeynesI.cons_of_pos	公理		
-(22)	Def. VI	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r162	1118	定理	10b/KeynesI.cons_of_pos_src	公理		
-(22)	Def. VI	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r163	1123	定理	10b/KeynesI.cons_of_pos	公理		
-(22)	Def. VI	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r163	1123	定理	10b/KeynesI.cons_of_pos_src	公理		
+(22)	Def. VI	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r162	1122	定理	10b/KeynesI.cons_of_pos	公理		
+(22)	Def. VI	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r162	1122	定理	10b/KeynesI.cons_of_pos_src	公理		
+(22)	Def. VI	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r163	1127	定理	10b/KeynesI.cons_of_pos	公理		
+(22)	Def. VI	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r163	1127	定理	10b/KeynesI.cons_of_pos_src	公理		
 (22)	Def. VI	`#print axioms` だけ	#print axioms だけ			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r160	503	定理	10j/KeynesI.cons_of_pos	公理		
-(22)	Ax. (i.)	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r162	1118	定理	10b/KeynesI.Cons	記号	証明	
-(22)	Ax. (i.)	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r163	1123	定理	10b/KeynesI.Cons	記号	証明	
+(22)	Ax. (i.)	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r162	1122	定理	10b/KeynesI.Cons	記号	証明	
+(22)	Ax. (i.)	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r163	1127	定理	10b/KeynesI.Cons	記号	証明	
 (22)	Ax. (i.)	Lean だけ	直接 + #print axioms			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r160	503	定理	10j/KeynesI.Cons	記号	証明	
-(22)	Ax. (iii.)	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r162	1118	定理	10b/KeynesI.ax_iii_taut	公理		
-(22)	Ax. (iii.)	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r163	1123	定理	10b/KeynesI.ax_iii_taut	公理		
+(22)	Ax. (iii.)	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r162	1122	定理	10b/KeynesI.ax_iii_taut	公理		
+(22)	Ax. (iii.)	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r163	1127	定理	10b/KeynesI.ax_iii_taut	公理		
 (22)	Ax. (iii.)	`#print axioms` だけ	#print axioms だけ			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r160	503	定理	10j/KeynesI.ax_iii_taut	公理		
 (22)	Ax. (iii.)	`#print axioms` だけ	#print axioms だけ			6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_13_22	295	定理	6b/Keynes.ax_iii_op	公理		
 (22)	Ax. (iii.)	`#print axioms` だけ	#print axioms だけ			6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_13_22	295	定理	6b/Keynes.ax_iii_true	公理		
 (22)	Def. IX	Lean だけ	直接 + #print axioms			6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_13_22	295	定理	6b/Keynes.def_IX	公理	証明	
-(22)	Def. IX	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r162	1118	定理	10b/KeynesI.def_IX_i	公理		
-(22)	Def. IX	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r163	1123	定理	10b/KeynesI.def_IX_i	公理		
+(22)	Def. IX	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r162	1122	定理	10b/KeynesI.def_IX_i	公理		
+(22)	Def. IX	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r163	1127	定理	10b/KeynesI.def_IX_i	公理		
 (22)	Def. IX	Lean だけ	#print axioms だけ			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r160	503	定理	10j/KeynesI.def_IX_i	公理		
-(22)	Def. X	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r161	1112	定理	10b/KeynesI.def_X_left_i	公理	証明	
-(22)	Def. X	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r161	1112	定理	10b/KeynesI.def_X_right_i	公理	証明	
+(22)	Def. X	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r161	1116	定理	10b/KeynesI.def_X_left_i	公理	証明	
+(22)	Def. X	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r161	1116	定理	10b/KeynesI.def_X_right_i	公理	証明	
 (22)	Def. X	Lean だけ	直接 + #print axioms			6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_13_22	295	定理	6b/Keynes.def_X_left	公理	証明	
-(22)	Def. X	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r162	1118	定理	10b/KeynesI.def_X_left_i	公理		
-(22)	Def. X	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r163	1123	定理	10b/KeynesI.def_X_left_i	公理		
-(22)	Def. X	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r163	1123	定理	10b/KeynesI.def_X_right_i	公理		
+(22)	Def. X	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r162	1122	定理	10b/KeynesI.def_X_left_i	公理		
+(22)	Def. X	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r163	1127	定理	10b/KeynesI.def_X_left_i	公理		
+(22)	Def. X	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r163	1127	定理	10b/KeynesI.def_X_right_i	公理		
 (22)	Def. X	Lean だけ	#print axioms だけ			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r160	503	定理	10j/KeynesI.def_X_left_i	公理		
 (22)	(1)	Lean だけ	直接			6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_13_22	295	定理	6b/Keynes.th_13_1	定理	証明	
 (22)	(9)	頁だけ	—	by (9),	143									
-(22)	(10)	Lean だけ	直接			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r162	1118	定理	10b/KeynesI.th_13_10_r065	定理	証明	
+(22)	(10)	Lean だけ	直接			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r162	1122	定理	10b/KeynesI.th_13_10_r065	定理	証明	
 (22)	(15)	頁だけ	—	by (15),	143									
-(23)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r167	1131	定理	10b/KeynesI.PrI	記号	証明	
-(23)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r168	1139	定理	10b/KeynesI.PrI	記号	証明	
-(23)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r169	1145	定理	10b/KeynesI.PrI	記号	証明	
-(23)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r170	1150	定理	10b/KeynesI.PrI	記号	証明	
+(23)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r167	1135	定理	10b/KeynesI.PrI	記号	証明	
+(23)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r168	1143	定理	10b/KeynesI.PrI	記号	証明	
+(23)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r169	1149	定理	10b/KeynesI.PrI	記号	証明	
+(23)	Def. I	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r170	1154	定理	10b/KeynesI.PrI	記号	証明	
 (23)	Def. I	Lean だけ	直接 + #print axioms			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r166	510	定理	10j/KeynesI.PrI	記号	証明	
 (23)	Def. II	頁だけ	—	by II. and (iv.),	143									
-(23)	Def. VI	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r170	1150	定理	10b/KeynesI.cons_of_pos	公理	証明	
-(23)	Def. VI	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r167	1131	定理	10b/KeynesI.cons_of_pos	公理		
+(23)	Def. VI	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r170	1154	定理	10b/KeynesI.cons_of_pos	公理	証明	
+(23)	Def. VI	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r167	1135	定理	10b/KeynesI.cons_of_pos	公理		
 (23)	Def. VI	Lean だけ	#print axioms だけ			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r166	510	定理	10j/KeynesI.cons_of_pos	公理		
-(23)	Ax. (i.)	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r167	1131	定理	10b/KeynesI.Cons	記号	証明	
-(23)	Ax. (i.)	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r170	1150	定理	10b/KeynesI.Cons	記号	証明	
+(23)	Ax. (i.)	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r167	1135	定理	10b/KeynesI.Cons	記号	証明	
+(23)	Ax. (i.)	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r170	1154	定理	10b/KeynesI.Cons	記号	証明	
 (23)	Ax. (i.)	Lean だけ	直接 + #print axioms			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r166	510	定理	10j/KeynesI.Cons	記号	証明	
-(23)	Ax. (iii.)	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r167	1131	定理	10b/KeynesI.ax_iii_taut	公理		
-(23)	Ax. (iii.)	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r170	1150	定理	10b/KeynesI.ax_iii_taut	公理		
+(23)	Ax. (iii.)	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r167	1135	定理	10b/KeynesI.ax_iii_taut	公理		
+(23)	Ax. (iii.)	`#print axioms` だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r170	1154	定理	10b/KeynesI.ax_iii_taut	公理		
 (23)	Ax. (iii.)	`#print axioms` だけ	#print axioms だけ			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r166	510	定理	10j/KeynesI.ax_iii_taut	公理		
 (23)	Def. IX	Lean だけ	直接 + #print axioms			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r166	510	定理	10j/KeynesI.def_IX_i	公理	証明	
 (23)	Def. IX	Lean だけ	直接 + #print axioms			6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_13_23	311	定理	6b/Keynes.def_IX	公理	証明	
-(23)	Def. IX	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r167	1131	定理	10b/KeynesI.def_IX_i	公理		
-(23)	Def. IX	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r170	1150	定理	10b/KeynesI.def_IX_i	公理		
-(23)	Def. X	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r167	1131	定理	10b/KeynesI.def_X_left_i	公理	証明	
-(23)	Def. X	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r168	1139	定理	10b/KeynesI.def_X_left_i	公理	証明	
+(23)	Def. IX	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r167	1135	定理	10b/KeynesI.def_IX_i	公理		
+(23)	Def. IX	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r170	1154	定理	10b/KeynesI.def_IX_i	公理		
+(23)	Def. X	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r167	1135	定理	10b/KeynesI.def_X_left_i	公理	証明	
+(23)	Def. X	Lean だけ	直接 + #print axioms			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r168	1143	定理	10b/KeynesI.def_X_left_i	公理	証明	
 (23)	Def. X	Lean だけ	直接 + #print axioms			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r166	510	定理	10j/KeynesI.def_X_right_i	公理	証明	
 (23)	Def. X	Lean だけ	直接 + #print axioms			6b	phases/keynes_part_ii_phase6b.lean	Keynes.th_13_23	311	定理	6b/Keynes.def_X_left	公理	証明	
-(23)	Def. X	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r167	1131	定理	10b/KeynesI.def_X_right_i	公理		
-(23)	Def. X	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r169	1145	定理	10b/KeynesI.def_X_left_i	公理		
-(23)	Def. X	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r170	1150	定理	10b/KeynesI.def_X_left_i	公理		
-(23)	Def. X	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r170	1150	定理	10b/KeynesI.def_X_right_i	公理		
+(23)	Def. X	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r167	1135	定理	10b/KeynesI.def_X_right_i	公理		
+(23)	Def. X	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r169	1149	定理	10b/KeynesI.def_X_left_i	公理		
+(23)	Def. X	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r170	1154	定理	10b/KeynesI.def_X_left_i	公理		
+(23)	Def. X	Lean だけ	#print axioms だけ			10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r170	1154	定理	10b/KeynesI.def_X_right_i	公理		
 (23)	Def. X	Lean だけ	#print axioms だけ			10j	phases/keynes_part_ii_phase10j.lean	KeynesI.th_13_r166	510	定理	10j/KeynesI.def_X_left_i	公理		
-(23)	(1.4)	両方	直接	by (1.4).	143	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r170	1150	定理	10b/KeynesI.th_13_1_4	定理	証明	
+(23)	(1.4)	両方	直接	by (1.4).	143	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r170	1154	定理	10b/KeynesI.th_13_1_4	定理	証明	
 (23)	(15)	頁だけ	—	by (15),	143									
 (24)	Def. I	Lean だけ	直接 + #print axioms			13a	phases/keynes_part_i_phase13a_irrelevance.lean	KeynesIrr.th_24_i	194	定理	13a/KeynesIrr.PrI	記号	証明	
 (24)	Def. I	Lean だけ	直接 + #print axioms			15a	phases/keynes_part_i_phase15a_ch05_ch08.lean	KeynesP15a.th_24_i	497	定理	15a/KeynesP15a.PrI	記号	証明	

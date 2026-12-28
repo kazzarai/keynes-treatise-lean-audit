@@ -6,7 +6,7 @@
 - **PDF は別の環境で組む。** ここには PDF を置かない。組版は `xelatex main.tex` か `lualatex main.tex` を 2 回 (文書クラス bxjsarticle、amsmath・amssymb・pifont・newunicodechar)。
 - この道具が確かめるのは静的な検査まで: 波括弧の対応、制御綴りが定義済みの表にあること、上付き・下付きの重なり、本文の字が `\newunicodechar` の表にあること。TeX エンジンでの組版は、この道具では確かめていない。
 - 作り直し: `python3 -I -B tools/latex_part_ii.py --write`、検査: `--check`、ほかに `--report` `--overrides` `--compare` `--dots` `--measure DIR` `--rules` `--provenance` `--sample SEED` `--diff-tag TAG`。
-- 台帳の版 (タグ): v1.47 に B87 の直し (ch13-117 の判定を修正形に改め、備考を書き足した。ch10・ch12・ch13・ch15・ch17 の備考・判定の欄と章頭の記録の語を言い換えた。転記の欄は変えていない) を入れたもの。
+- 台帳の版 (タグ): v1.48 に B90 の直し (ch11 の章頭の記録の 1 文と ch14-039 の備考の語を言い換えた。ch12-026・027 の判定の欄のファイルの略号の並びを、宣言のあるファイルだけにした。転記の欄は変えていない) を入れたもの。
 
 ## 行数
 

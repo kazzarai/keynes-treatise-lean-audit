@@ -37,7 +37,7 @@
 | 13 | (14) | 141 | 6b | E |  |
 | 13 | (15) | 141 | 6b | E | Gutenberg tex garbled here; Lean follows the 1921 image |
 | 13 | (15.1) | 142 | 7c | E |  |
-| 13 | (16) | 142 | 7c | E | Gutenberg tex garbled here; Lean follows the 1921 image |
+| 13 | (16) | 142 | 7c | E | Gutenberg tex garbled here; Lean follows the 1921 image. The derivation line ch13-117 is ✎ in the ledger: corrected form 10b th_13_16_r117; the form as printed is refuted by 10m th_13_16_r117_printed_fails. |
 | 13 | (16.1) | 142 | 7a | E |  |
 | 13 | (16.2) | 142 | 7c | E |  |
 | 13 | (16.3) | 142 | 7a | E |  |

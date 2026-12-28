@@ -36,7 +36,8 @@ docs/AXIOM_III_EQUIV_SOURCES.md。
 * folio 142 (16) の証明の最後の段 (ch13-117・118): 「∴ (h̄₁h₂ の否定)/h = 1 by (1.3),
   ∴ (h₁ + h̄₂)/h = 1 by (12) and (iii.).」
 
-## 仕分け (四つとも「頁の公理・定義・式から導ける」。ただし前提の連言が整合な範囲)
+## 仕分け (定義 VIII を双方向に読み (印刷は片方の向きだけ)、前提の連言が整合な範囲に限れば、
+## 四つとも「頁の公理・定義・式から導ける」)
 
 §1 の定理は、phase6c の公理のうち定義 VIII の双方向の形 `def_VIII_i`・定義 X の二つの形・定義 VI の
 印刷の向き `cons_of_pos_src` だけを使い、`ax_iii_taut` (恒真式すべて) を使わない (§5 の検査)。
@@ -47,8 +48,9 @@ phase6c が公理に置いていない頁の文 (公理 (ii.)、(1)、(1) の証
 * (E3) `trans_of_VIII_ii`: 定義 VIII (双方向) と公理 (ii.)。範囲: ah・bh・ch が整合。
 * (E6) `congNeg_of_VIII`: 定義 VIII (双方向)・定義 X・(1)・定義 VI。範囲: ah・a′h・āh・ā′h が整合。
 * (E4) `congMul_of_VIII`: 定義 VIII (双方向)・定義 X・公理 (ii.)・(1) の証明の段 (b/h = 1 のとき
-  前提 bh を h に取り替える。公理 (iii.) の末尾の文の使い方)・定義 VI。範囲: ah・a′h・bh・b′h・
-  (ab)h・(a′b′)h が整合。積の交換・結合の式は使っていない。
+  前提 bh を h に取り替える。公理 (iii.) の末尾の文の使い方。頁でこの段を支えているのは
+  「bh≡h by (iii.)」「by (ii.)」の二つの引用で、x/bh = x/h という式は印刷されていない)・定義 VI。
+  範囲: ah・a′h・bh・b′h・(ab)h・(a′b′)h が整合。積の交換・結合の式は使っていない。
 
 公理 (iii.) の印刷の 4 行は、§1 のどの導出にも使っていない。
 
@@ -362,7 +364,10 @@ theorem stmtII_holds : StmtII := by
   rw [xa, xb, ← eab] at e
   exact mul_right_cancel₀ nz e
 
-/-! ## §3 §1 の仮定を §2 で埋めた形 -/
+/-! ## §3 §1 の仮定を §2 で埋めた形
+
+`trans_page`・`congMul_page` の仮定を埋める `stmtII_holds` の証明は §2 の `congMul_gen`・`refl_gen`
+(`ax_iii_taut` に印刷の 4 本でない恒真式を渡す) を使うので、この二つは §2 と独立の裏づけではない。 -/
 
 /-- (E3) 推移、§1 の導出で (仮定の公理 (ii.) を `stmtII_holds` で埋める)。 -/
 theorem trans_page (a b c h : IProp) (hc : Cons h)

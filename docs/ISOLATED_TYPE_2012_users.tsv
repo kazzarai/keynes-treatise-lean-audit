@@ -52,6 +52,45 @@ Ax. (i.)	16a	KeynesI.Cons	others/gt12/interval_decision	others/gt12/interval_dec
 Ax. (i.)	16a	KeynesI.Cons	others/gt12/interval_decision	others/gt12/interval_decision.lean	GT12.DataI.mk	構成子	81	言明	外	
 Ax. (i.)	16a	KeynesI.Cons	others/gt12/interval_decision	others/gt12/interval_decision.lean	GT12.DataI.rec	再帰子	81	言明	外	
 Ax. (i.)	16a	KeynesI.Cons	others/gt12/interval_decision	others/gt12/interval_decision.lean	GT12.DataI.recOn	定義	81	証明	外	
+Ax. (i.)	6c	KeynesI.Cons	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.Stmt1	定義	128	証明	外	
+Ax. (i.)	6c	KeynesI.Cons	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.StmtII	定義	114	証明	外	
+Ax. (i.)	6c	KeynesI.Cons	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.StmtLast	定義	123	証明	外	
+Ax. (i.)	6c	KeynesI.Cons	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.StmtLine3	定義	413	証明	外	
+Ax. (i.)	6c	KeynesI.Cons	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.StmtSubst	定義	408	証明	外	
+Ax. (i.)	6c	KeynesI.Cons	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.cert_ctx	定理	474	証明	外	
+Ax. (i.)	6c	KeynesI.Cons	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.cert_mp	定理	267	証明	外	
+Ax. (i.)	6c	KeynesI.Cons	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.cert_of_taut_imp	定理	285	証明	外	
+Ax. (i.)	6c	KeynesI.Cons	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.cert_of_taut_imp2	定理	291	証明	外	
+Ax. (i.)	6c	KeynesI.Cons	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.congAdd_gen	定理	326	証明	外	
+Ax. (i.)	6c	KeynesI.Cons	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.congIff_gen	定理	465	証明	外	
+Ax. (i.)	6c	KeynesI.Cons	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.congMul_gen	定理	317	証明	外	
+Ax. (i.)	6c	KeynesI.Cons	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.congMul_of_VIII	定理	241	証明	外	
+Ax. (i.)	6c	KeynesI.Cons	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.congMul_of_subst	定理	442	証明	外	
+Ax. (i.)	6c	KeynesI.Cons	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.congMul_page	定理	386	証明	外	
+Ax. (i.)	6c	KeynesI.Cons	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.congNeg_gen	定理	335	証明	外	
+Ax. (i.)	6c	KeynesI.Cons	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.congNeg_of_VIII	定理	191	証明	外	
+Ax. (i.)	6c	KeynesI.Cons	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.congNeg_of_subst	定理	455	証明	外	
+Ax. (i.)	6c	KeynesI.Cons	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.congNeg_page	定理	379	証明	外	
+Ax. (i.)	6c	KeynesI.Cons	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.keynesRel	定義	504	証明	外	
+Ax. (i.)	6c	KeynesI.Cons	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.keynesRel_equivCong	定理	538	証明	外	
+Ax. (i.)	6c	KeynesI.Cons	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.keynesRel_equivCong4	定理	531	証明	外	
+Ax. (i.)	6c	KeynesI.Cons	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.mulHalf	定理	200	証明	外	
+Ax. (i.)	6c	KeynesI.Cons	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.negHalf	定理	171	証明	外	
+Ax. (i.)	6c	KeynesI.Cons	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.refl_gen	定理	298	証明	外	
+Ax. (i.)	6c	KeynesI.Cons	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.refl_of_subst	定理	416	証明	外	
+Ax. (i.)	6c	KeynesI.Cons	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.stmt1_holds	定理	342	証明	外	
+Ax. (i.)	6c	KeynesI.Cons	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.stmtII_holds	定理	355	証明	外	
+Ax. (i.)	6c	KeynesI.Cons	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.stmtLast_holds	定理	345	証明	外	
+Ax. (i.)	6c	KeynesI.Cons	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.stmtLine3_holds	定理	494	証明	外	
+Ax. (i.)	6c	KeynesI.Cons	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.stmtSubst_holds	定理	490	証明	外	
+Ax. (i.)	6c	KeynesI.Cons	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.symm_gen	定理	303	証明	外	
+Ax. (i.)	6c	KeynesI.Cons	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.symm_of_VIII	定理	140	証明	外	
+Ax. (i.)	6c	KeynesI.Cons	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.symm_of_subst	定理	424	証明	外	
+Ax. (i.)	6c	KeynesI.Cons	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.th12_of_VIII	定理	146	証明	外	
+Ax. (i.)	6c	KeynesI.Cons	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.trans_gen	定理	309	証明	外	
+Ax. (i.)	6c	KeynesI.Cons	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.trans_of_VIII_ii	定理	158	証明	外	
+Ax. (i.)	6c	KeynesI.Cons	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.trans_of_subst	定理	433	証明	外	
+Ax. (i.)	6c	KeynesI.Cons	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.trans_page	定理	373	証明	外	
 Ax. (i.)	16a	KeynesI.Cons	others/tp14x17/inverse_probability	others/tp14x17/inverse_probability.lean	TP14x17.bayes_38_1	定理	412	証明	外	
 Ax. (i.)	16a	KeynesI.Cons	others/tp14x17/inverse_probability	others/tp14x17/inverse_probability.lean	TP14x17.bayes_two_i	定理	506	証明	外	
 Ax. (i.)	16a	KeynesI.Cons	others/tp14x17/inverse_probability	others/tp14x17/inverse_probability.lean	TP14x17.excl_inverse_i	定理	463	証明	外	
@@ -269,19 +308,19 @@ Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_
 Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_14_r100	定理	815	証明	外	ch13-100
 Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_14_r101	定理	824	証明	外	ch13-101
 Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_15_r109	定理	859	証明	外	ch13-109
-Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r124	定理	905	証明	外	ch13-124
-Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r125	定理	916	証明	外	ch13-125
-Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r126	定理	924	証明	外	ch13-126
+Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r124	定理	909	証明	外	ch13-124
+Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r125	定理	920	証明	外	ch13-125
+Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r126	定理	928	証明	外	ch13-126
 Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r115	定理	879	証明	外	ch13-115
-Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r117	定理	889	証明	外	ch13-117
-Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r118	定理	894	証明	外	ch13-118
-Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r134	定理	946	証明	外	ch13-134
-Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r135	定理	951	証明	外	ch13-135
-Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r136	定理	957	証明	外	ch13-136
-Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r137	定理	962	証明	外	ch13-137
-Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r139	定理	969	証明	外	ch13-139
-Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r140	定理	976	証明	外	ch13-140
-Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r141	定理	987	証明	外	ch13-141
+Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r117	定理	893	証明	外	ch13-117
+Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r118	定理	898	証明	外	ch13-118
+Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r134	定理	950	証明	外	ch13-134
+Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r135	定理	955	証明	外	ch13-135
+Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r136	定理	961	証明	外	ch13-136
+Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r137	定理	966	証明	外	ch13-137
+Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r139	定理	973	証明	外	ch13-139
+Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r140	定理	980	証明	外	ch13-140
+Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r141	定理	991	証明	外	ch13-141
 Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_1_1	定理	390	証明	外	ch13-007、ch13-008
 Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_1_1_r009	定理	395	証明	外	ch13-009
 Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_1_1_r010	定理	399	証明	外	ch13-010
@@ -298,22 +337,22 @@ Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_
 Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_1_r004	定理	360	証明	外	ch13-004
 Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_1_r005	定理	368	証明	外	ch13-005
 Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_1_r006	定理	381	証明	外	ch13-006
-Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r143	定理	993	証明	外	ch13-143
-Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r144	定理	1001	証明	外	ch13-144
-Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r145	定理	1006	証明	外	ch13-145
-Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r152	定理	1041	証明	外	ch13-152
-Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r155	定理	1054	証明	外	ch13-155
-Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r156	定理	1097	証明	外	ch13-156
-Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r157	定理	1069	証明	外	ch13-157
-Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r162	定理	1118	証明	外	ch13-162
-Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r163	定理	1123	証明	外	ch13-163
-Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r167	定理	1131	証明	外	ch13-167
-Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r170	定理	1150	証明	外	ch13-170
+Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r143	定理	997	証明	外	ch13-143
+Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r144	定理	1005	証明	外	ch13-144
+Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r145	定理	1010	証明	外	ch13-145
+Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r152	定理	1045	証明	外	ch13-152
+Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r155	定理	1058	証明	外	ch13-155
+Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r156	定理	1101	証明	外	ch13-156
+Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r157	定理	1073	証明	外	ch13-157
+Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r162	定理	1122	証明	外	ch13-162
+Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r163	定理	1127	証明	外	ch13-163
+Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r167	定理	1135	証明	外	ch13-167
+Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r170	定理	1154	証明	外	ch13-170
 Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_9_r058	定理	572	証明	外	ch13-058
 Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_9_r059	定理	576	証明	外	ch13-059
 Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_9_r060	定理	590	証明	外	ch13-060
 Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_r086	定理	742	証明	外	ch13-086
-Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_r129	定理	931	証明	外	ch13-129
+Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_r129	定理	935	証明	外	ch13-129
 Ax. (i.)	10b	KeynesI.Cons	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.true_conj	定理	114	証明	外	
 Ax. (i.)	10c	KeynesI.Cons	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.ax_iii_taut	公理	101	言明	外	
 Ax. (i.)	10c	KeynesI.Cons	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.coef2_joint	定理	1041	証明	外	
@@ -1144,6 +1183,31 @@ Def. I	16a	KeynesI.PrI	others/gt12/interval_decision	others/gt12/interval_decisi
 Def. I	16a	KeynesI.PrI	others/gt12/interval_decision	others/gt12/interval_decision.lean	GT12.invest_of_le_L	定理	118	証明	外	
 Def. I	16a	KeynesI.PrI	others/gt12/interval_decision	others/gt12/interval_decision.lean	GT12.m₁_nonneg	定理	223	証明	外	
 Def. I	16a	KeynesI.PrI	others/gt12/interval_decision	others/gt12/interval_decision.lean	GT12.not_invest_of_U_lt	定理	123	証明	外	
+Def. I	6c	KeynesI.PrI	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.E	定義	108	証明	外	
+Def. I	6c	KeynesI.PrI	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.Stmt1	定義	128	証明	外	
+Def. I	6c	KeynesI.PrI	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.StmtII	定義	114	証明	外	
+Def. I	6c	KeynesI.PrI	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.StmtLast	定義	123	証明	外	
+Def. I	6c	KeynesI.PrI	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.StmtLine3	定義	413	証明	外	
+Def. I	6c	KeynesI.PrI	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.StmtSubst	定義	408	証明	外	
+Def. I	6c	KeynesI.PrI	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.cert_mp	定理	267	証明	外	
+Def. I	6c	KeynesI.PrI	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.cert_of_taut_imp	定理	285	証明	外	
+Def. I	6c	KeynesI.PrI	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.cert_of_taut_imp2	定理	291	証明	外	
+Def. I	6c	KeynesI.PrI	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.congMul_of_VIII	定理	241	証明	外	
+Def. I	6c	KeynesI.PrI	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.congMul_of_subst	定理	442	証明	外	
+Def. I	6c	KeynesI.PrI	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.congNeg_of_VIII	定理	191	証明	外	
+Def. I	6c	KeynesI.PrI	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.congNeg_of_subst	定理	455	証明	外	
+Def. I	6c	KeynesI.PrI	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.keynesRel	定義	504	証明	外	
+Def. I	6c	KeynesI.PrI	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.mulHalf	定理	200	証明	外	
+Def. I	6c	KeynesI.PrI	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.negHalf	定理	171	証明	外	
+Def. I	6c	KeynesI.PrI	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.refl_of_subst	定理	416	証明	外	
+Def. I	6c	KeynesI.PrI	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.stmtII_holds	定理	355	証明	外	
+Def. I	6c	KeynesI.PrI	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.stmtLast_holds	定理	345	証明	外	
+Def. I	6c	KeynesI.PrI	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.stmtSubst_holds	定理	490	証明	外	
+Def. I	6c	KeynesI.PrI	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.symm_of_VIII	定理	140	証明	外	
+Def. I	6c	KeynesI.PrI	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.symm_of_subst	定理	424	証明	外	
+Def. I	6c	KeynesI.PrI	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.th12_of_VIII	定理	146	証明	外	
+Def. I	6c	KeynesI.PrI	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.trans_of_VIII_ii	定理	158	証明	外	
+Def. I	6c	KeynesI.PrI	others/tp12/axiom_iii_equiv_sources	others/tp12/axiom_iii_equiv_sources.lean	TP12.Sources.trans_of_subst	定理	433	証明	外	
 Def. I	16a	KeynesI.PrI	others/tp14x17/inverse_probability	others/tp14x17/inverse_probability.lean	TP14x17.InvStep	定義	300	証明	外	
 Def. I	16a	KeynesI.PrI	others/tp14x17/inverse_probability	others/tp14x17/inverse_probability.lean	TP14x17.bayes_38_1	定理	412	証明	外	
 Def. I	16a	KeynesI.PrI	others/tp14x17/inverse_probability	others/tp14x17/inverse_probability.lean	TP14x17.bayes_step	定理	310	証明	外	
@@ -1514,20 +1578,20 @@ Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_15_
 Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_15_r108	定理	850	証明	外	ch13-108
 Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_15_r109	定理	859	証明	外	ch13-109
 Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_15_r110	定理	870	証明	外	ch13-110
-Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r124	定理	905	証明	外	ch13-124
-Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r125	定理	916	証明	外	ch13-125
-Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r126	定理	924	証明	外	ch13-126
+Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r124	定理	909	証明	外	ch13-124
+Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r125	定理	920	証明	外	ch13-125
+Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_2_r126	定理	928	証明	外	ch13-126
 Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r115	定理	879	証明	外	ch13-115
 Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r116	定理	884	証明	外	ch13-116
-Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r117	定理	889	証明	外	ch13-117
-Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r118	定理	894	証明	外	ch13-118
-Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r134	定理	946	言明	外	ch13-134
-Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r135	定理	951	証明	外	ch13-135
-Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r136	定理	957	言明	外	ch13-136
-Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r137	定理	962	証明	外	ch13-137
-Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r139	定理	969	証明	外	ch13-139
-Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r140	定理	976	証明	外	ch13-140
-Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r141	定理	987	証明	外	ch13-141
+Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r117	定理	893	証明	外	ch13-117
+Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_16_r118	定理	898	証明	外	ch13-118
+Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r134	定理	950	言明	外	ch13-134
+Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r135	定理	955	証明	外	ch13-135
+Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r136	定理	961	言明	外	ch13-136
+Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_18_r137	定理	966	証明	外	ch13-137
+Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r139	定理	973	証明	外	ch13-139
+Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r140	定理	980	証明	外	ch13-140
+Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_19_r141	定理	991	証明	外	ch13-141
 Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_1_1	定理	390	証明	外	ch13-007、ch13-008
 Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_1_1_r009	定理	395	言明	外	ch13-009
 Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_1_1_r010	定理	399	証明	外	ch13-010
@@ -1544,24 +1608,24 @@ Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_1_r
 Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_1_r004	定理	360	証明	外	ch13-004
 Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_1_r005	定理	368	証明	外	ch13-005
 Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_1_r006	定理	381	証明	外	ch13-006
-Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r143	定理	993	言明	外	ch13-143
-Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r144	定理	1001	証明	外	ch13-144
-Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r145	定理	1006	証明	外	ch13-145
-Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r149	定理	1019	証明	外	ch13-149
-Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r150	定理	1025	証明	外	ch13-150
-Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r151	定理	1032	証明	外	ch13-151
-Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r152	定理	1041	証明	外	ch13-152
-Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r154	定理	1046	証明	外	ch13-153、ch13-154
-Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r155	定理	1054	証明	外	ch13-155
-Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r156	定理	1097	証明	外	ch13-156
-Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r157	定理	1069	証明	外	ch13-157
-Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r161	定理	1112	証明	外	ch13-161
-Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r162	定理	1118	証明	外	ch13-162
-Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r163	定理	1123	証明	外	ch13-163
-Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r167	定理	1131	証明	外	ch13-167
-Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r168	定理	1139	証明	外	ch13-168
-Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r169	定理	1145	証明	外	ch13-169
-Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r170	定理	1150	証明	外	ch13-170
+Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r143	定理	997	言明	外	ch13-143
+Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r144	定理	1005	証明	外	ch13-144
+Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_20_r145	定理	1010	証明	外	ch13-145
+Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r149	定理	1023	証明	外	ch13-149
+Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r150	定理	1029	証明	外	ch13-150
+Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r151	定理	1036	証明	外	ch13-151
+Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r152	定理	1045	証明	外	ch13-152
+Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r154	定理	1050	証明	外	ch13-153、ch13-154
+Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r155	定理	1058	証明	外	ch13-155
+Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r156	定理	1101	証明	外	ch13-156
+Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_21_r157	定理	1073	証明	外	ch13-157
+Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r161	定理	1116	証明	外	ch13-161
+Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r162	定理	1122	証明	外	ch13-162
+Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_22_r163	定理	1127	証明	外	ch13-163
+Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r167	定理	1135	証明	外	ch13-167
+Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r168	定理	1143	証明	外	ch13-168
+Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r169	定理	1149	証明	外	ch13-169
+Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_23_r170	定理	1154	証明	外	ch13-170
 Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_5_r027	定理	449	証明	外	ch13-027
 Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_5_r028	定理	456	証明	外	ch13-028
 Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_5_r029	定理	462	証明	外	ch13-029
@@ -1585,7 +1649,7 @@ Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_9_r
 Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_9_r059	定理	576	証明	外	ch13-059
 Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_9_r060	定理	590	証明	外	ch13-060
 Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_r086	定理	742	証明	外	ch13-086
-Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_r129	定理	931	証明	外	ch13-129
+Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.th_13_r129	定理	935	証明	外	ch13-129
 Def. I	10b	KeynesI.PrI	10b	phases/keynes_part_ii_phase10b.lean	KeynesI.true_conj	定理	114	証明	外	
 Def. I	10c	KeynesI.PrI	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.ExclExh	定義	384	証明	外	
 Def. I	10c	KeynesI.PrI	10c	phases/keynes_part_ii_phase10c.lean	KeynesI.Independent	定義	886	証明	外	
