@@ -56,7 +56,7 @@ equivalence) と、確率が 1 の関係 (a≡b)/h = 1 が出る箇所を拾っ�
 
 | folio | 箇所 | 頁の語句 | 台帳の行 ID | 既記録 |
 |---|---|---|---|---|
-| 117 | 第 X 章 §2、群の予告 | a *group* of propositions, which is defined as a set of propositions such that—(i.) if a logical principle belongs to it, all propositions which are instances of that logical principle also belong to it ; (ii.) if the proposition p and the proposition ‘not-p or q’ both belong to it, then the proposition q also belongs to it ; (iii.) if any proposition p belongs to it, then the contradictory of p is *excluded* from it. | (式の行は無い) | 引いた範囲 (台帳 ch10.md、COLLATION_INDEX_1921・7F) に記録は見当たらない |
+| 117 | 第 X 章 §2、群の予告 | a *group* of propositions, which is defined as a set of propositions such that—(i.) if a logical principle belongs to it, all propositions which are instances of that logical principle also belong to it ; (ii.) if the proposition p and the proposition ‘not-p or q’ both belong to it, then the proposition q also belongs to it ; (iii.) if any proposition p belongs to it, then the contradictory of p is *excluded* from it. | (式の行は無い) | 台帳 ch10.md のヘッダに「116–118 は群 (group) の説明」とあり、docs/ISOLATED_TYPE_2012.md の頁ごとの表の folio 117 の行に「“(i.)”“(ii.)”“(iii.)” は group の定義の条件の番号」とあるだけで、条件 (i.)〜(iii.) の文面は記録なし (COLLATION_INDEX_1921・7F にも無い) |
 | 120 | 第 X 章 §4、定義 VII の予告 | VII. The Definition of a *Group* : the class of propositions a such that a/h = 1 is the group h. | ch10-011 | 既記録 (台帳) |
 | 125 | 第 XI 章 §6、群の定義 | Let us define a *group* of propositions as a set of propositions such that : (i.) if the proposition ‘p is formally true’ belongs to the group, all propositions which are instances of the same formal propositional function also belong to it ; (ii.) if the proposition p and the proposition ‘p implies q’ both belong to it, then the proposition q also belongs to it ; (iii.) if any proposition p belongs to it, then the contradictory of p is excluded from it. | (式の行は無い) | 既記録 (台帳 ch11.md の章頭: 語で書かれ、関係記号を含まないので数えない。ch11-027 の備考が群の条件 (ii.)(iii.) を引く) |
 | 128 | 第 XI 章 §9 | If a follows from h and is, therefore, included in the group specified by h, this is denoted by a/h = 1. | ch11-001 | 既記録 (台帳) |
@@ -92,19 +92,21 @@ equivalence) と、確率が 1 の関係 (a≡b)/h = 1 が出る箇所を拾っ�
   probability whose premisses include h」と述べる。
 * 第 X 章〜第 XIII 章に、(E2)(E3)(E4)(E6) を式として述べた行は無い。
 
-## 2. 仕分け
+## 2. 仕分け (定義 VIII を双方向に読み、前提の連言が整合な範囲に限って)
 
 仕分けの区分は、(a) 頁の文がそのまま述べている、(b) 頁の公理・定義・式から導ける、(c) 頁に根拠が
 見当たらない、の三つである。
 
-| 番号 | 区分 | 何から導けるか | 導出が当たる範囲 | Lean の定理 |
+| 番号 | 区分 (定義 VIII を双方向に読んだとき。印刷は片方の向きだけ) | 何から導けるか | 導出が当たる範囲 (前提の連言が整合な範囲に限る) | Lean の定理 |
 |---|---|---|---|---|
 | (E2) 対称 | (b) | 定義 VIII (双方向に読む) | ah・bh が整合 | `symm_of_VIII` |
 | (E3) 推移 | (b) | 定義 VIII (双方向)、公理 (ii.) | ah・bh・ch が整合 | `trans_of_VIII_ii` |
-| (E4) 積との両立 | (b) | 定義 VIII (双方向)、定義 X、公理 (ii.)、(1) の証明の段 (公理 (iii.) の末尾の文の使い方)、定義 VI | ah・a′h・bh・b′h・(ab)h・(a′b′)h が整合 | `congMul_of_VIII` |
+| (E4) 積との両立 | (b) | 定義 VIII (双方向)、定義 X、公理 (ii.)、(1) の証明の段 (x/bh = x/h の形で使う。頁でこの段を支えているのは「bh≡h by (iii.)」「by (ii.)」の二つの引用で、式としては印刷されていない)、定義 VI | ah・a′h・bh・b′h・(ab)h・(a′b′)h が整合 | `congMul_of_VIII` |
 | (E6) 否定との両立 | (b) | 定義 VIII (双方向)、定義 X、(1)、定義 VI | ah・a′h・āh・ā′h が整合 | `congNeg_of_VIII` |
 
-四つとも (b) である。(a) と (c) に入るものは無い。ただし次の但し書きが付く。
+定義 VIII を双方向に読み (印刷は片方の向きだけ)、前提の連言が整合な範囲に限れば、四つとも (b) である。
+この二つの条件を外した場合に四つが頁の公理・定義・式から出るかは示していない (下の 1・2、§4)。
+(a) と (c) に入るものは無い。
 
 1. **定義 VIII を双方向に読む。** 印刷は片方の向きだけで、逆向きは (12) の証明が使っている (1.4)。
    四つの導出はどれも逆向きを使う。印刷の向きだけで四つが出るかは示していない。
@@ -112,7 +114,7 @@ equivalence) と、確率が 1 の関係 (a≡b)/h = 1 が出る箇所を拾っ�
    (たとえば a/h = 0) では、この導出は当たらない (3.2)。
 3. **(1) の証明の段。** (E4) の導出は、「b/h = 1 のとき、前提 bh の確率関係を前提 h の確率関係に取り替える」
    段を x/bh = x/h の形で使う。頁でこの段を支えているのは「bh≡h by (iii.)」「by (ii.)」の二つの引用で
-   ある (1.4)。
+   あり (1.4)、x/bh = x/h という式は頁に印刷されていない。
 4. 公理 (iii.) の表示 4 行は、四つの導出のどれにも使っていない。積の交換・結合の式も使っていない
    ((E4) では、定義 X の二つの形 ab/h = a/bh . b/h = b/ah . a/h を使う)。
 
@@ -156,6 +158,8 @@ phase6c の公理のうち `def_VIII_i` (定義 VIII、双方向、但し書き�
 
 仮定に受け取った三つの文は、phase6c の上で成り立つ (`stmtII_holds`・`stmt1_holds`・`stmtLast_holds`)。
 仮定を埋めた形が `trans_page`・`congNeg_page`・`congMul_page` である。
+ただし、`trans_page`・`congMul_page` の仮定を埋める `stmtII_holds` の証明は 3.2 (§2) の `congMul_gen`・`refl_gen`
+(`ax_iii_taut` に印刷の 4 本でない恒真式を渡す) を使うので、この二つは §2 と独立の裏づけではない。
 
 ### 3.2 phase6c の上で、h が整合なら但し書きなしに (§2)
 

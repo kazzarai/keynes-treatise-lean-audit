@@ -31,9 +31,9 @@
   構造なので、「Def. X を外すと」(lim57_2_needs_def_X) と読んだ。字義どおり与件のひとつ
   (eā₁…āₙ/h = 0) を外した構造も置いた (lim57_2_needs_exh)。
   **範囲の 0 の側 (ax_range_lo_i) については、反例モデルは作れない。** 残りの 12 本のうち
-  (Def. IX、Def. X 左形、公理 (iii) の恒真式、`pos`、範囲の 1 の側) から、整合な前提 h の上では
-  補完律 (1) a/h + ā/h = 1 が出て、範囲の 1 の側 ā/h ⩽ 1 と合わせて 0 ⩽ a/h が出る
-  (range_lo_of_cons)。本ファイルの証明 (sum_bound_L・lim57_2_of_data_noLo) は、0 ⩽ x/h を整合な
+  (Def. IX、Def. X 左形、公理 (iii) の恒真式、`pos`) の 4 つから、整合な前提 h の上では
+  補完律 (1) a/h + ā/h = 1 が出る (compl_law_L)。これに範囲の 1 の側 ā/h ⩽ 1 を合わせて
+  0 ⩽ a/h が出る (range_lo_of_cons。範囲の 1 の側を使うのは、この最後の段だけ)。本ファイルの証明 (sum_bound_L・lim57_2_of_data_noLo) は、0 ⩽ x/h を整合な
   前提 h の上でだけ使うように組んであるので、12 本を満たすどの構造でも (57.2) は成り立つ
   (lim57_2_of_data_noLo)。B85 の証明はそうなっていない: limits_57_2_sharp.lean の lim57_2_of_data は
   sum_bound_s を通り、sum_bound_s は conj_le_left_s で、整合とは限らない前提 a_{k+1}h の上の

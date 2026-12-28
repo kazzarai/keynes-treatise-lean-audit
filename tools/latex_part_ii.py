@@ -116,9 +116,9 @@ OUT_DIR = os.path.join("docs", "latex_part_ii")
 CHAPTERS = list(range(10, 18))
 # この一覧を作った台帳の版 (git のタグ)。作り直すときに書き換える。--diff-tag LEDGER_TAG で違いを確かめられる。
 # LEDGER_AFTER は、そのタグのあとに台帳に入った直しで、まだタグの付いていないもの (無ければ空)。
-LEDGER_TAG = "v1.47"
-LEDGER_AFTER = ("B87 の直し (ch13-117 の判定を修正形に改め、備考を書き足した。ch10・ch12・ch13・ch15・ch17 の"
-                "備考・判定の欄と章頭の記録の語を言い換えた。転記の欄は変えていない)")
+LEDGER_TAG = "v1.48"
+LEDGER_AFTER = ("B90 の直し (ch11 の章頭の記録の 1 文と ch14-039 の備考の語を言い換えた。ch12-026・027 の判定の欄の"
+                "ファイルの略号の並びを、宣言のあるファイルだけにした。転記の欄は変えていない)")
 LEDGER_VER = LEDGER_TAG + (" に " + LEDGER_AFTER + " を入れたもの" if LEDGER_AFTER else "")
 
 C_ID, C_FOLIO, C_SEC, C_POS, C_DISP, C_NUM = "行ID", "folio", "§", "位置", "種別", "番号"
@@ -1436,7 +1436,7 @@ PICKS = {
     ],
     11: [
         # 記録の途中の本数 (✓ 27・≈ 3、✓ 25・≈ 4・未 1) は今の集計と違うので、そこを含めずに抜く
-        ("第 4 回", "担体は phase6c の KeynesI", "(ch10.md 細則 2)。"),
+        ("第 4 回", "phase6c の KeynesI (IProp・PrI・Cons) の部分集合の上で述べた。", "(ch10.md 細則 2)。"),
         ("第 4 回", "直し 3 回目: ch11-033", "反例モデル nec_11_033_hh を置いた"),
     ],
     12: [

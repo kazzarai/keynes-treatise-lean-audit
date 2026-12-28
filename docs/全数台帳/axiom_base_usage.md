@@ -8,7 +8,7 @@
 4. 矛盾する組をもつファイルは 2 本: 型 B の `keynes_part_ii_phase6c_inconsistency` と、phase4 の `Naive.ax_mae_prop` (1 本で矛盾)。これら以外に型 B は無い (型 B′ のファイルも今は無い)。
 5. 型 A+・E+ の追加公理 (data・解析の命題・`ax_vii_i`) を足した組の無矛盾性は Lean で確かめていない (下の「未検査」の列)。
 
-- 作った元の記録: `check_20261209T232744Z.log`、`作業dir/dump1.log`、`作業dir/dump2.log` (phases/ 64 本・others/ 12 本を check_all にかけた記録; `dump1.log`・`dump2.log` は末尾に `#print axioms` の無い宣言を写しで問い合わせた記録で、読んだ依存は §6 に写してある。どれも git には入らない)。手順は末尾の「数える手順」。
+- 作った元の記録: `check_20261227T173004Z.log`、`check_20261227T173403Z.log`、`check_20261227T173634Z.log`、`check_20261227T174014Z.log`、`check_20261227T174515Z.log`、`check_20261227T174931Z.log`、`check_20261227T175514Z.log`、`check_20261227T180001Z.log`、`作業dir/dump1.log`、`作業dir/dump2.log` (phases/ 65 本・others/ 28 本を check_all にかけた記録; `dump1.log`・`dump2.log` は末尾に `#print axioms` の無い宣言を写しで問い合わせた記録で、読んだ依存は §6 に写してある。どれも git には入らない)。手順は末尾の「数える手順」。
 - 道具 (`tools/axiom_base_usage.py`) は読み取りだけで、書くのはこの文書だけである (Lean ファイル・台帳・図鑑・summary.csv・README は変えない)。試した断片 (T1〜T8) はリポジトリに置いていない。関門 [9] は `check` で、この文書が今のファイル・台帳と合っているかを確かめる (比べる範囲は末尾の本文の冒頭)。
 
 ## 型の定義
@@ -57,6 +57,7 @@ others/ の import つきのファイルの公理の組は、import したファ
 | `phases/keynes_part_ii_phase10j.lean` | A | 16 | 8 | — | 30 | 0 | 0 | 6c_model/finSys (部分集合) |
 | `phases/keynes_part_ii_phase10k.lean` | A | 17 | 9 | — | 46 | 0 | 0 | 6c_model/finSys (部分集合) |
 | `phases/keynes_part_ii_phase10l.lean` | A | 16 | 8 | — | 48 | 0 | 0 | 6c_model/finSys (部分集合) |
+| `phases/keynes_part_ii_phase10m.lean` | A | 21 | 13 | — | 11 | 0 | 0 | 6c_model/finSys・12b/wSys (同文) |
 | `phases/keynes_part_ii_phase12b_underdetermination.lean` | E | 0 | 0 | — | 22 | 0 | 0 | 公理なし |
 | `phases/keynes_part_ii_phase16a_boole_challenge.lean` | A | 21 | 13 | — | 48 | 0 | 0 | 6c_model/finSys・12b/wSys (同文) |
 | `phases/keynes_part_ii_phase2.lean` | D | 15 | 14 | — | 7 | 0 | 0 | 7i_model/ext_all_consistent (a/h = [a]、V ≡ 0; 型 D の公理の和集合) |
@@ -105,16 +106,32 @@ others/ の import つきのファイルの公理の組は、import したファ
 | `others/boole/compare_keynes_56.lean` | A+ | 8 | 4 | `ax_data_cons`、`ax_exh`、`ax_ideal_ebar`、`ax_ideal_cross` | 35 | 0 | 0 | compare_keynes_56/boole_model (Boole の前提と Keynes の公理 13 本のモデル) |
 | `others/gt12/interval_decision.lean` | A+ | 0 | 0 | — | 51 | 0 | 0 | 公理なし (import した phase16a・compare_keynes_56 の公理に乗る) |
 | `others/tp03/diagram_lattice.lean` | C+ | 0 | 0 | — | 32 | 0 | 0 | 公理なし (import した phase12a の公理に乗る) |
+| `others/tp12/axiom_iii_comm_assoc.lean` | E | 0 | 0 | — | 120 | 0 | 0 | 公理なし |
+| `others/tp12/axiom_iii_defs_bridge.lean` | E | 0 | 0 | — | 9 | 0 | 0 | 公理なし (import したファイルも公理を置かない) |
+| `others/tp12/axiom_iii_equiv_sources.lean` | A | 0 | 0 | — | 35 | 0 | 0 | 公理なし (import した phase6c の公理に乗る) |
+| `others/tp12/axiom_iii_printed_four.lean` | E | 0 | 0 | — | 62 | 0 | 0 | 公理なし |
+| `others/tp12/statement_check_6c.lean` | A | 0 | 0 | — | 4 | 0 | 0 | 公理なし (import した phase6c の公理に乗る) |
+| `others/tp14x17/inverse_probability.lean` | A+ | 0 | 0 | — | 72 | 0 | 0 | 公理なし (import した phase16a・compare_keynes_56 の公理に乗る) |
+| `others/tp14x17/statement_check_10d.lean` | A | 0 | 0 | — | 4 | 0 | 0 | 公理なし (import した phase10d の公理に乗る) |
+| `others/tp14x17/statement_check_10k.lean` | A | 0 | 0 | — | 4 | 0 | 0 | 公理なし (import した phase10k の公理に乗る) |
 | `others/tp15x17/interval_from_ch15.lean` | A+ | 0 | 0 | — | 22 | 0 | 0 | 公理なし (import した phase10e の公理に乗る) |
 | `others/tp15x17/interval_from_ch15_55.lean` | A+ | 0 | 0 | — | 22 | 0 | 0 | 公理なし (import した phase10e の公理に乗る) |
-| `others/tp15x17/limits_55_sharp.lean` | A+ | 0 | 0 | — | 41 | 0 | 0 | 公理なし (import した phase16a・compare_keynes_56 の公理に乗る) |
+| `others/tp15x17/limits_55_sharp.lean` | A+ | 0 | 0 | — | 65 | 0 | 0 | 公理なし (import した phase16a・compare_keynes_56 の公理に乗る) |
+| `others/tp15x17/limits_57_2_addenda.lean` | A+ | 0 | 0 | — | 17 | 0 | 0 | 公理なし (import した phase16a・compare_keynes_56 の公理に乗る) |
+| `others/tp15x17/limits_57_2_arith.lean` | E | 0 | 0 | — | 20 | 0 | 0 | 公理なし |
+| `others/tp15x17/limits_57_2_from_55.lean` | A | 0 | 0 | — | 22 | 0 | 0 | 公理なし (import した phase10l の公理に乗る) |
+| `others/tp15x17/limits_57_2_sharp.lean` | A+ | 0 | 0 | — | 30 | 0 | 0 | 公理なし (import した phase16a・compare_keynes_56 の公理に乗る) |
 | `others/tp15x17/sharp_check_7g.lean` | D・C+・A+ | 0 | 0 | — | 4 | 0 | 0 | 公理なし (import した phase16a・phase7g・compare_keynes_56 の公理に乗る) |
 | `others/tp15x17/statement_check_16a.lean` | A | 0 | 0 | — | 2 | 0 | 0 | 公理なし (import した phase16a の公理に乗る) |
 | `others/tp15x17/statement_check_16a_from55.lean` | A | 0 | 0 | — | 2 | 0 | 0 | 公理なし (import した phase16a の公理に乗る) |
+| `others/tp15x17/statement_check_16a_from57_2.lean` | A | 0 | 0 | — | 2 | 0 | 0 | 公理なし (import した phase16a の公理に乗る) |
+| `others/tp15x17/variants_56_2_to_56_5.lean` | A+ | 0 | 0 | — | 17 | 0 | 0 | 公理なし (import した phase10e の公理に乗る) |
+| `others/tp15x17/variants_56_arith.lean` | E | 0 | 0 | — | 26 | 0 | 0 | 公理なし |
+| `others/tp15x17/variants_56_sharp.lean` | A+ | 0 | 0 | — | 35 | 0 | 0 | 公理なし (import した phase16a・compare_keynes_56 の公理に乗る) |
 | `others/tp15x17/worked_check_7g.lean` | D・C+・A+ | 0 | 0 | — | 6 | 0 | 0 | 公理なし (import した phase10e・phase7g の公理に乗る) |
 | `others/tp17x20/problemX_pure_induction.lean` | D・A | 0 | 0 | — | 44 | 0 | 0 | 公理なし (import した phase6c・phase7h の公理に乗る) |
-| **phases/ 計** (64 本) | | **780** | **477** | | **2,288** | **2** | **0** | |
-| **others/ 計** (12 本) | | **8** | **4** | | **273** | **0** | **0** | |
+| **phases/ 計** (65 本) | | **801** | **490** | | **2,299** | **2** | **0** | |
+| **others/ 計** (28 本) | | **8** | **4** | | **776** | **0** | **0** | |
 
 ## 2 矛盾する組と、その全部に依存する定理
 
@@ -165,9 +182,9 @@ others/ の import つきのファイルの公理の組は、import したファ
 | I | 外 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | I | **計** | **53** | **53** | **0** | **0** | **0** | **0** | **0** | **0** |
 | I | (定・未) | 定 32 ・ 未 17 | | | | | | | |
-| II | ✓ | 502 | 502 | 0 | 6 | 0 | 0 | 0 | 1 |
+| II | ✓ | 501 | 501 | 0 | 6 | 0 | 0 | 0 | 1 |
 | II | ≈ | 241 | 241 | 0 | 3 | 0 | 0 | 0 | 0 |
-| II | ✎ | 31 | 31 | 0 | 3 | 0 | 0 | 0 | 0 |
+| II | ✎ | 32 | 32 | 0 | 3 | 0 | 0 | 0 | 0 |
 | II | **計** | **774** | **774** | **0** | **12** | **0** | **0** | **0** | **1** |
 | II | (定・未) | 定 42 ・ 未 9 | | | | | | | |
 | III | ✓ | 42 | 42 | 0 | 0 | 0 | 0 | 0 | 2 |
@@ -423,6 +440,7 @@ TYPE_EVIDENCE = {
     "phases/keynes_part_ii_phase10j.lean": "6c_model/finSys (部分集合)",
     "phases/keynes_part_ii_phase10k.lean": "6c_model/finSys (部分集合)",
     "phases/keynes_part_ii_phase10l.lean": "6c_model/finSys (部分集合)",
+    "phases/keynes_part_ii_phase10m.lean": "6c_model/finSys・12b/wSys (同文)",
     "phases/keynes_part_ii_phase16a_boole_challenge.lean": "6c_model/finSys・12b/wSys (同文)",
     "phases/keynes_part_ii_phase6c.lean": "6c_model/finSys・12b/wSys",
     "phases/keynes_part_ii_phase6c_skeleton.lean": "T3 (2 値のモデル)",
@@ -552,6 +570,9 @@ def import_evidence(f, info, files):
     """others/ の import つきで自分の公理を置かないファイルの根拠の文: import した (推移的) ファイルのうち公理を置くものを挙げる。"""
     deps = [g for g in all_imports(f) if info[g]["axs"]]
     deps = sorted(g for g in deps if g.startswith("phases/")) + [g for g in deps if not g.startswith("phases/")]
+    if not deps:
+        # import したファイルがどれも公理を置かない (others/tp12/axiom_iii_defs_bridge.lean)
+        return "公理なし (import したファイルも公理を置かない)"
     return "公理なし (import した " + "・".join(file_label(g, files) for g in deps) + " の公理に乗る)"
 
 
