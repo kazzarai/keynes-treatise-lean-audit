@@ -1306,6 +1306,7 @@ PAREN_WORDS = {
     "ch17-032": [("c", W_LETTER), ("p", W_LETTER), ("Pr", W_SYMBOL)],
     "ch17-033": [("c", W_LETTER), ("p", W_LETTER), ("Pr", W_SYMBOL)],
     "ch17-037": [("PrLaws", W_COUNTER), ("iii_true", W_COUNTER), ("ax_iii_op", W_COUNTER), ("def_XI", W_COUNTER)],
+    "ch17-072": [("s", W_LETTER)],
     "ch17-098": [("a", W_LETTER), ("p", W_LETTER)],
     "ch12-061": [("sgn", W_SYMBOL)],
     "ch12-064": [("sgn", W_SYMBOL)],
