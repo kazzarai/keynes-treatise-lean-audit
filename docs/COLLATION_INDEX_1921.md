@@ -69,8 +69,8 @@
 | 14 | (31) | 147 | 6b | E |  |
 | 14 | (32) | 147 | 6b | E |  |
 | 14 | (33) | 147 | 7b | E | Gutenberg tex garbled here; Lean follows the 1921 image |
-| 14 | (34) | 147 | 7d★ | F | printed bridge refuted (7d countermodel); repaired form verified |
-| 14 | (35) | 148 | 7b | F | non-strict "not more favourable" refuted (7i Erratum35); strict repair verified (7b th_14_35) |
+| 14 | (34) | 147 | 7d★ | F | printed bridge refuted (7d countermodel); repaired form verified; de Laguna (1930, p. 236 n. 1) calls the proposition untrue, without a counterexample or a repaired form (COLLATION_INDEX_1921.md, section 先行の指摘) |
+| 14 | (35) | 148 | 7b | F | non-strict "not more favourable" refuted (7i Erratum35); strict repair verified (7b th_14_35); de Laguna (1930, p. 236 n. 1) calls the proposition untrue, without a counterexample or a repaired form (COLLATION_INDEX_1921.md, section 先行の指摘) |
 | 14 | (36) | 148 | 3a | E |  |
 | 14 | (37) | 148 | 6b → 7i th_14_37_src | E | 7f Lean deviated from print; re-stated in printed form (7i) |
 | 14 | (38) | 148 | 3a | E |  |
@@ -88,12 +88,12 @@
 | 14 | (44.1) | 151 | 3b | E |  |
 | 14 | (45) | 151 | 3c | E |  |
 | 14 | (46) | 151 | 3d | C | core verified (7h); full cumulative chain not assembled |
-| 14 | (46.1) | 152 | 6a→7h | F | factor (x/h)^n omitted; proportionality refuted (7i Erratum46_1); (46) with factor verified |
+| 14 | (46.1) | 152 | 6a→7h | F | factor (x/h)^n omitted; proportionality refuted (7i Erratum46_1); (46) with factor verified; de Laguna (1930, p. 236 n. 1) calls the proposition untrue, without a counterexample or a repaired form (COLLATION_INDEX_1921.md, section 先行の指摘) |
 | 14 | (46.2) | 153 | 6a→7h | T | index inconsistency Π^{n−1} vs (x/h)^{−n}; consistent 2-letter form verified (7i th_14_46_2_src2) |
 | 14 | (47) | 153 | 3d→7h | E |  |
 | 14 | (47.1) | 153 | 6a→7h | E |  |
 | 14 | (48) | 153 | 3d→7h | E |  |
-| 14 | (49) | 154 | P5→7h | C | core verified (7h); full monotone sequence not assembled |
+| 14 | (49) | 154 | P5→7h | C | core verified (7h); full monotone sequence not assembled; de Laguna (1930, p. 236 n. 1) calls the printed demonstration unsound: an inequality of the form "X not less than Y" is established, and it is then inferred that X increases as Y increases (COLLATION_INDEX_1921.md, section 先行の指摘) |
 | 14 | (49.1) | 155 | 6a→7h → 7i | C | 2-letter identity + monotonicity corollary verified (7i); general n-letter form not assembled |
 | 15 | (50) | 159 | P4→7g | E |  |
 | 15 | (51) | 162 | P4 | E | Gutenberg tex garbled here; Lean follows the 1921 image |
@@ -144,6 +144,39 @@ Phase 6c (`phases/keynes_part_ii_phase6c.lean`) states the following on the inte
 ## Gutenberg tex の転記崩れ (台帳範囲、Lean は画像準拠)
 
 (5) 番号欠落 / (15) h₁h₂/h・by II. / (16) 内側バー / (18) a/a=1 / (21) a/h₂ / (24.5) 指数 (−1)^{n−1} / (27) by (v.) / (29) h₂側の追加 / (33) not more→not less / (42.1) 波括弧 / (49) x̄/h / (49.1) −1 の位置 / (51) x/ȳh / (55) μ⩽ / (56.1) 4箇所 / (57) 二重バー・余分な /
+
+## 先行の指摘 — de Laguna (1930) (台帳範囲、分類と本数は動かない)
+
+行別の表の (34)・(35)・(46.1)・(49) の 4 行には、1930 年の論文の脚注に先行の指摘がある。2026 年 12 月の文献の調査 (同時代の書評と後年の研究) で見つかったものを記す。網羅ではない。B99 (2026-12-30) で記録した。
+
+**書誌。** Theodore de Laguna, "On Keynes' Theory of Probability", *The Philosophical Review*, vol. 39, no. 3 (May 1930), pp. 227–242。指摘は p. 236 の脚注 1 にある。
+
+**引用** (p. 236 脚注 1 の第 1 段落の全文。X・Y は印刷では斜体、≮ は印刷では < に斜線)。
+
+> Propositions 34, 35, and 46.1, are untrue, and the demonstration of Proposition 49 is unsound. In this last case an inequality of the form X ≮ Y is established, and it is then inferred that as Y increases X must do so also. Propositions 46.1 and 49 are ascribed to Mr. W. E. Johnson.
+
+**脚注が言っていること。**
+
+- 脚注 1 の印は、本文 p. 236 の文 "There are some errors, most of which are trivial." の末尾に付いている。
+- 命題 (34)・(35)・(46.1) は偽である ("untrue")。
+- 命題 (49) は、証明に不備がある ("the demonstration of Proposition 49 is unsound")。不備とするのは、X ≮ Y の形の不等式を示したうえで、Y が増せば X も増すと推論するところである。
+- (46.1) と (49) は W. E. Johnson に帰されている。(1921 年版の頁では、folio 150 の脚注 1 が "The substance of propositions (41) to (49) below is derived in its entirety from his notes,—the exposition only is mine." と書いている。)
+- 脚注の第 2 段落は、確かめ方として、確率をすべて分数の形に置くことを挙げ (数値の確率については許される、と断っている)、正しい式はそれで簡単な恒等式になる、と書く。
+
+**脚注が言っていないこと。**
+
+- (34)・(35)・(46.1) のどれについても、反例を示していない。印刷のどの前提・どの因子によって偽になるのかも書いていない。
+- 4 つのどれについても、修正形を示していない。
+- (49) について、X・Y が頁のどの式に当たるのかを書いていない。命題 (49) が偽であるとは書いていない (不備と言うのは証明である)。
+
+**この repo にあるもの** (Lean の定理。名前は行別の表、台帳 `docs/全数台帳/ch14.md` の Lean 欄、`README.md` の Errata の節から引いた)。
+
+- (34) (folio 147–148、分類 F): 印刷の形の反例 `Erratum34Countermodel` (phase7d)、印刷の式の右辺が 1 になること `th_34_printed_rhs_trivial` (phase7d)、修正形 `th_14_34` (phase7d)。証明の行 ch14-091 では、修正形 `th_14_r091_cor` と印刷の形の反例 `Ch14Models.printed_34_false` (phase10c)。
+- (35) (folio 148、分類 F): 印刷の形 (仮定 "not more favourable" が狭義でない) の反例 `Erratum35Countermodel` (phase7i)、仮定を狭義にした修正形 `th_14_35` (phase7b)。
+- (46.1) (folio 152、分類 F): 印刷の形 (因子 (x/h)ⁿ が無い) の反例 `Erratum46_1Countermodel.printed_46_1_false` (phase7i)、因子を入れた修正形 `Erratum46_1Countermodel.corrected_46_holds` (phase7i) と `th_14_46_1_src` (phase7h)。
+- (49) (folio 154、分類 C): 印刷の誤りとしては記録していない。証明の行ごとの定理 `th_14_r195`〜`th_14_r198`・`th_14_r203`・`th_14_r205`・`th_14_r207`・`th_14_r208` (phase10c) と `th_14_49_step_src` (phase7h)、2 つの証拠の場合の `th_14_49`・`th_14_49_infl` (phase5) がある。証明の 4 行目 (ch14-199) には、印刷の x/bx を x/bh に直した修正形 `th_14_r199_cor` と、印刷の形の反例 `Ch14Models.printed_49_line4_false` (phase10c) がある。命題の結論 ({aʰbʰcʰd …} が項の数とともに増すこと、ch14-194) を述べた定理は無い (行別の表の注記 "full monotone sequence not assembled")。脚注が不備とする推論については、反例も修正形も無い。
+
+論文のほかの箇所 (本文 p. 236 以下の、数値でない確率の積の定義についての議論) は、この節では扱わない。
 
 ## 第 III 部 第 XX・XXII 章 (phase9a、台帳外、分類は裁定待ち)
 

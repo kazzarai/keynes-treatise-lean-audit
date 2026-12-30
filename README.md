@@ -347,6 +347,23 @@ the inclusive forms are what the corpus verifies): **(15.52)**, **(15.53)**,
 (x/h)^{−n}, an index mismatch; the consistent two-letter form is verified
 (`th_14_46_2_src2`).
 
+Earlier notice in the literature: Theodore de Laguna, "On Keynes' Theory
+of Probability", *The Philosophical Review* 39 (3), May 1930, pp. 227–242,
+says in a footnote (p. 236, n. 1) that Propositions 34, 35 and 46.1 "are
+untrue" and that "the demonstration of Proposition 49 is unsound" — "an
+inequality of the form X ≮ Y is established, and it is then inferred that
+as Y increases X must do so also" — and that 46.1 and 49 are ascribed to
+W. E. Johnson. The footnote gives no counterexample and no repaired form
+for any of the four, and does not say that Proposition 49 itself is
+untrue. For (14.34), (14.35) and (14.46.1) the countermodels and repaired
+forms are those listed above; (14.49) is not an erratum entry here (its
+collation row is C: core verified, full monotone sequence not assembled).
+The first paragraph of the footnote is quoted in full, with what the
+footnote says, what it does not say and what this repository holds, in
+`docs/COLLATION_INDEX_1921.md` (section 先行の指摘). This records what a
+literature survey of December 2026 (contemporary reviews and later
+studies) found; it is not exhaustive.
+
 ## Fidelity and collation status (read before quoting "faithful to Keynes")
 
 The Lean statements were originally encoded from the reconstruction ledger
