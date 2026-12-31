@@ -50,10 +50,11 @@ B79_DOC = "docs/ISOLATED_TYPE_2012.md"
 # 10 節で比べる相手の版。文書を作り直したときにリポジトリにあった B79_DOC (版の名前と、ファイルの SHA-256)。
 # B88 では v1.47、B90 で v1.48 に改めた (v1.48 で B79_DOC が作り直され、(57.6) の分類が変わったため)。
 # B90 r1 で、v1.48 のあとに B79_DOC を作り直した (phase10b の行番号と others/tp12/axiom_iii_equiv_sources を読ませるため)。
+# B98 で、v1.51 のあとに B79_DOC を作り直した (v1.50・v1.51 で入った others/ の 9 本を読ませるため)。
 # 3 つ目は、版 (タグ) のファイルをそのあとに作り直したときの、作り直しの名前 (版のファイルそのものなら空)。
 # まだ付いていないタグの名は書かない。
 # ファイルがこれと違えば、文書は「この版のものとは違う」と書く (版の名前を言い切らない)。
-B79_DOC_AT = ("v1.48", "46298df6f77aa68b9da88849eba425f955efc21c1a1fb67f88e6109db6e5eeb0", "B90 r1")
+B79_DOC_AT = ("v1.51", "b8c82e30ef8c8158e7e5f04ee9607c8268f5dfd90c3a0ace6e0fc8abe4cffc2c", "B98")
 KIND_JA = {"definition": "定義", "axiom": "公理", "formula": "論理式"}
 # 第 X 章 folio 120 の定義の一覧 (番号つきの再掲) の行を、どの項目の行に数えるか。
 # 一覧の XI.・XII. は Independence・Irrelevance で、第 XII 章の番号では XIII・XIV (台帳 ch10-018・ch10-021 の備考、
@@ -100,6 +101,20 @@ RESTATED = ("頁のこの番号の文を、定理の仮定に受け取るため�
             "台帳が指す宣言ではない。others/ の宣言は項目の宣言に入れていない")
 REPROVED = ("上の def の文が phase6c の公理から出ることを、others/tp12 の検討のなかで証明し直した定理。"
             "台帳が指す定理 (10i/th_12_r017) とは別のファイルの宣言。others/ の宣言は項目の宣言に入れていない")
+# B98: v1.50・v1.51 で入った others/tp14/derive_from_listed_items_10k.lean (B95) と
+# others/tp15x17/derive_from_listed_items_10l.lean (B96) の宣言のうち、規則「docstring」で拾われる 13 本
+# (定義 VI に 1、定義 X に 11、公理 (iii.) に 1)。上と同じ扱いで除く (司令塔の裁定、B98 第 2 回)。
+# 理由は宣言ごとに言明と証明を読んで 3 つに分けた (下の 3 本)。「この項目の宣言を使っていない」は、
+# dump の使用関係をたどって確かめた (13 本とも、直接にも、たどった先でも、その項目の宣言に着かない)。
+# 入れる側に書くと Lean の直接の依存は 1 組増える (B98 第 2 回の報告: 定義 X が公理 (i.) を使う組。定理
+# sum_neg_const・sum_neg_le_one の仮定 `Cons h` から。試しの render で比べた)。
+OPS_STMT = ("この項目の宣言の型を、記号の組を欄にもつ構造 `Ops` の上に命題として書いた def (others/ の検討)。"
+            "仮定を満たして式を満たさない構造 (モデル) を挙げる定理の言明に使うために置かれ、この項目の宣言を使っていない。"
+            "others/ の宣言は項目の宣言に入れていない")
+FROM_STMT = ("この項目の宣言の型を仮定に取り (`type_of%`)、そこから別の式を導く定理 (others/ の検討)。"
+             "この項目の宣言そのものは使っていない。others/ の宣言は項目の宣言に入れていない")
+WITHOUT_STMT = ("定義 X の左右どちらかの形を外した仮定の組から (51) が出ないことを、構造 `Ops` の上のモデルを挙げて示す定理 "
+                "(others/ の検討)。この項目の宣言を使っていない。others/ の宣言は項目の宣言に入れていない")
 KIND_OTHER, KIND_MODEL, KIND_MODEL_HAND, KIND_NOT_STMT = "別の番号", "モデルの上の検算", "モデルの上の定理", "番号の文でない"
 KIND_OTHERS_DIR = "others/ の検討で書いた文"
 EXCLUDED_KIND = {IS_AX_II: KIND_OTHER, IS_AX_II_ROW: KIND_OTHER, IS_XIV: KIND_OTHER, IS_XIII: KIND_OTHER,
@@ -107,7 +122,8 @@ EXCLUDED_KIND = {IS_AX_II: KIND_OTHER, IS_AX_II_ROW: KIND_OTHER, IS_XIV: KIND_OT
                  FIN_MODEL: KIND_MODEL_HAND, MODEL_INST: KIND_MODEL_HAND, MODEL_SET: KIND_MODEL_HAND,
                  MODEL_READ: KIND_MODEL_HAND, NOT_DERIVABLE: KIND_MODEL_HAND,
                  ALG_FORM: KIND_NOT_STMT, NOTATION: KIND_NOT_STMT,
-                 RESTATED: KIND_OTHERS_DIR, REPROVED: KIND_OTHERS_DIR}
+                 RESTATED: KIND_OTHERS_DIR, REPROVED: KIND_OTHERS_DIR,
+                 OPS_STMT: KIND_OTHERS_DIR, FROM_STMT: KIND_OTHERS_DIR, WITHOUT_STMT: KIND_OTHERS_DIR}
 EXCLUDED_KINDS = [KIND_MODEL, KIND_MODEL_HAND, KIND_OTHER, KIND_NOT_STMT, KIND_OTHERS_DIR]
 
 EXTRA = {
@@ -165,7 +181,8 @@ EXTRA = {
     "(58.2)": [("5", "th_17_58_2")],
 }
 EXCLUDE = {
-    "Def. VI": [("13a,19a,10a,10g,P2,3a,3b,3c,14a", "Irrelevant", IS_XIV)],
+    "Def. VI": [("13a,19a,10a,10g,P2,3a,3b,3c,14a", "Irrelevant", IS_XIV),
+                ("others/tp15x17/derive_from_listed_items_10l", "OVI", OPS_STMT)],
     "Def. VIII": [("7i_model", "KEqM", MODEL_READ), ("P2,3a,3b,3c", "ax_ii", IS_AX_II),
                   ("16b", "csubset_miff_iff", MODEL_SET), ("9c", "finPr_VIII", FIN_MODEL),
                   ("6c_necessity", "not_def_VIII_back", NOT_DERIVABLE),
@@ -174,13 +191,25 @@ EXCLUDE = {
     "Ax. (ii.)": [("others/tp12/axiom_iii_equiv_sources", "StmtII", RESTATED),
                   ("others/tp12/axiom_iii_equiv_sources", "stmtII_holds", REPROVED)],
     "Ax. (iii.)": [("others/tp12/axiom_iii_comm_assoc", "Pr4", ALG_FORM), ("9c", "finPr_taut", FIN_MODEL),
-                   ("others/tp12/axiom_iii_equiv_sources", "StmtLine3", RESTATED)],
+                   ("others/tp12/axiom_iii_equiv_sources", "StmtLine3", RESTATED),
+                   ("others/tp14/derive_from_listed_items_10k", "SIII", OPS_STMT)],
     "Def. IX": [("9c", "finPr_IX", FIN_MODEL)],
     "Def. X": [("P2,3a,3b,3c", "ax_ii", IS_AX_II), ("9b", "corrected_form_holds", MODEL_INST),
                ("9c", "finPr_X_left", FIN_MODEL), ("9c", "finPr_X_right", FIN_MODEL),
                ("7i", "model_satisfies_X_instances", MODEL_INST),
                ("others/tp15x17/limits_55_sharp", "stmt56_1_needs_def_X", NOT_DERIVABLE),
-               ("10i", "th_12_r017", IS_AX_II_ROW)],
+               ("10i", "th_12_r017", IS_AX_II_ROW),
+               ("others/tp14/derive_from_listed_items_10k", "SXl", OPS_STMT),
+               ("others/tp14/derive_from_listed_items_10k", "SXr", OPS_STMT),
+               ("others/tp14/derive_from_listed_items_10k", "conjL_zero_from_Xleft", FROM_STMT),
+               ("others/tp14/derive_from_listed_items_10k", "conjL_zero_from_Xright", FROM_STMT),
+               ("others/tp15x17/derive_from_listed_items_10l", "OXl", OPS_STMT),
+               ("others/tp15x17/derive_from_listed_items_10l", "OXr", OPS_STMT),
+               ("others/tp15x17/derive_from_listed_items_10l", "comm_of_X", FROM_STMT),
+               ("others/tp15x17/derive_from_listed_items_10l", "sum_neg_const", FROM_STMT),
+               ("others/tp15x17/derive_from_listed_items_10l", "sum_neg_le_one", FROM_STMT),
+               ("others/tp15x17/derive_from_listed_items_10l", "not_51_without_Xleft", WITHOUT_STMT),
+               ("others/tp15x17/derive_from_listed_items_10l", "not_51_without_Xright", WITHOUT_STMT)],
     "Ax. (iv. b)": [("13a,19a,10a,10g,P2,3a,3b,3c,14a", "Irrelevant", IS_XIV)],
     "Def. XIII": [("10i", "th_14_36_i", IS_36)],
     "(16.1)": [("10j", "iimp", NOTATION)],
@@ -1137,6 +1166,20 @@ def build(work, base):
         A(f"| {p[0]} | {p[1]} | {phrases(S.P[p])} | {direct} | " + (f"{len(ax)} 本" if y_ax else "— (公理・記号の宣言なし)") + " |")
     A("")
     # ---- 9 ----
+    # 区分 KIND_OTHERS_DIR で除いた宣言 (9 節の文の本数・ファイル・名前は、ここで数えたものから書く)
+    od_rows = [(x.key, k, why) for x in S.items for k, why in x.excluded if S.excluded_kind(x, k, why) == KIND_OTHERS_DIR]
+    od_decls = sorted({k for _, k, _ in od_rows})
+    od_files = sorted({k[0] for k in od_decls})
+    od_whys = [why for why in EXCLUDED_KIND if EXCLUDED_KIND[why] == KIND_OTHERS_DIR and any(y == why for _, _, y in od_rows)]
+    not_phases = sorted(k for k in S.owner if not k[0].startswith("phases/"))
+    if not_phases:
+        die(f"項目の宣言に phases/ のほかの宣言が入っている (9 節の文と合わない): {not_phases[:5]}")
+    if any(not f.startswith("others/") for f in od_files):
+        die(f"区分「{KIND_OTHERS_DIR}」に others/ のほかのファイルの宣言がある: {od_files}")
+    od_kind_ja = {RESTATED: "頁の文を、定理の仮定に受け取るために命題として書いた def", REPROVED: "その文を phase6c の上で証明し直した定理",
+                  OPS_STMT: "項目の宣言の型を、記号の組を欄にもつ構造 `Ops` の上に命題として書いた def",
+                  FROM_STMT: "項目の宣言の型を仮定に取って別の式を導く定理",
+                  WITHOUT_STMT: "定義 X の左右どちらかの形を外した仮定の組から (51) が出ないことをモデルで示す定理"}
     A("## 9. 項目の宣言の拾い方 (B79 の 21 項目のほかの 118 項目)")
     A("")
     A("規則は `docs/ISOLATED_TYPE_2012.md` の 5 節「宣言の拾い方 (規則と結果)」と同じ (道具は `tools/isolated_type.py` の `Item.collect` を呼ぶ)。"
@@ -1145,8 +1188,9 @@ def build(work, base):
       f"除くのは、{KIND_OTHER} (別の番号のもの)、{KIND_MODEL} (規則「{IT.MODEL_LABEL}」で拾う定理。B79 の裁定どおり一律)、"
       f"{KIND_MODEL_HAND} (有限のモデルの中の定理・モデルの集合の補題・公理の組から出ないことをモデルで示す定理。その項目の宣言を、たどった先でも使っていないことを道具が確かめる)、"
       f"{KIND_NOT_STMT} (記法の def、別の構造の上の書き直し)、"
-      f"{KIND_OTHERS_DIR} (`others/tp12/axiom_iii_equiv_sources.lean` が、頁の文を定理の仮定に受け取るために命題として書いた def と、"
-      "その文を phase6c の上で証明し直した定理。項目の宣言に入れているのは phases/ の宣言だけで、others/ の宣言は 1 つも入れていない)。")
+      f"{KIND_OTHERS_DIR} (`others/` のファイル {len(od_files)} 本 — " + "、".join(f"`{f}`" for f in od_files)
+      + f" — の宣言 {len(od_decls)} 本: " + "、".join(f"{od_kind_ja[y]} {len({k for _, k, z in od_rows if z == y})} 本" for y in od_whys)
+      + "。項目の宣言に入れているのは phases/ の宣言だけで、others/ の宣言は 1 つも入れていない)。")
     A("")
     A("| 項目 | 台帳が指す | 写し | 規則で拾って入れた宣言 (ファイル; 拾い方) | 規則で拾って除いた宣言 (ファイル; 拾い方): 区分 |")
     A("|---|---|---|---|---|")
@@ -1185,12 +1229,24 @@ def build(work, base):
       "第 I 部のファイルの `Irrelevant` (folio 55 の無関連) は、同じ名前の def として定義 XIV の項目の宣言に入れた。"
       "記法「⊃」の def `iimp` (phase10j) は、(16.1)・(16.3)・(17) の行の Lean 欄の括弧の中に名前が書かれているので拾われるが、"
       "行の定理の言明を書くのに使う記号で、その番号の式の定理ではないので、3 項目とも項目の宣言から除いた。")
-    A("- 仕分けで決めたこと (5 つ目。司令塔の裁定、B90 r1): `others/tp12/axiom_iii_equiv_sources` の def `StmtII` と定理 `stmtII_holds` (公理 (ii.))、"
-      "def `StmtLine3` (公理 (iii.)) は、docstring の先頭がその番号の見出しなので拾われるが、項目の宣言から除いた "
+    od_list = []
+    for f in od_files:
+        per_item = []
+        for x in S.items:
+            ks = [k for key, k, _ in od_rows if key == x.key and k[0] == f]
+            if ks:
+                per_item.append(tails(w, ks) + f" ({x.key})")
+        od_list.append(f"`{f}` の" + "、".join(per_item))
+    od_how = [l for l in IT.RULE_ORDER if any(l in S.by_key[key].how[k] for key, k, _ in od_rows)]
+    A(f"- 仕分けで決めたこと (5 つ目。司令塔の裁定、B90 r1。B98 で、そのあとに足された `others/` のファイルの宣言にも同じ扱いを当てた): "
+      f"`others/` の宣言のうち次の {len(od_decls)} 本 ({len(od_rows)} 行) は、規則「" + "」「".join(od_how) + "」で拾われるが、項目の宣言から除いた "
       f"(除いた区分「{KIND_OTHERS_DIR}」。区分の名は、この道具の中の仕分けの名)。"
+      + "; ".join(od_list) + "。"
       "項目の宣言に入れているのは、台帳が指す宣言と、その写し・書き方の違うもので、`phases/` の検証の中に置かれたものだけである。"
-      "この 3 本は、頁の文から何が出るかを調べるために `others/` で書き直した命題と、その証明し直しなので、"
-      "モデルの上の検算を一律に除いている (B79 修正 r2 の裁定) のと同じ扱いにした。")
+      f"この {len(od_decls)} 本は、頁の文や項目の宣言の型から何が出るか・出ないかを調べるために `others/` で書かれたもの ("
+      + "、".join(f"{od_kind_ja[y]} {len({k for _, k, z in od_rows if z == y})} 本" for y in od_whys)
+      + ") なので、モデルの上の検算を一律に除いている (B79 修正 r2 の裁定) のと同じ扱いにした。理由つきの 1 本ずつは "
+      f"`{base}_decls.tsv` の「除いた」の行。")
     A("")
     A(f"**台帳の Lean 欄の名前のうち、dump に宣言が無いもの**: {len(unresolved)} 件。")
     A("")

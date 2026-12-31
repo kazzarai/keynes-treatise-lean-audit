@@ -18,7 +18,7 @@ The body below is in Japanese; the tables carry row ids of the ledgers and Lean 
 - 対象: 2012 年の修士論文 (未公刊。以下「修論」) が、第 II 部の定義・公理・論理式 139 個のうち「孤立型」(どこからも導かれず、どの導出にも引かれない) とした 20 個と、修論の本文の一覧だけに出る定義 IV の、合わせて 21 個。修論は、Keynes が頁に明記した引用だけをたどっている。
 - 書いてあること: (A) 1921 年初版の頁の事実 (番号の引用の有無と、その語句・行 ID) と、(B) Lean の環境から機械で取り出した事実 (何に依存し、何から使われるか)。Keynes の意図についての読みは書かない。Lean の定理が使っているという事実は「Lean の証明では使われている」と書く。
 - 頁の事実 (A) は、頁画像を読んで道具の中の表 `PRINT` に書き入れたもの。語句は台帳の「照合語」と機械で突き合わせ、合わなければ道具が止まる。数 (本数・行数) はどれも道具の出力で、手では書いていない。
-- 全件の一覧: 項目の宣言の全部 (拾い方・ファイル・行・挙げる台帳の行、除いたものと理由) は `ISOLATED_TYPE_2012_decls.tsv` (249 行)、項目の宣言を使う宣言の全部 (名前・種類・使い方・挙げる台帳の行 ID) は `ISOLATED_TYPE_2012_users.tsv` (2898 行)、規則で拾って除いた宣言の全部 (宣言名・ファイル・行・項目・除いた区分と理由) は `ISOLATED_TYPE_2012_excluded.tsv` (41 行)。どれもタブ区切りで 1 行目が列の名前 (行数は 1 行目を除く)。この文書と同じ実行で道具が書き、`check` が 4 本とも道具の出力と同じであることを確かめる。本数の多い項目 (公理 (i.)・定義 I) は、文書には本数とファイル別の内訳を書き、名前は一覧のファイルに置く。
+- 全件の一覧: 項目の宣言の全部 (拾い方・ファイル・行・挙げる台帳の行、除いたものと理由) は `ISOLATED_TYPE_2012_decls.tsv` (249 行)、項目の宣言を使う宣言の全部 (名前・種類・使い方・挙げる台帳の行 ID) は `ISOLATED_TYPE_2012_users.tsv` (3080 行)、規則で拾って除いた宣言の全部 (宣言名・ファイル・行・項目・除いた区分と理由) は `ISOLATED_TYPE_2012_excluded.tsv` (41 行)。どれもタブ区切りで 1 行目が列の名前 (行数は 1 行目を除く)。この文書と同じ実行で道具が書き、`check` が 4 本とも道具の出力と同じであることを確かめる。本数の多い項目 (公理 (i.)・定義 I) は、文書には本数とファイル別の内訳を書き、名前は一覧のファイルに置く。
 - モデルの中で公理・定義の文を証明する定理 (モデルの上の検算) は、21 個のどの項目でも項目の宣言に入れず、「使う定理」にも数えない。基準と、除いた宣言の一覧は 5 節の「除いた宣言」。
 
 ## 1. 数え方の確認 (139 個、定義 19・公理 9)
@@ -47,11 +47,11 @@ The body below is in Japanese; the tables carry row ids of the ledgers and Lean 
 | (57.5) | 191 | 番号なし | 引かれない | 定理 2 本。Keynes の側の公理: `ax_iii_taut`、`ax_range_hi_i`、`ax_range_lo_i`、`cons_of_pos`、`def_IX_i`、`def_X_left_i`、`def_X_right_i`。証明が直接使う、ほかの行の定理: `10d/th_17_57_l051` [ch17-051 (57)]<br>台帳の行が挙げない宣言 (拾い方は 5 節): 定理 `th_17_57_5` (1 ファイル) | 使う定理なし | **印刷では孤立、Lean では導かれる** |
 | (57.6) | 191 | 番号なし | 引かれない | 定理 3 本。Keynes の側の公理: `def_XI`、`def_X_left`、`def_X_left_i`、`def_X_right`、`def_X_right_i`。証明が直接使う、ほかの行の定理: `5/th_14_38_full` [ch14-102 (38)] | 定理 2 本: `others/tp15x17/limits_57_2_from_55` の `post_57_6_at_57_5`、`others/tp15x17/limits_57_2_from_55` の `post_57_6_limits` | **印刷では孤立、Lean では使われる** (Lean では導かれてもいる) |
 | (58.3) | 193 | 番号なし | 引かれない | 定理 6 本。Keynes の側の公理: `ax_iii_op`、`ax_iii_taut`、`ax_iii_true`、`cons_of_pos`、`def_IX`、`def_IX_i`、`def_X_left`、`def_X_left_i`、`def_X_right`、`def_X_right_i`<br>台帳の行が挙げない宣言 (拾い方は 5 節): 定理 `th_17_58_3` (1 ファイル) | 定理 2 本: `7h/th_17_58_1_src` [ch17-087 (58.1)、ch17-088 (58.1)]、`7h/th_17_58_2_src` [ch17-090 (58.2)、ch17-092 (58.2)] | **印刷では孤立、Lean では使われる** (Lean では導かれてもいる) |
-| Ax. (i.) (修論の公理 1) | 135 | 導きなし (公理) | 引かれない | 記号 `Cons` として置く (14 ファイル)。依存なし<br>台帳の行が挙げない宣言 (拾い方は 5 節): 記号 `Cons` (11 ファイル) | 定理 920 本 (38 ファイル; 証明で 919、言明だけで 1)。うち台帳に行のある定理が挙がる行は 460 行。名前は 5 節と一覧のファイル<br>定理でない宣言 (定義・公理の文) 171 本 | **印刷では孤立、Lean では使われる** |
+| Ax. (i.) (修論の公理 1) | 135 | 導きなし (公理) | 引かれない | 記号 `Cons` として置く (14 ファイル)。依存なし<br>台帳の行が挙げない宣言 (拾い方は 5 節): 記号 `Cons` (11 ファイル) | 定理 989 本 (42 ファイル; 証明で 968、言明だけで 21)。うち台帳に行のある定理が挙がる行は 460 行。名前は 5 節と一覧のファイル<br>定理でない宣言 (定義・公理の文) 180 本 | **印刷では孤立、Lean では使われる** |
 | Ax. (iv. a) (修論の公理 4) | 136 | 導きなし (公理) | 引かれない | 定理 2 本。Keynes の側の公理: なし (記号と Lean の標準の公理だけ)<br>公理 `ax_iva_mul` として置く (4 ファイル)。依存なし<br>公理 `ax_iva_add` として置く (4 ファイル)。依存なし | 使う定理なし | **印刷では孤立、Lean では導かれる** |
 | Ax. (v.) (修論の公理 7) | 137 | 導きなし (公理) | 引かれる: “by (v.).” (ch14-043 (27)、folio 146) | 定理 4 本。Keynes の側の公理: なし (記号と Lean の標準の公理だけ)<br>台帳の行が挙げない宣言 (拾い方は 5 節): 公理 `ax_v` (4 ファイル) | 使う定理なし (同じ項目の宣言どうしの使用が 1 本あるだけ) | **その他**: 印刷でほかの箇所から引かれている。Lean では導かれる |
 | Ax. (vi.) (修論の公理 8) | 137 | 導きなし (公理) | 引かれる: “by (vi.) and (12).” (ch14-158 (45)、folio 151) | 定理 1 本。Keynes の側の公理: なし (記号と Lean の標準の公理だけ)<br>公理 `ax_vi` として置く (4 ファイル)。依存なし | 使う定理なし | **その他**: 印刷でほかの箇所から引かれている。Lean では導かれる |
-| Def. I (修論の定義 1) | 134 | 導きなし (定義) | 引かれない | 記号 `PrI` として置く (16 ファイル)。依存なし<br>台帳の行が挙げない宣言 (拾い方は 5 節): 記号 `PrI` (20 ファイル) | 定理 1293 本 (52 ファイル; 証明で 1137、言明だけで 156)。うち台帳に行のある定理が挙がる行は 750 行。名前は 5 節と一覧のファイル<br>定理でない宣言 (定義・公理の文) 435 本 | **証明の対象でない** (台帳の判定が 定 = 名付けだけの定義) |
+| Def. I (修論の定義 1) | 134 | 導きなし (定義) | 引かれない | 記号 `PrI` として置く (16 ファイル)。依存なし<br>台帳の行が挙げない宣言 (拾い方は 5 節): 記号 `PrI` (20 ファイル) | 定理 1382 本 (56 ファイル; 証明で 1202、言明だけで 180)。うち台帳に行のある定理が挙がる行は 750 行。名前は 5 節と一覧のファイル<br>定理でない宣言 (定義・公理の文) 450 本 | **証明の対象でない** (台帳の判定が 定 = 名付けだけの定義) |
 | Def. III (修論の定義 3) | 134 | 導きなし (定義) | 引かれない | 定理 4 本。Keynes の側の公理: `ax_iii_taut`、`cons_of_pos`、`cons_of_pos_src`、`def_IX_i`、`def_X_left_i`。証明が直接使う、ほかの行の定理: `10g/th_10_II_true` [ch10-008 II.]<br>定義 `10g/Impossible` (本体に現れる宣言: `10g/IProp`、`10g/PrI`)<br>台帳の行が挙げない宣言 (拾い方は 5 節): 定義 `Impossible` (4 ファイル) | 使う定理なし (同じ項目の宣言どうしの使用が 4 本あるだけ) | **証明の対象でない** (台帳の判定が 定 = 名付けだけの定義) |
 | Def. IV (修論の定義 4) | 134 | 導きなし (定義) | 引かれる: “by IV.” (ch13-021 (2)、folio 139)、“by IV.,” (ch13-045 (7)、folio 140) | 定理 2 本。Keynes の側の公理: `ax_iii_taut`、`cons_of_pos`、`def_IX_i`、`def_X_left_i`<br>定義 `10i/NonCertain` (本体に現れる宣言: `10i/IProp`、`10i/PrI`)<br>定義 `P2/NonCertain` (本体に現れる宣言: `P2/Pr`) | 定理 1 本: `10i/th_12_r009` [ch12-009 V.] | **その他**: 印刷でほかの箇所から引かれている。Lean では使われる、導かれる |
 | Def. VII (修論の定義 7) | 134 | 導きなし (定義) | 引かれない | 定理 4 本。Keynes の側の公理: `ax_iii_taut`、`cons_of_pos`、`def_IX_i`、`def_X_left_i`。証明が直接使う、ほかの行の定理: `10g/th_10_II_conj` [ch10-008 II.]<br>定義 `10g/groupOf` (本体に現れる宣言: `10g/IProp`、`10g/PrI`)<br>台帳の行が挙げない宣言 (拾い方は 5 節): 定義 `InGroup` (4 ファイル)、定義 `groupOf` (1 ファイル) | 定理 1 本: `10f/th_11_001` [ch11-001] | **証明の対象でない** (台帳の判定が 定 = 名付けだけの定義) |
@@ -311,9 +311,9 @@ The body below is in Japanese; the tables carry row ids of the ledgers and Lean 
 
 規則「台帳」の読み方: 項目の行の Lean 欄から括弧書きを除き、`略号/名前` の名前を拾う。続く 2 本目以降は、「・」「,」「;」「、」「と」で並べた名前 (`10a/th_a, th_b`、`7h/th_a と th_b` の `th_b`) を、直前の略号のファイルの宣言として拾う。2 本目以降の名前は、直後が区切りか欄末のものだけを拾う (名前の直後に散文が続くものは拾わない)。「と」のほかは関門 [4] の道具 `tools/check_ledger_refs.py` の読み方と同じで、「と」はこの道具の側で足した (関門の道具は変えていない)。全章の台帳 1960 行のうち、「と」を足したことで拾う名前が変わる行は 1 行 (ch17-097: `th_17_58_closed`)。
 
-検査: 21 個の行 (57 行) と、印刷でその番号を引く行 (4 行) の Lean 欄から、拾った名前と略号を除いたあとに、宣言名 (`phases/`・`others/` の宣言 7893 本の完全名か、その末尾) と一致する語が残っていないかを確かめる。括弧の外に 1 語でも残れば、道具は行 ID と語を出して止まる。括弧の中 (説明) に残る語は、人が読んで、その行が挙げる宣言でないことを確かめたものを道具の表 `PAREN_WORDS` に理由つきで書いてあり、欄にある語と表とが過不足なく合わなければ止まる。
+検査: 21 個の行 (57 行) と、印刷でその番号を引く行 (4 行) の Lean 欄から、拾った名前と略号を除いたあとに、宣言名 (`phases/`・`others/` の宣言 8296 本の完全名か、その末尾) と一致する語が残っていないかを確かめる。括弧の外に 1 語でも残れば、道具は行 ID と語を出して止まる。括弧の中 (説明) に残る語は、人が読んで、その行が挙げる宣言でないことを確かめたものを道具の表 `PAREN_WORDS` に理由つきで書いてあり、欄にある語と表とが過不足なく合わなければ止まる。
 
-- 結果: 検査した 61 行で、括弧の外に残る語は 0。括弧の中の語は 23 行に 51 件 (下の表)。
+- 結果: 検査した 61 行で、括弧の外に残る語は 0。括弧の中の語は 24 行に 52 件 (下の表)。
 
 | 項目 | 行 | 括弧の中の語 (名前が一致する宣言の例) | その行が挙げる宣言でない理由 |
 |---|---|---|---|
@@ -323,12 +323,13 @@ The body below is in Japanese; the tables carry row ids of the ledgers and Lean 
 | (55) | ch15-068 | `a` (others/tp03/diagram_lattice/TP03.DN.a ほか 1 本)、`b` (others/tp03/diagram_lattice/TP03.DN.b)、`c` (others/tp03/diagram_lattice/TP03.DN.c ほか 3 本) | 式の文字 (同じ字を名前にもつ宣言が別にあるだけで、その宣言を指していない) |
 | (56.2) | ch17-030 | `PrLaws` (15a/KeynesP15a.PrLaws)、`iii_true` (15a/KeynesP15a.PrLaws.iii_true)、`ax_iii_op` (P2/Keynes.ax_iii_op ほか 16 本)、`def_XI` (others/tp15x17/limits_57_2_addenda/TP15x17.Lim57.Addenda.SysNoLo.def_XI ほか 11 本) | 反例のモデルの説明に出る、法則の組の構造体・その欄・比べる公理の名前 (その行が挙げる宣言ではない) |
 | (56.3) | ch17-031 | `c` (others/tp03/diagram_lattice/TP03.DN.c ほか 3 本)、`p` (7i/Erratum58.p ほか 2 本) | 式の文字 (同じ字を名前にもつ宣言が別にあるだけで、その宣言を指していない) |
-| (56.3) | ch17-031 | `Pr` (12a/KeynesOrderIII.OrderSeries.Pr ほか 22 本) | 説明の式に出る、記号・定義の名前 (行の定理の言明をどう書いたかの説明で、その行が挙げる宣言ではない) |
+| (56.3) | ch17-031 | `Pr` (others/tp14/derive_from_listed_items_10k/TP14.Derive.Ops.Pr ほか 23 本) | 説明の式に出る、記号・定義の名前 (行の定理の言明をどう書いたかの説明で、その行が挙げる宣言ではない) |
 | (56.4) | ch17-032 | `c` (others/tp03/diagram_lattice/TP03.DN.c ほか 3 本)、`p` (7i/Erratum58.p ほか 2 本) | 式の文字 (同じ字を名前にもつ宣言が別にあるだけで、その宣言を指していない) |
-| (56.4) | ch17-032 | `Pr` (12a/KeynesOrderIII.OrderSeries.Pr ほか 22 本) | 説明の式に出る、記号・定義の名前 (行の定理の言明をどう書いたかの説明で、その行が挙げる宣言ではない) |
+| (56.4) | ch17-032 | `Pr` (others/tp14/derive_from_listed_items_10k/TP14.Derive.Ops.Pr ほか 23 本) | 説明の式に出る、記号・定義の名前 (行の定理の言明をどう書いたかの説明で、その行が挙げる宣言ではない) |
 | (56.4) | ch17-033 | `c` (others/tp03/diagram_lattice/TP03.DN.c ほか 3 本)、`p` (7i/Erratum58.p ほか 2 本) | 式の文字 (同じ字を名前にもつ宣言が別にあるだけで、その宣言を指していない) |
-| (56.4) | ch17-033 | `Pr` (12a/KeynesOrderIII.OrderSeries.Pr ほか 22 本) | 説明の式に出る、記号・定義の名前 (行の定理の言明をどう書いたかの説明で、その行が挙げる宣言ではない) |
+| (56.4) | ch17-033 | `Pr` (others/tp14/derive_from_listed_items_10k/TP14.Derive.Ops.Pr ほか 23 本) | 説明の式に出る、記号・定義の名前 (行の定理の言明をどう書いたかの説明で、その行が挙げる宣言ではない) |
 | (56.5) | ch17-037 | `PrLaws` (15a/KeynesP15a.PrLaws)、`iii_true` (15a/KeynesP15a.PrLaws.iii_true)、`ax_iii_op` (P2/Keynes.ax_iii_op ほか 16 本)、`def_XI` (others/tp15x17/limits_57_2_addenda/TP15x17.Lim57.Addenda.SysNoLo.def_XI ほか 11 本) | 反例のモデルの説明に出る、法則の組の構造体・その欄・比べる公理の名前 (その行が挙げる宣言ではない) |
+| (57.5) | ch17-072 | `s` (others/tp15x17/derive_from_listed_items_10l/TP15x17.Listed.Model.T3.s) | 式の文字 (同じ字を名前にもつ宣言が別にあるだけで、その宣言を指していない) |
 | (58.3) | ch17-098 | `a` (others/tp03/diagram_lattice/TP03.DN.a ほか 1 本)、`p` (7i/Erratum58.p ほか 2 本) | 式の文字 (同じ字を名前にもつ宣言が別にあるだけで、その宣言を指していない) |
 | Ax. (v.) | ch12-061 | `sgn` (10a/KeynesXII.sgn) | 説明の式に出る、記号・定義の名前 (行の定理の言明をどう書いたかの説明で、その行が挙げる宣言ではない) |
 | Ax. (vi.) | ch12-064 | `sgn` (10a/KeynesXII.sgn) | 説明の式に出る、記号・定義の名前 (行の定理の言明をどう書いたかの説明で、その行が挙げる宣言ではない) |
@@ -339,7 +340,7 @@ The body below is in Japanese; the tables carry row ids of the ledgers and Lean 
 | Def. III | ch12-007 | `PrI` (12a/KeynesOrderIII.PrI ほか 46 本) | 説明の式に出る、記号・定義の名前 (行の定理の言明をどう書いたかの説明で、その行が挙げる宣言ではない) |
 | Def. III | ch10-009 | `a` (others/tp03/diagram_lattice/TP03.DN.a ほか 1 本) | 式の文字 (同じ字を名前にもつ宣言が別にあるだけで、その宣言を指していない) |
 | Def. III | ch10-009 | `PrI` (12a/KeynesOrderIII.PrI ほか 46 本) | 説明の式に出る、記号・定義の名前 (行の定理の言明をどう書いたかの説明で、その行が挙げる宣言ではない) |
-| Def. IV | ch12-008 | `PrI` (12a/KeynesOrderIII.PrI ほか 46 本)、`Pr` (12a/KeynesOrderIII.OrderSeries.Pr ほか 22 本) | 説明の式に出る、記号・定義の名前 (行の定理の言明をどう書いたかの説明で、その行が挙げる宣言ではない) |
+| Def. IV | ch12-008 | `PrI` (12a/KeynesOrderIII.PrI ほか 46 本)、`Pr` (others/tp14/derive_from_listed_items_10k/TP14.Derive.Ops.Pr ほか 23 本) | 説明の式に出る、記号・定義の名前 (行の定理の言明をどう書いたかの説明で、その行が挙げる宣言ではない) |
 | Def. IV | ch12-008 | `a` (others/tp03/diagram_lattice/TP03.DN.a ほか 1 本)、`P` (10d/Erratum57.P ほか 3 本) | 式の文字 (同じ字を名前にもつ宣言が別にあるだけで、その宣言を指していない) |
 | Def. IV | ch13-045 | `P` (10d/Erratum57.P ほか 3 本) | 式の文字 (同じ字を名前にもつ宣言が別にあるだけで、その宣言を指していない) |
 | Def. IV | ch13-045 | `PrI` (12a/KeynesOrderIII.PrI ほか 46 本) | 説明の式に出る、記号・定義の名前 (行の定理の言明をどう書いたかの説明で、その行が挙げる宣言ではない) |
@@ -350,9 +351,9 @@ The body below is in Japanese; the tables carry row ids of the ledgers and Lean 
 | Def. XVIII | ch15-002 | `H` (others/boole/compare_keynes_56/Boole.H ほか 1 本) | 行の定理の前提の名前 (同じ字を名前にもつ宣言が別にあるだけ) |
 | Def. XVIII | ch15-002 | `a` (others/tp03/diagram_lattice/TP03.DN.a ほか 1 本) | 式の文字 (同じ字を名前にもつ宣言が別にあるだけで、その宣言を指していない) |
 
-- ほかの行 (全章の台帳の残り 1899 行) では、拾い残しがあっても道具は止まらない。同じ数え方で、括弧の外に宣言名と一致する語が残る行は 13 行。これらの語にあたる宣言には、角括弧の行 ID にその行が出ない。
+- ほかの行 (全章の台帳の残り 1899 行) では、拾い残しがあっても道具は止まらない。同じ数え方で、括弧の外に宣言名と一致する語が残る行は 14 行。これらの語にあたる宣言には、角括弧の行 ID にその行が出ない。
     - `全 phase/名前` の形で挙がる語 (ファイルを 1 つに決めない書き方なので、この道具は行に結び付けない): `Pr` (ch10-001、ch10-002、ch10-006、ch10-007、ch11-029、ch12-024、ch12-025)。
-    - そのほか: ch08-024 `th_8_r023_freq`、ch10-017 `P2`・`def_X_left`・`def_X_right`、ch14-091 `a`、ch14-162 `a`・`b`、ch14-178 `corrected_46_2_holds`、ch17-103 `x`。この中には、式の文字や、`略号 等/` と書かれた略号が、宣言名と一致しただけのものを含む (仕分けはしていない)。
+    - そのほか: ch08-024 `th_8_r023_freq`、ch10-017 `P2`・`def_X_left`・`def_X_right`、ch14-091 `a`、ch14-162 `a`・`b`、ch14-178 `corrected_46_2_holds`、ch17-103 `x`、ch17-119 `m`。この中には、式の文字や、`略号 等/` と書かれた略号が、宣言名と一致しただけのものを含む (仕分けはしていない)。
 
 参考: 定義 19・公理 9 の全部に「名前」「docstring」「モデルの検算」の規則を当てた結果 (21 個に入らない番号は、拾った本数を示すだけで、入れる・除くの仕分けはしていない)。
 
@@ -363,11 +364,11 @@ The body below is in Japanese; the tables carry row ids of the ledgers and Lean 
 | Def. III | 1 | 1 本 | 0 本 | 6 本 (`Impossible`、`th_10_III`、`th_10_III_compl`、`th_10_III_false`、`th_10_III_inconsistent`) | 0 本 | 入る |
 | Def. IV | 1 | 4 本 | 0 本 | 2 本 (`NonCertain`) | 0 本 | 入る |
 | Def. V | 1 | 4 本 | 0 本 | 2 本 (`NonImpossible`) | 0 本 | — |
-| Def. VI | 1 | 1 本 | 0 本 | 23 本 (`Inconsistent`、`cons_of_pos`、`cons_of_pos_src`) | 0 本 | — |
+| Def. VI | 1 | 1 本 | 0 本 | 24 本 (`Inconsistent`、`OVI`、`cons_of_pos`、`cons_of_pos_src`) | 0 本 | — |
 | Def. VII | 1 | 1 本 | 0 本 | 6 本 (`InGroup`、`groupOf`、`th_10_VII`、`th_10_VII_conj`、`th_10_VII_not`、`th_10_VII_true`) | 0 本 | 入る |
 | Def. VIII | 3 | 1 本 | 51 本 (`def_VIII`、`def_VIII_i`、`def_VIII_i_bicond`、`def_VIII_i_src`、`def_VIII_src`) | 53 本 (`KEq`、`KEqM`、`cmodel_def_VIII_i`、`cmodel_def_VIII_i_src`、`csubset_miff_iff`、`def_VIII_i` ほか 7 種) | 24 本 (`cmodel_def_VIII_i`、`cmodel_def_VIII_i_src`、`m_def_VIII`、`m_def_VIII_src`、`model_def_VIII`、`model_def_VIII_back_fails` ほか 3 種) | — |
 | Def. IX | 1 | 15 本 | 59 本 (`def_IX`、`def_IX_i`) | 12 本 (`cmodel_def_IX_i`、`def_IX`、`def_IX_i`、`finPr_IX`、`model_def_IX_i`) | 13 本 (`cmodel_def_IX_i`、`m_def_IX`、`model_def_IX`、`model_def_IX_i`) | — |
-| Def. X | 1 | 30 本 | 116 本 (`def_X_left`、`def_X_left_i`、`def_X_right`、`def_X_right_i`) | 27 本 (`cmodel_def_X_left_i`、`cmodel_def_X_right_i`、`corrected_form_holds`、`def_X_left`、`def_X_left_i`、`def_X_right` ほか 7 種) | 26 本 (`cmodel_def_X_left_i`、`cmodel_def_X_right_i`、`m_def_X`、`m_def_X_left`、`m_def_X_right`、`model_def_X_left_fails` ほか 2 種) | — |
+| Def. X | 1 | 30 本 | 116 本 (`def_X_left`、`def_X_left_i`、`def_X_right`、`def_X_right_i`) | 38 本 (`OXl`、`OXr`、`SXl`、`SXr`、`cmodel_def_X_left_i`、`cmodel_def_X_right_i` ほか 18 種) | 26 本 (`cmodel_def_X_left_i`、`cmodel_def_X_right_i`、`m_def_X`、`m_def_X_left`、`m_def_X_right`、`model_def_X_left_fails` ほか 2 種) | — |
 | Def. XI | 2 | 11 本 | 35 本 (`def_XI`、`def_XI_i`) | 7 本 (`Independent`、`def_XI`、`model_def_XI_i`) | 9 本 (`m_def_XI`、`model_def_XI`、`model_def_XI_i`) | 入る |
 | Def. XII | 2 | 6 本 | 5 本 (`def_XII`) | 6 本 (`Irrelevant`、`def_XII`、`th_10_XII`、`th_10_XII_indep`、`th_10_XII_symm`) | 1 本 (`m_def_XII`) | 入る |
 | Def. XIII | 3 | 5 本 | 0 本 | 9 本 (`Independent`、`independent_intro`) | 0 本 | — |
@@ -379,7 +380,7 @@ The body below is in Japanese; the tables carry row ids of the ledgers and Lean 
 | Def. XIX | 2 | 1 本 | 0 本 | 1 本 (`addTimes`) | 0 本 | — |
 | Ax. (i.) | 1 | 1 本 | 0 本 | 0 本 | 0 本 | 入る |
 | Ax. (ii.) | 2 | 5 本 | 4 本 (`ax_ii`) | 4 本 (`StmtII`、`ax_ii`、`model_ax_ii`、`stmtII_holds`) | 2 本 (`m_ax_ii`、`model_ax_ii`) | — |
-| Ax. (iii.) | 6 | 2 本 | 76 本 (`ax_iii_all`、`ax_iii_ev`、`ax_iii_op`、`ax_iii_pedantic`、`ax_iii_taut`、`ax_iii_taut_cons` ほか 1 種) | 37 本 (`Pr4`、`StmtLine3`、`ax_iii_all`、`ax_iii_ev`、`ax_iii_op`、`ax_iii_pedantic` ほか 5 種) | 13 本 (`m_ax_iii_ev`、`m_ax_iii_op`、`m_ax_iii_true`、`model_ax_iii_all`、`model_ax_iii_taut`) | — |
+| Ax. (iii.) | 6 | 2 本 | 76 本 (`ax_iii_all`、`ax_iii_ev`、`ax_iii_op`、`ax_iii_pedantic`、`ax_iii_taut`、`ax_iii_taut_cons` ほか 1 種) | 38 本 (`Pr4`、`SIII`、`StmtLine3`、`ax_iii_all`、`ax_iii_ev`、`ax_iii_op` ほか 6 種) | 13 本 (`m_ax_iii_ev`、`m_ax_iii_op`、`m_ax_iii_true`、`model_ax_iii_all`、`model_ax_iii_taut`) | — |
 | Ax. (iv. a) | 4 | 10 本 | 8 本 (`ax_iva_add`、`ax_iva_mul`) | 0 本 | 2 本 (`m_ax_iva_add`、`m_ax_iva_mul`) | 入る |
 | Ax. (iv. b) | 10 | 10 本 | 8 本 (`ax_ivb`、`ax_ivb_add_eq`、`ax_ivb_add_gt`、`ax_ivb_mul_eq`、`ax_ivb_mul_lt`) | 6 本 (`th_12_ivb_add_eq`、`th_12_ivb_add_gt`、`th_12_ivb_add_gt_unless`、`th_12_ivb_mul_eq`、`th_12_ivb_mul_lt`、`th_12_ivb_mul_lt_unless`) | 1 本 (`m_ax_ivb`) | — |
 | Ax. (iv. c) | 5 | 6 本 | 6 本 (`ax_ivc`、`ax_ivc_add`、`ax_ivc_mul`) | 6 本 (`th_12_ivc_add_eq`、`th_12_ivc_add_gt`、`th_12_ivc_add_lt`、`th_12_ivc_mul_eq`、`th_12_ivc_mul_gt`、`th_12_ivc_mul_lt`) | 1 本 (`m_ax_ivc`) | — |
@@ -459,7 +460,7 @@ The body below is in Japanese; the tables carry row ids of the ledgers and Lean 
 - 項目の宣言にある構造体の欄: 7 本 (Def. XI: `13a/Sys.def_XI_i`、Def. XI: `10d/Sys.def_XI_i`、Def. XI: `10l/def_XI_i`、Def. XI: `10m/Sys.def_XI_i`、Def. XI: `6c_model/def_XI_i`、Def. XI: `14a/Sys.def_XI_i`、Def. XI: `16b/Sys.def_XI_i`)。公理の組を仮定として束ねた構造体の欄で、モデルの中の証明ではない (欄を使う定理は、その文を仮定として使う)。
 - 項目の宣言にある、台帳が指す宣言: 2 本 ((56.2): `15a/th_17_56_2_eq_model` [ch17-030 (56.2)] (定理)、(56.5): `15a/th_17_56_5_eq_model` [ch17-037 (56.5)] (定理))。台帳がその項目の行の Lean 欄に挙げる宣言で、規則「台帳」で入る。どれも論理式の項目の行のもので、公理・定義の項目には無い (公理・定義の文の検算ではない)。
 - 項目の宣言にある、そのほかの宣言: 0 本。
-- 項目の宣言を使う宣言: 0 本。
+- 項目の宣言を使う宣言: 14 本 (Ax. (i.): `others/tp15x17/derive_from_listed_items_10l` の `keynesOps` (定義、項目の外)、Ax. (i.): `others/tp15x17/derive_from_listed_items_10l` の `o1_keynes` (定理、項目の外)、Ax. (i.): `others/tp15x17/derive_from_listed_items_10l` の `o51_keynes` (定理、項目の外)、Ax. (i.): `others/tp15x17/derive_from_listed_items_10l` の `o57_3_keynes` (定理、項目の外)、Ax. (i.): `others/tp15x17/derive_from_listed_items_10l` の `o57_4_keynes` (定理、項目の外)、Ax. (i.): `others/tp15x17/derive_from_listed_items_10l` の `oVI_keynes` (定理、項目の外)、Def. I: `others/tp15x17/derive_from_listed_items_10l` の `keynesOps` (定義、項目の外)、Def. I: `others/tp15x17/derive_from_listed_items_10l` の `o1_keynes` (定理、項目の外)、Def. I: `others/tp15x17/derive_from_listed_items_10l` の `o51_keynes` (定理、項目の外)、Def. I: `others/tp15x17/derive_from_listed_items_10l` の `o57_3_keynes` (定理、項目の外)、Def. I: `others/tp15x17/derive_from_listed_items_10l` の `o57_4_keynes` (定理、項目の外)、Def. I: `others/tp15x17/derive_from_listed_items_10l` の `oVI_keynes` (定理、項目の外)、Def. I: `others/tp15x17/derive_from_listed_items_10l` の `oXl_keynes` (定理、項目の外)、Def. I: `others/tp15x17/derive_from_listed_items_10l` の `oXr_keynes` (定理、項目の外))。
 
 上の 4 行は名前の形 (`model`・`m_`) で拾ったもので、モデルの上で述べられていても名前がその形でない定理は出ない。名前の形によらない数え方を次に置く。
 
@@ -759,10 +760,10 @@ The body below is in Japanese; the tables carry row ids of the ledgers and Lean 
 - **記号** `6c/Cons` (phases/keynes_part_ii_phase6c.lean:111) — 台帳が指す。挙げる行: ch12-015 (i.)
     - 写し (完全名・種別・型のハッシュ値が同じ; 台帳のこの項目の行は挙げていない): `10b`、`10c`、`10d`、`10e`、`10h`、`10i`、`10j`、`10k`、`10l`、`10m`、`16a`、`9a`、`9c`
     - 依存: なし (記号として置かれる)。文に現れる宣言: `6c/IProp`
-    - これを使う定理 (項目の外): 759 本 (証明で 758、言明だけで 1)。台帳に行のある定理は 325 本、それらが挙がる行は 405 行。ファイル別の本数:
-        - `others/boole/compare_keynes_56` 13、`others/tp12/axiom_iii_equiv_sources` 33、`others/tp14x17/inverse_probability` 9、`others/tp14x17/statement_check_10d` 1、`others/tp14x17/statement_check_10k` 2、`others/tp15x17/interval_from_ch15` 10、`others/tp15x17/interval_from_ch15_55` 15、`others/tp15x17/limits_57_2_from_55` 11、`others/tp15x17/statement_check_16a` 1、`others/tp15x17/statement_check_16a_from55` 1、`others/tp15x17/statement_check_16a_from57_2` 1、`others/tp15x17/variants_56_2_to_56_5` 17、`others/tp17x20/problemX_pure_induction` 42、`10b` 78、`10c` 113、`10d` 49、`10e` 25、`10h` 41、`10i` 32、`10j` 30、`10k` 69、`10l` 42、`10m` 7、`16a` 23、`6c` 10、`9a` 44、`9c` 40
+    - これを使う定理 (項目の外): 828 本 (証明で 807、言明だけで 21)。台帳に行のある定理は 325 本、それらが挙がる行は 405 行。ファイル別の本数:
+        - `others/boole/compare_keynes_56` 13、`others/tp12/axiom_iii_equiv_sources` 33、`others/tp14/derive_from_listed_items_10k` 36、`others/tp14x17/inverse_probability` 9、`others/tp14x17/statement_check_10d` 1、`others/tp14x17/statement_check_10k` 2、`others/tp15x17/derive_from_listed_items_10l` 29、`others/tp15x17/interval_from_ch15` 10、`others/tp15x17/interval_from_ch15_55` 15、`others/tp15x17/limits_57_2_from_55` 11、`others/tp15x17/statement_check_10j_listed` 1、`others/tp15x17/statement_check_10k_listed` 3、`others/tp15x17/statement_check_16a` 1、`others/tp15x17/statement_check_16a_from55` 1、`others/tp15x17/statement_check_16a_from57_2` 1、`others/tp15x17/variants_56_2_to_56_5` 17、`others/tp17x20/problemX_pure_induction` 42、`10b` 78、`10c` 113、`10d` 49、`10e` 25、`10h` 41、`10i` 32、`10j` 30、`10k` 69、`10l` 42、`10m` 7、`16a` 23、`6c` 10、`9a` 44、`9c` 40
         - 名前と行 ID の全件は一覧のファイル (`_users.tsv`) にある
-    - これを使う、定理でない宣言: 108 本 (公理 73、再帰子 5、定義 19、構成子 5、構造体の欄 6)
+    - これを使う、定理でない宣言: 117 本 (公理 73、再帰子 5、定義 28、構成子 5、構造体の欄 6)
 - **記号** `13a/KeynesIrr.Cons` (phases/keynes_part_i_phase13a_irrelevance.lean:67) — 台帳のこの項目の行は挙げていない。拾い方: 同名
     - 依存: なし (記号として置かれる)。文に現れる宣言: `13a/KeynesIrr.IProp`
     - これを使う定理 (項目の外): 23 本
@@ -1038,10 +1039,10 @@ The body below is in Japanese; the tables carry row ids of the ledgers and Lean 
 - **記号** `6c/PrI` (phases/keynes_part_ii_phase6c.lean:105) — 台帳が指す。挙げる行: ch11-026、ch12-005 I.
     - 写し (完全名・種別・型のハッシュ値が同じ; 台帳のこの項目の行は挙げていない): `10b`、`10c`、`10d`、`10e`、`10h`、`10i`、`10j`、`10k`、`10l`、`10m`、`16a`、`6c_skeleton`、`9x`、`9a`、`9c`
     - 依存: なし (記号として置かれる)。文に現れる宣言: `6c/IProp`
-    - これを使う定理 (項目の外): 1025 本 (証明で 917、言明だけで 108)。台帳に行のある定理は 513 本、それらが挙がる行は 622 行。ファイル別の本数:
-        - `others/boole/compare_keynes_56` 16、`others/gt12/interval_decision` 19、`others/tp12/axiom_iii_equiv_sources` 18、`others/tp14x17/inverse_probability` 26、`others/tp14x17/statement_check_10d` 2、`others/tp14x17/statement_check_10k` 2、`others/tp15x17/interval_from_ch15` 16、`others/tp15x17/interval_from_ch15_55` 17、`others/tp15x17/limits_55_sharp` 1、`others/tp15x17/limits_57_2_addenda` 1、`others/tp15x17/limits_57_2_from_55` 16、`others/tp15x17/statement_check_16a` 1、`others/tp15x17/statement_check_16a_from55` 1、`others/tp15x17/statement_check_16a_from57_2` 1、`others/tp15x17/variants_56_2_to_56_5` 17、`others/tp17x20/problemX_pure_induction` 41、`10b` 118、`10c` 149、`10d` 65、`10e` 48、`10h` 74、`10i` 43、`10j` 43、`10k` 81、`10l` 58、`10m` 9、`16a` 39、`6c` 12、`6c_skeleton` 3、`9x` 6、`9a` 38、`9c` 44
+    - これを使う定理 (項目の外): 1114 本 (証明で 982、言明だけで 132)。台帳に行のある定理は 513 本、それらが挙がる行は 622 行。ファイル別の本数:
+        - `others/boole/compare_keynes_56` 16、`others/gt12/interval_decision` 19、`others/tp12/axiom_iii_equiv_sources` 18、`others/tp14/derive_from_listed_items_10k` 46、`others/tp14x17/inverse_probability` 26、`others/tp14x17/statement_check_10d` 2、`others/tp14x17/statement_check_10k` 2、`others/tp15x17/derive_from_listed_items_10l` 37、`others/tp15x17/interval_from_ch15` 16、`others/tp15x17/interval_from_ch15_55` 17、`others/tp15x17/limits_55_sharp` 1、`others/tp15x17/limits_57_2_addenda` 1、`others/tp15x17/limits_57_2_from_55` 16、`others/tp15x17/statement_check_10j_listed` 3、`others/tp15x17/statement_check_10k_listed` 3、`others/tp15x17/statement_check_16a` 1、`others/tp15x17/statement_check_16a_from55` 1、`others/tp15x17/statement_check_16a_from57_2` 1、`others/tp15x17/variants_56_2_to_56_5` 17、`others/tp17x20/problemX_pure_induction` 41、`10b` 118、`10c` 149、`10d` 65、`10e` 48、`10h` 74、`10i` 43、`10j` 43、`10k` 81、`10l` 58、`10m` 9、`16a` 39、`6c` 12、`6c_skeleton` 3、`9x` 6、`9a` 38、`9c` 44
         - 名前と行 ID の全件は一覧のファイル (`_users.tsv`) にある
-    - これを使う、定理でない宣言: 269 本 (公理 144、再帰子 5、定義 81、構成子 5、構造体の欄 34)
+    - これを使う、定理でない宣言: 284 本 (公理 144、再帰子 5、定義 96、構成子 5、構造体の欄 34)
 - **記号** `12a/PrI` (phases/keynes_part_i_phase12a_order.lean:132) — 台帳のこの項目の行は挙げていない。拾い方: 同名
     - 依存: なし (記号として置かれる)。文に現れる宣言: `12a/IProp`
     - これを使う定理 (項目の外): 4 本
@@ -1618,7 +1619,7 @@ python3 -I -B tools/isolated_type.py render <作業dir> docs/ISOLATED_TYPE_2012.
 python3 -I -B tools/isolated_type.py check  <作業dir> docs/ISOLATED_TYPE_2012.md   # 4 本とも道具の出力と同じかを確かめる
 ```
 
-- 入力: 道具の中の表 `ITEMS` (21 個と台帳の章・番号、規則で拾った宣言の入れる・除くの仕分けと除く理由) と `PRINT` (頁の事実)、台帳の該当行の Lean 欄と章頭・章末の記録、`phases/` 65 本と `others/` 28 本の Lean ファイル。
-- dump が読んだ宣言: 7893 本 (位置を持つ定数)。うち定理 3885 本、構造体の欄 451 本。
+- 入力: 道具の中の表 `ITEMS` (21 個と台帳の章・番号、規則で拾った宣言の入れる・除くの仕分けと除く理由) と `PRINT` (頁の事実)、台帳の該当行の Lean 欄と章頭・章末の記録、`phases/` 65 本と `others/` 37 本の Lean ファイル。
+- dump が読んだ宣言: 8296 本 (位置を持つ定数)。うち定理 4130 本、構造体の欄 459 本。
 - `<作業dir>` は `build/` の下など、リポジトリに入らない場所に置く。元の Lean ファイルは書き換えない。
 - 関門 `tools/check_all.sh` には入れていない (dump が Lean を全ファイルに回すので、関門の時間が倍になる)。
